@@ -98,6 +98,20 @@ EXPLICIT_CASES = [
         ],
     ),
     (
+        "專利法 §151: transitional clause naming provisions that apply only after an amendment",
+        "第二十二條第三項第二款、第一百二十條準用第二十二條第三項第二款、第一百二十一條第一項有關物品之部分設計、第一百二十一條第二項、第一百二十二條第三項第一款、第一百二十七條、第一百二十九條第二項規定，於本法中華民國一百年十一月二十九日修正之條文施行後，提出之專利申請案，始適用之。",
+        [
+            ("第二十二條第三項第二款", None, None, True, False),
+            ("第一百二十條", None, None, True, False),
+            ("第二十二條第三項第二款", None, None, True, False),
+            ("第一百二十一條第一項", None, None, True, False),
+            ("第一百二十一條第二項", None, None, True, False),
+            ("第一百二十二條第三項第一款", None, None, True, False),
+            ("第一百二十七條", None, None, True, False),
+            ("第一百二十九條第二項", None, None, True, False),
+        ],
+    ),
+    (
         "教保服務人員條例 §3: known law name before an abbreviation note",
         "本條例所稱教保服務人員，指幼兒教育及照顧法（以下簡稱幼照法）第三條第五款所定提供教保服務之園長、教師、教保員及助理教保員。",
         [("第三條第五款", "幼兒教育及照顧法", None, False, False)],
