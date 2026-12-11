@@ -131,7 +131,8 @@
   "note": "一次性法規，引用的是制定當時的條文版本"
  },
  "71fb03ad034dde6c23da58cc5ad2805a4f615c13": {
-  "status": "confirmed"
+  "status": "false_positive",
+  "note": "列入處理期間已於 2005-07-10 結束，引用的是當時的條文版本"
  },
  "72c0eb57c768f16d16321892e10c9693b2404c71": {
   "status": "confirmed"
@@ -188,7 +189,8 @@
   "status": "confirmed"
  },
  "89d088f6e36c54af19ab35ac53256411f1359825": {
-  "status": "confirmed"
+  "status": "false_positive",
+  "note": "列入處理期間已於 2005-07-10 結束，引用的是當時的條文版本"
  },
  "8d0bd0236e415e238a854eee5ff11911a1eb0c1f": {
   "status": "confirmed"
