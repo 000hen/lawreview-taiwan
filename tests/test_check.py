@@ -314,6 +314,51 @@ class CliTest(unittest.TestCase):
         })
 
 
+class ReleaseTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.changelog = self.dir / "changelog"
+        self.unreleased = self.changelog / "unreleased"
+        self.unreleased.mkdir(parents=True)
+        self.snapshots = self.dir / "snapshots"
+        main(["check", "--zip", str(write_zip(self.dir / "law.zip", FIXTURE)), "--html-dir", str(self.dir / "html"),
+              "--out", str(self.snapshots), "--laws", str(self.dir / "laws")])
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def fragment(self, name: str, text: str) -> Path:
+        path = self.unreleased / name
+        path.write_text(text, encoding="utf-8")
+        return path
+
+    def release(self) -> int:
+        return main(["release", "2026-11", "--dir", str(self.changelog), "--snapshots", str(self.snapshots)])
+
+    def test_release_groups_fragments_and_removes_them(self):
+        self.fragment("b.md", "---\ntitle: 網站修正\ntype: site\n---\n\n憲法前言。\n")
+        self.fragment("a.md", "---\ntitle: 跨逗號回退\ntype: rule\nscope: [internal, external]\n"
+                              "delta: \"懸空 22 → 15\"\n---\n\n先查本法。\n")
+        self.assertEqual(self.release(), 0)
+        text = (self.changelog / "2026-11.md").read_text(encoding="utf-8")
+        self.assertTrue(text.startswith("# 2026-11\n\n資料日期 2026-11-27：法規 3 部（現行 2 部）。"))
+        self.assertIn("| `internal` | 10 | 5 | 1 | 1 | 2 | 1 | 0 |", text)
+        self.assertLess(text.index("## 規則調整"), text.index("## 網站"))
+        self.assertIn("### 跨逗號回退\n\n`internal` · `external` · 懸空 22 → 15\n\n先查本法。\n", text)
+        self.assertEqual(list(self.unreleased.iterdir()), [])
+        with self.assertRaises(SystemExit):
+            self.release()
+
+    def test_invalid_fragment_releases_nothing(self):
+        good = self.fragment("a.md", "---\ntitle: ok\ntype: fix\n---\nbody\n")
+        self.fragment("b.md", "---\ntitle: bad\ntype: feature\n---\nbody\n")
+        with self.assertRaises(SystemExit):
+            self.release()
+        self.assertTrue(good.exists())
+        self.assertFalse((self.changelog / "2026-11.md").exists())
+
+
 RELATIVE_FIXTURE = ROOT / "tests" / "fixtures" / "relative.html"
 
 

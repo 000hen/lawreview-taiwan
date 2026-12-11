@@ -33,6 +33,10 @@ python -m lawreview.cli diff data/snapshots/2026-10 data/snapshots/2026-11
 ```
 
 ```powershell
+python -m lawreview.cli release 2026-11
+```
+
+```powershell
 python -m unittest discover -s tests
 ```
 
@@ -41,6 +45,7 @@ python -m unittest discover -s tests
   - `data/laws/<pcode>.json`：每部法規（含已廢止）一個檔案。`body` 依原順序排列編章節標題（`heading`）與條文（`article`）；條文分成項（`paragraphs`）、款（`items`）、目（`subitems`），`refs` 記錄每筆引用所在的項、款、目（從 1 起算，0 代表沒有這一層）、在該段文字中的字元位置 `start`、`end`、目標 `targets`、`status` 與對應的 issue id。範圍引用只有一筆 ref，`targets` 放兩端。沒有 HTML 時 `has_html` 為 `false`，每行內文視為一項。
   - `issues.json`：`snapshot`、`source_date`、`stats`、`issues[{id, pcode, law, article, kind, ref_text, reason, target}]`。`id` 是 `sha1(pcode|article|kind|ref_text)`，同樣的問題每月 id 相同；`target` 是 `<pcode>:<條>-<之幾>`，沒有目標時為 `null`。`stats` 有法規數、現行法規數、缺 HTML 的法規，以及各 `kind` 檢查的引用數與各狀態的數量。
   - `changes.json`：與上一次 `data/laws/` 相比，新增、廢止或有條文變動的法規，以條為單位列出 `added`、`deleted`、`modified` 與新舊全文（比較前先去掉空白）。第一次執行時為 `"laws": []`、`"baseline": true`；同一個月份重跑時不覆寫。
+- `release <YYYY-MM>`：把 `changelog/unreleased/*.md` 依 `type` 分組，連同該月快照的統計（`issues.json` 的 `stats`、`diff.json` 的計數）寫成 `changelog/<YYYY-MM>.md`，再刪除這些片段。該月的 changelog 已存在、或有片段格式錯誤時不寫任何檔案。
 - `diff`：比較兩份快照的 `issues.json`，輸出 `added`、`resolved`、`moved`（引用文字改了但法規、條、種類、目標相同，視為同一個問題換了 id）、`skipped`（因該法規本月沒有 HTML 而消失的相對引用，不算解決）、`by_amendment`（來源條或目標條出現在新快照 `changes.json` 中的問題）與計數；`--out` 寫成檔案。
 
 `kind`：`internal`（本法）、`relative`（相對引用）、`external`（跨法）、`authority`（授權依據）。
@@ -60,7 +65,26 @@ python -m unittest discover -s tests
 
 審查流程：網站上每筆問題都有「回報」按鈕，會開一個預先填好的 GitHub issue（範本在 `.github/ISSUE_TEMPLATE/review.md`）。維護者看過之後更新 `data/triage.json`，push 後自動重新部署。
 
-抽查結果與已知限制見 [RESULT.md](RESULT.md)。
+## 修改紀錄
+
+改了規則、修了錯、做了一批人工判定時，在同一個 PR 加一個 `changelog/unreleased/<任意名稱>.md`：
+
+```markdown
+---
+title: 跨法引用須法名緊接條號才確定範圍
+type: rule
+scope: [external]
+delta: 跨法懸空 79 → 67
+---
+
+為什麼改、怎麼驗證（抽查幾筆、分類結果）。內文標題從 `####` 開始。
+```
+
+- `type`（必填）：`rule`（規則調整）、`fix`（錯誤修正）、`data`（資料）、`site`（網站）、`triage`（人工判定）。
+- `scope`（選填）：受影響的 `kind`。
+- `delta`（選填）：這次修改造成的數字變化。只寫變化量，總數由 `release` 從快照產生。
+
+每月 CI 寫完快照後執行 `release`，月報在 [`changelog/`](changelog/)。目前的資料格式與已知限制見 [LIMITATIONS.md](LIMITATIONS.md)。
 
 ## 網站
 
@@ -76,7 +100,7 @@ npm --prefix site run build
 
 ## CI
 
-`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、上傳 artifact，並把 `data/snapshots/` 與 `data/laws/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
+`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、該月還沒有 changelog 時執行 `release`、上傳 artifact，並把 `data/snapshots/`、`data/laws/` 與 `changelog/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
 
 ## 部署
 
