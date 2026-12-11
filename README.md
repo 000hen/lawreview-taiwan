@@ -21,15 +21,15 @@ $env:PYTHONPATH = "src"
 ```
 
 ```powershell
-python -m tw_law_lean.cli fetch-html
+python -m lawreview.cli fetch-html
 ```
 
 ```powershell
-python -m tw_law_lean.cli check
+python -m lawreview.cli check
 ```
 
 ```powershell
-python -m tw_law_lean.cli diff data/snapshots/2026-10 data/snapshots/2026-11
+python -m lawreview.cli diff data/snapshots/2026-10 data/snapshots/2026-11
 ```
 
 ```powershell

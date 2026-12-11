@@ -8,9 +8,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from tw_law_lean.cli import main  # noqa: E402
-from tw_law_lean.extract import Extractor, known_law_names, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
-from tw_law_lean.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_of, to_int  # noqa: E402
+from lawreview.cli import main  # noqa: E402
+from lawreview.extract import Extractor, known_law_names, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
+from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_of, to_int  # noqa: E402
 from datetime import date  # noqa: E402
 
 FIXTURE = ROOT / "tests" / "fixtures" / "laws.xml"

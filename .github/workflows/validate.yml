@@ -26,18 +26,18 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Download law ZIP and HTML pages
-        run: python -m tw_law_lean.cli fetch-html
+        run: python -m lawreview.cli fetch-html
 
       # check exits 1 when issues are found; only a crash should fail this step.
       - name: Write snapshot
-        run: python -c "import sys; from tw_law_lean.cli import main; sys.exit(0 if main(['check']) in (0, 1) else 2)"
+        run: python -c "import sys; from lawreview.cli import main; sys.exit(0 if main(['check']) in (0, 1) else 2)"
 
       - name: Diff against the previous snapshot
         shell: bash
         run: |
           mapfile -t months < <(ls -d data/snapshots/????-?? | sort | tail -n 2)
           if [ "${#months[@]}" -eq 2 ]; then
-            python -m tw_law_lean.cli diff "${months[0]}" "${months[1]}" --out "${months[1]}/diff.json"
+            python -m lawreview.cli diff "${months[0]}" "${months[1]}" --out "${months[1]}/diff.json"
             cat "${months[1]}/diff.json" | head -n 20
           fi
 

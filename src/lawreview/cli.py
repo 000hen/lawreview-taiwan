@@ -375,7 +375,7 @@ def cmd_diff(args: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="tw_law_lean")
+    parser = argparse.ArgumentParser(prog="lawreview")
     sub = parser.add_subparsers(dest="command", required=True)
 
     def add_inputs(p):
