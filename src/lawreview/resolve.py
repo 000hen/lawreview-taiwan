@@ -168,11 +168,14 @@ def resolve_relative_refs(
         if key not in existing:
             continue
         for index, line in enumerate(lines):
+            line_refs = None
             for sentence in SENTENCE_RE.finditer(line.text):
                 for m in RELATIVE_TOKEN_RE.finditer(sentence.group(0)):
                     prefix = sentence.group(0)[: m.start()]
                     if m.group(0).startswith("同"):
-                        prior = extractor.refs(prefix)
+                        line_refs = line_refs if line_refs is not None else extractor.refs(line.text)
+                        position = sentence.start() + m.start()
+                        prior = [r for r in line_refs if sentence.start() <= r.span[0] and r.span[1] <= position]
                         if prior and prior[-1].external:
                             continue
                     target = resolve_relative(m.group(0), prefix, key, line, order)
