@@ -1,0 +1,159 @@
+"""Excerpts of real article text (2026-11 dataset) with hand-checked extraction results.
+
+Each case was a false positive or a tricky pattern found while reviewing issues; add a case
+here before changing a rule in extract.py or resolve.py.
+"""
+
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from lawreview.extract import Extractor  # noqa: E402
+from lawreview.parse import Line  # noqa: E402
+from lawreview.resolve import resolve_relative  # noqa: E402
+
+KNOWN_NAMES = [
+    "刑法", "中華民國刑法", "陸海空軍刑法", "民法", "公職人員選舉罷免法", "刑事訴訟法",
+    "公司法", "社會救助法", "交通部組織法", "民用航空法", "幼兒教育及照顧法",
+    "憲法增修條文", "醫療法",
+]
+
+# (source, text, [(ref text, law named, fallback law, historical, authority)])
+EXPLICIT_CASES = [
+    (
+        "陸海空軍刑法 §76: list items under a lead-in naming 刑法",
+        "現役軍人犯刑法下列之罪者，除本法另有規定外，依各該規定處罰：\n"
+        "一、外患罪章第一百零九條至第一百十二條之罪。\n"
+        "三、故意犯公共危險罪章第一百七十三條至第一百七十七條、第一百八十五條之一之罪。\n"
+        "前項各罪，特別法另有規定者，從其規定。",
+        [
+            ("第一百零九條至第一百十二條", None, "刑法", False, False),
+            ("第一百七十三條至第一百七十七條", None, "刑法", False, False),
+            ("第一百八十五條之一", None, "刑法", False, False),
+        ],
+    ),
+    (
+        "中華民國九十六年罪犯減刑條例 §3: 、-list keeps the law name",
+        "二、公職人員選舉罷免法第八十七條、第八十七條之一、第八十七條之二第一項後段、第二項、"
+        "第九十一條第一項及第九十一條之一第一項之罪。",
+        [
+            ("第八十七條", "公職人員選舉罷免法", None, False, False),
+            ("第八十七條之一", "公職人員選舉罷免法", None, False, False),
+            ("第八十七條之二第一項", "公職人員選舉罷免法", None, False, False),
+            ("第九十一條第一項", "公職人員選舉罷免法", None, False, False),
+            ("第九十一條之一第一項", "公職人員選舉罷免法", None, False, False),
+        ],
+    ),
+    (
+        "證券交易法 §22: a law mentioned as a whole is only a fallback",
+        "已依本法發行股票之公司，於依公司法之規定發行新股時，除依第四十三條之六第一項及第二項規定辦理者外，仍應依前項規定辦理。",
+        [("第四十三條之六第一項", None, "公司法", False, False)],
+    ),
+    (
+        "全民健康保險法 §49: law name before a comma is only a fallback",
+        "符合社會救助法規定之低收入戶成員就醫時，依第四十三條及第四十七條規定應自行負擔之費用，由中央社政主管機關編列預算補助。",
+        [
+            ("第四十三條", None, "社會救助法", False, False),
+            ("第四十七條", None, "社會救助法", False, False),
+        ],
+    ),
+    (
+        "交通部民用航空局組織條例 §1: authority clause citing two laws",
+        "本條例依交通部組織法第十四條及民用航空法第三條規定制定之。",
+        [
+            ("第十四條", "交通部組織法", None, False, True),
+            ("第三條", "民用航空法", None, False, True),
+        ],
+    ),
+    (
+        "國民大會同意權行使法 §2: chained paragraphs keep the law name",
+        "國民大會依憲法增修條文第十三條第一項、第十四條第二項、第十五條第二項規定，就總統提名之左列人員行使同意權：",
+        [
+            ("第十三條第一項", "憲法增修條文", None, False, False),
+            ("第十四條第二項", "憲法增修條文", None, False, False),
+            ("第十五條第二項", "憲法增修條文", None, False, False),
+        ],
+    ),
+    (
+        "所得稅法 §114-1: 行為時 marks the old version",
+        "中華民國一百零六年十二月三十一日以前，營利事業依行為時第六十六條之一至第六十六條之四規定應設置股東可扣抵稅額帳戶而不設置者，處三千元以上七千五百元以下罰鍰。",
+        [("第六十六條之一至第六十六條之四", None, None, True, False)],
+    ),
+    (
+        "民法債編施行法 §36: effective-date clause",
+        "中華民國八十八年四月二十一日修正公布之民法債編修正條文及本施行法修正條文，自八十九年五月五日施行。但民法第一百六十六條之一施行日期，由行政院會同司法院另定之。",
+        [("第一百六十六條之一", "民法", None, True, False)],
+    ),
+    (
+        "刑事訴訟法施行法 §7-6: the law carries past ；",
+        "中華民國九十八年六月十二日修正通過之刑事訴訟法第二百五十三條之二、第四百四十九條，自九十八年九月一日施行；第九十三條自九十九年一月一日施行。",
+        [
+            ("第二百五十三條之二", "刑事訴訟法", None, True, False),
+            ("第四百四十九條", "刑事訴訟法", None, True, False),
+            ("第九十三條", None, "刑事訴訟法", True, False),
+        ],
+    ),
+    (
+        "教保服務人員條例 §3: known law name before an abbreviation note",
+        "本條例所稱教保服務人員，指幼兒教育及照顧法（以下簡稱幼照法）第三條第五款所定提供教保服務之園長、教師、教保員及助理教保員。",
+        [("第三條第五款", "幼兒教育及照顧法", None, False, False)],
+    ),
+    (
+        "醫療法 §113: 醫療法人 is not a citation of 醫療法",
+        "醫療法人違反第三十四條第二項、第三十五條第一項或第四十條之規定者，中央主管機關得處新臺幣一萬元以上十萬元以下罰鍰。",
+        [
+            ("第三十四條第二項", None, "醫療法", False, False),
+            ("第三十五條第一項", None, "醫療法", False, False),
+            ("第四十條", None, "醫療法", False, False),
+        ],
+    ),
+    (
+        "日據時代…處理條例 §10: 之三十億元 is an amount, not a branch article",
+        "併計第五條之三十億元限額。",
+        [("第五條", None, None, False, False)],
+    ),
+]
+
+# (source, token, sentence prefix, citing article, line, expected target)
+RELATIVE_CASES = [
+    (
+        "原住民身分法 §3: 同款 after 前項第二款",
+        "同款", "依前項第二款規定取得原住民身分者，其子女從其姓者，應依", (3, 0), Line("", 2, 0, 0),
+        ((3, 0), 1, 2),
+    ),
+    (
+        "遠洋漁業條例 §38: 同款 of another article's paragraph",
+        "同款", "遠洋漁業相關業者三年內有第一項第一款或第二款所列第十三條第一項", (38, 0), Line("", 6, 0, 0),
+        ((13, 0), 1, 0),
+    ),
+    (
+        "投資經營非我國籍漁船管理條例 §10: 同款 of another article's paragraph",
+        "同款", "中華民國人最近三年內違反第八條第一項", (10, 0), Line("", 3, 0, 0),
+        ((8, 0), 1, 0),
+    ),
+]
+
+
+class RegressionTest(unittest.TestCase):
+    def test_explicit(self):
+        extractor = Extractor(KNOWN_NAMES)
+        for source, text, expected in EXPLICIT_CASES:
+            with self.subTest(source):
+                actual = [
+                    (r.text, r.external, r.fallback, r.historical, r.authority)
+                    for r in extractor.refs(text)
+                ]
+                self.assertEqual(actual, expected)
+
+    def test_relative(self):
+        for source, token, prefix, key, line, expected in RELATIVE_CASES:
+            with self.subTest(source):
+                order = sorted({key, expected[0]})
+                self.assertEqual(resolve_relative(token, prefix, key, line, order), expected)
+
+
+if __name__ == "__main__":
+    unittest.main()

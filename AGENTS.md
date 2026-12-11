@@ -8,7 +8,7 @@
 |---|---|
 | 了解目前規則能做到哪裡、做不到什麼 | [LIMITATIONS.md](LIMITATIONS.md) |
 | 了解規則為什麼長這樣（每一輪抽查的結果） | [changelog/](changelog/) 各月份，最早是 `2026-11.md` |
-| 改引用抽取規則 | `src/lawreview/extract.py`，測試在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
+| 改引用抽取規則 | `src/lawreview/extract.py`（文字 → 引用）、`src/lawreview/resolve.py`（對應目標與判定狀態）；真實條文案例在 `tests/test_regression.py`，其餘在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
 | 改 XML／HTML 解析、項款目結構 | `src/lawreview/parse.py` |
 | 改每部法規的 JSON 內容或 `changes.json` | `src/lawreview/document.py` |
 | 改指令、`issues.json`、`diff`、`release` | `src/lawreview/cli.py` |
@@ -18,8 +18,8 @@
 ## 目錄
 
 ```
-src/lawreview/   cli.py（指令與輸出）、extract.py（引用抽取與判定）、parse.py（XML/HTML）、document.py（法規 JSON）
-tests/           test_check.py，fixtures/ 是小型 XML/HTML
+src/lawreview/   cli.py（指令與輸出）、extract.py（引用抽取）、resolve.py（目標與判定）、parse.py（XML/HTML）、document.py（法規 JSON）
+tests/           test_check.py、test_regression.py（抽查過的真實條文），fixtures/ 是小型 XML/HTML
 data/laws/       每部法規一個 JSON（CI 產生，不要手改）
 data/snapshots/  <YYYY-MM>/issues.json、changes.json、diff.json（CI 產生，不要手改）
 data/triage.json 人工判定（手改）
@@ -46,7 +46,7 @@ npm --prefix site ci && npm --prefix site run build
 
 ## 每次修改都要做的事
 
-1. **跑測試**。改規則時在 `tests/test_check.py` 加對應的案例。
+1. **跑測試**。改規則前先把觸發修改的真實條文節錄與預期結果加進 `tests/test_regression.py`，確認它在修改前失敗；人造的邊界案例放在 `tests/test_check.py`。
 2. **改規則就要抽查**：有完整資料時重跑 `check`，把懸空結果的變化逐筆看過，分成「真的錯誤／引用舊版本／尚未施行／解析誤判」。
 3. **在同一個 PR 加一個 changelog 片段** `changelog/unreleased/<任意名稱>.md`：
 

@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.cli import main  # noqa: E402
-from lawreview.extract import Extractor, known_law_names, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
+from lawreview.extract import Extractor, known_law_names  # noqa: E402
+from lawreview.resolve import law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
 from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_of, to_int  # noqa: E402
 from datetime import date  # noqa: E402
 
@@ -84,6 +85,20 @@ class ExtractTest(unittest.TestCase):
 
     def test_internal_marker_after_external(self):
         self.assertEqual(self.refs("依民法第一條及本法第二條"), [((1, 0), (1, 0), "民法"), ((2, 0), (2, 0), None)])
+
+    def test_list_items_fall_back_to_lead_in_law(self):
+        refs = self.extractor.refs("犯民法下列之罪者，除本法另有規定外，依其規定：\n一、某罪章第一百條之罪。\n前項各罪，依第二條。")
+        self.assertEqual([(r.start, r.external, r.fallback) for r in refs], [((100, 0), None, "民法"), ((2, 0), None, None)])
+
+    def test_enactment_suffix_is_not_part_of_cited_name(self):
+        old = Law("總統副總統選舉罷免法（舊 36.03.31 制定）", "A0020001", True)
+        new = Law("總統副總統選舉罷免法（新 84.08.09 制定）", "D0020053", False)
+        extractor = Extractor(known_law_names([old, new]))
+        self.assertEqual(
+            [r.external for r in extractor.refs("總統副總統選舉罷免法第八十條")],
+            ["總統副總統選舉罷免法"],
+        )
+        self.assertIs(law_index([new, old])["總統副總統選舉罷免法"], new)
 
     def test_findings(self):
         law = self.laws["測試法"]
