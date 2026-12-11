@@ -1,0 +1,253 @@
+{
+ "pcode": "D0080103",
+ "name": "警察獎章條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員著有功績或特殊優良事蹟者，依本條例頒給警察獎章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員有下列情形之一者，得由內政部頒給警察獎章：",
+     "items": [
+      {
+       "text": "一、辦理警政工作，於警察之建置、制度改進及教育，有特殊成績。",
+       "subitems": []
+      },
+      {
+       "text": "二、研究警察學術，有特殊貢獻。",
+       "subitems": []
+      },
+      {
+       "text": "三、防範制止暴動或其他重大事變。",
+       "subitems": []
+      },
+      {
+       "text": "四、舉發或緝獲內亂、外患或其他重大危害國家安全之犯罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、緝獲所犯為最輕本刑七年以上有期徒刑之罪，或影響治安重大或特殊之案犯，保全人民生命財產。",
+       "subitems": []
+      },
+      {
+       "text": "六、緝獲脫逃人犯或在逃刑事被告，經判處五年以上有期徒刑以上之刑。",
+       "subitems": []
+      },
+      {
+       "text": "七、查獲攜帶或藏匿之軍器兇器或其他危險物，情節重大。",
+       "subitems": []
+      },
+      {
+       "text": "八、查禁違禁品，有重大成績。",
+       "subitems": []
+      },
+      {
+       "text": "九、搶救重大災害，奮不顧身，著有功績。",
+       "subitems": []
+      },
+      {
+       "text": "十、盡瘁職務，足資矜式。",
+       "subitems": []
+      },
+      {
+       "text": "十一、在職繼續滿十年以上，成績優良。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察獎章分為四等，每等分三級，均自三級起依次晉級，並得因積功晉等級，最高晉至一等一級。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第二條第一款至第十款請頒者，視功績頒給一至三等之警察獎章，但同一事蹟不得重複請頒獎章。",
+     "items": []
+    },
+    {
+     "text": "依第二條第十一款請頒者，警監職頒給一等，警正職頒給二等，警佐職頒給三等，比照警佐職頒給四等。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0080103",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0080103",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察獎章由內政部核頒獎章及證書，並辦理登記管理事項。",
+     "items": []
+    },
+    {
+     "text": "警察獎章遺失者，得經由服務機關請補發證書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察獎章得於參加國家重要慶典集會時佩帶。佩帶警察獎章應服裝整齊；有勳章時，應佩帶於勳章之次。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "獲頒警察獎章人員依刑事確定判決，受褫奪公權之宣告者，應繳還警察獎章及證書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察獎章及證書式樣，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依警察機關、學校組織法規所定之一般行政人員、技術人員及教育人員，準用本條例頒給警察獎章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

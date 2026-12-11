@@ -1,0 +1,406 @@
+{
+ "pcode": "F0120004",
+ "name": "妨害軍機治罪條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例稱軍機者，指軍事上應保守秘密之消息、文書、圖畫或物品。",
+     "items": []
+    },
+    {
+     "text": "前項消息、文書、圖畫或物品之種類範圍，由國防部以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因職務上知悉或持有之軍機，洩漏、交付或公示於他人者，處死刑或無期",
+     "items": []
+    },
+    {
+     "text": "徒刑。",
+     "items": []
+    },
+    {
+     "text": "因職務上知悉或持有之軍機，洩漏、交付或公示於外國或其派遣之人者，",
+     "items": []
+    },
+    {
+     "text": "處死刑。",
+     "items": []
+    },
+    {
+     "text": "因業務或受軍事機關委託之人，犯前二項之罪者，處死刑、無期徒刑或十",
+     "items": []
+    },
+    {
+     "text": "年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯本條之罪者，處一年以上、七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項或第二項之罪者，處十年以上有期徒刑。犯第三項之",
+     "items": []
+    },
+    {
+     "text": "罪者，處七年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因刺探、收集而得之軍機，洩漏、交付或公示於他人者，處死刑、無期徒",
+     "items": []
+    },
+    {
+     "text": "刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因刺探、收集而得之軍機，洩漏、交付或公示於外國或其派遣之人者，處",
+     "items": []
+    },
+    {
+     "text": "死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項或第二項之罪者，處三年以上、十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因偶然得知或偶然持有之軍機，洩漏、交付或公示於他人者，處三年以上",
+     "items": []
+    },
+    {
+     "text": "、十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因偶然得知或偶然持有之軍機，洩漏、交付或公示於外國或其派遣之人者",
+     "items": []
+    },
+    {
+     "text": "，處七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前二項之罪者，處三年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "刺探、竊取或隱匿非職務上所應知悉或持有之軍機者，處五年以下有期徒",
+     "items": []
+    },
+    {
+     "text": "刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以強暴、脅迫或他法使人不能抗拒，而刺探或收集軍機者，處死刑、無期",
+     "items": []
+    },
+    {
+     "text": "徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯前項之罪者，處三年以上、十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未受允准或以詐術取得允准，而入要塞、堡壘、軍港、軍營、軍用舟車航",
+     "items": []
+    },
+    {
+     "text": "空器、軍用航空港場、軍械廠庫或其他國防上禁止或限制之空中、地面、",
+     "items": []
+    },
+    {
+     "text": "水上之指定區域、處所或建築物或滯留其內者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "潛攜槍械或爆裂物品，強入或私入前項之指定區域、處所或建築物者，處",
+     "items": []
+    },
+    {
+     "text": "無期徒刑或十年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未受允准或以詐術取得允准，於前條第一項指定區域、處所或建築物，而",
+     "items": []
+    },
+    {
+     "text": "有左列行為之一者，處一年以上、七年以下有期徒刑：",
+     "items": []
+    },
+    {
+     "text": "一、為測量、攝影、描繪或記述其內容者。",
+     "items": []
+    },
+    {
+     "text": "二、為氣象之觀測者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二條第一項至第三項、第三條第一項、第二項、第四條第一項、第二項",
+     "items": []
+    },
+    {
+     "text": "、第六條第一項、第七條第二項及第八條之未遂犯罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 28,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯本條例之罪者，現役軍人由軍事審判機關審判，非現役軍人由司法機關",
+     "items": []
+    },
+    {
+     "text": "審判。但在戰地或戒嚴地域犯之者，不論身分，概由軍事審判機關審判之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例未規定者，適用其他法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

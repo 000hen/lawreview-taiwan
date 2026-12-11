@@ -1,0 +1,316 @@
+{
+ "pcode": "H0000027",
+ "name": "國立臺灣藝術教育館組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立臺灣藝術教育館 (以下簡稱本館) 隸屬教育部，掌理臺灣地區藝術教",
+     "items": []
+    },
+    {
+     "text": "育之研究、推廣與輔導等事宜。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設左列各組：",
+     "items": []
+    },
+    {
+     "text": "一、研究推廣組：掌理有關藝術教育之研究、設計、調查、出版及推廣事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "二、展覽演出組：掌理有關藝術之展覽、演出及實驗事項。",
+     "items": []
+    },
+    {
+     "text": "三、總務組：掌理文書、出納、庶務及不屬其他各組事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置館長一人，職位列第十至第十二職等，綜理館務，並指揮監督所屬",
+     "items": []
+    },
+    {
+     "text": "職員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置秘書一人，職位列第八或第九職等；組主任三人，研究員一人至三",
+     "items": []
+    },
+    {
+     "text": "人，編輯一人至三人，職位列第七至第九職等；助理編輯二人至四人，職",
+     "items": []
+    },
+    {
+     "text": "位列第六或第七職等；幹事三人至五人，職位列第三至第五職等，其中二",
+     "items": []
+    },
+    {
+     "text": "人得列第六職等；書記一人至三人，職位列第一至第三職等。",
+     "items": []
+    },
+    {
+     "text": "前項人員除秘書、總務組主任、幹事、書記外，必要時得依教育人員任用",
+     "items": []
+    },
+    {
+     "text": "條例規定聘任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館為應事實需要，得報准教育部設置顧問及各種委員會，聘請專家、學",
+     "items": []
+    },
+    {
+     "text": "者充任之。",
+     "items": []
+    },
+    {
+     "text": "前項顧問及委員為無給職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置人事管理員一人，職位列第五至第七職等，依法辦理人事管理及人",
+     "items": []
+    },
+    {
+     "text": "事查核事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置會計員一人，職位列第五至第七職等，依法辦理歲計、會計、統計",
+     "items": []
+    },
+    {
+     "text": "事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三條、第四條、第六條及第七條所定各職稱人員，除聘任人員外，其職",
+     "items": []
+    },
+    {
+     "text": "位之職系，依公務職位分類法及職系說明書就社會教育行政、一般行政管",
+     "items": []
+    },
+    {
+     "text": "理、文書、事務管理、出納、打字、人事行政、會計及其他有關職系選用",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000027",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000027",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000027",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 15,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000027",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-1",
+   "label": "第8條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館於民國七十四年十月二十三日前進用之人員，除聘任人員外，現仍在",
+     "items": []
+    },
+    {
+     "text": "職且未具法定任用資格之人員，由考試院限期辦理考試，以定其資格；其",
+     "items": []
+    },
+    {
+     "text": "考試辦法由考試院定之。未經考試及格者，得繼續任原職至離職為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館辦事細則，由本館擬訂，報請教育部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

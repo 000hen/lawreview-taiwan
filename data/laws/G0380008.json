@@ -1,0 +1,342 @@
+{
+ "pcode": "G0380008",
+ "name": "中央信託局條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為執行政府政策，辦理採購、貿易、保險、銀行、信託、儲運及其他經中央主管機關指定之特種業務，設中央信託局（以下簡稱本局），受財政部之監督。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局資本由國庫撥給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設於中央政府所在地，經財政部核准，得在國內外設分支機構。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局之業務如左：",
+     "items": []
+    },
+    {
+     "text": "一、政府及公民營事業委託辦理之國內外採購業務。",
+     "items": []
+    },
+    {
+     "text": "二、政府及公民營事業委託辦理之貿易業務。",
+     "items": []
+    },
+    {
+     "text": "三、政府委託辦理之公務人員保險、軍人保險及其他經中央主管機關核准辦理之人身保險業務。",
+     "items": []
+    },
+    {
+     "text": "四、政府及公民營事業委託辦理之運輸、倉儲及專用碼頭業務。",
+     "items": []
+    },
+    {
+     "text": "五、依銀行法第三條及第一百零一條規定，由中央主管機關核定之業務。",
+     "items": []
+    },
+    {
+     "text": "六、其他經政府指定、委託或特許辦理之業務。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 9,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "G0380001",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "G0380001",
+       "key": "101-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第三款及第五款業務，應依有關法令之規定辦理，並分別撥定基金，以獨立會計處理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設理事會，由財政部指派理事九人組織之，任期三年，每年改派三分之一。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事會置常務理事五人，由理事互選，並由常務理事互選一人為理事會主席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事會之職權如左：",
+     "items": []
+    },
+    {
+     "text": "一、業務方針及計畫之核定事項。",
+     "items": []
+    },
+    {
+     "text": "二、內部單位及分支機構之設立、撤銷或變更事項。",
+     "items": []
+    },
+    {
+     "text": "三、預算決算之審議事項。",
+     "items": []
+    },
+    {
+     "text": "四、高級職員任免之審定事項。",
+     "items": []
+    },
+    {
+     "text": "五、放款、保證與投資業務授權額度之審定，及超過授權額度案件之核定事項。",
+     "items": []
+    },
+    {
+     "text": "六、重要章則及契約之審定事項。",
+     "items": []
+    },
+    {
+     "text": "七、本條例及本局章程規定之其他事項。",
+     "items": []
+    },
+    {
+     "text": "前項各款職權，理事會得以一部或全部授權常務理事會；常務理事會之決議，應彙報理事會核備。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置監事三人，由財政部、行政院主計處、審計部各派代表一人充任之，任期一年。並由財政部指定其中一人為常駐監事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監事之職權如左：",
+     "items": []
+    },
+    {
+     "text": "一、各項帳目之查核及資產、負債之定期檢查事項。",
+     "items": []
+    },
+    {
+     "text": "二、年終決算之審核事項。",
+     "items": []
+    },
+    {
+     "text": "三、違背本條例及本局章程之檢舉事項。",
+     "items": []
+    },
+    {
+     "text": "四、依照法令及本局章程規定之其他事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，由理事會聘任之，置副局長二人至四人，由局長提經理事會同意後聘任之，均報財政部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "局長秉承理事會決議綜理局務，副局長襄理局務。局長不能執行職務時，由局長提請理事會指定副局長一人代理，並報財政部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局每年營業所得純益，應提取百分之四十為法定盈餘公積。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局經營業務所發生呆帳之核銷，由財政部依所得稅法，核定額度，授權理事會辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例未規定事項，適用其他有關法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

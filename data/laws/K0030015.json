@@ -1,0 +1,440 @@
+{
+ "pcode": "K0030015",
+ "name": "鐵路軍事運輸條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依鐵路法第五條制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 10,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "K0030001",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸依本條例之規定；本條例未規定者，依其他有關法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱鐵路及軍事運輸機關如左：",
+     "items": [
+      {
+       "text": "一、鐵路  指鐵路法第二條所列之各鐵路。",
+       "subitems": []
+      },
+      {
+       "text": "二、軍事運輸機關  指負責執行國軍鐵路運輸之軍事主管機關。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 7,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0030001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸依照鐵路規定計算運費，其實際收費標準，由行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為應鐵路軍事運輸需要，必須增置專供鐵路軍事運輸使用之特種設備暨所需費用，由國防部、交通部會同擬訂計劃，呈請行政院核定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸以國軍部隊官兵、軍事學校員生及其裝備以內之軍品為限。",
+     "items": []
+    },
+    {
+     "text": "前項軍品由交通部、國防部按其種類、性質及名稱會同擬訂鐵路軍事運輸軍品分類表，呈報行政院核定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0030015",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陣亡或因公死亡官兵之靈柩、骨灰或屍體，比照鐵路軍事運輸辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸得根據軍事需要及鐵路運輸能力，儘量予以優先；如因突發變故或進入警戒或戰爭狀態時，鐵路主管機關為適應調動部隊及其補給品之緊急軍事運輸，得暫停一部分客貨營業。",
+     "items": []
+    },
+    {
+     "text": "前項緊急軍事運輸，由各路區最高軍事運輸機關通知鐵路主管機關辦理之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0030015",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國軍部隊官兵、軍事學校員生及軍品之運輸，應由軍事運輸機關填發車照及運照。",
+     "items": []
+    },
+    {
+     "text": "車照及運照應載明之事項如左：",
+     "items": [
+      {
+       "text": "一、車照：",
+       "subitems": [
+        "（一）部隊番號或代字。",
+        "（二）部隊種類及人數。",
+        "（三）需用車輛種類及輛數。",
+        "（四）起訖車站名稱。",
+        "（五）啟運日期及時間。",
+        "（六）其他必要事項。"
+       ]
+      },
+      {
+       "text": "二、運照：",
+       "subitems": [
+        "（一）託運單位及接收單位。",
+        "（二）軍品種類及數量。",
+        "（三）需用車輛種類及輛數。",
+        "（四）起訖車站名稱。",
+        "（五）啟運日期及時間。",
+        "（六）其他必要事項。"
+       ]
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸應由託運單位向軍事運輸機關申請，經軍事運輸機關填發車照或運照，持向鐵路主管機關託運。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非鐵路正常運輸能力所能負擔之大量軍事運輸，應由軍事運輸機關事前洽商鐵路主管機關編製運輸計劃。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸專用列車之編組，由軍事運輸機關與鐵路主管機關商定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸列車之配車原則如左：",
+     "items": [
+      {
+       "text": "一、運送部隊應儘先撥配客車，如因緊急軍事運輸調集不及或不足時，得以適宜車輛代替之。",
+       "subitems": []
+      },
+      {
+       "text": "二、運送軍品，按其種類及性質，撥配適宜裝載之貨車。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸專用列車，軍事運輸機關應指派隨車運輸指揮官。保密及貴重軍品或依鐵路主管機關規定需派押運人者，應派人隨車押運。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸之軍品不滿一車者，如非緊急狀況，不得使用一車。但危險品之運輸，另依鐵路危險品運輸辦法辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸車輛到達目的站後，應於規定時間內騰空，不得拖延滯留。",
+     "items": []
+    },
+    {
+     "text": "鐵路軍事運輸軍品之裝卸，由軍方自理者，應於鐵路主管機關所訂貨物裝卸時限內，裝卸完畢。",
+     "items": []
+    },
+    {
+     "text": "不依照前二項規定者，應按鐵路主管機關規定，核收車輛滯留費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路軍事運輸經兩路以上者，適用鐵路聯運規章之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍事運輸機關或託運單位，非經鐵路主管機關同意，不得占用鐵路機車、車輛及辦公處所、電報、電話等設備。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鐵路從業人員或軍事運輸機關及託運單位人員，違反本條例之規定者，由各該主管機關分別議處。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例實施細則，由交通部、國防部會同訂定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

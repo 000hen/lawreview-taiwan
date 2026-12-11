@@ -1,0 +1,334 @@
+{
+ "pcode": "C0000012",
+ "name": "戡亂時期檢肅匪諜條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戡亂時期檢肅匪諜，適用本條例，本條例未規定者，適用其他法令。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例稱匪諜者，指懲治叛亂條例所稱之叛徒，或與叛徒通謀勾結之人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例稱治安機關者，指依法令負責檢肅匪諜，或維持治安之機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "發現匪諜或有匪諜嫌疑者，無論何人均應向當地政府或治安機關告密檢舉",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "主管機關對於告密檢舉人應保守其秘密。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "人民居住處所有無匪諜潛伏，該管保甲長或里鄰長應隨時嚴密清查。",
+     "items": []
+    },
+    {
+     "text": "各機關、部隊、學校工廠或其他團體所有人員，應取具二人以上之連保切",
+     "items": []
+    },
+    {
+     "text": "結，如有發現匪諜潛伏，連保人與該管直屬主管人員應受處分，其處分辦",
+     "items": []
+    },
+    {
+     "text": "法另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "治安機關對於匪諜或有匪諜嫌疑者，應嚴密注意偵查，必要時得予逮捕並",
+     "items": []
+    },
+    {
+     "text": "實施左列處分：",
+     "items": []
+    },
+    {
+     "text": "一　搜索其身體、住宅或其他有關處所。",
+     "items": []
+    },
+    {
+     "text": "二　檢查扣押其郵件、電報、印刷品、宣傳品或其他文書圖書。",
+     "items": []
+    },
+    {
+     "text": "三　攜帶或收藏武器、彈藥、爆炸物、無線電機或其他供犯罪所用物品",
+     "items": []
+    },
+    {
+     "text": "者，不問曾否允許，得扣押之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "逮捕之人犯或扣押之物品，應即解送指定之當地最高治安機關，依法辦理",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條最高治安機關對於被逮捕人得為左列處置：",
+     "items": []
+    },
+    {
+     "text": "一　罪嫌不足者，予以釋放。",
+     "items": []
+    },
+    {
+     "text": "二　情節輕微而有感化必要者，交付感化。",
+     "items": []
+    },
+    {
+     "text": "三　罪證顯著者，依法審判。",
+     "items": []
+    },
+    {
+     "text": "前項第二款之感化辦法另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "明知為匪諜而不告密檢舉或縱容之者，處一年以上七年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "故意陷害誣告他人為匪諜者，處以其所誣告各罪之刑。",
+     "items": []
+    },
+    {
+     "text": "證人、鑑定人意圖陷害匪諜嫌疑之被告，而為虛偽之陳述或報告，亦同。",
+     "items": []
+    },
+    {
+     "text": "犯前二項之罪，於所誣告或所虛偽陳述報告之案件裁判確定前自白者，得",
+     "items": []
+    },
+    {
+     "text": "減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "匪諜牽連案件，不分犯罪事實輕重，概由匪諜案件審判機關審理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "匪諜之財產，得依懲治叛亂條例沒收之。",
+     "items": []
+    },
+    {
+     "text": "依前項沒收之財產，由第七條之最高治安機關執行之，並應即造具財產目",
+     "items": []
+    },
+    {
+     "text": "錄，呈報行政院。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0000012",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "明知為匪諜財產而故為隱匿、收買、寄藏、牙保、搬運或冒名代管者，處",
+     "items": []
+    },
+    {
+     "text": "七年以下有期徒刑，或併科一萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "沒收匪諜之財產，一律解繳國庫。",
+     "items": []
+    },
+    {
+     "text": "破獲之匪諜案件，其告密檢舉人及直接承辦出力人員應給獎金，由國庫支",
+     "items": []
+    },
+    {
+     "text": "付，其給獎辦法，由行政院定之。",
+     "items": []
+    },
+    {
+     "text": "前兩項所定收支，應編列預算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

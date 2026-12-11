@@ -1,0 +1,470 @@
+{
+ "pcode": "H0080001",
+ "name": "社會教育法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育依憲法第一百五十八條及第一百六十三條之規定，以實施全民教",
+     "items": []
+    },
+    {
+     "text": "育及終身教育為宗旨。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "158-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "163-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育之任務如下：",
+     "items": []
+    },
+    {
+     "text": "一、發揚民族精神及國民道德。",
+     "items": []
+    },
+    {
+     "text": "二、推行文化建設及心理建設。",
+     "items": []
+    },
+    {
+     "text": "三、訓練公民自治及四權行使。",
+     "items": []
+    },
+    {
+     "text": "四、普及科技智能及國防常識。",
+     "items": []
+    },
+    {
+     "text": "五、培養禮樂風尚及藝術興趣。",
+     "items": []
+    },
+    {
+     "text": "六、保護歷史文物及名勝古蹟。",
+     "items": []
+    },
+    {
+     "text": "七、輔導家庭教育及親職教育。",
+     "items": []
+    },
+    {
+     "text": "八、加強國語教育，增進語文能力。",
+     "items": []
+    },
+    {
+     "text": "九、提高生活智能，實施技藝訓練。",
+     "items": []
+    },
+    {
+     "text": "十、推廣法令知識，培養守法習慣。",
+     "items": []
+    },
+    {
+     "text": "十一、輔助社團活動，改善社會風氣。",
+     "items": []
+    },
+    {
+     "text": "十二、推展體育活動，養成衛生習慣。",
+     "items": []
+    },
+    {
+     "text": "十三、改進通俗讀物，推行休閒活動。",
+     "items": []
+    },
+    {
+     "text": "十四、改善人際關係，促進社會和諧。",
+     "items": []
+    },
+    {
+     "text": "十五、強化情緒管理，珍愛生命價值。",
+     "items": []
+    },
+    {
+     "text": "十六、重視社會關懷，鼓勵參與志願服務，建立支持系統。",
+     "items": []
+    },
+    {
+     "text": "十七、培育公民素養，維護民主精神。",
+     "items": []
+    },
+    {
+     "text": "十八、其他有關社會教育事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管教育行政機關，應設專管社會教育行政單位，並得置專任社會教",
+     "items": []
+    },
+    {
+     "text": "育視導工作人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市政府應設立社會教育館，推展各種社會教育事業並輔導當地社會教",
+     "items": []
+    },
+    {
+     "text": "育之發展。",
+     "items": []
+    },
+    {
+     "text": "直轄市、縣 (市) 應設立文化中心，以圖書館為主，辦理各項社會教育及",
+     "items": []
+    },
+    {
+     "text": "文化活動。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級政府視其財力與社會需要，得設立或依權責核准設立左列各社會教育",
+     "items": []
+    },
+    {
+     "text": "機構：",
+     "items": []
+    },
+    {
+     "text": "一、圖書館或圖書室。",
+     "items": []
+    },
+    {
+     "text": "二、博物館或文物陳列室。",
+     "items": []
+    },
+    {
+     "text": "三、科學館。",
+     "items": []
+    },
+    {
+     "text": "四、藝術館。",
+     "items": []
+    },
+    {
+     "text": "五、音樂廳。",
+     "items": []
+    },
+    {
+     "text": "六、戲劇院。",
+     "items": []
+    },
+    {
+     "text": "七、紀念館。",
+     "items": []
+    },
+    {
+     "text": "八、體育場所。",
+     "items": []
+    },
+    {
+     "text": "九、兒童及青少年育樂設施。",
+     "items": []
+    },
+    {
+     "text": "十、動物園。",
+     "items": []
+    },
+    {
+     "text": "十一、其他有關社會教育機構。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育機構由中央設立者為國立；由直轄市設立者為市立；由縣 (市)",
+     "items": []
+    },
+    {
+     "text": "設立者為縣 (市) 立；由鄉 (鎮、市、區) 設立者為鄉 (鎮、市、區) 立",
+     "items": []
+    },
+    {
+     "text": "；由私人或團體設立者為私立。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育機構之設立、變更或停辦：國立者，應由教育部審查全國情形決",
+     "items": []
+    },
+    {
+     "text": "定之；直轄市立者，應由直轄市主管教育行政機關報請教育部備案；縣 (",
+     "items": []
+    },
+    {
+     "text": "市) 立、鄉 (鎮、市、區) 立及私立者，應報請縣 (市) 政府或直轄市主",
+     "items": []
+    },
+    {
+     "text": "管教育行政機關核准，並轉報教育部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私立社會教育機構應依前條規定核准立案並辦理財團法人登記；其設立、",
+     "items": []
+    },
+    {
+     "text": "變更、停辦、督導、獎勵及其他應遵行事項之辦法，由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級學校得兼辦社會教育；其辦法由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育人員之任用，依教育人員任用條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級政府，應寬籌社會教育經費，並於各該教育經費預算內，專列社會教",
+     "items": []
+    },
+    {
+     "text": "育經費科目。",
+     "items": []
+    },
+    {
+     "text": "邊遠及貧瘠地區之社會教育機構經費，由上級政府補助之。",
+     "items": []
+    },
+    {
+     "text": "各級政府得運用民間財力籌設基金，以推行社會教育；其辦法由教育部定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育之實施，應儘量配合地方社區之發展，除利用固定場所施教外，",
+     "items": []
+    },
+    {
+     "text": "得兼採流動及露天方式等；並得以集會、講演、討論、展覽、競賽、函授",
+     "items": []
+    },
+    {
+     "text": "或運用大眾傳播媒體及其他有效方法施行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "廣播電視及其他大眾傳播媒體，應加強配合社會教育之推行；其辦法由教",
+     "items": []
+    },
+    {
+     "text": "育部會同行政院新聞局定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "社會教育之教材，除屬一般性質者，由教育部訂定綱要外，並得由直轄市",
+     "items": []
+    },
+    {
+     "text": "、縣 (市) 主管教育行政機關，就地方特殊情形增訂之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立社會教育機構之組織以法律定之。",
+     "items": []
+    },
+    {
+     "text": "各級社會教育機構之設備標準，由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,1124 @@
+{
+ "pcode": "G0340074",
+ "name": "遺產稅法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡人於死亡時在中華民國領域內遺有財產者，及中華民國人民在本國領域",
+     "items": []
+    },
+    {
+     "text": "內有住所而在國外有遺產者，均應依本法徵遺產稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱遺產為被繼承人之動產不動產及其他一切有財產價值之權利。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅以遺產繼承人及受遺贈人為納稅義務人，設有遺囑執行人者，遺囑",
+     "items": []
+    },
+    {
+     "text": "執行人承當納稅義務人之責，無人承認之繼承，以遺產管理人為納稅義務",
+     "items": []
+    },
+    {
+     "text": "人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅未繳清前，不得分割遺產或交付遺贈。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅按遺產總額減除本法規定應行減免及扣除各項後之淨值計算徵收之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被繼承人之遺產在不同一區域者，應合併計算其總額。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被繼承人配偶及子女之特有財產，經登記或有確實證明者，不歸入被繼承",
+     "items": []
+    },
+    {
+     "text": "人之遺產總額內計算徵稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產價值之計算，以繼承開始之時價為準，但逾期或隱匿不報者，以逾期",
+     "items": []
+    },
+    {
+     "text": "申報日或遺產稅稽徵機關自行調查之日時價為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 減免及扣除"
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列各款免納遺產稅：",
+     "items": []
+    },
+    {
+     "text": "一、遺產淨值在二萬元以下者。",
+     "items": []
+    },
+    {
+     "text": "二、陸海空軍官佐士兵及公務員戰時陣亡或因公死亡者之遺產淨值未超過",
+     "items": []
+    },
+    {
+     "text": "三萬元者。",
+     "items": []
+    },
+    {
+     "text": "三、遺產中有關於文化歷史美術之圖書物品，經繼承人向遺產稅稽徵機關",
+     "items": []
+    },
+    {
+     "text": "聲明保存登記者，但繼承人將此項圖書物品轉讓時仍須補稅。",
+     "items": []
+    },
+    {
+     "text": "四、捐助各級政府及公立教育文化衛生救濟機關之財產。",
+     "items": []
+    },
+    {
+     "text": "五、捐贈私立教育文化衛生機構及宗教慈善公益團體之財產未超過三萬元",
+     "items": []
+    },
+    {
+     "text": "者。",
+     "items": []
+    },
+    {
+     "text": "六、被繼承人之著作權發明專利權及自己創作之美術品。",
+     "items": []
+    },
+    {
+     "text": "七、被繼承人日常生活必需之器具及用具價值未超過五千元者。",
+     "items": []
+    },
+    {
+     "text": "八、農業用具及從事其他各業之手工具價值未超過五千元者。",
+     "items": []
+    },
+    {
+     "text": "九、依法不得採伐或未達採伐年齡之樹木。",
+     "items": []
+    },
+    {
+     "text": "十、約定於被繼承人死亡時給付於其所指定之受益人之人壽保險金額。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被繼承人遺有配偶或第一第二順序繼承人時，每人減除遺產總額百分之五",
+     "items": []
+    },
+    {
+     "text": "免納遺產稅。",
+     "items": []
+    },
+    {
+     "text": "被繼承人遺有第一順序繼承人在五人以上時，每人另行減除遺產總額二千",
+     "items": []
+    },
+    {
+     "text": "元。",
+     "items": []
+    },
+    {
+     "text": "遺產總額在五萬元以上或第一順序繼承人已自行獨立生活者，不適用前二",
+     "items": []
+    },
+    {
+     "text": "項之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產中之土地為繼承人繼續自耕者，其土地部份之價值應減半列入遺產總",
+     "items": []
+    },
+    {
+     "text": "額課徵之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已納遺產稅之遺產於三年內再有繼承開始情事者免予徵稅，其在三年以上",
+     "items": []
+    },
+    {
+     "text": "六年以內者，已納遺產稅之遺產，按第八條規定計算價值減半列入遺產總",
+     "items": []
+    },
+    {
+     "text": "額課徵之。",
+     "items": []
+    },
+    {
+     "text": "遺產總額在五萬元以上者，不適用前項之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被繼承人死亡前五年內分析或贈與繼承人之財產應視為遺產之一部，一律",
+     "items": []
+    },
+    {
+     "text": "徵稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "計算被繼承人遺產總額時，應扣除左列各項：",
+     "items": []
+    },
+    {
+     "text": "一、依法應繳納之稅捐及罰金罰鍰。",
+     "items": []
+    },
+    {
+     "text": "二、被繼承人死亡前未償之債務具有確實證明者。",
+     "items": []
+    },
+    {
+     "text": "三、喪葬所需之必要費用以三千元核計。",
+     "items": []
+    },
+    {
+     "text": "四、受理遺產及執行遺囑之必要費用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 稅率"
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產淨值超過二萬元者，起徵遺產稅，依左列稅率按級計算課徵之：",
+     "items": []
+    },
+    {
+     "text": "一、超過二萬元至四萬元者，就其超過額課徵百分之四。",
+     "items": []
+    },
+    {
+     "text": "二、超過四萬元至六萬元者，就其超過額課徵百分之五。",
+     "items": []
+    },
+    {
+     "text": "三、超過六萬元至八萬元者，就其超過額課徵百分之六。",
+     "items": []
+    },
+    {
+     "text": "四、超過八萬元至十萬元者，就其超過額課徵百分之七。",
+     "items": []
+    },
+    {
+     "text": "五、超過十萬元至十二萬元者，就其超過額課徵百分之九。",
+     "items": []
+    },
+    {
+     "text": "六、超過十二萬元至十四萬元者，就其超過額課徵百分之十一。",
+     "items": []
+    },
+    {
+     "text": "七、超過十四萬元至十六萬元者，就其超過額課徵百分之十三。",
+     "items": []
+    },
+    {
+     "text": "八、超過十六萬元至十八萬元者，就其超過額課徵百分之十五。",
+     "items": []
+    },
+    {
+     "text": "九、超過十八萬元至二十萬元者，就其超過額課徵百分之十七。",
+     "items": []
+    },
+    {
+     "text": "十、超過二十萬元至二十五萬元者，就其超過額課徵百分之二十。",
+     "items": []
+    },
+    {
+     "text": "十一、超過二十五萬元至三十萬元者，就其超過額課徵百分之二十三。",
+     "items": []
+    },
+    {
+     "text": "十二、超過三十萬元至三十五萬元者，就其超過額課徵百分之二十六。",
+     "items": []
+    },
+    {
+     "text": "十三、超過三十五萬元至四十萬元者，就其超過額課徵百分之二十九。",
+     "items": []
+    },
+    {
+     "text": "十四、超過四十萬元至四十五萬元者，就其超過額課徵百分之三十二。",
+     "items": []
+    },
+    {
+     "text": "十五、超過四十五萬元至五十萬元者，就其超過額課徵百分之三十五。",
+     "items": []
+    },
+    {
+     "text": "十六、超過五十萬元至六十萬元者，就其超過額課徵百分之三十九。",
+     "items": []
+    },
+    {
+     "text": "十七、超過六十萬元至七十萬元者，就其超過額課徵百分之四十三。",
+     "items": []
+    },
+    {
+     "text": "十八、超過七十萬元至八十萬元者，就其超過額課徵百分之四十七。",
+     "items": []
+    },
+    {
+     "text": "十九、超過八十萬元至九十萬元者，就其超過額課徵百分之五十一。",
+     "items": []
+    },
+    {
+     "text": "二十、超過九十萬元至一百萬元者，就其超過額課徵百分之五十五。",
+     "items": []
+    },
+    {
+     "text": "二十一、超過一百萬元至一百五十萬元者，就其超過額課徵百分之六十。",
+     "items": []
+    },
+    {
+     "text": "二十二、超過一百五十萬元至二百萬元者，就其超過額課徵百分之六十五",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "二十三、超過二百萬元者，就其超過額課徵百分之七十。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 稽徵程序"
+  },
+  {
+   "type": "heading",
+   "text": "第 一 節 申報"
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當地主辦戶籍人員依法辦理死亡登記時，應將「死亡報告書」分送該管遺",
+     "items": []
+    },
+    {
+     "text": "產稅稽徵機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被繼承人死亡遺有財產者，納稅義務人應向該管遺產稅稽徵機關索取遺產",
+     "items": []
+    },
+    {
+     "text": "稅申報書類，於繼承開始之日起，三個月內填送申報。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅稽徵機關查悉死亡事實或接得死亡報告書後，應立即填發申報通知",
+     "items": []
+    },
+    {
+     "text": "書通知依限申報，並於申報限期屆滿前十日填具催報通知書提示逾期申報",
+     "items": []
+    },
+    {
+     "text": "或避不申報之責任，加以催促。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人具有正當理由不能如期申報時，應於限期屆滿前以書面申請展",
+     "items": []
+    },
+    {
+     "text": "期，經遺產稅稽徵機關核准後，得自期滿之日起展期一個月，但以一次為",
+     "items": []
+    },
+    {
+     "text": "限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 節 核稅"
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅稽徵機關應於接到遺產稅申報書類之日起三日內進行調查及估價，",
+     "items": []
+    },
+    {
+     "text": "並須於二十日內辦理完畢，決定稅額繕發納稅通知書通知納稅，其有特殊",
+     "items": []
+    },
+    {
+     "text": "情形不能如期辦完者，應於限期內呈准上級主管機關展期。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅稽徵機關進行前條遺產調查及估價時，得通知納稅義務人及其他有",
+     "items": []
+    },
+    {
+     "text": "關人員提供有關調查及估價之詳細確實帳冊書據報告及其他有關資料，必",
+     "items": []
+    },
+    {
+     "text": "要時並通知其於規定時間到達一定處所備詢。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人或利害關係人不服第二十條決定時，得於接到納稅通知書十五",
+     "items": []
+    },
+    {
+     "text": "日內繳納核定稅款 (或第一期稅款) 三分之一後，填具申請複查書向遺產",
+     "items": []
+    },
+    {
+     "text": "稅稽徵機關申請複查，遺產稅稽徵機關於接到申請複查書後十日內舉行複",
+     "items": []
+    },
+    {
+     "text": "查，並於複查後十日內決定複查稅額發出複查通知書。",
+     "items": []
+    },
+    {
+     "text": "前項複查得設複查委員會辦理。",
+     "items": []
+    },
+    {
+     "text": "納稅義務人不依上項規定繳納三分之一稅款者，其申請複查權消滅，納稅",
+     "items": []
+    },
+    {
+     "text": "義務人延誤申報時，遺產稅稽徵機關得逕行調查決定其應納稅額，對於逕",
+     "items": []
+    },
+    {
+     "text": "行決定之稅額不得請求複查。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人或利害關係人不服複查決定或逕行決定之稅額時，得依法提起",
+     "items": []
+    },
+    {
+     "text": "訴願。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在複查或訴願中不停止遺產稅徵收之執行，但經複查決定或訴願最後決定",
+     "items": []
+    },
+    {
+     "text": "其稅額有變更時，應為退稅或補稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 節 繳納"
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人應於接到納稅通知書之日起二個月內一次繳清稅款，如因稅額",
+     "items": []
+    },
+    {
+     "text": "較大或有其他正當理由不能繳納現金時，得於納稅期限內呈經遺產稅稽徵",
+     "items": []
+    },
+    {
+     "text": "機關核准分二期至五期繳納，或以實物代繳之，每期間隔不得超過二個月",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人繳清稅款後，遺產稅稽徵機關應憑繳款收據發給遺產稅繳清證",
+     "items": []
+    },
+    {
+     "text": "明書，其合於本法第九條免稅規定者，應發給遺產稅免稅證明書。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "地政及推收機關辦理有關遺產之產權移轉登記及司法機關審理有關遺產案",
+     "items": []
+    },
+    {
+     "text": "件時，應通知當事人繳驗遺產稅繳清證明書或免稅證明書，其不能繳驗者",
+     "items": []
+    },
+    {
+     "text": "，應通知遺產稅稽徵機關查核處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 罰則"
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主辦戶籍人員違反第十六條之規定不依限分送者，應由主管機關懲處，並",
+     "items": []
+    },
+    {
+     "text": "責令補報。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺產稅申報義務人違反第十七條之規定不依限申報者，處一千元以下之罰",
+     "items": []
+    },
+    {
+     "text": "鍰，並通知補報。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人意圖減免稅額而為虛偽申報或有隱匿遺產之行為者，除照補稅",
+     "items": []
+    },
+    {
+     "text": "額外並處以所隱稅額一倍至三倍之罰鍰，其觸犯刑法者，應依刑法處斷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人及其他有關人員不遵照本法第二十一條之規定提供資料或故不",
+     "items": []
+    },
+    {
+     "text": "到達備詢者，處三百元以下之罰鍰。",
+     "items": []
+    },
+    {
+     "text": "違反本法第四條之規定分割遺產或交付遺贈者，其分割或交付行為無效，",
+     "items": []
+    },
+    {
+     "text": "並處分割遺產人或交付遺贈人以一千元以下之罰鍰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "納稅義務人不於限期內繳清稅款時，每逾一日加繳應納稅款百分之一之滯",
+     "items": []
+    },
+    {
+     "text": "納金，逾期三十日仍未繳納者，遺產稅稽徵機關應即於第三十一日移送法",
+     "items": []
+    },
+    {
+     "text": "院強制執行之。",
+     "items": []
+    },
+    {
+     "text": "執行法院應於接到遺產稅稽徵機關申請後七日內開始辦理並自移送法院之",
+     "items": []
+    },
+    {
+     "text": "日起停止加徵滯納金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "死亡報告義務人納稅義務人及其他關係人違反本法第十六條、第十七條、",
+     "items": []
+    },
+    {
+     "text": "第二十一條之規定，經人舉發屬實者，主管稽徵機關應依法以罰鍰提成獎",
+     "items": []
+    },
+    {
+     "text": "給舉發人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 26,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 27,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0340074",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所定罰則除滯納金，由遺產稅稽徵機關依法核加外，罰鍰案件由主管",
+     "items": []
+    },
+    {
+     "text": "稽徵機關移送法院處理。",
+     "items": []
+    },
+    {
+     "text": "應繳納之稅款罰鍰及滯納金逾期不繳納者，由法院強制執行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行細則及複查委員會組織規程，由財政部擬訂呈請行政院核定之，",
+     "items": []
+    },
+    {
+     "text": "遺產調查及估價辦法及本法所定各項書類由財政部頒行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

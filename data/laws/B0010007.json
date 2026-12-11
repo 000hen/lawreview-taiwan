@@ -1,0 +1,116 @@
+{
+ "pcode": "B0010007",
+ "name": "破產法施行法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "破產法施行前不能清償債務之事件，已由法院或商會開始處理者，視其進行程度依破產法所定之程序終結之，其已進行之部分，不失其效力。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依破產法修正前所為之羈押，與該法修正後所為之管收，其期間應合併計算，總計不得逾一年。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "破產法第一百四十九條之規定，於不能清償債務之事件，在破產法施行前已處理完結者，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010006",
+       "key": "149-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "破產法施行前受破產宣告者，得依破產法第三章第七節之規定，為復權之聲請。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商人債務清理暫行條例，自破產法施行之日，失其效力。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自破產法施行之日施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國一百零七年五月二十二日修正之破產法，自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

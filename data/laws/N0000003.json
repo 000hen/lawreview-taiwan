@@ -1,0 +1,543 @@
+{
+ "pcode": "N0000003",
+ "name": "行政院勞工委員會職業訓練局職業訓練中心組織通則",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依行政院勞工委員會職業訓練局組織條例第十一條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 25,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "N0000002",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院勞工委員會職業訓練局得視實際需要，報請行政院勞工委員會核轉",
+     "items": []
+    },
+    {
+     "text": "行政院核定後，設立職業訓練中心。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心依其設立目的，分別辦理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、職業訓練師之養成、補充及進修、訓練事項。",
+     "items": []
+    },
+    {
+     "text": "二、國民就業技能養成訓練事項。",
+     "items": []
+    },
+    {
+     "text": "三、在職技術員工進修、訓練事項。",
+     "items": []
+    },
+    {
+     "text": "四、職業轉換者轉業訓練事項。",
+     "items": []
+    },
+    {
+     "text": "五、殘障者職業訓練事項。",
+     "items": []
+    },
+    {
+     "text": "六、職業訓練課程、教材、教具及教學方法研究、發展事項。",
+     "items": []
+    },
+    {
+     "text": "七、接受委託或合作辦理訓練事項。",
+     "items": []
+    },
+    {
+     "text": "八、協助辦理技能檢定、技能競賽事項。",
+     "items": []
+    },
+    {
+     "text": "九、提供訓練技術服務事項。",
+     "items": []
+    },
+    {
+     "text": "十、總務、文書、出納、編印事項。",
+     "items": []
+    },
+    {
+     "text": "十一、其他有關職業訓練事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心得設二課至四課，分別掌理前條各款所定事項，並得分股辦",
+     "items": []
+    },
+    {
+     "text": "事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心視訓練人數、業務繁簡及任務性質，分為一、二、三等，由",
+     "items": []
+    },
+    {
+     "text": "行政院勞工委員會職業訓練局報請行政院勞工委員會轉報行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心置主任一人，綜理業務，職務列簡任第十一職等；一等職業",
+     "items": []
+    },
+    {
+     "text": "訓練中心，得置副主任一人，襄理業務，職務列簡任第十職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "一等職業訓練中心置技正一人或二人，職務列薦任第八職等至第九職等，",
+     "items": []
+    },
+    {
+     "text": "其中一人職務得列簡任第十職等；秘書一人，職務列薦任第八職等至第九",
+     "items": []
+    },
+    {
+     "text": "職等；課長四人，職務列薦任第八職等，其中課長二人得由職業訓練師兼",
+     "items": []
+    },
+    {
+     "text": "任；股長十一人至十五人，職務列薦任第六職等至第七職等，其中七人至",
+     "items": []
+    },
+    {
+     "text": "十一人由職業訓練師兼任；技士二人至四人，課員六人至十人，輔導員六",
+     "items": []
+    },
+    {
+     "text": "人至八人，職務均列委任第四職等至第五職等，其中技士一人，職務得列",
+     "items": []
+    },
+    {
+     "text": "薦任第六職等至第七職等，課員三人，輔導員二人，職務得列薦任第六職",
+     "items": []
+    },
+    {
+     "text": "等；技佐二人至四人，護士一人或二人，職務均列委任第三職等至第五職",
+     "items": []
+    },
+    {
+     "text": "等；辦事員三人至五人，職務列委任第三職等至第四職等；書記二人至四",
+     "items": []
+    },
+    {
+     "text": "人，職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "二等職業訓練中心置技正一人或二人，職務列薦任第八職等至第九職等，",
+     "items": []
+    },
+    {
+     "text": "其中一人職務得列簡任第十職等；秘書一人，職務列薦任第八職等至第九",
+     "items": []
+    },
+    {
+     "text": "職等；課長三人，職務列薦任第八職等，其中課長二人得由職業訓練師兼",
+     "items": []
+    },
+    {
+     "text": "任；股長九人至十三人，職務列薦任第六職等至第七職等，其中五人至九",
+     "items": []
+    },
+    {
+     "text": "人得由職業訓練師兼任；技士一人至三人，課員六人至十人，輔導員四人",
+     "items": []
+    },
+    {
+     "text": "至六人，職務均列委任第四職等至第五職等，其中技士一人，職務得列薦",
+     "items": []
+    },
+    {
+     "text": "任第六職等至第七職等，課員二人，輔導員二人，職務得列薦任第六職等",
+     "items": []
+    },
+    {
+     "text": "；技佐一人至三人，護士一人，職務均列委任第三職等至第五職等；辦事",
+     "items": []
+    },
+    {
+     "text": "員二人至四人，職務列委任第三職等至第四職等；書記一人至三人，職務",
+     "items": []
+    },
+    {
+     "text": "列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "三等職業訓練中心置技正一人，秘書一人，職務均列薦任第八職等至第九",
+     "items": []
+    },
+    {
+     "text": "職等；課長二人，職務列薦任第八職等，得由職業訓練師兼任；股長七人",
+     "items": []
+    },
+    {
+     "text": "至十一人，職務列薦任第六職等至第七職等，其中三人至七人得由職業訓",
+     "items": []
+    },
+    {
+     "text": "練師兼任；技士一人或二人，課員三人至七人，輔導員二人至四人，職務",
+     "items": []
+    },
+    {
+     "text": "均列委任第四職等至第五職等，其中課員二人，輔導員一人，職務得列薦",
+     "items": []
+    },
+    {
+     "text": "任第六職等；技佐一人或二人，護士一人，職務均列委任第三職等至第五",
+     "items": []
+    },
+    {
+     "text": "職等；辦事員一人至三人，職務列委任第三職等至第四職等；書記一人或",
+     "items": []
+    },
+    {
+     "text": "二人，職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心置職業訓練師若干人，由職業訓練中心主任依職業訓練法第",
+     "items": []
+    },
+    {
+     "text": "二十四條規定聘任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "一、二等職業訓練中心設人事室，置主任一人，職務列薦任第七職等至第",
+     "items": []
+    },
+    {
+     "text": "八職等；副主任一人，職務列薦任第六職等至第八職等；三等職業訓練中",
+     "items": []
+    },
+    {
+     "text": "心置人事管理員一人，職務列委任第五職等至薦任第七職等，依法律規定",
+     "items": []
+    },
+    {
+     "text": "辦理人事管理及人事查核事項；所需工作人員，就本通則所定員額內派充",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "一、二等職業訓練中心設會計室，置會計主任一人，職務列薦任第七職等",
+     "items": []
+    },
+    {
+     "text": "至第八職等；三等職業訓練中心置會計員一人，職務列委任第五職等至薦",
+     "items": []
+    },
+    {
+     "text": "任第七職等，依法律規定辦理歲計、會計及統計事項；所需工作人員，就",
+     "items": []
+    },
+    {
+     "text": "本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第六條至第九條、第十一條及第十二條所定列有官等、職等人員，均應依",
+     "items": []
+    },
+    {
+     "text": "公務人員任用法取得任用資格，其職務所適用之職系，依公務人員任用法",
+     "items": []
+    },
+    {
+     "text": "第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "N0000003",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "N0000003",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "N0000003",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "N0000003",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "N0000003",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-1",
+   "label": "第13條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民國七十三年十一月三十日前，各職業訓練中心進用現仍在職且未具法定",
+     "items": []
+    },
+    {
+     "text": "任用資格之人員，由考試院限期辦理考試，以定其資格；其考試辦法由考",
+     "items": []
+    },
+    {
+     "text": "試院定之。未經考試及格者得繼續任原職至離職為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業訓練中心辦事細則，由職業訓練中心擬訂，報請行政院勞工委員會職",
+     "items": []
+    },
+    {
+     "text": "業訓練局核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "pcode": "H0000116",
+ "name": "教育部體育署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教育部為辦理全國體育業務，特設體育署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、體育與運動政策、制度之綜合規劃、執行與督導及相關法規之研修。",
+       "subitems": []
+      },
+      {
+       "text": "二、運動彩券、運動發展基金、運動產業發展之規劃、執行、督導及獎助。",
+       "subitems": []
+      },
+      {
+       "text": "三、學校體育發展之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "四、全民運動發展之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "五、競技運動發展之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "六、國際及兩岸運動交流發展之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "七、運動設施發展之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "八、職業運動之聯繫及協調事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、國家運動訓練中心之輔導及監督。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關體育及運動事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等至第十四職等，必要時得比照大學校長之資格聘任；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

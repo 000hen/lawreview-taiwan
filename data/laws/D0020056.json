@@ -1,0 +1,276 @@
+{
+ "pcode": "D0020056",
+ "name": "國民大會職權行使法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法依憲法第三十四條及憲法增修條文第一條制定之。",
+     "items": []
+    },
+    {
+     "text": "本法未規定者，適用其他法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 20,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "A0000002",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會代表於選舉結果確認後十日內自行集會，集會以一個月為限。其集會首日由當選國民大會代表所屬之各政黨、選舉聯盟（以下簡稱聯盟）協商決定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會秘書處應於國民大會集會前，將立法院所提之憲法修正案、領土變更案或總統、副總統彈劾案，印送全體代表。",
+     "items": []
+    },
+    {
+     "text": "立法院應於國民大會集會時，派員至國民大會集會地點，向全體代表說明立法院所提之憲法修正案、領土變更案或總統、副總統彈劾案之提案要旨。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會於開議日舉行預備會議，進行代表宣誓。",
+     "items": []
+    },
+    {
+     "text": "開議日之預備會議主席，由當選名額最多之政黨、聯盟，其推薦名單排列次序列於首位者擔任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會設主席團主席十一人，負責主持會議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "議事日程之排定，由主席團主席共同決定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會集會非有代表總額三分之一以上人數之出席，不得開議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨、聯盟推薦之國民大會代表行使職權時，應依其所屬政黨、聯盟在選票所刊印之贊成或反對意見，以記名投票之方式為之。其違反者，以廢票論。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會代表對於立法院所提之憲法修正案、領土變更案，應為全案複決，並不得再為修正之動議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "憲法修正案，經立法院派員說明提案要旨後，不經討論，應即行使複決，經國民大會代表總額四分之三以上之同意者，該憲法修正案即為通過。",
+     "items": []
+    },
+    {
+     "text": "領土變更案，經立法院派員說明提案要旨後，不經討論，應即行使複決，經國民大會代表總額三分之二以上之出席，出席代表四分之三以上之同意者，該領土變更案即為通過。",
+     "items": []
+    },
+    {
+     "text": "總統、副總統彈劾案，經立法院派員說明提案要旨後，不經討論，應即行使表決，經國民大會代表總額三分之二以上之同意者，該總統、副總統彈劾案即為通過。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "憲法修正案、領土變更案複決結果確定後，三日內由國民大會咨請總統公布。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會議主席宣告總統、副總統彈劾案通過時，被彈劾人之解職即行生效。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "總統、副總統彈劾案議決結果確定後，三日內由國民大會公告之，並通知立法院及被彈劾人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民大會審議總統、副總統彈劾案時，被彈劾人辭職或死亡，即終止審議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

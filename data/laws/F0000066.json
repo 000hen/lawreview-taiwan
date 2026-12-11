@@ -1,0 +1,290 @@
+{
+ "pcode": "F0000066",
+ "name": "國防部總政治作戰局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依國防部組織法第八條第一項規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 16,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "F0000001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國防部總政治作戰局 (以下簡稱本局) 承國防部部長之命，主管國軍政治",
+     "items": []
+    },
+    {
+     "text": "作戰事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局掌理國軍政治作戰下列事項：",
+     "items": []
+    },
+    {
+     "text": "一、政治作戰政策之規劃及核議事項。",
+     "items": []
+    },
+    {
+     "text": "二、政戰計畫、教育訓練、準則研發、心理輔導、福利服務、軍民關係之",
+     "items": []
+    },
+    {
+     "text": "規劃、督導及執行事項。",
+     "items": []
+    },
+    {
+     "text": "三、政治教育、文宣康樂、心戰資訊之規劃、督導、執行及官兵精神戰力",
+     "items": []
+    },
+    {
+     "text": "之蓄養。",
+     "items": []
+    },
+    {
+     "text": "四、軍紀風氣維護、官兵權益保障、財產申報、行政調查之規劃、督導及",
+     "items": []
+    },
+    {
+     "text": "執行事項。",
+     "items": []
+    },
+    {
+     "text": "五、軍機保密、安全調查、諮詢部署、安全防護、保防教育之規劃、督導",
+     "items": []
+    },
+    {
+     "text": "及執行事項。",
+     "items": []
+    },
+    {
+     "text": "六、眷村改建政策之企劃及督導事項。",
+     "items": []
+    },
+    {
+     "text": "七、軍事新聞之規劃、督導及執行事項。",
+     "items": []
+    },
+    {
+     "text": "八、其他政治作戰事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設下列單位，分別掌理前條所列事項，並得視業務需要分科辦事：",
+     "items": []
+    },
+    {
+     "text": "一、政戰綜合處。",
+     "items": []
+    },
+    {
+     "text": "二、文宣政教處。",
+     "items": []
+    },
+    {
+     "text": "三、軍紀監察處。",
+     "items": []
+    },
+    {
+     "text": "四、保防安全處。",
+     "items": []
+    },
+    {
+     "text": "五、軍眷服務處。",
+     "items": []
+    },
+    {
+     "text": "六、軍事發言人室。",
+     "items": []
+    },
+    {
+     "text": "國防部得視軍事需要，在本條例所定員額內，就前項單位核定酌減，或增",
+     "items": []
+    },
+    {
+     "text": "設其他必要單位。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局為遂行國軍政治作戰任務，得設專業機構、執行機構及部隊；其組織",
+     "items": []
+    },
+    {
+     "text": "以編組裝備表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，二級上將；副局長執行官一人，職務列中將；副局長二",
+     "items": []
+    },
+    {
+     "text": "人，職務分列中將或少將。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置處長五人，主任一人，職務列少將或上校；副處長、副主任七人至",
+     "items": []
+    },
+    {
+     "text": "十七人，參謀主任一人，科長三人至五人，職務均列上校；參謀一百六十",
+     "items": []
+    },
+    {
+     "text": "八人至二百三十人，職務列中校、少校、尉官、士官，其中四十八人至七",
+     "items": []
+    },
+    {
+     "text": "十人，職務得列上校。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設主計室，置主任一人，職務列上校，依法辦理本局歲計、會計及統",
+     "items": []
+    },
+    {
+     "text": "計事項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局因業務需要，得聘請顧問五人至七人及進用國軍聘雇人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局辦事細則，由本局擬訂，報請國防部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

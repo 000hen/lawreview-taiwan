@@ -1,0 +1,122 @@
+{
+ "pcode": "J0000099",
+ "name": "經濟部地質調查及礦業管理中心組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經濟部為辦理全國地質調查及礦產土石資源管理業務，特設地質調查及礦業管理中心（以下簡稱本中心）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心掌理下列事項：",
+     "items": [
+      {
+       "text": "一、地質調查、礦業、土石業相關政策、法規之研擬、執行、督導及管理。",
+       "subitems": []
+      },
+      {
+       "text": "二、全國基本地質、資源地質及地質災害調查與觀測之策劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "三、地質調查應用於國土規劃、工程建設、資源開發、災害防治與環境保育之策劃、執行、推動及督導。",
+       "subitems": []
+      },
+      {
+       "text": "四、地質敏感區調查、公告與應用之策劃、執行、推動、協調及督導。",
+       "subitems": []
+      },
+      {
+       "text": "五、礦場安全、礦場災害預防之監督檢查、管理、調查與鑑定及事業用爆炸物之管理。",
+       "subitems": []
+      },
+      {
+       "text": "六、全國地質、礦產土石資料之蒐集管理、應用與推廣之策劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "七、其他有關地質調查及礦產土石資源管理事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心置主任一人，職務列簡任第十三職等；副主任二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

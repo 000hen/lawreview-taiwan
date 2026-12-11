@@ -1,0 +1,167 @@
+{
+ "pcode": "C0010005",
+ "name": "赦免法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法稱赦免者，謂大赦、特赦、減刑及復權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "大赦之效力如左：",
+     "items": [
+      {
+       "text": "一、已受罪刑之宣告者，其宣告為無效。",
+       "subitems": []
+      },
+      {
+       "text": "二、未受罪刑之宣告者，其追訴權消滅。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受罪刑宣告之人經特赦者，免除其刑之執行；其情節特殊者，得以其罪刑之宣告為無效。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受罪刑宣告之人經減刑者，減輕其所宣告之刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受褫奪公權宣告之人經復權者，回復其所褫奪之公權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-1",
+   "label": "第5條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因有罪判決確定所生之既成效果，不因大赦、特赦、減刑或復權而受影響。但因罪刑之宣告而喪失之公職，經大赦或依第三條後段特赦後，有向將來回復之可能者，得由當事人申請該管主管機關回復。其經准許者，溯自申請之日起生效。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 52,
+     "end": 55,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010005",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "總統得命令行政院轉令主管部為大赦、特赦、減刑、復權之研議。",
+     "items": []
+    },
+    {
+     "text": "全國性之減刑，得依大赦程序辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經總統命令特赦、減刑或復權者，由主管部發給證明於受赦免人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,3492 @@
+{
+ "pcode": "C0010026",
+ "name": "中華民國九十六年罪犯減刑條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為紀念解除戒嚴二十週年，予罪犯更新向善之機，特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯罪在中華民國九十六年四月二十四日以前者，除本條例另有規定外，依下列規定減刑：",
+     "items": [
+      {
+       "text": "一、死刑減為無期徒刑。",
+       "subitems": []
+      },
+      {
+       "text": "二、無期徒刑減為有期徒刑二十年。",
+       "subitems": []
+      },
+      {
+       "text": "三、有期徒刑、拘役或罰金，減其刑期或金額二分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "緩刑或假釋中之人犯，於本條例施行之日起，視為已依前項規定減其宣告刑，毋庸聲請裁定減刑。但經撤銷緩刑之宣告或假釋者，仍應依本條例規定聲請裁定減刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 26,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "2-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "下列各罪，經宣告死刑、無期徒刑或逾有期徒刑一年六月之刑者，不予減刑：",
+     "items": [
+      {
+       "text": "一、貪污治罪條例第四條至第六條之罪。但依同條例第十二條規定減輕其刑者，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "二、公職人員選舉罷免法第八十七條、第八十七條之一、第八十七條之二第一項後段、第二項、第八十九條第一項、第二項、第九十條之一第一項、第九十條之二第一項、第二項、第九十一條第一項及第九十一條之一第一項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "三、總統副總統選舉罷免法第八十條、第八十一條、第八十二條第一項後段、第二項、第八十四條第一項、第二項、第八十六條第一項、第八十七條第一項、第八十八條第一項、第八十九條第一項及第六項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "四、槍砲彈藥刀械管制條例第七條、第八條、第十二條第一項至第三項、第十三條第一項、第三項、中華民國九十四年一月二十六日修正公布前之槍砲彈藥刀械管制條例第十條及第十一條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、組織犯罪防制條例第三條第一項、第二項、第四條、第六條及第九條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "六、洗錢防制法第九條第一項及第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "七、毒品危害防制條例第四條至第六條、第七條第一項、第二項、第八條第一項、第二項、第十二條、第十五條、中華民國九十二年七月九日修正公布前之毒品危害防制條例第四條至第六條、第七條第一項、第二項、第八條第一項、第二項、第十二條、第十五條、中華民國八十七年五月二十日修正公布前之肅清煙毒條例第五條至第八條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "八、兒童及少年性交易防制條例第二十三條至第二十六條、第二十七條第一項至第五項、第三十條及第三十一條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "九、懲治走私條例第四條至第六條、第九條及第十條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十、犯銀行法、金融控股公司法、信用合作社法、金融資產證券化條例、不動產證券化條例、信託業法、票券金融管理法、證券交易法、期貨交易法、證券投資信託及顧問法、保險法或農業金融法之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十一、妨害國幣懲治條例第三條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十二、藥事法第八十二條第一項、第二項、第八十三條第一項及第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十三、民用航空法第一百條及第一百零一條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十四、森林法第五十條、第五十一條第二項、第五十二條第一項、第二項、水土保持法第三十二條第二項、山坡地保育利用條例第三十四條第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十五、刑法第一百三十五條、第一百三十六條第一項後段、第二項、第一百七十三條第一項、第一百七十五條第一項、第一百七十六條故意炸燬第一百七十三條之物、第一百八十五條之一第一項至第五項、第一百八十五條之二、第一百八十五條之三、第一百八十六條之一第二項、第一百九十條第二項、第一百九十條之一第三項、第一百九十一條之一第三項、第一百九十六條第一項、第二百零一條、第二百二十一條、第二百二十二條、第二百二十四條、第二百二十四條之一、第二百二十五條第一項、第二百二十六條、第二百二十六條之一、第二百二十七條第一項、第二百二十八條第一項、第二百二十九條第一項、第二百四十二條、第二百七十一條、第二百七十二條、第二百七十七條第二項、第二百七十八條第一項、第二項、第二百八十條對於直系血親尊親屬犯第二百七十七條第二項或第二百七十八條第一項、第二項之罪、第二百九十六條、第二百九十六條之一、第二百九十七條、第二百九十八條第二項、第二百九十九條、第三百零二條第二項、第三百零三條對於直系血親尊親屬犯第三百零二條第二項之罪、第三百零五條、第三百二十條、第三百二十一條、第三百二十五條、第三百二十六條、第三百二十八條第一項至第四項、第三百二十九條、第三百三十條、第三百三十二條至第三百三十四條、第三百三十六條第一項、第二項、第三百三十九條、第三百四十二條第一項、第三百四十六條、第三百四十七條第一項至第三項及第三百四十八條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十六、中華民國九十五年七月一日修正施行前之刑法第二百二十三條、第三百二十二條、第三百二十七條、第三百三十一條、第三百四十條、第三百四十五條、洗錢防制法第九條第三項、兒童及少年性交易防制條例第二十三條第三項、第二十四條第三項、第二十五條第三項、第二十七條第五項、藥事法第八十二條第二項及第八十三條第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十七、中華民國九十一年一月三十日公布廢止前之懲治盜匪條例第二條第一項、第二項、第三條第一項、第二項、第四條第一項、第二項、第五條第一項、第二項、第六條、中華民國九十三年一月七日公布廢止前之妨害軍機治罪條例第二條第一項、第三條第一項及第四條第一項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十八、中華民國八十八年六月二日修正公布前之麻醉藥品管理條例第十三條之一第二項第一款至第三款之罪。",
+       "subitems": []
+      },
+      {
+       "text": "十九、陸海空軍刑法第二十條第一項前段、第二項、第三項、第二十一條、第二十二條第一項前段、第二項前段、第三項、第二十三條第一項前段、第二項、第二十四條第一項、第三項、第四十一條第一項前段、第三項、第四十七條第一項、第四十八條第一項、第四十九條第一項、第四項、第五十條第一項、第三項、第五十三條第一項、第二項、第五十四條、第五十八條第一項前段、第四項、第六十四條第一項至第四項、第六十五條第一項至第四項、第六十六條第一項後段、第六十七條、第六十八條、中華民國九十年十月二日修正施行前第八十三條、第八十四條、第八十五條盜取財物及第八十七條之罪。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項刑法及其特別法之罪，依陸海空軍刑法第七十六條、第七十七條引置者，亦同。",
+     "items": []
+    },
+    {
+     "text": "前二項不予減刑之罪，因法律修正致其條次、法定刑與修正前之法律有所變更者，如新舊法比較，其構成要件相當，適用舊法裁判之罪，亦不予減刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 2,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000007",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000007",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 20,
+     "end": 27,
+     "kind": "external",
+     "targets": [],
+     "issue": "ced741b7b5275a105385c02e253d83d518e1bbcd",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 2,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "87-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 17,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "87-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "682c33fa5567005a5cbcb16f819102b153837703",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 25,
+     "end": 35,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "87-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "aa61839feeb4745d6023b912cfd97afa80c33862",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 42,
+     "end": 50,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "89-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 55,
+     "end": 64,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "90-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "f02c448363923133aa398803dc6d26e746cb549c",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 65,
+     "end": 74,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "90-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "089864e4bf85ba8708ebc635716fc2573d85cb1a",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 79,
+     "end": 87,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "91-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 88,
+     "end": 98,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "91-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "77979953b9d8d11020df0639d7e120760c41ea76",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 2,
+     "end": 16,
+     "kind": "external",
+     "targets": [],
+     "issue": "36a289c4527dff71ff7a1529622845856d44296b",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 17,
+     "end": 22,
+     "kind": "external",
+     "targets": [],
+     "issue": "42a9b60dc4d52c68411a6245fa5170d9004a92b7",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 23,
+     "end": 31,
+     "kind": "external",
+     "targets": [],
+     "issue": "c55ec757ec18faff2ef8d916b19abe9e718daea6",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 38,
+     "end": 46,
+     "kind": "external",
+     "targets": [],
+     "issue": "af54634f45d7b450e751414f9aee993836ef8945",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 51,
+     "end": 59,
+     "kind": "external",
+     "targets": [],
+     "issue": "d6777116c022eac93ae51de8a50ab99939a8d7b6",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 60,
+     "end": 68,
+     "kind": "external",
+     "targets": [],
+     "issue": "710f08b9a8e9889149a9d2502c966277d1995c94",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 69,
+     "end": 77,
+     "kind": "external",
+     "targets": [],
+     "issue": "226e7210d58c9779dbac80e395656354dffb9911",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 78,
+     "end": 86,
+     "kind": "external",
+     "targets": [],
+     "issue": "04e8cab97338629c06fc1ac28ec87bfe56ac7237",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 2,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 20,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 32,
+     "end": 39,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 64,
+     "end": 77,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 78,
+     "end": 82,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 2,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 21,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 25,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 29,
+     "end": 32,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 2,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "G0380131",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 2,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000008",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 18,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 29,
+     "end": 35,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 40,
+     "end": 44,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 45,
+     "end": 49,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 68,
+     "end": 83,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000008",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 84,
+     "end": 90,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 95,
+     "end": 101,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 106,
+     "end": 110,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 111,
+     "end": 115,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 127,
+     "end": 148,
+     "kind": "external",
+     "targets": [],
+     "issue": "db8bedfb1cc66ff41cf472e5ff72120ee59d0f6e",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 8,
+     "subitem": 0,
+     "start": 2,
+     "end": 25,
+     "kind": "external",
+     "targets": [],
+     "issue": "963fbff0150acb7611538c04f44259d0f0c01155",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 8,
+     "subitem": 0,
+     "start": 26,
+     "end": 34,
+     "kind": "external",
+     "targets": [],
+     "issue": "db5db3a1d48fd24d86b12e300e536a740e6a9378",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 8,
+     "subitem": 0,
+     "start": 39,
+     "end": 43,
+     "kind": "external",
+     "targets": [],
+     "issue": "11f546ae90d80b0cf7d50454402a4d5a4f6abfc2",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 8,
+     "subitem": 0,
+     "start": 44,
+     "end": 49,
+     "kind": "external",
+     "targets": [],
+     "issue": "22768342e5efc3e23c9e18e7ede86fe6eebcdc05",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 9,
+     "subitem": 0,
+     "start": 2,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000006",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000006",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 9,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000006",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 9,
+     "subitem": 0,
+     "start": 20,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000006",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 11,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 12,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "L0030001",
+       "key": "82-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 12,
+     "subitem": 0,
+     "start": 19,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "L0030001",
+       "key": "83-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 13,
+     "subitem": 0,
+     "start": 3,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0090001",
+       "key": "100-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 13,
+     "subitem": 0,
+     "start": 13,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0090001",
+       "key": "101-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 14,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "M0040001",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 14,
+     "subitem": 0,
+     "start": 11,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "M0040001",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 14,
+     "subitem": 0,
+     "start": 20,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "M0040001",
+       "key": "52-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 14,
+     "subitem": 0,
+     "start": 33,
+     "end": 46,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "M0110001",
+       "key": "32-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 14,
+     "subitem": 0,
+     "start": 47,
+     "end": 64,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "M0110006",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 3,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "135-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 13,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "136-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 30,
+     "end": 40,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "173-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 41,
+     "end": 51,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "175-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 52,
+     "end": 59,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "176-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 63,
+     "end": 70,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "173-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 73,
+     "end": 85,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "185-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 90,
+     "end": 99,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "185-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 100,
+     "end": 109,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "185-3",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 110,
+     "end": 122,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "186-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 123,
+     "end": 132,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "190-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 133,
+     "end": 144,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "190-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 145,
+     "end": 157,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "191-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 158,
+     "end": 168,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "196-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 169,
+     "end": 175,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "201-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 176,
+     "end": 183,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "221-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 184,
+     "end": 191,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "222-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 192,
+     "end": 199,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "224-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 200,
+     "end": 209,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "224-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 210,
+     "end": 220,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "225-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 221,
+     "end": 228,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "226-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 229,
+     "end": 238,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "226-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 239,
+     "end": 249,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "227-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 250,
+     "end": 260,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "228-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 261,
+     "end": 271,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "229-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 272,
+     "end": 279,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "242-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 280,
+     "end": 287,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "271-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 288,
+     "end": 295,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "272-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 296,
+     "end": 306,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "277-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 307,
+     "end": 317,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "278-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 322,
+     "end": 328,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "280-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 338,
+     "end": 348,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "277-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 349,
+     "end": 359,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "278-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 366,
+     "end": 373,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "296-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 374,
+     "end": 383,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "296-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 384,
+     "end": 391,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "297-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 392,
+     "end": 402,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "298-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 403,
+     "end": 410,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "299-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 411,
+     "end": 420,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "302-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 421,
+     "end": 427,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "303-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 437,
+     "end": 446,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "302-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 449,
+     "end": 455,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "305-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 456,
+     "end": 462,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "320-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 463,
+     "end": 470,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "321-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 471,
+     "end": 478,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "325-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 479,
+     "end": 486,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "326-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 487,
+     "end": 497,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "328-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 502,
+     "end": 509,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "329-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 510,
+     "end": 516,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "330-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 517,
+     "end": 532,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "332-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000001",
+       "key": "334-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 533,
+     "end": 543,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "336-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 548,
+     "end": 555,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "339-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 556,
+     "end": 566,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "342-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 567,
+     "end": 574,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "346-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 575,
+     "end": 585,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "347-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 15,
+     "subitem": 0,
+     "start": 590,
+     "end": 597,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "348-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 21,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "223-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 31,
+     "end": 38,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "322-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 39,
+     "end": 46,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "327-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 47,
+     "end": 54,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "331-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 55,
+     "end": 61,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "340-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 62,
+     "end": 69,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "345-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 70,
+     "end": 81,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "G0380131",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 82,
+     "end": 102,
+     "kind": "external",
+     "targets": [],
+     "issue": "d5a73db6d912e2a63adaed5f616678196d43b302",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 103,
+     "end": 111,
+     "kind": "external",
+     "targets": [],
+     "issue": "aab3da2e909323f3072d6c00eb30d8b3140446da",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 112,
+     "end": 120,
+     "kind": "external",
+     "targets": [],
+     "issue": "a3a5f70057eea9c20ec00c4968797f171aee658c",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 121,
+     "end": 129,
+     "kind": "external",
+     "targets": [],
+     "issue": "7c49658c2568dddb1aa6ab4fdab2e6eea553d246",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 130,
+     "end": 141,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "L0030001",
+       "key": "82-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 16,
+     "subitem": 0,
+     "start": 142,
+     "end": 150,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "L0030001",
+       "key": "83-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 22,
+     "end": 34,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000005",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 39,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000005",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 50,
+     "end": 56,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000005",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 61,
+     "end": 67,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000005",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 72,
+     "end": 75,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000005",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 94,
+     "end": 108,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 109,
+     "end": 115,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 17,
+     "subitem": 0,
+     "start": 116,
+     "end": 122,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 18,
+     "subitem": 0,
+     "start": 15,
+     "end": 41,
+     "kind": "external",
+     "targets": [],
+     "issue": "1af102b8f66cbed344aeb25f68a8a19af1131f6a",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 3,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 27,
+     "end": 32,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 33,
+     "end": 41,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 54,
+     "end": 62,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 69,
+     "end": 77,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 82,
+     "end": 90,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "41-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 97,
+     "end": 105,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "47-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 106,
+     "end": 114,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "48-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 115,
+     "end": 123,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "49-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 128,
+     "end": 135,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 140,
+     "end": 148,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "53-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 153,
+     "end": 158,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 159,
+     "end": 167,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 174,
+     "end": 182,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "64-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 187,
+     "end": 195,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "65-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 200,
+     "end": 208,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "66-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 211,
+     "end": 216,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 217,
+     "end": 222,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "68-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 239,
+     "end": 244,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "83-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 245,
+     "end": 250,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "84-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 251,
+     "end": 256,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "85-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 1,
+     "item": 19,
+     "subitem": 0,
+     "start": 261,
+     "end": 266,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "87-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "76-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "77-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應減刑之罪，曾依其他法令減刑者，仍就原減得之刑再予減刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行前，經通緝而未於中華民國九十六年十二月三十一日以前自動歸案接受偵查、審判或執行者，不得依本條例減刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於第三條所定不予減刑而未發覺之罪，於本條例施行前至施行之日起三個月內自首而受裁判者，依第二條第一項規定予以減刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 44,
+     "end": 50,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應減刑之罪，未經判決確定者，於裁判時，減其宣告刑。",
+     "items": []
+    },
+    {
+     "text": "依前項規定裁判時，應於判決主文同時諭知其宣告刑及減得之刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應減刑之罪，已經判決確定尚未執行或執行未完畢者，由檢察官或應減刑之人犯聲請最後審理事實之法院裁定之。",
+     "items": []
+    },
+    {
+     "text": "依本條例應減刑之罪，經依國家安全法第九條第三款規定，移送檢察官執行尚未執行或執行未完畢者，由檢察官或應減刑之人犯聲請該法院裁定之。",
+     "items": []
+    },
+    {
+     "text": "依本條例應減刑之數罪，經二以上法院裁判確定者，得由一檢察官或應減刑之人犯合併向其中一裁判法院聲請裁定之。",
+     "items": []
+    },
+    {
+     "text": "第一項情形，最後審理事實之法院管轄區域如有變更，應向變更後之管轄法院聲請裁定之。",
+     "items": []
+    },
+    {
+     "text": "第一項至前項規定，於軍事法院、軍事檢察官適用之。",
+     "items": []
+    },
+    {
+     "text": "原審軍法機關經裁撤或因事實上困難者，由承受該機關之軍事法院或就近之軍事法院裁定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030028",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "8-0",
+       "para": 4,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯最重本刑為五年以下有期徒刑以下之刑之罪，依本條例規定減為六月以下有期徒刑、拘役者，應於為減刑裁判時，併諭知易科罰金折算之標準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判確定前犯數罪均應減刑而未定執行刑者，就各罪依第二條、第四條、第六條至第八條規定減刑後，適用刑法第五十一條定其應執行之刑。",
+     "items": []
+    },
+    {
+     "text": "裁判確定前犯數罪均應減刑而已定執行刑者，仍依前項規定，另定應執行之刑；刑法第五十四條之餘罪，均應減刑者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 32,
+     "end": 39,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0010026",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 47,
+     "end": 54,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 35,
+     "end": 42,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 24,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判確定前犯數罪，有應減刑與不應減刑者，就應減刑之罪，依第二條、第四條、第六條至第八條及前條規定減刑後，與不應減刑之罪之宣告刑，適用刑法第五十一條定其應執行之刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 32,
+     "end": 35,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 36,
+     "end": 43,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0010026",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 66,
+     "end": 73,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 44,
+     "end": 46,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前二條關於定其應執行之刑，準用第八條第三項規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010026",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "減刑前已羈押之日數及已執行之刑期，均折抵或算入減刑後之刑期。但因折抵或算入而其刑期於減刑裁定達到監獄前已屆滿者，其超過部分不算入之。",
+     "items": []
+    },
+    {
+     "text": "減刑前已繳納之罰金金額，算入減刑後之罰金金額。但其已繳納之金額，超過減刑後之金額者，其超過部分不算入之。",
+     "items": []
+    },
+    {
+     "text": "第一項已羈押之日數折抵刑期，於原處無期徒刑之人犯，已依本條例之規定，減為有期徒刑後，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應減刑之罪，經宣告褫奪公權逾一年者，其褫奪公權，比照主刑減刑標準定之，其期間不得少於一年。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "保安處分、感訓處分、矯正處分及少年保護處分，均不適用本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自中華民國九十六年七月十六日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

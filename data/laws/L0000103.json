@@ -1,0 +1,161 @@
+{
+ "pcode": "L0000103",
+ "name": "衛生福利部社會發展及長期照顧署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "衛生福利部為辦理長期照顧（護）、高齡者、身心障礙者、國民年金之業務，特設社會發展及長期照顧署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、長期照顧（護）、高齡者、身心障礙者健康促進、復能、社區支持等福利服務政策之規劃、推動與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "二、長期照顧（護）、高齡者、身心障礙者健康促進、復能、社區支持等福利服務資源之規劃、推動與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "三、長期照顧（護）、高齡者、身心障礙者之權益保障、安全維護與社會參與之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、身心障礙者權利公約之推動、協調及聯繫。",
+       "subitems": []
+      },
+      {
+       "text": "五、社會福利財團法人與長期照顧服務機構法人相關法規之研擬、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、社會福利公益信託之設立、變更、撤銷與廢止、監督、輔導、財務查核、相關法規之研擬、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "七、長期照顧（護）、高齡者、身心障礙服務機構業務之監督、輔導及考核。",
+       "subitems": []
+      },
+      {
+       "text": "八、國民年金之規劃、推動與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "九、長期照顧（護）、高齡者、身心障礙者與國民年金業務之資通訊應用發展、國際合作及交流。",
+       "subitems": []
+      },
+      {
+       "text": "十、長期照顧（護）、高齡者、身心障礙者福利服務事項之監督、輔導及考核。",
+       "subitems": []
+      },
+      {
+       "text": "十一、其他有關長期照顧（護）、高齡者、身心障礙者福利與權益服務及國民年金事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務比照簡任第十三職等或列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    },
+    {
+     "text": "前項署長之任用以常務職務者為優先。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0000103",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": true,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

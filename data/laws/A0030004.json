@@ -1,0 +1,264 @@
+{
+ "pcode": "A0030004",
+ "name": "褒揚條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為褒揚國民立德、立功、立言，貢獻國家，激勵當世，垂之史冊，昭示來茲，特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列各款情事之一者，依本條例褒揚之：",
+     "items": [
+      {
+       "text": "一、致力國民革命大業，對國家民族有特殊貢獻者。",
+       "subitems": []
+      },
+      {
+       "text": "二、參預戡亂建國大計，應變有方，臨難不茍，卓著忠勤，具有勳績者。",
+       "subitems": []
+      },
+      {
+       "text": "三、執行國策，折衝壇坫，在外交或國際事務上有重大成就者。",
+       "subitems": []
+      },
+      {
+       "text": "四、興辦教育文化事業，發揚中華文化，具有特殊貢獻者。",
+       "subitems": []
+      },
+      {
+       "text": "五、冒險犯難，忠貞不拔，壯烈成仁者。",
+       "subitems": []
+      },
+      {
+       "text": "六、有重要學術貢獻及著述，為當世所推重者。",
+       "subitems": []
+      },
+      {
+       "text": "七、有重要發明，確屬有裨國計民生者。",
+       "subitems": []
+      },
+      {
+       "text": "八、德行崇劭，流風廣被，足以轉移習尚，為世楷模者。",
+       "subitems": []
+      },
+      {
+       "text": "九、團結僑胞，激勵愛國情操，有特殊事蹟者。",
+       "subitems": []
+      },
+      {
+       "text": "十、捐獻財物，熱心公益，績效昭著者。",
+       "subitems": []
+      },
+      {
+       "text": "十一、其他對國家社會有特殊貢獻，足堪褒揚者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "褒揚方式如左：",
+     "items": [
+      {
+       "text": "一、明令褒揚。",
+       "subitems": []
+      },
+      {
+       "text": "二、題頒匾額。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第一款以受褒揚人逝世者為限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0030004",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "明令褒揚或題頒匾額，除總統特頒者外，須經行政院之呈請。呈請明令褒揚，應綜其生平事蹟，提經行政院會議通過。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受褒揚人事蹟合於第二條第一款、第二款者逝世後，或合於第五款者，得入祀國民革命忠烈祠或地方忠烈祠。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0030004",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受明令褒揚人，其生平事蹟得宣付國史館，並列入省（市）縣（市）志。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受褒揚後，查明事蹟為不實者，除撤銷原褒揚案外，並追繳褒揚品。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外國人合於第二條各款情事之一者，得褒揚之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0030004",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由行政院會同考試院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

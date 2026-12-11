@@ -1,0 +1,564 @@
+{
+ "pcode": "D0080042",
+ "name": "警械使用條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員執行職務時得依本條例使用警械；使用時應著制服或出示足資識別之警徽或執行職務之證明文件，但情況急迫時，不在此限。",
+     "items": []
+    },
+    {
+     "text": "前項警械，包含警棍、警刀、槍械及其他器械；其種類，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "1-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員執行職務時，遇有下列各款情形之一者，得使用警棍指揮：",
+     "items": [
+      {
+       "text": "一、指揮交通。",
+       "subitems": []
+      },
+      {
+       "text": "二、疏導群眾。",
+       "subitems": []
+      },
+      {
+       "text": "三、戒備意外。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員執行職務時，遇有下列各款情形之一者，得使用警棍制止：",
+     "items": [
+      {
+       "text": "一、協助偵查犯罪，或搜索、扣押、拘提、羈押及逮捕等須以強制力執行時。",
+       "subitems": []
+      },
+      {
+       "text": "二、依法令執行職務，遭受脅迫時。",
+       "subitems": []
+      },
+      {
+       "text": "三、發生第四條第一項各款情形之一，認為以使用警棍制止為適當時。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 4,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員執行職務時，遇有下列各款情形之一者，得使用警刀或槍械：",
+     "items": [
+      {
+       "text": "一、為避免非常變故，維持社會治安時。",
+       "subitems": []
+      },
+      {
+       "text": "二、騷動行為足以擾亂社會治安時。",
+       "subitems": []
+      },
+      {
+       "text": "三、依法應逮捕、拘禁之人拒捕、脫逃，或他人助其拒捕、脫逃時。",
+       "subitems": []
+      },
+      {
+       "text": "四、警察人員所防衛之土地、建築物、工作物、車、船、航空器或他人之生命、身體、自由、財產遭受危害或脅迫時。",
+       "subitems": []
+      },
+      {
+       "text": "五、警察人員之生命、身體、自由、裝備遭受強暴或脅迫，或有事實足認有受危害之虞時。",
+       "subitems": []
+      },
+      {
+       "text": "六、持有兇器有滋事之虞者，已受警察人員告誡拋棄，仍不聽從時。",
+       "subitems": []
+      },
+      {
+       "text": "七、有前條第一款、第二款之情形，非使用警刀、槍械不足以制止時。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項情形於必要時，得併使用第一條第二項所定其他器械。",
+     "items": []
+    },
+    {
+     "text": "發生第一項第四款、第五款之情形，警察人員執行職務，無法有效使用警械時，得使用其他足以達成目的之物品，該物品於使用時視為警械。",
+     "items": []
+    },
+    {
+     "text": "第一項情形，警察人員執行職務時，認犯罪嫌疑人或行為人有下列各款情形之一，將危及警察人員或他人生命或身體時，得使用槍械逕行射擊：",
+     "items": [
+      {
+       "text": "一、以致命性武器、危險物品或交通工具等攻擊、傷害、挾持、脅迫警察人員或他人時。",
+       "subitems": []
+      },
+      {
+       "text": "二、有事實足認持有致命性武器或危險物品意圖攻擊警察人員或他人時。",
+       "subitems": []
+      },
+      {
+       "text": "三、意圖奪取警察人員配槍或其他可能致人傷亡之裝備機具時。",
+       "subitems": []
+      },
+      {
+       "text": "四、其他危害警察人員或他人生命或身體，情況急迫時。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員依法令執行取締、盤查等勤務時，如有必要得命其停止舉動或高舉雙手，並檢查是否持有兇器。如遭抗拒，而有受到突擊之虞時，得依本條例規定使用警械。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員應基於急迫需要，合理使用槍械，不得逾越必要程度。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員使用警械之原因已消滅者，應立即停止使用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員使用警械時，應注意勿傷及其他之人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員使用警械時，如非情況急迫，應注意勿傷及其人致命之部位。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員使用警械後，應將經過情形，即時報告該管長官。但使用警棍指揮者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-1",
+   "label": "第10條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "內政部應遴聘相關機關（構）代表及專家學者組成調查小組，得依職權或依司法警察機關之申請，就所屬人員使用警械致人死亡或重傷爭議事件之使用時機、過程與相關行政責任進行調查及提供意見。",
+     "items": []
+    },
+    {
+     "text": "前項調查小組對於警械使用妥適性之判斷得考量使用人員當時之合理認知。",
+     "items": []
+    },
+    {
+     "text": "第一項調查小組得提供司法警察機關使用警械之教育訓練及倫理促進等建議事項；其組織及運作方式，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "10-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-2",
+   "label": "第10條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員使用警械，致現場人員傷亡時，應迅速通報救護或送醫，並作必要之保護或戒護。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-3",
+   "label": "第10條之3",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條人員所屬機關接獲通報後，應進行調查並提供警察人員涉訟輔助及諮商輔導。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "10-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警察人員執行職務違反本條例規定使用警械，致侵害人民自由或權利時，依國家賠償法規定辦理。",
+     "items": []
+    },
+    {
+     "text": "前項情形，為警察人員出於故意之行為所致者，賠償義務機關得向其求償。",
+     "items": []
+    },
+    {
+     "text": "警察人員依本條例規定使用警械，致第三人生命、身體或財產遭受損失時，第三人得請求補償。但有可歸責該第三人之事由時，得減輕或免除其金額。",
+     "items": []
+    },
+    {
+     "text": "前項補償項目、基準、程序及其他相關事項之辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "11-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "11-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例於其他司法警察人員及憲兵執行司法警察、軍法警察職務或經內政部核准設置之駐衛警察執行職務時，準用之。",
+     "items": []
+    },
+    {
+     "text": "駐衛警察使用警械管理辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "警械非經內政部或其授權之警察機關許可，不得定製、售賣或持有，違者由警察機關沒入。但法律另有規定者，從其規定。",
+     "items": []
+    },
+    {
+     "text": "前項許可定製、售賣或持有之警械種類規格、許可條件、許可之申請、審查、註銷、撤銷或廢止及其他應遵行事項之辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0080042",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

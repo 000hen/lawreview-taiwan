@@ -1,0 +1,265 @@
+{
+ "pcode": "I0000002",
+ "name": "法務部司法官訓練所組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法務部依法務部組織法第六條規定，設司法官訓練所 (以下簡稱本所) 。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0000001",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "司法官及其他司法人員之訓練，其方針、計畫及與訓練有關重要事項，應",
+     "items": []
+    },
+    {
+     "text": "經司法官訓練委員會決定，由本所執行。",
+     "items": []
+    },
+    {
+     "text": "前項委員會，除本所所長為當然委員外，由行政院及司法院各指派四人組",
+     "items": []
+    },
+    {
+     "text": "成，並互推一人為召集人，均為無給職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，簡任，綜理所務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置秘書一人，薦任或簡任，辦理機要、審核文稿及各單位之協調、聯",
+     "items": []
+    },
+    {
+     "text": "繫等事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設教務、訓導、總務三組，各置組長一人，教務組組長簡任，訓導組",
+     "items": []
+    },
+    {
+     "text": "組長薦任或簡任，總務組組長薦任；置專員三人至九人，薦任；組員四人",
+     "items": []
+    },
+    {
+     "text": "至十二人，委任；分掌各項事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所得置專任講座三人至五人，簡任，擔任教學及研究工作；並置兼任講",
+     "items": []
+    },
+    {
+     "text": "座若干人，擔任教學，酌支鐘點費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置導師五人至七人，薦任，住宿所內與學員共同生活，負訓導之責。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "所長、專任講座、教務組組長、訓導組組長、導師具有推事、檢察官資格",
+     "items": []
+    },
+    {
+     "text": "者，得給與推事、檢察官之待遇；其服務年資視為推事、檢察官之年資。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置人事管理員及會計員各一人，委任；助理員一人，佐理員一人，委",
+     "items": []
+    },
+    {
+     "text": "任；分掌人事管理、歲計、會計及統計事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所得酌用雇員十人至十四人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法務部得視事實需要，核定由本所舉辦第二條第一項以外人員之訓練。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0000002",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所各項行政章則，由所擬訂，報請法務部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "pcode": "G0300005",
+ "name": "財政部各地區國稅局組織通則",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部為辦理賦稅稽徵業務，特設各地區國稅局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各地區國稅局掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國稅稽徵業務之研究發展、規劃設計、執行及考核。",
+       "subitems": []
+      },
+      {
+       "text": "二、國稅稅政法令之宣導及納稅服務。",
+       "subitems": []
+      },
+      {
+       "text": "三、國稅之審核。",
+       "subitems": []
+      },
+      {
+       "text": "四、國稅之稽查。",
+       "subitems": []
+      },
+      {
+       "text": "五、國稅之複核。",
+       "subitems": []
+      },
+      {
+       "text": "六、國稅各項課稅資料之調查蒐集、電子作業、資訊處理及運用。",
+       "subitems": []
+      },
+      {
+       "text": "七、國稅之徵收、減免、劃解及退稅。",
+       "subitems": []
+      },
+      {
+       "text": "八、國稅欠稅之清理及債權憑證登記執行。",
+       "subitems": []
+      },
+      {
+       "text": "九、國稅之法制、行政救濟、違章案件及稅務爭議之處理。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關國稅稽徵事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各地區國稅局置局長一人，職務列簡任第十二職等至第十三職等；副局長一人，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各地區國稅局置主任秘書，職務列簡任第十職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各地區國稅局為應轄區業務需要，得設分局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各地區國稅局各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

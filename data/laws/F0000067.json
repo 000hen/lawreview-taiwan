@@ -1,0 +1,292 @@
+{
+ "pcode": "F0000067",
+ "name": "國防部主計局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依國防部組織法第九條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 13,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "F0000001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國防部主計局 (以下簡稱本局) 承國防部部長之命，主管國軍主計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局掌理國軍下列事項︰",
+     "items": []
+    },
+    {
+     "text": "一、主計政策制度之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "二、主計業務之規劃、督導、管制、執行及研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "三、年度財力分配與年度預算之策定、審議、管制及考核事項。",
+     "items": []
+    },
+    {
+     "text": "四、特種基金之財務管理、規劃、督導及管制事項。",
+     "items": []
+    },
+    {
+     "text": "五、主計電子處理資料業務之規劃、督導、管制及執行事項。",
+     "items": []
+    },
+    {
+     "text": "六、主計人員訓練及經歷管理事項。",
+     "items": []
+    },
+    {
+     "text": "七、主計機構、部隊、單位、人員設置之管制事項。",
+     "items": []
+    },
+    {
+     "text": "八、其他主計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設下列單位，分別掌理前條所列事項，並得視業務需要分科辦事：",
+     "items": []
+    },
+    {
+     "text": "一、政策計畫處。",
+     "items": []
+    },
+    {
+     "text": "二、歲計處。",
+     "items": []
+    },
+    {
+     "text": "三、財務會計處。",
+     "items": []
+    },
+    {
+     "text": "四、內部審核處。",
+     "items": []
+    },
+    {
+     "text": "五、特種基金處。",
+     "items": []
+    },
+    {
+     "text": "六、統計處。",
+     "items": []
+    },
+    {
+     "text": "七、電子處理資料中心。",
+     "items": []
+    },
+    {
+     "text": "國防部得視軍事需要，在本條例所定員額內，就前項單位核定酌減，或增",
+     "items": []
+    },
+    {
+     "text": "設其他必要單位。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局為遂行國軍主計事項，得設專業機構及執行機構；其組織以編組裝備",
+     "items": []
+    },
+    {
+     "text": "表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，中將；副局長二人，均為少將。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置處長六人，職務列少將或上校；主任一人，副處長、副主任十三人",
+     "items": []
+    },
+    {
+     "text": "至十九人，科長二人至四人，職務均列上校；參謀主任一人，職務列上校",
+     "items": []
+    },
+    {
+     "text": "或中校；參謀一百六十五人至二百五十五人，職務列中校或少校，其中三",
+     "items": []
+    },
+    {
+     "text": "十人至五十六人，職務得列上校。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設會計室，置主任一人，職務列上校，依法辦理本局與所屬機構歲計",
+     "items": []
+    },
+    {
+     "text": "、會計及統計事項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國軍各級主計人員，除受所屬機關長官之指揮外，並就其業務，受本局局",
+     "items": []
+    },
+    {
+     "text": "長之監督。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局依業務需要，得聘請顧問五人至七人及進用國軍聘雇人員。",
+     "items": []
+    },
+    {
+     "text": "前項顧問為無給職。但得支給車馬費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局辦事細則，由本局擬訂，報請國防部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

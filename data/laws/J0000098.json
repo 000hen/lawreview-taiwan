@@ -1,0 +1,158 @@
+{
+ "pcode": "J0000098",
+ "name": "經濟部標準檢驗局組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經濟部為辦理標準、商品檢驗、度量衡及消費品安全業務，特設標準檢驗局（以下簡稱本局）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局掌理下列事項：",
+     "items": [
+      {
+       "text": "一、標準、商品檢驗、度量衡、消費品安全之計畫及法規研擬。",
+       "subitems": []
+      },
+      {
+       "text": "二、國家標準之研究、制定、修訂、確認、廢止、實施、推行及服務。",
+       "subitems": []
+      },
+      {
+       "text": "三、國內產銷與輸出、輸入工商產品之檢驗技術及行政管理。",
+       "subitems": []
+      },
+      {
+       "text": "四、度量衡標準之研究、建立、維持、保管、服務、劃一之實施及管理。",
+       "subitems": []
+      },
+      {
+       "text": "五、法定度量衡管理及度量衡技術研發應用。",
+       "subitems": []
+      },
+      {
+       "text": "六、符合國際規範認證環境、各類管理系統與商品符合性評鑑制度之建立、推行及管理。",
+       "subitems": []
+      },
+      {
+       "text": "七、商品標示、消費品安全業務之研擬及推動。",
+       "subitems": []
+      },
+      {
+       "text": "八、標準、商品檢驗、度量衡及消費品安全之國際合作。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關標準、商品檢驗、度量衡及消費品安全事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，職務列簡任第十三職等；副局長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局為應轄區業務需要，得設分局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局為因應業務需要，得依聘用人員聘用條例之規定，聘用對國家標準、商品檢驗及度量衡等有專門研究或技術人員二十三人至三十二人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

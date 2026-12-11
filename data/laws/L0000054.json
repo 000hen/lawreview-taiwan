@@ -1,0 +1,171 @@
+{
+ "pcode": "L0000054",
+ "name": "衛生福利部食品藥物管理署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生福利部為辦理食品、藥物與化粧品之管理、查核及檢驗業務，特設食品藥物管理署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、食品、藥物、化粧品（以下簡稱食品藥物化粧品）管理政策之規劃與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "二、食品藥物化粧品之查驗登記、審核、給證、備查與藥物人體試驗之審查及監督。",
+       "subitems": []
+      },
+      {
+       "text": "三、食品藥物化粧品業者之生產流程管理、輸入查（檢）驗、流通、稽查、查核及輔導。",
+       "subitems": []
+      },
+      {
+       "text": "四、食品藥物化粧品之檢驗、研究、實驗室認證、風險評估與風險管理及中藥、植物性藥材之檢驗。",
+       "subitems": []
+      },
+      {
+       "text": "五、食品藥物化粧品之安全監視、危害事件調查及處理。",
+       "subitems": []
+      },
+      {
+       "text": "六、管制藥品之稽核、通報、預警、教育宣導與第一級、第二級管制藥品之輸入、輸出、製造及販賣。",
+       "subitems": []
+      },
+      {
+       "text": "七、食品藥物化粧品消費者保護措施之推動。",
+       "subitems": []
+      },
+      {
+       "text": "八、食品藥物化粧品事務之國際合作及境外管理作業。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關食品藥物化粧品之管理事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    },
+    {
+     "text": "前項人員中二人，必要時得依醫事人員人事條例規定，由師（一）級之相關醫事人員擔任。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0000054",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署之研究員及副研究員，必要時得比照教育人員任用條例相關規定聘任之；其退休、撫卹比照教師相關規定辦理，並報衛生福利部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各組組長或副組長其中一人及簡任技正員額總數五分之一，必要時得依醫事人員人事條例規定，由師（一）級之相關醫事人員擔任。",
+     "items": []
+    },
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

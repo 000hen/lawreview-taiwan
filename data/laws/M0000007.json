@@ -1,0 +1,317 @@
+{
+ "pcode": "M0000007",
+ "name": "行政院農業委員會動植物防疫檢疫局所屬各分局組織通則",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依行政院農業委員會動植物防疫檢疫局組織條例第十條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 27,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "M0000006",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院農業委員會動植物防疫檢疫局所屬各分局（以下簡稱各分局）掌理下列事項：",
+     "items": [
+      {
+       "text": "一、輸出入動物與畜、禽、水產品及其他動物檢疫物之檢疫。",
+       "subitems": []
+      },
+      {
+       "text": "二、輸出入植物與植物產品及其他植物檢疫物之檢疫。",
+       "subitems": []
+      },
+      {
+       "text": "三、畜禽屠宰管理事項之執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "四、畜禽屠宰衛生檢查證明文件之簽發、查核及管理。",
+       "subitems": []
+      },
+      {
+       "text": "五、輸出入肉品檢查證明書之簽發、查核及管理。",
+       "subitems": []
+      },
+      {
+       "text": "六、受理動植物與其產品檢疫之申請及辦理檢疫證明書之簽發、查核及管理。",
+       "subitems": []
+      },
+      {
+       "text": "七、輸出動植物產地之田間檢疫。",
+       "subitems": []
+      },
+      {
+       "text": "八、動植物疫病蟲害疫情與畜禽屠宰管理資訊之蒐集及報告。",
+       "subitems": []
+      },
+      {
+       "text": "九、協助督導地方農業主管機關辦理動植物防疫及種苗之疫病蟲害檢查。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關動植物之防疫、檢疫及畜禽屠宰管理執行事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局設四課，分別掌理前條所列事項。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0000007",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局應標明各該所在地之名稱。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局置分局長一人，職務列簡任第十一職等，綜理業務，並指揮監督所屬員工；副分局長一人，職務列簡任第十職等；襄助業務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局置秘書一人，職務列薦任第八職等至第九職等；課長四人，職務列薦任第八職等；技正二十六人至三十四人，專員三人至四人，職務列薦任第七職等至第八職等；技士二十九人至三十一人，課員四人至五人，職務列委任第五職等或薦任第六職等至第七職等；技佐四人至六人，職務列委任第四職等至第五職等，其中三人，職務得列薦任第六職等；辦事員四人至五人，職務列委任第三職等至第五職等；書記二人至三人，職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局設人事室，置主任一人，職務列薦任第八職等，依法辦理人事管理事項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局設會計室，置會計主任一人，職務列薦任第八職等，依法辦理歲計、會計及統計事項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局設政風室，置主任一人，職務列薦任第八職等，依法辦理政風事項，其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局因應防疫檢疫需要，得於交通要衝地區、農畜水產品主要產銷地區或離島地區設檢疫站，置主任一人，由各分局派技正兼任；所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條至第九條所定列有官等、職等人員，其職務所適用之職系，依公務人員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0000007",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "M0000007",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 30,
+     "end": 40,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各分局辦事細則，由各分局擬訂，報請行政院農業委員會動植物防疫檢疫局核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則施行日期由行政院定之。",
+     "items": []
+    },
+    {
+     "text": "本通則修正條文自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

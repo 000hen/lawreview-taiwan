@@ -1,0 +1,531 @@
+{
+ "pcode": "L0020013",
+ "name": "獎勵醫藥技術條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡中華民國人民研究醫藥，合於左列各款之一者，除法律別有規定外，得",
+     "items": []
+    },
+    {
+     "text": "依本條例呈請獎勵。",
+     "items": []
+    },
+    {
+     "text": "一、關於醫療藥品首先發明者。",
+     "items": []
+    },
+    {
+     "text": "二、關於醫藥器材首先發明者。",
+     "items": []
+    },
+    {
+     "text": "三、關於本國固有之醫術、藥品、作科學之研究或整理，確具成績者。",
+     "items": []
+    },
+    {
+     "text": "四、利用國產原料，首先仿製他國已著成效之藥品，經證明其效用相同者",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "五、利用國產原料，首先仿製他國出品之醫藥器材，經證明其效用相同者",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "六、關於改進醫藥技術，確有特殊價值者。",
+     "items": []
+    },
+    {
+     "text": "關於本國固有之醫術、藥品或秘方，願將其秘密公開，經化驗試用，確係",
+     "items": []
+    },
+    {
+     "text": "功效特著者，應予以獎勵。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情形之一者，不予獎勵：",
+     "items": []
+    },
+    {
+     "text": "一、有同一之發明或仿製，核准獎勵在先者。",
+     "items": []
+    },
+    {
+     "text": "二、妨害善良風俗者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "獎勵分左列三種：",
+     "items": []
+    },
+    {
+     "text": "一、褒章：褒章應填附執照一併給予。",
+     "items": []
+    },
+    {
+     "text": "二、獎狀：獎狀內應填明受獎條款。",
+     "items": []
+    },
+    {
+     "text": "三、獎金：獎金數額得至五千圓，並得與褒章或獎狀同時給予。但有特殊",
+     "items": []
+    },
+    {
+     "text": "獎勵之必要者，得酌量增加獎金之數額。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "合於第一條第一項各款規定之一，除依前條獎勵外，受獎人如有左列情形",
+     "items": []
+    },
+    {
+     "text": "之一者，並得依其需要酌給相當補助金：",
+     "items": []
+    },
+    {
+     "text": "一、經衛生署審查，認為成績特殊，才堪深造，有保送國內外研究機關，",
+     "items": []
+    },
+    {
+     "text": "繼續研究之必要者。",
+     "items": []
+    },
+    {
+     "text": "二、在繼續從事醫藥研究中，因設備或經費不足，致有停輟之虞，提出研",
+     "items": []
+    },
+    {
+     "text": "究成績報告書及進行計畫書，經衛生署審查，認為確有研究之重大價",
+     "items": []
+    },
+    {
+     "text": "值者。",
+     "items": []
+    },
+    {
+     "text": "前項補助金之給予，應由衛生署專案呈請行政院核准。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "呈請獎勵應向衛生署為之，經試驗審查後，認為應予獎勵者，應將受獎事",
+     "items": []
+    },
+    {
+     "text": "項所具備之條款及獎勵種別登載公報或新聞紙公告之。",
+     "items": []
+    },
+    {
+     "text": "自公告之日起六個月內，利害關係人得向衛生署提起異議，公告期滿無人",
+     "items": []
+    },
+    {
+     "text": "提起異議，又無人揭發該呈請人不合第一條或有第二條規定之情事者，始",
+     "items": []
+    },
+    {
+     "text": "得給予獎勵。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "二人以上為同一之發明，仿製或研究，各別呈請獎勵時，應就最先呈請者",
+     "items": []
+    },
+    {
+     "text": "獎勵之；如同時呈請則依呈請者之協議定之；協議不諧時，均不給予獎勵",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以團體公司名義或二人以上聯名呈請獎勵時，應載明發明人、仿製人或研",
+     "items": []
+    },
+    {
+     "text": "究人之姓名，並應附證明有呈請權之文件。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "發明、仿製或研究，因由多數人之共同行為而成者，其受獎權為該多數人",
+     "items": []
+    },
+    {
+     "text": "所共有。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因他人之委託或僱用人之費用而發明、仿製或研究者，其受獎權為雙方所",
+     "items": []
+    },
+    {
+     "text": "共有；如委託人或僱用人為官署時，應由雙方協議決定後，方得呈請獎勵",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "呈請人請求獎勵，經衛生署核駁者，自核駁文件到達之次日起三十日內，",
+     "items": []
+    },
+    {
+     "text": "得聲請再試驗審查，再試驗審查之聲請，以一次為限，但對於再審查之決",
+     "items": []
+    },
+    {
+     "text": "定，有不服時，得依法提起訴願。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生署應將獎勵事件，於每年終了時，彙案報請行政院備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一條所載之藥品、器材、研究、整理之結果及改進醫藥之技術等，經核",
+     "items": []
+    },
+    {
+     "text": "准給獎後，得由衛生署呈准行政院轉請國民政府通令儘量採用，並得斟酌",
+     "items": []
+    },
+    {
+     "text": "情形限制或禁止同樣或類似之藥品、器材輸入。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於請求獎勵之審查事項，由衛生署依其需要，分別聘請專家組織審查委",
+     "items": []
+    },
+    {
+     "text": "員會辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已受獎勵，如經查明有左列情形之一者，應撤銷其獎勵，分別追繳其褒章",
+     "items": []
+    },
+    {
+     "text": "、獎狀、獎金、補助金，並公告之：",
+     "items": []
+    },
+    {
+     "text": "一、不合本條例第一條或有第二條規定之情事者。",
+     "items": []
+    },
+    {
+     "text": "二、以詐偽方法矇請核准獎勵者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 15,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0020013",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "承辦試驗或審查之人員，如有情弊或不實之報告或決定者，得分別依法從",
+     "items": []
+    },
+    {
+     "text": "重處刑或懲戒。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則由衛生署擬訂，呈請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

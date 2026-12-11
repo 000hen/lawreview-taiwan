@@ -1,0 +1,136 @@
+{
+ "pcode": "I0030003",
+ "name": "罰金罰鍰提高標準條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依法律應處罰金、罰鍰者，就其原定數額得提高為二倍至十倍。但法律已",
+     "items": []
+    },
+    {
+     "text": "依一定比率規定罰金或罰鍰之數額或倍數者，依其規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例規定提高罰金罰鍰之法律及其倍數，由主管院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例修正前所為處罰之裁判，於本條例修正後，其易科罰金、易服勞役",
+     "items": []
+    },
+    {
+     "text": "依原確定裁判所諭知之標準折算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一條所定得提高倍數之規定，於本條例修正後制定之法律，不適用之；",
+     "items": []
+    },
+    {
+     "text": "本條例修正前公布之法律，於本條例修正後修正其罰金罰鍰數額或法律經",
+     "items": []
+    },
+    {
+     "text": "全部修正而其罰金罰鍰數額未予變更者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0030003",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "本條例中華民國九十五年四月二十八日修正之條文，自中華民國九十五年",
+     "items": []
+    },
+    {
+     "text": "七月一日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

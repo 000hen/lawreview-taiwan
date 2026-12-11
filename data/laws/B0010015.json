@@ -1,0 +1,438 @@
+{
+ "pcode": "B0010015",
+ "name": "民刑事訴訟卷宗滅失案件處理法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法依民事訴訟法第二百四十一條第二項及刑事訴訟法第五十四條第二項規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 18,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "241-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 32,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "C0010001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法院保存之民刑事訴訟卷宗全部或一部滅失，有左列情形之一者，依本法規定處理之：",
+     "items": [
+      {
+       "text": "一、依最後進行訴訟之文書，足認該事件尚未終結者。",
+       "subitems": []
+      },
+      {
+       "text": "二、裁判確定前，裁判原本及正本均滅失，而無其他方法證明其內容者。",
+       "subitems": []
+      },
+      {
+       "text": "三、不起訴處分確定前，處分書原本及正本均滅失，而無其他方法證明其內容者。",
+       "subitems": []
+      },
+      {
+       "text": "四、其他有處理之必要者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訴訟卷宗滅失案件之處理，由法院或檢察官依職權，或依當事人或利害關係人之聲請為之。",
+     "items": []
+    },
+    {
+     "text": "刑事案件告發人，視為利害關係人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當事人或利害關係人之聲請書狀，應記載左列事項：",
+     "items": [
+      {
+       "text": "一、聲請人姓名或名稱及其住、居所、事務所或營業所。",
+       "subitems": []
+      },
+      {
+       "text": "二、原案件當事人姓名或名稱及其住、居所、事務所或營業所。",
+       "subitems": []
+      },
+      {
+       "text": "三、請求要旨。",
+       "subitems": []
+      },
+      {
+       "text": "四、原案件進行程度。",
+       "subitems": []
+      },
+      {
+       "text": "五、有證明進行訴訟之文書者，其文書。",
+       "subitems": []
+      },
+      {
+       "text": "六、法院或檢察官。",
+       "subitems": []
+      },
+      {
+       "text": "七、年、月、日。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法院或檢察官認為聲請有理由者，依據最後文書記載之程度，就原案件繼續進行；其依職權為之者亦同。",
+     "items": []
+    },
+    {
+     "text": "法院或檢察官認為聲請無理由者，應以裁定或命令駁回之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有進行訴訟之文書者，由最後進行之法院或檢察官處理；無進行訴訟之文書者，視為未進行，不予處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有第一審法院進行訴訟之文書而無起訴書狀者，應限期命原告或自訴人補具起訴狀或自訴狀，或移送檢察官重行偵查。",
+     "items": []
+    },
+    {
+     "text": "原告或自訴人逾期未補具起訴狀或自訴狀者，不予處理，視為未起訴或未提起自訴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有第二審法院進行訴訟之文書者，由第二審法院自為裁判。但第一審裁判內容，經依職權調查仍不明者，得發回第一審法院更為裁判。",
+     "items": []
+    },
+    {
+     "text": "前項情形，如起訴或自訴範圍亦不能查明者，適用前條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010015",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 24,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010015",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有第三審法院進行訴訟之文書及第三審裁判書者，由第三審法院自為裁判，或發回或發交第二審法院更為裁判。",
+     "items": []
+    },
+    {
+     "text": "有第三審法院進行訴訟之文書，而無第二審裁判書者，由第三審法院發回或發交第二審法院更為裁判。但第一審裁判內容不明者，得適用前條之規定。",
+     "items": []
+    },
+    {
+     "text": "刑事覆判案件，準用前兩項之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 60,
+     "end": 62,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010015",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依調解程序、督促程序、保全程序、公示催告程序、死亡宣告程序及禁治產宣告程序進行之事件而無聲請書狀者，應命補提聲請書狀，依各該程序辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有再審或非常上訴進行之文書而無確定裁判書者，不予處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有再議文件而無不起訴處分書者，不予處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有裁判書或得為聲請再議之不起訴處分書而無文書證明其巳確定者，視為未確定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有上訴、抗告、再議、再審等文書而未能證明其為逾期者，視為未逾期。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判前發見卷宗滅失前之文書，認為應由上級法院處理者，移送上級法院處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判後發見卷宗滅失前之同級或上級法院之裁判者，依本法所為之裁判，失其效力。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判確定後，未執行前，裁判原本及正本均滅失，無其他方法證明其內容者，得更行起訴或更行裁判。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法規定不予處理者，應由法院裁定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

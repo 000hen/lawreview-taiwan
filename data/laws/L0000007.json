@@ -1,0 +1,396 @@
+{
+ "pcode": "L0000007",
+ "name": "行政院衛生署管制藥品管理局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依行政院衛生署組織法第十七條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 17,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "L0000001",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院衛生署管制藥品管理局 (以下簡稱本局) 掌理下列事項︰",
+     "items": []
+    },
+    {
+     "text": "一、關於管制藥品管理政策及法規之研擬事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於管制藥品輸入、輸出、製造、供應、販賣、購買、使用、調劑、",
+     "items": []
+    },
+    {
+     "text": "核配之管理及稽核事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於管制藥品使用及登記證照之核發及其他登記事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於管制藥品品項分級之擬議及相關研究評估事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於地方衛生主管機關辦理管制藥品業務之督導事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於管制藥品濫用之調查、通報、預警、教育、宣導及諮詢事項。",
+     "items": []
+    },
+    {
+     "text": "七、關於管制藥品濫用篩檢認證體系之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "八、關於管制藥品濫用之防制及成效評估事項。",
+     "items": []
+    },
+    {
+     "text": "九、關於司法機關解繳具有醫藥及科學研究用途毒品之驗收、處理及核發",
+     "items": []
+    },
+    {
+     "text": "事項。",
+     "items": []
+    },
+    {
+     "text": "十、其他有關管制藥品之管理事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設證照管理組、稽核管制組、預警宣導組及篩檢認證組，分別掌理前",
+     "items": []
+    },
+    {
+     "text": "條所列事項，並得分科辦事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設秘書室，掌理文書、印信、出納、庶務、議事、研考、財產與物品",
+     "items": []
+    },
+    {
+     "text": "管理及不屬於其他各組、室事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，職務列簡任第十三職等，綜理局務，並指揮監督所屬人",
+     "items": []
+    },
+    {
+     "text": "員；副局長一人，職務列簡任第十二職等，襄理局務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置主任秘書一人，組長四人，職務均列簡任第十一職等；專門委員一",
+     "items": []
+    },
+    {
+     "text": "人或二人，職務列薦任第九職等至簡任第十職等；技正十五人至十七人，",
+     "items": []
+    },
+    {
+     "text": "職務列薦任第八職等至第九職等，其中五人，職務得列簡任第十職等；科",
+     "items": []
+    },
+    {
+     "text": "長十五人至十七人，職務列薦任第九職等；秘書三人，職務列薦任第八職",
+     "items": []
+    },
+    {
+     "text": "等至第九職等；專員九人至十一人，職務列薦任第七職等至第八職等；技",
+     "items": []
+    },
+    {
+     "text": "士三十二人至三十八人，科員十九人至二十一人，職務均列委任第五職等",
+     "items": []
+    },
+    {
+     "text": "或薦任第六職等至第七職等；技佐三人至六人，職務列委任第四職等至第",
+     "items": []
+    },
+    {
+     "text": "五職等，其中三人，職務得列薦任第六職等；辦事員二人，職務列委任第",
+     "items": []
+    },
+    {
+     "text": "三職等至第五職等；書記一人至三人，職務列委任第一職等至第三職等。",
+     "items": []
+    },
+    {
+     "text": "本條例修正施行前僱用之現職雇員，其未具公務人員任用資格者，得占用",
+     "items": []
+    },
+    {
+     "text": "前項書記職缺，繼續其僱用至離職時為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設人事室，置主任一人，職務列薦任第九職等，依法辦理人事管理事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設會計室，置會計主任一人，職務列薦任第九職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計及統計事項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設政風室，置主任一人，職務列薦任第九職等，依法辦理政風事項；",
+     "items": []
+    },
+    {
+     "text": "其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設製藥工廠，以特種基金運作，辦理管制藥品之輸入、輸出、製造、",
+     "items": []
+    },
+    {
+     "text": "品管、銷售、保管及製造方法之研究事項。其設置辦法，由主管機關定之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "製藥工廠廠長、副廠長由本局簡任技正兼任；其餘所需工作人員，就本條",
+     "items": []
+    },
+    {
+     "text": "例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條至第九條所定列有官等、職等人員，其職務所適用之職系，依公務",
+     "items": []
+    },
+    {
+     "text": "人員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0000007",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "L0000007",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局因業務需要，必要時得設分支機構；所需工作人員，就本條例所定員",
+     "items": []
+    },
+    {
+     "text": "額內調用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局辦事細則，由本局擬訂，報請行政院衛生署核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

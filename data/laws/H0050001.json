@@ -1,0 +1,1132 @@
+{
+ "pcode": "H0050001",
+ "name": "師資培育法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為培育高級中等以下學校及幼兒園師資，充裕教師來源，並增進其專業知能，特制定本法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱主管機關：在中央為教育部；在直轄市為直轄市政府；在縣（市）為縣（市）政府。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法用詞，定義如下：",
+     "items": [
+      {
+       "text": "一、師資培育：指專業教師之培養，包括師資職前教育、教育實習及教師在職進修。",
+       "subitems": []
+      },
+      {
+       "text": "二、師資培育之大學：指師範大學、教育大學、設有師資培育相關學系或師資培育中心之大學。",
+       "subitems": []
+      },
+      {
+       "text": "三、師資職前教育課程：指參加教師資格考試前，依本法所接受之各項有關課程，包括普通課程、教育專業課程及專門課程。",
+       "subitems": []
+      },
+      {
+       "text": "四、普通課程：為培育教師人文博雅及教育志業精神之共同課程。",
+       "subitems": []
+      },
+      {
+       "text": "五、教育專業課程：為培育教師依師資類科所需教育知能之教育學分課程。",
+       "subitems": []
+      },
+      {
+       "text": "六、專門課程：為培育教師任教學科、領域、群科專長之專門知能課程。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育應落實以學生學習為中心之教育知能、專業精神及品德陶冶，並加強尊重多元差異、族群文化、社會關懷及國際視野之涵泳。",
+     "items": []
+    },
+    {
+     "text": "為達成前項師資培育之目標，中央主管機關應訂定教師專業素養指引及師資職前教育課程基準。",
+     "items": []
+    },
+    {
+     "text": "前項課程基準，應符應高級中等以下學校課程綱要、幼兒園教保活動課程大綱之教學能力，並符合各項重大議題。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "4-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央主管機關應設師資培育審議會，辦理下列事項：",
+     "items": [
+      {
+       "text": "一、關於師資培育政策之建議及諮詢事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、關於師資培育計畫及重要發展方案之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、關於師範大學及教育大學變更及停辦之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、關於師資培育相關學系認定及變更之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、關於大學設立及停辦師資培育中心之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、關於師資培育教師專業素養指引、師資職前教育課程基準之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、關於持國外學歷修畢師資職前教育課程認定標準之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、關於師資培育評鑑及輔導之審議事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關師資培育之審議事項。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項審議會之委員應包括中央及直轄市、縣（市）主管機關代表、師資培育之大學代表、教師組織代表、教師、原住民族教育學者專家及社會公正人士；其設置辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資職前教育及教育實習，由師資培育之大學為之。",
+     "items": []
+    },
+    {
+     "text": "第三條第二款師資培育相關學系之認定及變更，由中央主管機關為之。",
+     "items": []
+    },
+    {
+     "text": "大學設立師資培育中心，應經中央主管機關核准；其設立條件與程序、師資、設施、招生、課程、修業年限、停辦及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育之大學辦理師資職前教育，應符合下列規定：",
+     "items": [
+      {
+       "text": "一、按中等學校、國民小學、幼兒園及特殊教育學校（班）之師資類科，分別規劃。",
+       "subitems": []
+      },
+      {
+       "text": "二、各師資類科學科、領域、群科師資培育內容及各類科名額，應報中央主管機關核定後實施。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "中等學校、國民小學師資類科得依教學需要合併規劃為中小學校師資類科。",
+     "items": []
+    },
+    {
+     "text": "師資培育之大學辦理師資職前教育課程，應符合師資職前教育課程基準及原住民族教育法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各大學師資培育相關學系之學生，其入學資格及修業年限，依大學法之規定。",
+     "items": []
+    },
+    {
+     "text": "設有師資培育中心之大學，得甄選大學二年級以上及碩、博士班在校生修習師資職前教育課程。",
+     "items": []
+    },
+    {
+     "text": "師資培育之大學，得視實際需要報請中央主管機關核定後，招收大學畢業生，修習師資職前教育課程至少一年。",
+     "items": []
+    },
+    {
+     "text": "前三項學生修畢規定之師資職前教育課程，成績及格者，由師資培育之大學發給修畢師資職前教育證明書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-1",
+   "label": "第8條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央主管機關得視政策需要，經師資培育審議會審議通過後，協調師資培育之大學，辦理師資職前教育課程，招收具特定條件之大學畢業生，修習師資職前教育課程至少一年。",
+     "items": []
+    },
+    {
+     "text": "前項學生修畢師資職前教育課程，成績及格者，由師資培育之大學發給修畢師資職前教育證明書。",
+     "items": []
+    },
+    {
+     "text": "依前項規定取得修畢師資職前教育證明書，且符合師資培育審議會審議通過之資格條件，經教學演示及格者，得免依規定修習教育實習。",
+     "items": []
+    },
+    {
+     "text": "前項教學演示，中央主管機關應督導師資培育之大學聯合辦理，且每年至少辦理一次；教學演示之報名程序、報名費用、教學演示項目、日期、地點、成績評量方式、成績通知及相關事項，應於教學演示舉行二個月前，載明於報名簡章並公告。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "8-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "8-1",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "8-1",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "持國外大學以上學歷，經中央主管機關認定其已修畢師資職前教育課程者，發給修畢師資職前教育證明。",
+     "items": []
+    },
+    {
+     "text": "前項認定及收費之標準，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "9-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教師資格檢定，依下列規定辦理：",
+     "items": [
+      {
+       "text": "一、教師資格考試：依其類科取得修畢師資職前教育證明書或證明者，始得參加。",
+       "subitems": []
+      },
+      {
+       "text": "二、教育實習：通過教師資格考試者，始得向師資培育之大學申請修習包括教學實習、導師（級務）實習、行政實習、研習活動之半年全時教育實習。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第一款教師資格考試，其參加考試之資格、報名程序、應檢附之文件、資料、應繳納之費用、考試方式、時間、錄取標準、考試或錄取資格之撤銷及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    },
+    {
+     "text": "前項應繳納之費用，低收入戶、中低收入戶及特殊境遇家庭考生之報名費，得由中央主管機關酌予補助之。",
+     "items": []
+    },
+    {
+     "text": "第一項第二款教育實習，其教育實習機構之條件與選擇、實習期間之權利義務、內容與程序、輔導與成績評定、實習輔導教師與實習指導教師之資格條件及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "符合下列各款資格者，由師資培育之大學造具名冊，送中央主管機關發給教師證書：",
+     "items": [
+      {
+       "text": "一、取得學士以上學位。",
+       "subitems": []
+      },
+      {
+       "text": "二、取得修畢師資職前教育證明書或證明。",
+       "subitems": []
+      },
+      {
+       "text": "三、通過教師資格考試。",
+       "subitems": []
+      },
+      {
+       "text": "四、修習教育實習成績及格。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項教師證書之格式、申請程序、審查、核發、換發、收費及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "11-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已取得第七條其中一類科合格教師證書，修畢另一類科師資職前教育課程，並取得證明書或證明者，由中央主管機關依前條第二項所定辦法發給該類科教師證書，免依規定參加教師資格檢定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 52,
+     "end": 54,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央主管機關辦理教師資格考試，應設教師資格考試審議會，其成員應有至少一位原住民族教育專業之學者專家。必要時，得委託學校或有關機關（構）辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育以自費為主，兼採公費及助學金方式實施；公費生畢業後，應至偏遠或特殊地區學校服務。",
+     "items": []
+    },
+    {
+     "text": "各師資培育之大學辦理國家語言公費生培育者，應配合主管機關所提需求，開設國家語言及其相關文化課程。",
+     "items": []
+    },
+    {
+     "text": "助學金受領之資格、審查、數額、經費之編列、公費之數額、公費生公費受領年限、應訂定契約之內容、應履行及其他相關事項之義務、違反義務之處理、分發服務之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "取得教師證書欲從事教職者，除公費生應依前條規定分發外，應參加與其所取得資格相符之學校或幼兒園辦理之教師公開甄選。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 21,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育之大學應有實習就業輔導單位，辦理教育實習、輔導畢業生就業及地方教育輔導工作。",
+     "items": []
+    },
+    {
+     "text": "前項地方教育輔導工作，得包括教師在職進修，並結合各級主管機關、教師進修機構及學校或幼兒園共同辦理之；其實施方式、內容、對象及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "16-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "高級中等以下學校、幼兒園及特殊教育學校（班）配合師資培育之大學辦理全時教育實習者，主管機關應督導辦理教育實習相關事宜，並給予必要之經費及協助。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育之大學得設立與其培育之師資類科相同之附設實驗學校、幼兒園或特殊教育學校（班），以供教育實習、實驗及研究。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "師資培育之大學辦理師資職前教育課程及教育實習，其收取費用之項目、用途及數額，不得逾中央主管機關之規定，並應報中央主管機關核定後實施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關得依下列方式，提供高級中等以下學校及幼兒園教師進修：",
+     "items": [
+      {
+       "text": "一、單獨或聯合設立教師進修機構。",
+       "subitems": []
+      },
+      {
+       "text": "二、協調或委託師資培育之大學開設各類型教師進修課程。",
+       "subitems": []
+      },
+      {
+       "text": "三、經中央主管機關認可之社會教育機構或法人開辦各種教師進修課程。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第二款師資培育之大學得設專責單位，辦理教師在職進修，並應依原住民族教育法開設原住民族語言、文化或多元文化教育等進修課程。",
+     "items": []
+    },
+    {
+     "text": "第一項第三款之認可辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "20-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法中華民國一百零六年五月二十六日修正之條文施行前，已修習師資職前教育課程而未完成教育實習課程者，其教師資格之取得，自本法修正施行之日起六年內，得先申請修習教育實習，免受第十條第一項第二款規定之限制。",
+     "items": []
+    },
+    {
+     "text": "本法中華民國一百零六年五月二十六日修正之條文施行前，已修習師資職前教育課程且完成教育實習課程者，其教師資格之取得，得依第十條規定辦理，或自本法修正施行之日起十年內，得適用本法修正施行前之規定，免受第十條第一項第二款規定之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 85,
+     "end": 94,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 59,
+     "end": 62,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 98,
+     "end": 107,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法中華民國一百零六年五月二十六日修正之條文施行後，通過教師資格考試且依中小學兼任代課及代理教師聘任辦法聘任之代理教師，符合下列各款規定者，得抵免修習教育實習，由中央主管機關發給該類科教師證書：",
+     "items": [
+      {
+       "text": "一、通過教師資格考試後七年內於偏遠地區之學校任教二學年以上或每年連續任教三個月以上累計滿二年。但其年資累計以同一師資類科為限。",
+       "subitems": []
+      },
+      {
+       "text": "二、經評定成績及格。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "本法中華民國一百零六年五月二十六日修正之條文施行後，通過教師資格考試且依幼兒教育及照顧法施行細則聘任之幼兒園教師職務代理人員，符合下列各款規定者，得抵免修習教育實習，由中央主管機關發給該類科教師證書：",
+     "items": [
+      {
+       "text": "一、通過教師資格考試後七年內於偏遠地區之學校附設幼兒園或幼兒教育及照顧法施行細則第六條第二款所定偏鄉地區之幼兒園任教二學年以上或每年連續任教三個月以上累計滿二年。但其年資累計以同一師資類科為限。",
+       "subitems": []
+      },
+      {
+       "text": "二、經評定成績及格。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "本法中華民國一百零六年五月二十六日修正之條文施行後，通過教師資格考試且由依海外臺灣學校設立及輔導辦法設立之海外臺灣學校及經僑務委員會立案或備查之僑民學校聘任之教師，符合下列各款規定者，得抵免修習教育實習，由中央主管機關發給該類科教師證書：",
+     "items": [
+      {
+       "text": "一、通過教師資格考試後七年內任教二學年以上或每年連續任教三個月以上累計滿二年。但其年資累計以同一師資類科為限。",
+       "subitems": []
+      },
+      {
+       "text": "二、經評定成績及格。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "第一項第一款之偏遠地區之學校、第二項第一款之偏遠地區之學校附設幼兒園、偏鄉地區之幼兒園與前項之海外臺灣學校及僑民學校之條件與選擇、輔導、實習輔導教師之資格條件及其他相關事項，於第十條第四項所定辦法定之；其名單除僑民學校由僑務委員會會同中央主管機關公告外，由中央主管機關公告之。",
+     "items": []
+    },
+    {
+     "text": "第一項至第三項之成績評定，其內容、程序、收費及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 1,
+     "subitem": 0,
+     "start": 26,
+     "end": 46,
+     "kind": "external",
+     "targets": [],
+     "issue": "b61bd9a5c8176917a853223a3bc2afc54c72e213",
+     "status": "unparsed"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 88,
+     "end": 94,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 44,
+     "end": 46,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "22-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "取得合格偏遠或特殊地區教師證書，並符合下列各款情形之一者，得報中央主管機關換發一般地區教師證書，免依規定參加教師資格檢定：",
+     "items": [
+      {
+       "text": "一、繼續擔任教職，並修畢由中央主管機關協調師資培育之大學，於中華民國九十二年一月一日至九十六年五月四日專案辦理之教育專業課程。",
+       "subitems": []
+      },
+      {
+       "text": "二、擔任教職累積五年以上。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法中華民國一百零三年五月二十日修正之條文施行前已於立案之幼兒園實際從事教學及保育工作並繼續任職者，於一百十三年一月三十一日以前由中央主管機關協調師資培育之大學，專案辦理教育專業課程，提供其進修機會。",
+     "items": []
+    },
+    {
+     "text": "前項人員修畢教育專業課程成績合格者，由師資培育之大學發給修畢師資職前教育證明書。",
+     "items": []
+    },
+    {
+     "text": "依前項規定取得修畢師資職前教育證明書者，取得大學畢業學歷，且其最近七年內於立案之幼兒園、幼稚園或托兒所實際從事教學累計滿三年以上表現優良，經教學演示及格，得免依規定修習教育實習，並於中華民國一百十七年一月三十一日以前適用之。",
+     "items": []
+    },
+    {
+     "text": "本法中華民國一百零三年五月二十日修正之條文施行前，已依幼稚園及托兒所在職人員修習幼稚園教師師資職前教育課程辦法規定修習幼教專班，且修正施行後仍在職者，得準用前項規定。",
+     "items": []
+    },
+    {
+     "text": "第一項及第三項應修課程、招生、免修習教育實習之認定及其他相關事項之辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "24-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "24-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 78,
+     "end": 80,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0050001",
+       "key": "24-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "幼兒園教師之進修，幼兒教育及照顧法或教保服務人員條例另有規定者，依其規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行細則，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "pcode": "B0010003",
+ "name": "民事訴訟費用法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事訴訟費用之徵收及計算，依本法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事因財產權而起訴，其訴訟標的之金額或價額未滿一百元者免徵裁判費",
+     "items": []
+    },
+    {
+     "text": "；一百元以上者，每百元徵收一元，其畸零之數不滿百元者，以百元計算",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "訴訟標的之金額以銀兩、銅幣計算者，按政府主管機關所定比率折合國幣",
+     "items": []
+    },
+    {
+     "text": "；以黃金或外國貨幣計算者，按政府主管機關或其指定銀行核定之牌價折",
+     "items": []
+    },
+    {
+     "text": "合國幣；無牌價者，按其應有價值，折合國幣。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "計算訴訟標的之價額，依本法第四條至第十五條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0010003",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訴訟標的之價額，由法院核定。",
+     "items": []
+    },
+    {
+     "text": "核定訴訟標的之價額，以起訴時之交易價額為準；無交易價額者，以原告",
+     "items": []
+    },
+    {
+     "text": "就訴訟標的所有之利益為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以一訴主張數項標的者，其價額合併計算之。",
+     "items": []
+    },
+    {
+     "text": "以一訴附帶主張利息或其他孳息、損害賠償、違約金或費用者，不併算其",
+     "items": []
+    },
+    {
+     "text": "價額。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以一訴主張之數項標的互相競合或應為選擇者，訴訟標的之價額，應依其",
+     "items": []
+    },
+    {
+     "text": "中價額最高者定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "原告應負擔之對待給付，不得從訴訟標的之價額中扣除。",
+     "items": []
+    },
+    {
+     "text": "原告並求確定對待給付之額數者，其訴訟標的之價額，應依給付中價額最",
+     "items": []
+    },
+    {
+     "text": "高者定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因土地權、永佃權涉訟，其價額以一年租金十五倍為準；無租金時，以一",
+     "items": []
+    },
+    {
+     "text": "年所獲可視同租金利益之十五倍為準；如一年租金或利益之十五倍超過其",
+     "items": []
+    },
+    {
+     "text": "地價者，以地價為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因地役權涉訟，如係地役權人為原告，以需役地所增價額為準；如係供役",
+     "items": []
+    },
+    {
+     "text": "地人為原告，以供役地所減價額為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因債權之擔保涉訟，以所擔保之債權額為準；如供擔保之物其價額少於債",
+     "items": []
+    },
+    {
+     "text": "權額時，以該物之價額為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因典產回贖權涉訟，以產價為準；如僅係典價之爭執，以原告主張之利益",
+     "items": []
+    },
+    {
+     "text": "為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因水利涉訟，以一年水利可望增加收益之額為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因租賃權涉訟，其租賃定有期間者，以權利存續期間之租金總額為準；其",
+     "items": []
+    },
+    {
+     "text": "租金總額超過租賃物之價額者，以租賃物之價額為準；未定期間者，以兩",
+     "items": []
+    },
+    {
+     "text": "期租金之總額為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因定期給付或定期收益涉訟，以權利存續期間之收入總數為準；期間未確",
+     "items": []
+    },
+    {
+     "text": "定時，應推定其存續期間。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訴訟標的之價額不能核定者，其標的價額視為五百元。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事非因財產權而起訴者，徵收裁判費四十元。",
+     "items": []
+    },
+    {
+     "text": "於非財產權上之訴，並為財產權上之請求者，其裁判費，分別徵收之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本訴與反訴之訴訟標的相同者，反訴不另徵收裁判費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事向第二審或第三審法院上訴，依第二條及第十六條規定，加徵裁判費",
+     "items": []
+    },
+    {
+     "text": "十分之五；發回或發交更審再行上訴者免徵。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事再審之訴，按起訴法院之審級，依第二條、第十六條及前條規定徵收",
+     "items": []
+    },
+    {
+     "text": "裁判費。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 25,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事抗告，徵收裁判費十元；再為抗告者亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事聲請或聲明，不徵費用。但左列聲請，徵收裁判費十元：",
+     "items": []
+    },
+    {
+     "text": "一、聲請參加訴訟或駁回參加。",
+     "items": []
+    },
+    {
+     "text": "二、聲請公示送達。",
+     "items": []
+    },
+    {
+     "text": "三、聲請回復原狀。",
+     "items": []
+    },
+    {
+     "text": "四、聲請證據保全。",
+     "items": []
+    },
+    {
+     "text": "五、聲請發支付命令。",
+     "items": []
+    },
+    {
+     "text": "六、聲請假扣押、假處分或撤銷假扣押、假處分。",
+     "items": []
+    },
+    {
+     "text": "七、聲請公示催告或除權判決。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依民事訴訟法第四百十九條第二項及第五百十九條第一項規定，以調解或",
+     "items": []
+    },
+    {
+     "text": "支付命令之聲請視為已起訴者，仍依第二條、第十六條規定徵收裁判費。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "419-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "519-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事強制執行，其執行標的之拍賣金額，未滿一百元者，免徵執行費；一",
+     "items": []
+    },
+    {
+     "text": "百元以上者，每百元徵收五角，其畸零之數不滿百元者，以百元計算。",
+     "items": []
+    },
+    {
+     "text": "執行標的毋庸拍賣者，依其徵收金額或價額，按照前項規定，徵收執行費",
+     "items": []
+    },
+    {
+     "text": "十分之五。",
+     "items": []
+    },
+    {
+     "text": "第二條第二項及第三條之規定，於計算前項金額或價額準用之。",
+     "items": []
+    },
+    {
+     "text": "執行非財產案件，徵收執行費五元。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0010003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "抄錄費，每百字徵收一元；未滿百字者，按百字計算。但裁判書及其他依",
+     "items": []
+    },
+    {
+     "text": "職權抄送之文件，不得收抄錄費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "翻譯費，每百字徵收一元至二元，由法院酌定；未滿百字者，按百字計算",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "郵電費、運送費及登載公報、新聞紙費，依實支數計算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "證人到庭費，每次二元以上十元以下；鑑定人、通譯到庭費，每次三元以",
+     "items": []
+    },
+    {
+     "text": "上十五元以下，由法院酌定之。",
+     "items": []
+    },
+    {
+     "text": "證人、鑑定人、通譯因就訊或通譯，滯留一日以上者，於到庭費外，每日",
+     "items": []
+    },
+    {
+     "text": "給以滯留費三元以上十五元以下，由法院酌定之。",
+     "items": []
+    },
+    {
+     "text": "證人、鑑定人、通譯之在途食、宿、舟、車費，依實支數計算；滯留日期",
+     "items": []
+    },
+    {
+     "text": "內之食宿費亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "推事、書記官出外調查證據及執達員送達文書之食、宿、舟、車費，由各",
+     "items": []
+    },
+    {
+     "text": "高等法院按照各該地方交通及生活情形，分別等差，擬定規則，報請司法",
+     "items": []
+    },
+    {
+     "text": "院核准施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法應徵收之裁判費，各高等法院得因必要情形，擬定額數，報請司法院",
+     "items": []
+    },
+    {
+     "text": "核准後加徵之。但其加徵之額數，不得超過原額數十分之五。",
+     "items": []
+    },
+    {
+     "text": "本法應徵之抄錄費、翻譯費、到庭費及滯留費，得視經濟情形，提高至十",
+     "items": []
+    },
+    {
+     "text": "倍，由高等法院按照各該省（市）實際情形酌定，報請司法院核准後加徵",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當事人無資力支出訴訟費用，而聲請訴訟救助者，得由受訴法院管轄區域",
+     "items": []
+    },
+    {
+     "text": "內有資力之人出具保證書，以代其事由之釋明。",
+     "items": []
+    },
+    {
+     "text": "前項保證書內，應載明具保證書人於聲請訴訟救助人負擔訴訟費用時，代",
+     "items": []
+    },
+    {
+     "text": "繳暫免之費用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

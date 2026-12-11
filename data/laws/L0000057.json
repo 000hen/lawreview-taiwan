@@ -1,0 +1,175 @@
+{
+ "pcode": "L0000057",
+ "name": "衛生福利部國民健康署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生福利部為辦理國民健康促進及非傳染病之防治業務，特設國民健康署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國民健康促進政策之規劃、推動與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "二、癌症、心血管疾病與其他主要非傳染病防治之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "三、國民健康生活型態建構之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、菸害防制之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、國民營養之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、生育健康之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "七、口腔、視力與聽力預防保健之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "八、國民健康監測與研究發展之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "九、國民健康促進及非傳染病防治有關之國際合作。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關國民健康事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    },
+    {
+     "text": "前項人員中二人，必要時得依醫事人員人事條例規定，由師（一）級之相關醫事人員擔任。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0000057",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署之研究員及副研究員，必要時得比照教育人員任用條例相關規定聘任之；其退休、撫卹比照教師相關規定辦理，並報衛生福利部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署有關醫事業務組組長、副組長其中一人及簡任技正員額總數五分之一，必要時得依醫事人員人事條例之規定，由師（一）級之相關醫事人員擔任。",
+     "items": []
+    },
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

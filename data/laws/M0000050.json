@@ -1,0 +1,148 @@
+{
+ "pcode": "M0000050",
+ "name": "農業部農糧署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理農糧業務，特設農糧署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、農糧政策與法規之規劃、研擬、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "二、農糧作物生產改進、安全監測、產銷穩定措施與集團產區設置之規劃及監督。",
+       "subitems": []
+      },
+      {
+       "text": "三、農糧產業調查、資訊蒐集之規劃及監督。",
+       "subitems": []
+      },
+      {
+       "text": "四、農糧作物天然災害救助之監督及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、農地土壤、肥料、種苗、植物品種權與農業機械管理業務之規劃、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "六、農糧產品行銷與加工、果菜、花卉等農產品批發市場之輔導及監督。",
+       "subitems": []
+      },
+      {
+       "text": "七、糧食管理、政府存糧收撥儲運之規劃、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "八、農糧產銷組織之輔導。",
+       "subitems": []
+      },
+      {
+       "text": "九、有機農業政策與法規之規劃、研擬、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關農糧事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署為應轄區業務需要，得設分署。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

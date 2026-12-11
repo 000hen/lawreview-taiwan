@@ -1,0 +1,204 @@
+{
+ "pcode": "G0360028",
+ "name": "中央政府興建臺灣北部區域第二高速公路建設公債發行條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央政府為興建臺灣北部區域第二高速公路，以配合國家經濟發展，發行建設公債（以下簡稱本公債），特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債發行金額，最高額度定為新臺幣五百億元，依工程特別預算所定，分年發行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債照票面十足發行，每年發行數額、日期、利率、面額及本息償還期限與方法，由財政部分別斟酌發行時之實際狀況擬訂，報請行政院核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期債票之發行皆為無記名式。但承購人於承購時，得申請記名。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期債票遺失、被盜或滅失者，不得掛失止付。並不適用民法第七百二十條第一項但書、第七百二十五條及第七百二十七條之規定。但其記名者，得向原經售機構辦理掛失止付，申請補發債票。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 39,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "720-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 42,
+     "end": 49,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "725-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 50,
+     "end": 57,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "727-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債之各期還本付息，以第二高速公路之工程受益費全數、汽車燃料使用費、服務費為財源，扣除管理維護費後，均列入預算，預期撥交經理銀行儲存備付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期債票之發售及還本付息，由中央銀行經理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期債票自最後一次還本付息開付日所屬會計年度終了後，屆滿五年仍未請領者，不再兌付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期債票均得自由買賣、質押及充公務上之保證。但記名債票，須先向原經售機構辦理過戶手續後方得為之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

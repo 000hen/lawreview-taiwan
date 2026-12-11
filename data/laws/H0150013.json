@@ -1,0 +1,469 @@
+{
+ "pcode": "H0150013",
+ "name": "私立學校教職員保險條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府為安定私立學校教、職員生活，促進私立學校健全發展，並增強社會",
+     "items": []
+    },
+    {
+     "text": "福利措施，特制定本條例；本條例未規定事項，準用公務人員保險法及其",
+     "items": []
+    },
+    {
+     "text": "有關法令。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱私立學校，係指依照私立學校法規定，辦妥財團法人登記，並",
+     "items": []
+    },
+    {
+     "text": "經主管教育行政機關核准立案者而言。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私立學校編制內有給、專任之教、職員參加私立學校教、職員保險 (以下",
+     "items": []
+    },
+    {
+     "text": "稱本保險) 為被保險人，須具備左列資格之一：",
+     "items": []
+    },
+    {
+     "text": "一、校 (院) 長須符合私立學校法第五十二條規定之程序及第五十四條規",
+     "items": []
+    },
+    {
+     "text": "定之資格。",
+     "items": []
+    },
+    {
+     "text": "二、教師須符合私立學校法第五十四條規定之資格。",
+     "items": []
+    },
+    {
+     "text": "三、職員須報經主管教育行政機關核備。",
+     "items": []
+    },
+    {
+     "text": "前項教、職員在本條例公布以後到職者，申請參加本保險之年齡，不得超",
+     "items": []
+    },
+    {
+     "text": "過六十五歲。",
+     "items": []
+    },
+    {
+     "text": "各級私立學校教、職員之編制員額，以報經主管教育行政機關核定者為準",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "H0020001",
+       "key": "52-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "H0020001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "H0020001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私立學校為教學及實習需要所附設之工廠、醫院、農場、銀行、商店等，",
+     "items": []
+    },
+    {
+     "text": "其職員如非學校編制內人員，不適用本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本保險主管機關為銓敘部。",
+     "items": []
+    },
+    {
+     "text": "私立學校申請為本保險之要保學校，應經主管教育行政機關核准，並函銓",
+     "items": []
+    },
+    {
+     "text": "敘部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本保險委託中央信託局 (以下稱承保機關) 辦理，並負承保盈虧責任，如",
+     "items": []
+    },
+    {
+     "text": "有虧損，由財政部審核撥補。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經核准要保之學校，應於核准後一個月內為其所屬教、職員辦理要保手續",
+     "items": []
+    },
+    {
+     "text": "；逾期未辦者，由主管教育行政機關查究責任。",
+     "items": []
+    },
+    {
+     "text": "私立學校經核准為要保學校者，其所有合於第三條規定之教、職員應一律",
+     "items": []
+    },
+    {
+     "text": "參加本保險；保險效力之開始，自辦妥要保手續之日起算。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0150013",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本保險之保險年資，自保險效力開始之日起算；參加其他保險之年資，概",
+     "items": []
+    },
+    {
+     "text": "不併計。",
+     "items": []
+    },
+    {
+     "text": "依本條例規定請領養老給付者，如再依第三條規定參加本保險時，應將原",
+     "items": []
+    },
+    {
+     "text": "領養老給付如數繳還，於將來退休請領養老給付時，其年資應合併計算。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0150013",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私立學校教職員保險之保險費率為被保險人每月保險薪給百分之四點五至",
+     "items": []
+    },
+    {
+     "text": "百分之九。",
+     "items": []
+    },
+    {
+     "text": "前項所稱每月保險薪給，比照公立同級同類學校同薪級教職員保險薪給為",
+     "items": []
+    },
+    {
+     "text": "準釐定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "要保學校教、職員之保險費，應按月繳納；由被保險人自付百分之三十五",
+     "items": []
+    },
+    {
+     "text": "，學校負擔百分之三十二點五，政府補助百分之三十二點五。",
+     "items": []
+    },
+    {
+     "text": "前項政府補助之保險費，由中央與省 (市) 政府分別編列預算核撥之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條被保險人自付之保險費，由各要保學校按月扣繳，連同學校負擔及政",
+     "items": []
+    },
+    {
+     "text": "府補助之保險費，於當月十五日以前一併彙繳承保機關。",
+     "items": []
+    },
+    {
+     "text": "要保學校對應繳納之保險費，未依前項規定限期繳納者，得寬限三十日；",
+     "items": []
+    },
+    {
+     "text": "如在寬限期間仍未繳納者，除通知主管教育行政機關外，依法訴追，並自",
+     "items": []
+    },
+    {
+     "text": "訴追之日起，在保險費未繳清前，暫停給付。",
+     "items": []
+    },
+    {
+     "text": "主管教育行政機關接獲前項通知後，應即查明原因，必要時得視其情節對",
+     "items": []
+    },
+    {
+     "text": "要保學校予以處分。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡未參加勞工保險之私立學校，應一律參加本保險；如不參加，依左列規",
+     "items": []
+    },
+    {
+     "text": "定處理：",
+     "items": []
+    },
+    {
+     "text": "一、限期辦理。",
+     "items": []
+    },
+    {
+     "text": "二、逾期仍不辦理，核減招生班級。",
+     "items": []
+    },
+    {
+     "text": "本條例施行前，已參加勞工保險之學校，如改投本保險，其勞工保險年資",
+     "items": []
+    },
+    {
+     "text": "，準用勞工保險條例第七十六條之規定，分別計算。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "N0050001",
+       "key": "76-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由教育部、銓敘部會同定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由行政院、考試院會同以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "pcode": "H0000026",
+ "name": "教育部國民體育委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依國民體育法第四條第二項規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教育部國民體育委員會 (以下簡稱本會) 之任務如左：",
+     "items": []
+    },
+    {
+     "text": "一、關於全國體育政策之研擬事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於全國體育活動之指導事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於全國各機關團體、企業機構體育活動之協調、諮詢事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於全國國民體能檢查之研究、發展事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於全國體育活動之建議事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置委員十七人至二十三人，由教育部部長就左列人員，分別聘請之：",
+     "items": []
+    },
+    {
+     "text": "一、中央有關單位主管人員。",
+     "items": []
+    },
+    {
+     "text": "二、體育學者、專家。",
+     "items": []
+    },
+    {
+     "text": "三、有關體育之教育主管人員。",
+     "items": []
+    },
+    {
+     "text": "四、對體育活動有特殊貢獻者。",
+     "items": []
+    },
+    {
+     "text": "五、熱心體育人士。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會委員為無給職，聘期兩年，期滿得續聘之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置主任委員一人，由教育部部長兼任；執行秘書一人，由體育司司長",
+     "items": []
+    },
+    {
+     "text": "兼任；其餘所需工作人員，由教育部組織法所定員額內調用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會會議，每年舉行一次，必要時得召開臨時會議，均由主任委員召集之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "前項會議，得邀請會外專家及有關單位人員列席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會會議議決事項，由教育部採行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

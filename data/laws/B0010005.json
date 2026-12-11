@@ -1,0 +1,303 @@
+{
+ "pcode": "B0010005",
+ "name": "管收條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依強制執行法第二十六條制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "B0010004",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於債務人、擔保人或其他依法得拘提、管收之人之拘提、管收，除強制執行法及本條例有規定外，準用刑事訴訟法關於拘提、羈押之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "拘提，應用拘票。",
+     "items": []
+    },
+    {
+     "text": "拘票，應記載左列事項，由推事及書記官簽名：",
+     "items": [
+      {
+       "text": "一、應拘提人之姓名、性別、及住居所。",
+       "subitems": []
+      },
+      {
+       "text": "二、拘提之理由。",
+       "subitems": []
+      },
+      {
+       "text": "三、應到之日時及處所。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "拘提由執達員執行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管收應用管收票。",
+     "items": []
+    },
+    {
+     "text": "管收票，應記載左列事項，由推事及書記官簽名：",
+     "items": [
+      {
+       "text": "一、應管收人之姓名、性別、及住居所。",
+       "subitems": []
+      },
+      {
+       "text": "二、管收之理由。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "執行管收，由執達員將應管收人送交管收所。",
+     "items": []
+    },
+    {
+     "text": "管收所所長驗收後，應於管收票附記送到之年、月、日、時並簽名。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "債務人、擔保人或其他依法得管收之人有左列情形之一者，不得管收；其情形發生於管收後者，應停止管收：",
+     "items": [
+      {
+       "text": "一、因管收而其一家生計有難以維持之虞者。",
+       "subitems": []
+      },
+      {
+       "text": "二、懷胎六月以上或生產後二月未滿者。",
+       "subitems": []
+      },
+      {
+       "text": "三、現罹疾病，恐因管收而不能治療者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管收所應單獨設置；未單獨設置者，得委託看守所附設之。但應與刑事被告之羈押處所隔離。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被管收人之管束，以維持管收所秩序所必要者為限。",
+     "items": []
+    },
+    {
+     "text": "被管收人得自備飲食及日用必需物品，並與外人接見、通訊、受授書籍及其他物件，但管收所得監視或檢閱之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管收所規則，由各高等法院擬訂，報請司法院核定發布。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法院應隨時提詢被管收人，每月至少不得在二次以下。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管收情形是否適當，法院應隨時考察或糾正之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被管收人已就債務提出相當擔保，或管收期限屆滿，或執行完結時，應即釋放。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因管收而支出之飲食及其他必要費用，由債務人負擔。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各法院每屆月終，應造具管收報告書，陳報司法院，至遲不得逾翌月十日。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

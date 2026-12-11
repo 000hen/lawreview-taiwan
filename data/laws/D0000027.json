@@ -1,0 +1,337 @@
+{
+ "pcode": "D0000027",
+ "name": "國家公園管理處組織通則",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依國家公園法第五條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 12,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "D0070105",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國家公園管理處 (以下簡稱管理處) ，按各國家公園之劃定，依本通則之",
+     "items": []
+    },
+    {
+     "text": "規定，分別設置之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處隸屬內政部營建署。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處掌理劃定區內國家公園法所定事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處視國家公園面積、特性及業務需要，分設二課至五課。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處設秘書室，掌理文書、印信、出納、庶務及其他不屬各課、室事項",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處置處長一人，職位列第八至第十二職等，綜理處務；必要時得置副",
+     "items": []
+    },
+    {
+     "text": "處長一人，職位列第七至第十一職等，襄理處務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處置秘書一人，課長二人至五人，技正四人至六人，職位均列第六至",
+     "items": []
+    },
+    {
+     "text": "第九職等；技士二十人至三十二人，課員三人至十一人，職位均列第三至",
+     "items": []
+    },
+    {
+     "text": "第五職等，其中技士四人至八人，得列第六職等；技佐十人至二十人，辦",
+     "items": []
+    },
+    {
+     "text": "事員三人至五人，職位均列第三或第四職等；書記三人至五人，職位列第",
+     "items": []
+    },
+    {
+     "text": "一至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處置人事管理員一人，職位列第三至第五職等；依法辦理人事管理及",
+     "items": []
+    },
+    {
+     "text": "查核事項；所需佐理人員就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處置會計員一人，職位列第五職等；依法辦理歲計、會計及統計事項",
+     "items": []
+    },
+    {
+     "text": "；所需佐理人員就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處視國家公園區域環境及業務需要，得分設管理站。",
+     "items": []
+    },
+    {
+     "text": "前項管理站之設置標準由內政部擬定，報請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理站置主任一人，由管理處指派技正兼任；所需工作人員就本通則所定",
+     "items": []
+    },
+    {
+     "text": "員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處應核實配置警察人員，負責國家公園區域內治安秩序之維護及環境",
+     "items": []
+    },
+    {
+     "text": "之保護，並協助處理違反國家公園法有關事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第七條至第十條所定各職稱人員，其職位之職系依公務職位分類法及職系",
+     "items": []
+    },
+    {
+     "text": "說明書就土木工程、建築工程、林業技術、經建行政、造園、園藝、地質",
+     "items": []
+    },
+    {
+     "text": "、地政、法制、人事行政、會計、統計、一般行政管理、企業管理及其他",
+     "items": []
+    },
+    {
+     "text": "相關職系遴用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0000027",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0000027",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "管理處辦事細則，由各該處擬定，報請內政部營建署轉報內政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

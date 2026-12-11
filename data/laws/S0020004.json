@@ -1,0 +1,314 @@
+{
+ "pcode": "S0020004",
+ "name": "審計人員任用條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "審計人員之任用，依本條例之規定；本條例未規定者，適用公務人員任用法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱審計人員，指副審計長、審計官、審計、稽察、審計員及稽察員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "副審計長應就具有下列各款資格之一，且具有擬任職務之任用資格者任用之：",
+     "items": [
+      {
+       "text": "一、現任審計官。",
+       "subitems": []
+      },
+      {
+       "text": "二、會計、審計學識優良且行政經驗豐富。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "副審計長為二人時，其中一人應由具前項第一款資格者任用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 18,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "審計官應就具有下列各款資格之一，且具有擬任職務之任用資格者任用之：",
+     "items": [
+      {
+       "text": "一、曾任擬任職務或現任次一陞遷序列之審計人員職務。",
+       "subitems": []
+      },
+      {
+       "text": "二、經公務人員高等考試、相當高等考試之特種考試或薦任升官等考試之會計審計及相關職系各類科考試及格，或經依法考試及格人員考試類科適用職系對照表得適用上開職系之考試類科及格。",
+       "subitems": []
+      },
+      {
+       "text": "三、經公務人員高等考試、相當高等考試之特種考試或薦任升官等考試之土木工程、資訊處理及相關職系各類科考試及格，或經依法考試及格人員考試類科適用職系對照表得適用上開職系之考試類科及格。",
+       "subitems": []
+      },
+      {
+       "text": "四、曾經銓敘審定擬任職務之職系。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第二款所稱相關職系，指與會計審計職系同職組或視為同一職組之行政類各職系；第三款所稱相關職系，指與土木工程職系或資訊處理職系同職組各職系，以及與會計審計職系視為同一職組之技術類各職系。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "審計、稽察、審計員、稽察員應就具有擬任職務之任用資格，且符合下列規定者任用之：",
+     "items": [
+      {
+       "text": "一、審計應具有前條第一項第一款、第二款、第四款資格之一。",
+       "subitems": []
+      },
+      {
+       "text": "二、稽察應具有前條第一項第一款、第三款、第四款資格之一。",
+       "subitems": []
+      },
+      {
+       "text": "三、審計員應具有前條第一項第一款、第二款資格之一，或曾經銓敘審定擬任職務職系之同職組各職系。",
+       "subitems": []
+      },
+      {
+       "text": "四、稽察員應具有前條第一項第一款、第三款資格之一，或曾經銓敘審定擬任職務職系之同職組各職系。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 7,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 7,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 8,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 8,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為應審計機關業務需要，得任用經銓敘審定綜合行政、法制等行政類職系有案且具有擬任職務任用資格人員為審計、稽察、審計員、稽察員。",
+     "items": []
+    },
+    {
+     "text": "以前項資格任用之審計人員不得超過審計機關編制員額數之百分之十。",
+     "items": []
+    },
+    {
+     "text": "第一項之行政類職系，指第四條所定會計審計及相關職系以外之其他行政類職系。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020004",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

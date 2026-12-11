@@ -1,0 +1,236 @@
+{
+ "pcode": "I0000024",
+ "name": "法務部矯正署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法務部為規劃矯正政策，並指揮、監督全國矯正機關（構）（以下簡稱矯正機關）執行矯正事務，特設矯正署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理事項如下：",
+     "items": [
+      {
+       "text": "一、矯正政策、法規、制度之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、矯正機關收容人調查分類、鑑別之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、矯正機關收容人教化、性行考核、輔導、教導、教務、訓導、社會工作、累進處遇、假釋、撤銷假釋之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、矯正機關收容人衛生、藥癮治療、戒護之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、矯正機關收容人作業、技能訓練之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、矯正機關之設置、裁撤、整併、人力調配與其他以拘束人身自由為目的保安處分處所之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、矯正機關設置補習學校與進修學校分校之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、矯正人員教育、訓練、進修、考察之規劃、指導及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、矯正資料之蒐集、整理及研究編譯事項。",
+       "subitems": []
+      },
+      {
+       "text": "十、矯正管理資訊系統之規劃、建置、推動及監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "十一、其他有關矯正事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設監獄、看守所、戒治所、技能訓練所、少年觀護所、少年矯正學校、少年輔育院等矯正機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監獄組織通則、看守所組織通則、法務部戒治所組織通則、法務部技能訓練所組織條例、法務部矯正人員訓練所組織條例、少年觀護所設置及實施通則、少年矯正學校設置及教育實施通則、少年輔育院條例於本法施行時，未及配合廢止或修正者，其涉及第五條矯正機關組織事項之規定，於本法施行後，不再適用。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 111,
+     "end": 114,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0000024",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署籌備及成立，因調配人力移撥、整併員額及業務所需之各項經費，得由移撥、整併機關在原預算範圍內調整支應，不受預算法第六十二條及第六十三條規定之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 54,
+     "end": 62,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "T0020001",
+       "key": "62-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 63,
+     "end": 68,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "T0020001",
+       "key": "63-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

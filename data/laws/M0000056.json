@@ -1,0 +1,126 @@
+{
+ "pcode": "M0000056",
+ "name": "農業部農業金融署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理農業金融及農業保險業務，特設農業金融署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、農業金融與農業保險政策與法規之規劃、研擬、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "二、農業金融機構之監督、管理、檢查、輔導、考核、聯繫、協調與配合措施之規劃及督導。",
+       "subitems": []
+      },
+      {
+       "text": "三、政策性農業專案貸款與利息差額補貼政策之規劃、督導、輔導及管理。",
+       "subitems": []
+      },
+      {
+       "text": "四、農業信用保證制度之規劃、督導及管理。",
+       "subitems": []
+      },
+      {
+       "text": "五、農業保險制度之規劃、研擬、執行、聯繫及協調。",
+       "subitems": []
+      },
+      {
+       "text": "六、農業金融教育訓練政策與計畫之規劃、訂定、執行及監督。",
+       "subitems": []
+      },
+      {
+       "text": "七、農業金融資訊共用政策之規劃、推動、協調及監督。",
+       "subitems": []
+      },
+      {
+       "text": "八、其他有關農業金融及農業保險事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

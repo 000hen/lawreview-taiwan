@@ -1,0 +1,669 @@
+{
+ "pcode": "I0000017",
+ "name": "行政執行處組織通則",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依法務部行政執行署組織條例第十一條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 20,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "I0000016",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市或縣 (市) 各設行政執行處。但得視其地理環境及案件多寡，合設",
+     "items": []
+    },
+    {
+     "text": "行政執行處；或將其轄區之一部劃歸其他行政執行處，不受行政區劃限制",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "前項轄區之劃分或變更，由行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政執行處掌理下列事項︰",
+     "items": []
+    },
+    {
+     "text": "一、關於公法上金錢給付義務之強制執行及其協調、聯繫事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於公法上金錢給付義務強制執行事件聲明異議之審議、處理事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於公法上金錢給付義務強制執行事件拘提、管收之聲請、執行事項",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "四、關於公法上金錢給付義務強制執行之其他事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政執行處依業務繁簡及轄區面積大小，分為三類，其適用類別由行政院",
+     "items": []
+    },
+    {
+     "text": "核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各類行政執行處得視業務需要，分組辦事，由主任行政執行官一人監督各",
+     "items": []
+    },
+    {
+     "text": "該組事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政執行處設秘書室，掌理文書、檔案管理、印信、出納、庶務、議事、",
+     "items": []
+    },
+    {
+     "text": "編印、研考及其他不屬於各組、室之事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一類行政執行處置處長一人，職務列簡任第十一職等，綜理處務，並指",
+     "items": []
+    },
+    {
+     "text": "揮、監督所屬人員；主任行政執行官二人，職務列薦任第九職等至簡任第",
+     "items": []
+    },
+    {
+     "text": "十職等；行政執行官五人至七人，職務列薦任第八職等至第九職等，其中",
+     "items": []
+    },
+    {
+     "text": "二人，職務得列簡任第十職等；秘書一人，職務列薦任第八職等至第九職",
+     "items": []
+    },
+    {
+     "text": "等；專員二人，職務列薦任第六職等至第八職等；執行書記官二十四人至",
+     "items": []
+    },
+    {
+     "text": "二十六人，職務列委任第五職等或薦任第六職等至第七職等，其中十三人",
+     "items": []
+    },
+    {
+     "text": "，職務得列薦任第七職等至第八職等；組員四人，職務列委任第五職等或",
+     "items": []
+    },
+    {
+     "text": "薦任第六職等至第七職等；執行員二十四人至二十六人，辦事員一人或二",
+     "items": []
+    },
+    {
+     "text": "人，職務均列委任第三職等至第五職等；書記一人或二人，職務列委任第",
+     "items": []
+    },
+    {
+     "text": "一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二類行政執行處置處長一人，職務列簡任第十職等至第十一職等，綜理",
+     "items": []
+    },
+    {
+     "text": "處務，並指揮、監督所屬人員；主任行政執行官二人，職務列薦任第九職",
+     "items": []
+    },
+    {
+     "text": "等；行政執行官五人，職務列薦任第八職等至第九職等；秘書一人，職務",
+     "items": []
+    },
+    {
+     "text": "列薦任第七職等至第八職等；專員一人，職務列薦任第六職等至第八職等",
+     "items": []
+    },
+    {
+     "text": "；執行書記官十四人至十六人，職務列委任第五職等或薦任第六職等至第",
+     "items": []
+    },
+    {
+     "text": "七職等，其中八人，職務得列薦任第七職等至第八職等；組員二人或三人",
+     "items": []
+    },
+    {
+     "text": "，職務列委任第五職等或薦任第六職等至第七職等；執行員十四人至十六",
+     "items": []
+    },
+    {
+     "text": "人，辦事員一人或二人，職務均列委任第三職等至第五職等；書記一人，",
+     "items": []
+    },
+    {
+     "text": "職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三類行政執行處置處長一人，職務列薦任第九職等至簡任第十職等，綜",
+     "items": []
+    },
+    {
+     "text": "理處務，並指揮、監督所屬人員；主任行政執行官二人，職務列薦任第九",
+     "items": []
+    },
+    {
+     "text": "職等；行政執行官二人，職務列薦任第八職等至第九職等；秘書一人，職",
+     "items": []
+    },
+    {
+     "text": "務列薦任第七職等至第八職等；執行書記官八人至十人，職務列委任第五",
+     "items": []
+    },
+    {
+     "text": "職等或薦任第六職等至第七職等，其中五人，職務得列薦任第七職等至第",
+     "items": []
+    },
+    {
+     "text": "八職等；組員二人，職務列委任第五職等或薦任第六職等至第七職等；執",
+     "items": []
+    },
+    {
+     "text": "行員八人至十人，職務列委任第三職等至第五職等；書記一人，職務列委",
+     "items": []
+    },
+    {
+     "text": "任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一類行政執行處設人事室，置主任一人，職務列薦任第八職等；第二類",
+     "items": []
+    },
+    {
+     "text": "及第三類行政執行處，各置人事管理員一人，專任或由法務部指派適當人",
+     "items": []
+    },
+    {
+     "text": "員兼任，專任者，職務列委任第五職等至薦任第七職等，依法辦理人事管",
+     "items": []
+    },
+    {
+     "text": "理事項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一類行政執行處設會計室，置會計主任一人，職務列薦任第八職等；第",
+     "items": []
+    },
+    {
+     "text": "二類及第三類行政執行處，各置會計員一人，專任或由法務部指派適當人",
+     "items": []
+    },
+    {
+     "text": "員兼任，專任者，職務列委任第五職等至薦任第七職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計事項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一類行政執行處設統計室，置統計主任一人，職務列薦任第八職等；第",
+     "items": []
+    },
+    {
+     "text": "二類及第三類行政執行處，各置統計員一人，專任或由法務部指派適當人",
+     "items": []
+    },
+    {
+     "text": "員兼任，專任者，職務列委任第五職等至薦任第七職等，依法辦理統計事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一類行政執行處設政風室，置主任一人，職務列薦任第八職等，依法辦",
+     "items": []
+    },
+    {
+     "text": "理政風事項；其餘所需工作人員，就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第七條至第九條之處長、主任行政執行官、行政執行官職務人員，必要時",
+     "items": []
+    },
+    {
+     "text": "得借調各級法院檢察署檢察官充任之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0000017",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0000017",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法務部行政執行署組織條例第五條第二項、第十三條、第十四條之規定，",
+     "items": []
+    },
+    {
+     "text": "於本通則之處長、主任行政執行官、行政執行官準用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0000016",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0000016",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0000016",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "執行書記官之任用資格，準用司法人員人事條例第十八條、第十九條之規",
+     "items": []
+    },
+    {
+     "text": "定。",
+     "items": []
+    },
+    {
+     "text": "執行員之任用資格，準用司法人員人事條例第二十六條第一項有關執達員",
+     "items": []
+    },
+    {
+     "text": "之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020049",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020049",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020049",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第七條至第十三條列有官等、職等人員，其職務所適用之職系，依公務人",
+     "items": []
+    },
+    {
+     "text": "員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0000017",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0000017",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政執行處辦事細則，由法務部行政執行署擬訂，報請法務部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

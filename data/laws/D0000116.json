@@ -1,0 +1,141 @@
+{
+ "pcode": "D0000116",
+ "name": "設治局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各省有籌設縣治必要之地方，得依本條例設置設治局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治局之設置廢止及其區域之劃分，由省政府擬具圖說，送請內政部轉呈",
+     "items": []
+    },
+    {
+     "text": "行政院核定之。",
+     "items": []
+    },
+    {
+     "text": "設治局之設置廢止，應由行政院送請國民政府公布之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治局於不牴觸中央及省之法令範圍內，得發布局令及單行規章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治局置局長一人，受省政府之指揮監督，辦理管轄區內行政事務，並監",
+     "items": []
+    },
+    {
+     "text": "督指揮所屬機關及職員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治局得按事務繁簡，設二科或三科，置秘書一人，科長二人或三人，科",
+     "items": []
+    },
+    {
+     "text": "員雇員若干人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治長長薦任，秘書科長科員均委任，其任用準用縣長及縣行政人員任用",
+     "items": []
+    },
+    {
+     "text": "法規之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設治局組織規程，由省政府擬訂，送請內政部轉呈行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

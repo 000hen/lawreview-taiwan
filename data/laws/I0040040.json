@@ -1,0 +1,628 @@
+{
+ "pcode": "I0040040",
+ "name": "戡亂時期監所人犯處理條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戡亂時期在監獄、軍人監獄之人犯，看守所、軍事看守所之被告，依本條",
+     "items": []
+    },
+    {
+     "text": "例之規定處理之，本條例未規定者，適用其他法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被告在偵查中羈押滿二個月，審判中滿五個月，尚未偵查終結或判決者，",
+     "items": []
+    },
+    {
+     "text": "應自本條例施行之日起兩個月內辦結之，逾期尚未起訴或判決者，視為撤",
+     "items": []
+    },
+    {
+     "text": "銷羈押，得命具保責付或限制居住。",
+     "items": []
+    },
+    {
+     "text": "在審判中之案件因案情繁複或情節重大，經依法裁定或核准延長其羈押或",
+     "items": []
+    },
+    {
+     "text": "判決者，得不受前項兩個月之限制。但仍應於本條例施行之日起一年內判",
+     "items": []
+    },
+    {
+     "text": "決，逾期視為撤銷羈押，得命具保責付或限制居住。",
+     "items": []
+    },
+    {
+     "text": "在審核中之案件，適用前兩項之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在本條例施行前判處七年以下有期徒刑之人犯，於執行達十分之一時，無",
+     "items": []
+    },
+    {
+     "text": "情狀不良之事實，具備左列情形之一者，由其親屬或其他適當之人具保後",
+     "items": []
+    },
+    {
+     "text": "，准予保釋，處拘役或科罰金而易服勞役者亦同：",
+     "items": []
+    },
+    {
+     "text": "一　保釋後確能獲得職業者。",
+     "items": []
+    },
+    {
+     "text": "二　保釋後有一定住所或居所者。",
+     "items": []
+    },
+    {
+     "text": "前項執行期間，如有以羈押日數或監外調服勞役日數折抵刑期者，其折抵",
+     "items": []
+    },
+    {
+     "text": "日數均算入之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在本條例施行前判處逾七年有期徒刑之人犯，於執行達十分之二時，依前",
+     "items": []
+    },
+    {
+     "text": "條規定准予保釋，其判處無期徒刑之人犯於執行達七年時亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在本條例施行前偵查審判或審核中之被告，於判處有期徒刑以下之刑，執",
+     "items": []
+    },
+    {
+     "text": "行達前二條所定之期間時，按各該條規定分別保釋。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "具有左列情形之一者，不適用本條例之規定：",
+     "items": []
+    },
+    {
+     "text": "一　犯罪在本條例施行後者。",
+     "items": []
+    },
+    {
+     "text": "二　犯罪在本條例施行前而發覺或追訴在施行後者。",
+     "items": []
+    },
+    {
+     "text": "三　通輯在本條例施行前而歸案在施行後者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "具有現役軍人身份之人犯合於本條例第三條、第五條之規定而判處未滿七",
+     "items": []
+    },
+    {
+     "text": "年有期徒刑之刑者，按左列各款處理：",
+     "items": []
+    },
+    {
+     "text": "一　軍官保釋後得准服原役，但停役期間應受後備軍人之管理。",
+     "items": []
+    },
+    {
+     "text": "二　自中華民國三十九年起至四十三年上半年止所徵士兵服役期間已滿",
+     "items": []
+    },
+    {
+     "text": "四分之三者，一律保釋，其服役期間未滿四分之三者，保釋後仍服",
+     "items": []
+    },
+    {
+     "text": "原役至服役期滿之日為止，保釋期間及服役期滿後仍應受後備軍人",
+     "items": []
+    },
+    {
+     "text": "之管理。",
+     "items": []
+    },
+    {
+     "text": "三　前款以外之士兵年齡在四十五歲以下，身體健康者，保釋後仍服原",
+     "items": []
+    },
+    {
+     "text": "役，其餘一律保釋，毋庸服役。",
+     "items": []
+    },
+    {
+     "text": "前項應回服兵役之人犯，由軍人監獄造具名冊，呈請國防部核准調撥之，",
+     "items": []
+    },
+    {
+     "text": "其在服役期間內有特殊功績者，由其服務之部隊列舉具體事實，報請國防",
+     "items": []
+    },
+    {
+     "text": "部呈經行政院轉請總統特赦減刑或復權。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040040",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040040",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯左列各款之罪者，不適用本條例之規定：",
+     "items": []
+    },
+    {
+     "text": "一　懲治叛亂條例第二條至第七條之罪。",
+     "items": []
+    },
+    {
+     "text": "二　殺直系血親尊親屬之罪。",
+     "items": []
+    },
+    {
+     "text": "三　盜匪罪。",
+     "items": []
+    },
+    {
+     "text": "四　製造販賣或運輸煙毒之罪。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000010",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000010",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已決人犯在執行中其應追繳追徵之公有財物，在未執行完結前，暫緩保釋",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "人犯之保釋，由監獄監務委員會議決後，報請法務部核准。",
+     "items": []
+    },
+    {
+     "text": "軍人監獄人犯之保釋，由監務委員會議決後，報請國防部核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列人犯應移送行政機關執行，保安處分場所，為所餘刑期或保安處分之",
+     "items": []
+    },
+    {
+     "text": "執行，不得保釋：",
+     "items": []
+    },
+    {
+     "text": "一　犯搶奪或竊盜罪者。",
+     "items": []
+    },
+    {
+     "text": "二　有犯罪之習慣或以犯罪為常業者。",
+     "items": []
+    },
+    {
+     "text": "三　因遊蕩或懶惰成習而犯罪者。",
+     "items": []
+    },
+    {
+     "text": "前項之人犯經調服勞役者，毋庸移送為保安處分之執行。",
+     "items": []
+    },
+    {
+     "text": "第一項執行保安處分場所，由當地省政府負責於本條例施行後一月內籌設",
+     "items": []
+    },
+    {
+     "text": "成立。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "保釋已決人犯之保狀應載明左列事項：",
+     "items": []
+    },
+    {
+     "text": "一　保人之姓名、性別、年齡、職業、住所或居所。",
+     "items": []
+    },
+    {
+     "text": "二　被保人保釋後之職業。",
+     "items": []
+    },
+    {
+     "text": "三　保人與被保人之關係。",
+     "items": []
+    },
+    {
+     "text": "四　保人之責任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已決人犯保釋時，應令具切結，載明對被害人、告訴人或告發人不再尋釁",
+     "items": []
+    },
+    {
+     "text": "，或為其他不法行為，並戒除一切不良惡習，如拒絕具結，不准保釋。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已決人犯保釋後，除士兵回服兵役期間由所屬部隊自行管理",
+     "items": []
+    },
+    {
+     "text": "外，應予察看；其察看辦法如左：",
+     "items": []
+    },
+    {
+     "text": "一　已決人犯准予保釋時，由監獄或軍人監獄通知其住所地或居所地之",
+     "items": []
+    },
+    {
+     "text": "警察機關、地方自治團體或更生保護會。",
+     "items": []
+    },
+    {
+     "text": "二　已決人犯保釋後，應向其住所地或居所地之警察機關及地方自治團",
+     "items": []
+    },
+    {
+     "text": "體報到，按規定表式填明應填之事項，並由各地警察局報請當地最",
+     "items": []
+    },
+    {
+     "text": "高治安機關備查。",
+     "items": []
+    },
+    {
+     "text": "三　各地警察機關及地方自治團體，對保釋後之已決人犯，於其填表報",
+     "items": []
+    },
+    {
+     "text": "到後，應嚴密注意其行動，如認為確有撤銷保釋之情形者，應即通",
+     "items": []
+    },
+    {
+     "text": "知原執行監獄或軍人監獄，報請法務部或國防部核辦。",
+     "items": []
+    },
+    {
+     "text": "四　保釋之已決人犯在保釋期間內，應將其工作狀況及生活情形，詳細",
+     "items": []
+    },
+    {
+     "text": "向其住所地或居所地之警察機關每月報告一次。",
+     "items": []
+    },
+    {
+     "text": "五　已決人犯保釋後，如須遷移住址或他往，應事先報告當地警察機關",
+     "items": []
+    },
+    {
+     "text": "，經許可後，方得移動。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已決人犯在保釋期間，如有逃亡或隱避情事，應撤銷保釋，依脫逃罪論處",
+     "items": []
+    },
+    {
+     "text": "，保人故縱其逃亡或使之隱避者，依藏匿人犯罪論處。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "保釋之已決人犯於保釋期間，有左列情事之一者，撤銷保釋 ：",
+     "items": []
+    },
+    {
+     "text": "一　對被害人、告訴人或告發人尋釁者。",
+     "items": []
+    },
+    {
+     "text": "二　在保釋期間，非因過失復犯他罪判決確定者。",
+     "items": []
+    },
+    {
+     "text": "三　違反本條例第十四條第二款、第四款或第五款之規定者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040040",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已決人犯經保釋後在所餘刑期內，未經撤銷保釋者，其未執行之刑，以已",
+     "items": []
+    },
+    {
+     "text": "執行論。",
+     "items": []
+    },
+    {
+     "text": "本條例施行前依戒嚴地域監犯臨時處理辦法或戒嚴地域軍事犯臨時處理辦",
+     "items": []
+    },
+    {
+     "text": "法保釋之已決犯，合於前項情形者亦同，保釋撤銷後其出獄日數不算入刑",
+     "items": []
+    },
+    {
+     "text": "期內。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例之施行地域，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

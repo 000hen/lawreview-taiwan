@@ -1,0 +1,334 @@
+{
+ "pcode": "D0000071",
+ "name": "內政部建築研究所組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依內政部組織法第六條之一規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "D0000001",
+       "key": "6-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "內政部建築研究所 (以下簡稱本所) ，掌理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於建築政策發展與建築法規之研究及建議事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於建築使用及防災之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於建築工程品質及安全之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於建築構造及結構工程之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於建築生產及營造技術之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於建築環境控制及節約能源技術之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "七、關於建築設備及材料之研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "八、關於各國建築管理制度與建築技術之引進與研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "九、輔導民間成立辦理建築相關檢驗測試及第三款至第七款具自償性、技",
+     "items": []
+    },
+    {
+     "text": "術性、服務性等業務之專責機構事項。",
+     "items": []
+    },
+    {
+     "text": "十、關於其他先進建築技術之研究發展事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設左列各組，分別掌理前條所列事項：",
+     "items": []
+    },
+    {
+     "text": "一、綜合規劃組。",
+     "items": []
+    },
+    {
+     "text": "二、安全防災組。",
+     "items": []
+    },
+    {
+     "text": "三、工程技術組。",
+     "items": []
+    },
+    {
+     "text": "四、環境控制組。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設秘書室，掌理文書、印信、庶務、出納、研考及不屬於其他各組、",
+     "items": []
+    },
+    {
+     "text": "室事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，職務列簡任第十三職等，綜理所務；副所長一人，職務",
+     "items": []
+    },
+    {
+     "text": "列簡任第十二職等，襄理所務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置主任秘書一人、組長四人，職務均列簡任第十一職等；組長得由簡",
+     "items": []
+    },
+    {
+     "text": "任研究員兼任；專門委員二人，職務列薦任第九職等至簡任第十職等；研",
+     "items": []
+    },
+    {
+     "text": "究員八人至二十四人，職務列薦任第八職等至第九職等，其中八人職務得",
+     "items": []
+    },
+    {
+     "text": "列簡任第十職等至第十一職等；副研究員八人至十六人，專員二人，職務",
+     "items": []
+    },
+    {
+     "text": "均列薦任第七職等至第八職等；助理研究員四人至十二人，職務列委任第",
+     "items": []
+    },
+    {
+     "text": "五職等，其中四人職務得列薦任第六職等至第七職等；科員三人，職務列",
+     "items": []
+    },
+    {
+     "text": "委任第四職等至第五職等，其中一人職務得列薦任第六職等至第七職等；",
+     "items": []
+    },
+    {
+     "text": "研究助理四人至八人，職務列委任第三職等至第五職等；辦事員一人，職",
+     "items": []
+    },
+    {
+     "text": "務列委任第三職等至第四職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設人事室，置主任一人，職務列薦任第九職等，依法辦理人事管理事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設會計室，置會計主任一人，職務列薦任第九職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計事項，並兼辦統計事項；其餘所需工作人員就本條例所定員額內派充",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條至第八條所定列有官等職等人員，其職務所適用之職系，依公務人",
+     "items": []
+    },
+    {
+     "text": "員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0000071",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0000071",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所辦事細則，由本所擬訂，報請內政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

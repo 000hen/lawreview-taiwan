@@ -1,0 +1,231 @@
+{
+ "pcode": "G0300019",
+ "name": "財政部財稅人員訓練所組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依財政部組織法第十六條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "G0300001",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部財稅人員訓練所（以下簡稱本所），掌理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、稅務人員訓練之研擬及執行事項。",
+     "items": []
+    },
+    {
+     "text": "二、關務人員訓練之研擬及執行事項。",
+     "items": []
+    },
+    {
+     "text": "三、金融人員訓練之研擬及執行事項。",
+     "items": []
+    },
+    {
+     "text": "四、一般財政人員訓練之研擬及執行事項。",
+     "items": []
+    },
+    {
+     "text": "五、其他奉指定人員訓練之研擬及執行事項。",
+     "items": []
+    },
+    {
+     "text": "六、其他受委託辦理有關一般財稅教育之研擬及執行事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所設教務組、輔導組及總務組，分掌前條所列事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，綜理所務；副所長一人，襄理所務；職位均列第十至第十四職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置秘書一人、專門委員一人，職位均列第十或第十一職等；組長三人，專員三人或四人，職位均列第六至第九職等；組員四人至六人，職位列第三至第五職等，其中二人得列第六或第七職等；辦事員三人至五人，職位列第三或第四職等；書記六人或七人，職位列第一至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置人事管理員一人，職位列第五至第七職等，依法辦理人事管理及人事查核事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置會計員一人，職位列第五至第七職等；依法辦理歲計、會計事項並兼辦統計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四條至第七條所定各職稱人員，其職位之職系，依公務職位分類法及職系說明書，就一般行政管理、一般財政及財務管理、事務管理、員工訓練、人事行政、會計、文書、打字及其他有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0300019",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "G0300019",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所得聘講座若干人，擔任教學工作，由本所報請財政部核准聘用，酌支鐘點費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所辦事細則，由所擬訂，報請財政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

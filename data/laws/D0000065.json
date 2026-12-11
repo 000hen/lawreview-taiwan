@@ -1,0 +1,434 @@
+{
+ "pcode": "D0000065",
+ "name": "內政部役政署組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依內政部組織法第八條之二及替代役實施條例第二條第二項規定制",
+     "items": []
+    },
+    {
+     "text": "定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0000001",
+       "key": "8-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 29,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0040017",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "內政部役政署 (以下簡稱本署) 承內政部部長之命，掌理有關兵役及替代",
+     "items": []
+    },
+    {
+     "text": "役行政事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項︰",
+     "items": []
+    },
+    {
+     "text": "一、役政政策、制度之擬訂、役政法規之擬訂或訂定、審查、編纂及宣導",
+     "items": []
+    },
+    {
+     "text": "事項。",
+     "items": []
+    },
+    {
+     "text": "二、兵源全般事項。",
+     "items": []
+    },
+    {
+     "text": "三、兵役及替代役役男之徵集處理及入出國相關管制事項。",
+     "items": []
+    },
+    {
+     "text": "四、替代役役男之甄選及綜合事項。",
+     "items": []
+    },
+    {
+     "text": "五、役男體位之判定及複檢事項。",
+     "items": []
+    },
+    {
+     "text": "六、由大陸地區或香港、澳門地區來臺役男及歸國僑民 (生) 役男服役之",
+     "items": []
+    },
+    {
+     "text": "處理事項。",
+     "items": []
+    },
+    {
+     "text": "七、替代役役男之教育訓練、課程規劃、管理幹部甄選及訓練考核事項。",
+     "items": []
+    },
+    {
+     "text": "八、役政人員之教育訓練事項。",
+     "items": []
+    },
+    {
+     "text": "九、兵役及替代役役男及其家屬之各項權益事項。",
+     "items": []
+    },
+    {
+     "text": "十、替代役役男之保險、撫卹事項。",
+     "items": []
+    },
+    {
+     "text": "十一、替代役役男之役籍管理及勤務事項。",
+     "items": []
+    },
+    {
+     "text": "十二、替代役役男服役期滿後之編組及召集事項。",
+     "items": []
+    },
+    {
+     "text": "十三、替代役役男之獎懲及行政救濟事項。",
+     "items": []
+    },
+    {
+     "text": "十四、兵役及替代役役男徵集處理之督導及查核事項。",
+     "items": []
+    },
+    {
+     "text": "十五、妨害兵役案件之調查事項。",
+     "items": []
+    },
+    {
+     "text": "十六、役政資訊體系之規劃、資訊作業及研究發展事項。",
+     "items": []
+    },
+    {
+     "text": "十七、替代役役男主副食費、薪俸發放及服裝製發事項。",
+     "items": []
+    },
+    {
+     "text": "十八、替代役役男重大事故通報及處理事項。",
+     "items": []
+    },
+    {
+     "text": "十九、其他役政事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設徵集組、甄訓組、管理組、權益組、召集組，分別掌理前條所列事",
+     "items": []
+    },
+    {
+     "text": "項，並得分科辦事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設秘書室，掌理研考、文書、事務、公關及其他不屬於各組、室事項",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等，綜理署務，並指揮、監督所屬",
+     "items": []
+    },
+    {
+     "text": "人員；副署長二人，職務列簡任第十二職等，襄理署務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書一人，組長五人，職務均列簡任第十一職等；專門委員五",
+     "items": []
+    },
+    {
+     "text": "人，職務列薦任第九職等至簡任第十職等；科長二十六人，職務列薦任第",
+     "items": []
+    },
+    {
+     "text": "九職等；秘書六人，督察二十九人至三十五人，技正一人，職務均列薦任",
+     "items": []
+    },
+    {
+     "text": "第八職等至第九職等，其中秘書二人，督察二人，職務得列簡任第十職等",
+     "items": []
+    },
+    {
+     "text": "；編審八人至十人，職務列薦任第七職等至第九職等；專員六人至八人，",
+     "items": []
+    },
+    {
+     "text": "職務列薦任第七職等至第八職等；科員二十三人至三十一人，技士一人，",
+     "items": []
+    },
+    {
+     "text": "職務均列委任第五職等或薦任第六職等至第七職等；辦事員一人至三人，",
+     "items": []
+    },
+    {
+     "text": "職務列委任第三職等至第五職等；書記二人，職務列委任第一職等至第三",
+     "items": []
+    },
+    {
+     "text": "職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設人事室，置主任一人，職務列薦任第九職等，依法辦理人事管理事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設會計室，置會計主任一人，職務列薦任第九職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計及統計事項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署設政風室，置主任一人，職務列薦任第九職等，依法辦理政風事項；",
+     "items": []
+    },
+    {
+     "text": "其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第七條至第十條所定列有官等、職等人員，其職務所適用之職系，依公務",
+     "items": []
+    },
+    {
+     "text": "人員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0000065",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0000065",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署因業務需要，得設各種委員會；所需工作人員，就本條例所定員額內",
+     "items": []
+    },
+    {
+     "text": "派充或兼任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署辦事細則，由本署擬訂，報請內政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "pcode": "F0060005",
+ "name": "陸海空軍軍旗條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸海空軍軍旗，依本條例規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍旗種類如左",
+     "items": [
+      {
+       "text": "一、統帥旗。",
+       "subitems": []
+      },
+      {
+       "text": "二、軍事單位旗。",
+       "subitems": []
+      },
+      {
+       "text": "三、官職旗。",
+       "subitems": []
+      },
+      {
+       "text": "四、官階旗。",
+       "subitems": []
+      },
+      {
+       "text": "五、海軍專用旗。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "統帥旗，為總統統率全國陸海空軍之旗。其旗式如附圖一。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍事單位旗，區分如下：",
+     "items": [
+      {
+       "text": "一、國防部旗。",
+       "subitems": []
+      },
+      {
+       "text": "二、陸軍旗。",
+       "subitems": []
+      },
+      {
+       "text": "三、海軍旗。",
+       "subitems": []
+      },
+      {
+       "text": "四、空軍旗。",
+       "subitems": []
+      },
+      {
+       "text": "五、後備旗。",
+       "subitems": []
+      },
+      {
+       "text": "六、憲兵旗。",
+       "subitems": []
+      },
+      {
+       "text": "七、海軍陸戰隊旗。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各款旗式，如附圖二。",
+     "items": []
+    },
+    {
+     "text": "軍事單位旗，依前二項規定不足以表示機關、部隊、學校之特性時，得由國防部依實際需要定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0060005",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "官職旗，區分如下：",
+     "items": [
+      {
+       "text": "一、國防部部長旗。",
+       "subitems": []
+      },
+      {
+       "text": "二、國防部參謀總長旗。",
+       "subitems": []
+      },
+      {
+       "text": "三、國防部陸軍司令旗。",
+       "subitems": []
+      },
+      {
+       "text": "四、國防部海軍司令旗。",
+       "subitems": []
+      },
+      {
+       "text": "五、國防部空軍司令旗。",
+       "subitems": []
+      },
+      {
+       "text": "六、國防部後備指揮官旗。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第一款、第二款旗式，如附圖三。第三款至第六款旗式，由國防部定之。",
+     "items": []
+    },
+    {
+     "text": "官職旗，依前二項規定不足以表示官職之特性時，得由國防部依實際需要定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0060005",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "官階旗，為陸海空軍軍官官階識別之旗。其區分及旗式，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍專用旗，為海軍艦艇執行任務之旗。其區分如左：",
+     "items": [
+      {
+       "text": "一、艦首旗。",
+       "subitems": []
+      },
+      {
+       "text": "二、海軍資深軍官旗。",
+       "subitems": []
+      },
+      {
+       "text": "三、海軍戰隊長旗。",
+       "subitems": []
+      },
+      {
+       "text": "四、海軍海道測量艦艇桅旗。",
+       "subitems": []
+      },
+      {
+       "text": "五、長旒。",
+       "subitems": []
+      },
+      {
+       "text": "六、其他經國防部核定之專用旗。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項旗式，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0060005",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "統帥旗，由國防部製作。其他各種軍旗，由國防部統一製頒或授權製頒之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所定各種軍旗之圖說及使用、懸掛、持行之規定，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

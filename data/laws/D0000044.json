@@ -1,0 +1,512 @@
+{
+ "pcode": "D0000044",
+ "name": "蒙藏委員會組織法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會，依行政院組織法第三條之規定組織之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0010032",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會，掌理事務如左：",
+     "items": []
+    },
+    {
+     "text": "一、關於蒙古、西藏之行政事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於蒙古、西藏之各種興革事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會置委員長一人，副委員長二人，委員二十七人至三十五人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會每月舉行會議一次，必要時得召集臨時會議。",
+     "items": []
+    },
+    {
+     "text": "前項會議，以委員長為主席；委員長因事故不能執行職務時，指定副委員",
+     "items": []
+    },
+    {
+     "text": "長一人代理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會委員長，執行前條會議之決議，並綜理會務，監督所屬職員及",
+     "items": []
+    },
+    {
+     "text": "各機關；副委員長輔助委員長處理會務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會會議事項與各部、會有關係時，得通知各部、會派員列席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會委員，應每年輪流分往蒙、藏各地視察。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會置左列各處：",
+     "items": []
+    },
+    {
+     "text": "一、總務處。",
+     "items": []
+    },
+    {
+     "text": "二、蒙事處。",
+     "items": []
+    },
+    {
+     "text": "三、藏事處。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "總務處掌理文書及庶務等事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙事處掌理關於蒙古事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "藏事處掌理關於西藏事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設參事二人至四人，撰擬、審核本會之法案命令。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會置秘書四人至六人，分掌機要、文稿、會議紀錄及長官交辦事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設處長三人，分掌各處事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設科長九人至十二人，科員五十人至七十人，助理員二十人至",
+     "items": []
+    },
+    {
+     "text": "四十人，承長官之命辦理事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設調查主任一人，調查員十人至二十人，編譯主任一人，編譯",
+     "items": []
+    },
+    {
+     "text": "員十人至十五人，分掌調查、編譯事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會委員長，特任；副委員長、委員、參事、處長、秘書二人簡任",
+     "items": []
+    },
+    {
+     "text": "；其餘秘書及科長、調查主任、編譯主任、編譯員六人、調查員四人薦任",
+     "items": []
+    },
+    {
+     "text": "；其餘編譯員、調查員及科員、助理員，委任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會於必要時，得呈准行政院，於蒙藏或其他適當地方設辦事處，",
+     "items": []
+    },
+    {
+     "text": "每處置處長一人簡任；副處長一人簡派；其組織規程，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會必要時，得呈准行政院，於蒙、藏或其他適當地方分置調查組",
+     "items": []
+    },
+    {
+     "text": "，每組設組長一人，薦任；調查員六人至十二人，委任；其調查規則，由",
+     "items": []
+    },
+    {
+     "text": "蒙藏委員會定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會必要時，得呈准行政院，於蒙古盟部旗設置協贊專員，薦任。",
+     "items": []
+    },
+    {
+     "text": "前項協贊專員之名額及派遣辦法，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會於必要時，聘用顧問七人至九人，專門委員八人至十二人，專",
+     "items": []
+    },
+    {
+     "text": "員十五人至二十人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會因事務上之必要，得用雇員四十人至五十人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設會計室，置會計主任一人，薦任；科員五人至七人，助理員",
+     "items": []
+    },
+    {
+     "text": "三人至五人，均委任；並置統計員一人，佐理員二人或三人，均委任，依",
+     "items": []
+    },
+    {
+     "text": "法律之規定辦理歲計會計與統計事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會設人事室，置主任一人薦任，依人事管理條例之規定，掌理人",
+     "items": []
+    },
+    {
+     "text": "事管理事務。",
+     "items": []
+    },
+    {
+     "text": "人事室需用人員名額，由蒙藏委員會就本法所定委任人員及雇員名額中，",
+     "items": []
+    },
+    {
+     "text": "與銓敘部會同決定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會得設招待所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會會議規則，由蒙藏委員會擬訂，呈請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "蒙藏委員會處務規程，以會令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

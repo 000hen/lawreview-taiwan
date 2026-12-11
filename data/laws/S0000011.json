@@ -1,0 +1,283 @@
+{
+ "pcode": "S0000011",
+ "name": "公務人員退休撫卹基金監理委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依公務人員退休撫卹基金管理條例第二條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 21,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "S0080006",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公務人員退休撫卹基金監理委員會（以下簡稱本會），隸屬考試院，負責公務人員退休撫卹基金收支、管理、運用之審議、監督及考核。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會掌理下列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於公務人員退休撫卹基金收支、管理及運用計畫之審議事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於公務人員退休撫卹基金委託經營年度計畫之審定事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於公務人員退休撫卹基金管理年度預算、決算之覆核事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於管理委員會管理退休撫卹基金整體績效之考核事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於管理委員會所提退休撫卹基金提撥費率及其幅度調整案之審議事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於公務人員退休撫卹基金給付爭議之審議事項。",
+     "items": []
+    },
+    {
+     "text": "七、其他有關公務人員退休撫卹基金業務監督事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設業務組及稽察組，分別掌理前條所列各款業務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置主任委員一人，由考試院副院長兼任，綜理會務；並置委員十九人至二十三人，由中央與地方政府有關機關代表及軍公教人員代表組成，均由考試院院長聘兼；其產生辦法由考試院定之。",
+     "items": []
+    },
+    {
+     "text": "前項軍公教人員代表不得少於委員總額三分之一，任期二年。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置執行秘書一人，職務列簡任第十二職等至第十三職等；副執行秘書一人，職務列簡任第十一職等至第十二職等；組長二人，職務列簡任第十一職等至第十二職等；專門委員一人至二人，職務列簡任第十職等至第十一職等；稽核三人至四人，職務列薦任第八職等至第九職等，其中一人至二人，得列簡任第十職等至第十一職等；視察一人至二人，職務列薦任第八職等至第九職等；專員三人至四人，職務列薦任第七職等至第九職等；組員六人至八人，職務列委任第五職等，其中三人至四人，得列薦任第六職等至第七職等；稽察員三人至四人，職務列委任第四職等至第五職等，其中一人至二人，得列薦任第六職等至第七職等；助理員二人至四人，職務列委任第三職等至第五職等；書記二人至三人，職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會人事管理、歲計、會計、統計及政風事項，由考試院派員兼辦之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第六條所定各職稱列有官等職等人員，其職務所適用之職系，依公務人員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "S0000011",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 38,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會得遴聘法律、財務等專家學者五人至七人為顧問，聘期二年；其遴聘辦法另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會委員、顧問均為無給職。但得依規定支領交通費或出席費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會每三月舉行會議一次，必要時得召開臨時會議。",
+     "items": []
+    },
+    {
+     "text": "前項會議由主任委員擔任主席，主任委員不能出席時，得由主任委員指定委員一人代理之。必要時得邀請有關人員列席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會辦事細則，由本會擬訂，報請考試院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由考試院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

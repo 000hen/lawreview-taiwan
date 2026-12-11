@@ -1,0 +1,419 @@
+{
+ "pcode": "F0060003",
+ "name": "空軍服制條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "空軍服制，依本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "空軍服制，分左列五種：",
+     "items": []
+    },
+    {
+     "text": "一、大禮服。",
+     "items": []
+    },
+    {
+     "text": "二、禮服。",
+     "items": []
+    },
+    {
+     "text": "三、晚禮服。",
+     "items": []
+    },
+    {
+     "text": "四、軍常服。",
+     "items": []
+    },
+    {
+     "text": "五、軍便服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "大禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、國慶日慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "二、元旦慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "三、空軍節慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "四、受領勳章或參列其典禮時。",
+     "items": []
+    },
+    {
+     "text": "五、隨同總統參列閱兵或校閱時。",
+     "items": []
+    },
+    {
+     "text": "六、參加本國或外國大典時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、謁見或迎送總統時。",
+     "items": []
+    },
+    {
+     "text": "二、就職、卸職舉行儀式時。",
+     "items": []
+    },
+    {
+     "text": "三、隨同總統巡視或日間宴會時。",
+     "items": []
+    },
+    {
+     "text": "四、謁見外國元首或參列其典禮與宴會時。",
+     "items": []
+    },
+    {
+     "text": "五、訪候或答訪外國重要文武官員時。",
+     "items": []
+    },
+    {
+     "text": "六、參加授旗或畢業典禮時。",
+     "items": []
+    },
+    {
+     "text": "七、參加陸、海、空軍軍人婚、喪儀節及典禮時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "晚禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、國慶日、元旦日或空軍節晚間宴會時。",
+     "items": []
+    },
+    {
+     "text": "二、隨同總統晚間宴會時。",
+     "items": []
+    },
+    {
+     "text": "三、國家大典晚間宴會時。",
+     "items": []
+    },
+    {
+     "text": "四、參加外國晚間宴會規定服用時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服用禮服時，須戴白手套，其各種禮服之制式如附圖 (一) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍常服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、平時辦公及外出時。",
+     "items": []
+    },
+    {
+     "text": "二、參加典禮或集會時。",
+     "items": []
+    },
+    {
+     "text": "三、操練演習及受檢閱時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服用軍常服時，除參加典禮及受檢閱外，亦得服軍便服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍常服、軍便服，分冬夏二種，各種制式如附圖 (二)  (四)  (五)  (六",
+     "items": []
+    },
+    {
+     "text": ") ；其換季時間，由國防部以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "女職員平時辦公集會或外出時，應服制服；參加典禮時，加戴白手套，其",
+     "items": []
+    },
+    {
+     "text": "制服之制式如附圖 (三) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡擔任機械製造或維護工作時應服工作服，其制式如附圖 (七)  。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "飛行服之制式，由空軍總司令部呈報國防部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "大禮服適用於少尉以上之空軍軍官；禮服、晚禮服適用於空軍軍官及士官",
+     "items": []
+    },
+    {
+     "text": "；軍常服、軍便服適用於空軍全體軍官、士官、士兵、學員、生。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "空軍所屬之陸軍編制部隊，其軍官、士官、士兵仍服用陸軍服制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "空軍人員調派陸、海軍服務或陸、海軍人員調派空軍服務者，其服制仍照",
+     "items": []
+    },
+    {
+     "text": "原隸軍種服制條例規定服用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "特種地區服用之服裝，得依其需要由空軍總司令部呈報國防部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服裝佩件制式等如附圖 (八)  (九)  (十) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受有勳、獎章者，各從其規定佩帶。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "退伍空軍軍官參加大典時，得適用本條例所規定之服制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有關國際性禮儀上所需組成儀隊之服裝，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

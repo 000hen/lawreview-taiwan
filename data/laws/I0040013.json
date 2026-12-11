@@ -1,0 +1,1257 @@
+{
+ "pcode": "I0040013",
+ "name": "外役監條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依監獄行刑法第一百四十九條制定之。",
+     "items": []
+    },
+    {
+     "text": "本條例未規定者，適用監獄行刑法、行刑累進處遇條例，及其他有關法令之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 16,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "I0040001",
+       "key": "149-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監由法務部設立之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監置典獄長一人，承監督長官之命，綜理全監事務；必要時得設副典獄長一人，輔助典獄長處理全監事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監受刑人，應由法務部矯正署就各監獄受刑人中，合於下列各款規定者遴選之：",
+     "items": [
+      {
+       "text": "一、受有期徒刑之執行逾三個月。",
+       "subitems": []
+      },
+      {
+       "text": "二、有悛悔實據且三年內符合陳報假釋法定刑期。",
+       "subitems": []
+      },
+      {
+       "text": "三、在監行狀善良、適於外役作業且無危害公共秩序、社會安全之虞。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "受刑人有下列各款情形之一者，不得遴選：",
+     "items": [
+      {
+       "text": "一、故意犯罪因而發生死亡結果。",
+       "subitems": []
+      },
+      {
+       "text": "二、所犯最輕本刑為十年以上有期徒刑之罪。",
+       "subitems": []
+      },
+      {
+       "text": "三、犯刑法第一百三十五條第四項後段、第一百三十六條第二項致重傷、第一百六十一條、第三百零二條之一第一項、第二項後段、第三百零三條、第三百二十八條第一項、第二項、第三項後段、第三百三十條第一項、第三百三十三條第一項、第二項、第三百三十九條之四第一項、第三百四十七條第一項、第三百四十八條之一之罪。",
+       "subitems": []
+      },
+      {
+       "text": "四、犯組織犯罪防制條例第三條第一項前段、第四條第二項至第四項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、犯槍砲彈藥刀械管制條例第七條第一項、第二項、第八條第一項至第三項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "六、犯兒童及少年性剝削防制條例第三十三條第一項、第三十四條第一項、第二項、第三十五條第二項、第三項犯同條第二項、第三十六條第三項、第四項犯同條第三項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "七、犯毒品危害防制條例之罪。但犯同條例第十條、第十一條、第十四條第三項、第四項之罪，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "八、犯貪污治罪條例第五條第一項之罪。但無犯罪所得或其屬個人犯罪所得已全部依法沒收或追徵者，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "九、犯證券交易法、銀行法、金融控股公司法、票券金融管理法、信託業法、信用合作社法、保險法、農業金融法、證券投資信託及顧問法之罪，其最輕本刑為七年以上有期徒刑者。但無犯罪所得或其屬個人犯罪所得已全部依法沒收或追徵者，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "十、犯人口販運防制法第二條第二款之人口販運罪。",
+       "subitems": []
+      },
+      {
+       "text": "十一、犯前十款以外，屬性侵害犯罪防治法第二條第一款所列之罪或家庭暴力防治法第二條第二款之家庭暴力罪、第六十一條之違反保護令罪。",
+       "subitems": []
+      },
+      {
+       "text": "十二、累犯。但已執行完畢之前案均為受六月以下有期徒刑之宣告者，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "十三、執行撤銷假釋之殘餘刑期，或假釋中再犯罪之徒刑。",
+       "subitems": []
+      },
+      {
+       "text": "十四、另有保安處分待執行。",
+       "subitems": []
+      },
+      {
+       "text": "十五、另案經法院宣告合計已逾有期徒刑五年。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "遴選外役監受刑人之辦理方式、程序、遴調條件、審查基準及其他應遵行事項之辦法，由法務部定之。",
+     "items": []
+    },
+    {
+     "text": "本條例中華民國一百十二年七月三十一日修正之本條條文規定，自中華民國一百十二年十月一日生效施行。但施行前已遴選至外役監之受刑人，仍適用修正施行前之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "135-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 18,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "136-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 32,
+     "end": 39,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "161-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 40,
+     "end": 51,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "302-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 58,
+     "end": 64,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "303-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 65,
+     "end": 75,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "328-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 86,
+     "end": 95,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "330-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 96,
+     "end": 106,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "333-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 111,
+     "end": 123,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "339-4",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 124,
+     "end": 134,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "347-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 135,
+     "end": 144,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "348-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 4,
+     "subitem": 0,
+     "start": 3,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 4,
+     "subitem": 0,
+     "start": 20,
+     "end": 26,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000013",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 5,
+     "subitem": 0,
+     "start": 3,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 5,
+     "subitem": 0,
+     "start": 24,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080047",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 6,
+     "subitem": 0,
+     "start": 3,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 6,
+     "subitem": 0,
+     "start": 24,
+     "end": 32,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 6,
+     "subitem": 0,
+     "start": 37,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "35-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 6,
+     "subitem": 0,
+     "start": 56,
+     "end": 64,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "36-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 7,
+     "subitem": 0,
+     "start": 16,
+     "end": 22,
+     "kind": "external",
+     "targets": [],
+     "issue": "ddfd7d6a4567909b465f1213ce3a336d45d15b81",
+     "status": "unparsed"
+    },
+    {
+     "para": 2,
+     "item": 7,
+     "subitem": 0,
+     "start": 23,
+     "end": 27,
+     "kind": "external",
+     "targets": [],
+     "issue": "e5b6833f8699223c8e4b07748fd6c77545c182a0",
+     "status": "unparsed"
+    },
+    {
+     "para": 2,
+     "item": 7,
+     "subitem": 0,
+     "start": 28,
+     "end": 35,
+     "kind": "external",
+     "targets": [],
+     "issue": "d981e68ae4ce8ddcb2f9679933e637c1126b59dc",
+     "status": "unparsed"
+    },
+    {
+     "para": 2,
+     "item": 8,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000007",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 10,
+     "subitem": 0,
+     "start": 3,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080177",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 11,
+     "subitem": 0,
+     "start": 11,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0080079",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 11,
+     "subitem": 0,
+     "start": 30,
+     "end": 43,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050071",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 11,
+     "subitem": 0,
+     "start": 50,
+     "end": 55,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0050071",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國家遇有緊急需要時，法務部得選調有期徒刑之受刑人撥交外役監執行，不受前條第一項、第二項之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 36,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監辦理作業，應注意配合相關生產事業、服務業、公共建設或其他特定作業實施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人外役作業每十人以上、二十人以下為一組，由典獄長擇優指定其中一人為組長。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人作業成績優良或有專長技能者，得令其擔任輔導作業。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人以分類群居為原則。但典獄長認為必要時，得令獨居。",
+     "items": []
+    },
+    {
+     "text": "典獄長視受刑人行狀，得許與眷屬在指定區域及期間內居住；其辦法由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人在離監較遠地區工作，得設臨時食宿處所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監之管理、戒護及處遇事項，於必要時，得商請當地警察機關、檢察署、法院及其他中央及地方政府相關機關協助之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "典獄長及有關主管人員，應隨時前往外役作業地區巡視，並加督導。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人經遴選至外役監執行者，除到監之當月，仍依行刑累進處遇條例第二十八條之一之規定辦理縮短刑期外，自到監之翌月起，每執行一個月，依下列各款之規定，縮短其刑期：",
+     "items": [
+      {
+       "text": "一、第四級或未編級受刑人，每月縮短刑期四日。",
+       "subitems": []
+      },
+      {
+       "text": "二、第三級受刑人，每月縮短刑期八日。",
+       "subitems": []
+      },
+      {
+       "text": "三、第二級受刑人，每月縮短刑期十二日。",
+       "subitems": []
+      },
+      {
+       "text": "四、第一級受刑人，每月縮短刑期十六日。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項縮短之刑期，應經監務委員會議決議後，告知本人，並報請法務部矯正署備查。",
+     "items": []
+    },
+    {
+     "text": "受刑人經縮短刑期執行期滿釋放前，由典獄長將受刑人實際服刑執行完畢日期，函知指揮執行之檢察官。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 38,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "28-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人如工作成績低劣，不守紀律或受降級處分時，按其情節輕重，仍留外役監者，當月不縮短刑期；被解送其他監獄者，其前已縮短之日數，應全部回復之。",
+     "items": []
+    },
+    {
+     "text": "前項處分，應經監務委員會議決議後，告知本人，並報請法務部核備。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "15-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人經縮短應執行之刑期者，其累進處遇或假釋之刑期，應以其縮短後之刑期計算之。",
+     "items": []
+    },
+    {
+     "text": "前項假釋經撤銷者，回復其縮短前之刑期。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "16-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人有下列各款情形之一者，外役監應報請法務部矯正署核准後，解送其他監獄執行：",
+     "items": [
+      {
+       "text": "一、有妨害外役監秩序或安全之行為或怠於工作，情節重大。",
+       "subitems": []
+      },
+      {
+       "text": "二、違反返家探視規定，情節重大。",
+       "subitems": []
+      },
+      {
+       "text": "三、受傷或罹患疾病，致不適於外役監繼續執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、其他重大事由，不宜於外役監繼續執行。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "本條例中華民國一百十二年七月三十一日修正之條文施行前，受刑人有違背紀律或怠於工作之情形，於修正施行時尚未作成懲罰處分者，仍適用修正施行前之第十九條規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 69,
+     "end": 73,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人因工作受傷或罹病有療養之必要者，應即移送適當處所治療。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人在監行狀善良且無危害公共秩序、社會安全之虞，得許於例假日或紀念日返家探視。",
+     "items": []
+    },
+    {
+     "text": "受刑人遇有祖父母、父母、配偶之父母、配偶、子女或兄弟姊妹喪亡時，得許其返家探視。",
+     "items": []
+    },
+    {
+     "text": "受刑人經依前二項規定許其返家探視，無正當理由未於指定期日回監者，其在外日數不算入執行刑期。其故意者，並以脫逃論罪。",
+     "items": []
+    },
+    {
+     "text": "受刑人返家探視條件、對象、次數、期間、活動範圍、管控與實施方式、審查基準、核准程序、核准後之變更或取消及其他應遵行事項之辦法，由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "作業者給予勞作金，其金額斟酌作業者之行狀及作業成績給付。",
+     "items": []
+    },
+    {
+     "text": "前項給付辦法，由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "22-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外役監之承攬作業，應視同監獄作業工廠，免徵營業稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "其他監獄如遇承攬外役作業時，得準用本條例第四條、第六條至第八條、第十條至第十二條、第二十條及第二十四條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0040013",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 32,
+     "end": 40,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0040013",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 41,
+     "end": 45,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 51,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

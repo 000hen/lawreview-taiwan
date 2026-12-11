@@ -1,0 +1,136 @@
+{
+ "pcode": "M0000064",
+ "name": "農業部生物多樣性研究所組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理生物多樣性研究業務，特設生物多樣性研究所（以下簡稱本所）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所掌理下列事項：",
+     "items": [
+      {
+       "text": "一、野生物遺傳多樣性之研究。",
+       "subitems": []
+      },
+      {
+       "text": "二、野生物物種多樣性之研究。",
+       "subitems": []
+      },
+      {
+       "text": "三、生態系多樣性之研究。",
+       "subitems": []
+      },
+      {
+       "text": "四、農業生物多樣性之研究。",
+       "subitems": []
+      },
+      {
+       "text": "五、生物資源管理及生物多樣性永續利用之研究。",
+       "subitems": []
+      },
+      {
+       "text": "六、生物多樣性有關之科普推廣及國際合作之研究。",
+       "subitems": []
+      },
+      {
+       "text": "七、其他有關生物多樣性之研究事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，職務列簡任第十二職等至第十三職等；副所長一人，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置主任秘書，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所研究員、副研究員及助理研究員職務，必要時得比照教育人員任用條例相關規定聘任之；其退休、撫卹比照教師相關規定辦理，並報請農業部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

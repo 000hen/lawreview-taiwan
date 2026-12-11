@@ -1,0 +1,140 @@
+{
+ "pcode": "M0000062",
+ "name": "農業部獸醫研究所組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理獸醫試驗研究業務，特設獸醫研究所（以下簡稱本所）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所掌理下列事項：",
+     "items": [
+      {
+       "text": "一、獸醫科技試驗研究計畫與方案之規劃及建議。",
+       "subitems": []
+      },
+      {
+       "text": "二、動物疾病防治、檢診技術之研究及應用。",
+       "subitems": []
+      },
+      {
+       "text": "三、動物傳染病之診斷、鑑定、監控及防治研究。",
+       "subitems": []
+      },
+      {
+       "text": "四、獸醫流行病學、獸醫病理生物學及獸醫公共衛生學之研究。",
+       "subitems": []
+      },
+      {
+       "text": "五、動物用疫苗、診斷試劑之開發研究、製造及供應。",
+       "subitems": []
+      },
+      {
+       "text": "六、獸醫科技之訓練、研習、合作與防疫技術之推廣及宣導。",
+       "subitems": []
+      },
+      {
+       "text": "七、動物用藥品檢定之技術研發、檢驗服務、訓練及推廣。",
+       "subitems": []
+      },
+      {
+       "text": "八、其他有關獸醫試驗研究事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，職務列簡任第十二職等至第十三職等；副所長一人，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置主任秘書，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所研究員、副研究員及助理研究員職務，必要時得比照教育人員任用條例相關規定聘任之；其退休、撫卹比照教師相關規定辦理，並報請農業部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "pcode": "H0000125",
+ "name": "國立臺灣圖書館組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教育部為辦理圖書資訊之蒐集、整理、保存、利用、推廣與臺灣學資料之研究及推廣，特設國立臺灣圖書館（以下簡稱本館）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館掌理下列事項：",
+     "items": [
+      {
+       "text": "一、圖書資訊之選擇採訪、分類編目及交換贈送。",
+       "subitems": []
+      },
+      {
+       "text": "二、圖書資訊之閱覽流通、視聽教育、親子共學及視障服務。",
+       "subitems": []
+      },
+      {
+       "text": "三、圖書資訊之參考諮詢、特藏閱覽、典藏維護及微縮服務。",
+       "subitems": []
+      },
+      {
+       "text": "四、社教、藝文活動之辦理與臺灣學資料之研究、推廣及系統規劃建置。",
+       "subitems": []
+      },
+      {
+       "text": "五、陽明山中山樓之規劃、維護及營運管理。",
+       "subitems": []
+      },
+      {
+       "text": "六、其他有關圖書資訊及臺灣學資料事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置館長一人，職務列簡任第十二職等，必要時得比照專科學校校長以上資格聘任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置主任秘書，職務列簡任第十職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

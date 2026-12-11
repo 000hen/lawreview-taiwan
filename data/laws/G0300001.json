@@ -1,0 +1,183 @@
+{
+ "pcode": "G0300001",
+ "name": "財政部組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院為辦理全國財政業務，特設財政部（以下簡稱本部）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國庫及支付業務。",
+       "subitems": []
+      },
+      {
+       "text": "二、賦稅。",
+       "subitems": []
+      },
+      {
+       "text": "三、關務。",
+       "subitems": []
+      },
+      {
+       "text": "四、國有財產。",
+       "subitems": []
+      },
+      {
+       "text": "五、財政資訊。",
+       "subitems": []
+      },
+      {
+       "text": "六、政府採購。",
+       "subitems": []
+      },
+      {
+       "text": "七、促進民間參與公共建設。",
+       "subitems": []
+      },
+      {
+       "text": "八、所屬財政人員訓練機構之督導。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關財政事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部置部長一人，特任；政務次長二人，職務比照簡任第十四職等；常務次長一人，職務列簡任第十四職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部置主任秘書，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部之次級機關及其業務如下：",
+     "items": [
+      {
+       "text": "一、國庫署：規劃、執行國庫及支付業務。",
+       "subitems": []
+      },
+      {
+       "text": "二、賦稅署：規劃、執行全國賦稅業務。",
+       "subitems": []
+      },
+      {
+       "text": "三、各地區國稅局：執行各地區國稅稽徵業務。",
+       "subitems": []
+      },
+      {
+       "text": "四、關務署：規劃、執行全國關務業務。",
+       "subitems": []
+      },
+      {
+       "text": "五、國有財產署：規劃、執行國有財產管理業務。",
+       "subitems": []
+      },
+      {
+       "text": "六、財政資訊中心：規劃、執行本部與所屬機關（構）資訊業務之推展及管理事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部為應業務需要，得報請行政院核准，派員駐境外辦事，並依駐外機構組織通則規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

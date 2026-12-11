@@ -1,0 +1,2544 @@
+{
+ "pcode": "D0050002",
+ "name": "兒童福利法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為維護兒童身心健康，促進兒童正常發育，保障兒童福利，特制定本法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱兒童，指未滿十二歲之人。",
+     "items": []
+    },
+    {
+     "text": "兒童出生後十日內，接生人應將出生之相關資料通報戶政及衛生主管機關",
+     "items": []
+    },
+    {
+     "text": "備查。",
+     "items": []
+    },
+    {
+     "text": "身心障礙兒童之父母、養父母或監護人得申請警政機關建立身心障礙兒童",
+     "items": []
+    },
+    {
+     "text": "之指紋資料。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母或監護人對其兒童應負保育之責任。",
+     "items": []
+    },
+    {
+     "text": "各級政府及有關公私立機構、團體應協助兒童之父母、養父母或監護人，",
+     "items": []
+    },
+    {
+     "text": "維護兒童身心健康及促進正常發展，對於需要指導、管教、保護、身心矯",
+     "items": []
+    },
+    {
+     "text": "治及身心障礙重建之兒童，應提供社會服務及措施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級政府及公私立兒童福利機構處理兒童相關事務時，應以兒童之最佳利",
+     "items": []
+    },
+    {
+     "text": "益為優先考慮。有關兒童之保護與救助應優先受理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童之權益受到不法侵害時，政府應予適當之協助與保護。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童福利之主管機關：在中央為內政部；在直轄市為直轄市政府；在縣 (",
+     "items": []
+    },
+    {
+     "text": "市) 為縣 (市) 政府。",
+     "items": []
+    },
+    {
+     "text": "兒童福利主管機關在中央應設置兒童局；在直轄市及縣 (市) 政府應設置",
+     "items": []
+    },
+    {
+     "text": "兒童福利專責單位。",
+     "items": []
+    },
+    {
+     "text": "司法、教育、衛生等相關單位涉及前項業務時，應全力配合之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央主管機關掌理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、兒童福利法規及政策之研擬事項。",
+     "items": []
+    },
+    {
+     "text": "二、地方兒童福利行政之監督及指導事項。",
+     "items": []
+    },
+    {
+     "text": "三、兒童福利工作之研究及實驗事項。",
+     "items": []
+    },
+    {
+     "text": "四、兒童福利事業之策劃與獎助及評鑑之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "五、兒童心理衛生及犯罪預防之計畫事項。",
+     "items": []
+    },
+    {
+     "text": "六、特殊兒童輔導及身心障礙兒童重建之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "七、兒童福利專業人員之規劃訓練事項。",
+     "items": []
+    },
+    {
+     "text": "八、兒童福利機構設置標準之審核事項。",
+     "items": []
+    },
+    {
+     "text": "九、國際兒童福利業務之聯繫及合作事項。",
+     "items": []
+    },
+    {
+     "text": "十、有關兒童福利法令之宣導及推廣事項。",
+     "items": []
+    },
+    {
+     "text": "十一、兒童之母語及母語文化教育事項。",
+     "items": []
+    },
+    {
+     "text": "十二、兒童保護之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "十三、兒童福利機構之籌辦事項。",
+     "items": []
+    },
+    {
+     "text": "十四、其他全國性兒童福利之策劃、委辦及督導事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市、縣 (市) 主管機關掌理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、兒童福利機構之籌辦事項。",
+     "items": []
+    },
+    {
+     "text": "二、兒童及其父母福利服務之策劃、推行事項。",
+     "items": []
+    },
+    {
+     "text": "三、兒童心理衛生之推行事項。",
+     "items": []
+    },
+    {
+     "text": "四、特殊兒童輔導與身心障礙兒童重建之計畫及實施事項。",
+     "items": []
+    },
+    {
+     "text": "五、兒童福利專業人員之訓練事項。",
+     "items": []
+    },
+    {
+     "text": "六、兒童保護之執行事項。",
+     "items": []
+    },
+    {
+     "text": "七、有關寄養家庭標準之訂定、審查及其有關之監督、輔導等事項。",
+     "items": []
+    },
+    {
+     "text": "八、有關親職教育之規劃及辦理事項。",
+     "items": []
+    },
+    {
+     "text": "九、兒童社會服務個案集中管理事項。",
+     "items": []
+    },
+    {
+     "text": "十、兒童狀況之調查、統計、分析及其指導事項。",
+     "items": []
+    },
+    {
+     "text": "十一、勸導並協助生父認領非婚生子女事項。",
+     "items": []
+    },
+    {
+     "text": "十二、兒童福利機構設置標準及設立辦法之訂定事項。",
+     "items": []
+    },
+    {
+     "text": "十三、兒童福利機構之檢查及監督事項。",
+     "items": []
+    },
+    {
+     "text": "十四、其他之兒童福利事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管機關為協調、研究、審議、諮詢及推動兒童福利，應設兒童福利",
+     "items": []
+    },
+    {
+     "text": "促進委員會；其組織規程由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府應培養兒童福利專業人員，並應定期舉行職前訓練及在職訓練。",
+     "items": []
+    },
+    {
+     "text": "兒童福利專業人員之資格，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童福利經費之來源如左：",
+     "items": []
+    },
+    {
+     "text": "一、各級政府年度預算及社會福利基金。",
+     "items": []
+    },
+    {
+     "text": "二、私人或團體捐贈。",
+     "items": []
+    },
+    {
+     "text": "三、兒童福利基金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 福利措施"
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 政府應辦理左列兒童福利措施：",
+     "items": []
+    },
+    {
+     "text": "一、婦幼衛生、優生保健及預防注射之推行。",
+     "items": []
+    },
+    {
+     "text": "二、對發展遲緩之特殊兒童建立早期通報系統並提供早期療育服務。",
+     "items": []
+    },
+    {
+     "text": "三、對兒童與家庭提供諮詢輔導服務。",
+     "items": []
+    },
+    {
+     "text": "四、對於無力撫育未滿十二歲之子女者，予以家庭生活扶助或醫療補助。",
+     "items": []
+    },
+    {
+     "text": "五、早產兒、重病兒童之扶養義務人無力支付兒童全部或一部醫療費用之",
+     "items": []
+    },
+    {
+     "text": "醫療補助。",
+     "items": []
+    },
+    {
+     "text": "六、對於不適宜在其家庭內教養之兒童，予以適當之安置。",
+     "items": []
+    },
+    {
+     "text": "七、對於棄嬰及無依兒童，予以適當之安置。",
+     "items": []
+    },
+    {
+     "text": "八、其他兒童及其家庭之福利服務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第四款之家庭生活扶助或醫療補助，以具有左列情形之一者為限：",
+     "items": []
+    },
+    {
+     "text": "一、父母失業、疾病或其他原因，無力維持子女生活者。",
+     "items": []
+    },
+    {
+     "text": "二、父母一方死亡，他方無力撫育者。",
+     "items": []
+    },
+    {
+     "text": "三、父母雙亡，其親屬願代為撫養，而無經濟能力者。",
+     "items": []
+    },
+    {
+     "text": "四、未經認領之非婚生子女，其生母自行撫育，而無經濟能力者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童有左列各款情形之一，非立即給予緊急保護、安置或為其他處分，其",
+     "items": []
+    },
+    {
+     "text": "生命、身體或自由有明顯而立即之危險者，應予緊急保護、安置或為其他",
+     "items": []
+    },
+    {
+     "text": "必要之處分：",
+     "items": []
+    },
+    {
+     "text": "一、兒童未受適當之養育或照顧。",
+     "items": []
+    },
+    {
+     "text": "二、兒童有立即接受診治之必要，但未就醫者。",
+     "items": []
+    },
+    {
+     "text": "三、兒童遭遺棄、虐待、押賣，被強迫或引誘從事不正當之行為或工作者",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "四、兒童遭受其他迫害，非立即安置難以有效保護者。",
+     "items": []
+    },
+    {
+     "text": "主管機關緊急安置兒童遭遇困難時，得請求檢察官或警方協助之。",
+     "items": []
+    },
+    {
+     "text": "安置期間，主管機關或受主管機關委任安置之機構在保護安置兒童之範圍",
+     "items": []
+    },
+    {
+     "text": "內，代行原親權人或監護人之親權或監護權。主管機關或受主管機關委任",
+     "items": []
+    },
+    {
+     "text": "之安置機構，經法院裁定繼續安置者，應選任其成員一人執行監護事務，",
+     "items": []
+    },
+    {
+     "text": "並向法院陳報。",
+     "items": []
+    },
+    {
+     "text": "前項負責執行監護事務之人，應負與親權人相同之注意義務，並應按個案",
+     "items": []
+    },
+    {
+     "text": "進展作成報告備查。",
+     "items": []
+    },
+    {
+     "text": "安置期間，非為貫徹保護兒童之目的，不得使兒童接受訪談、偵訊或身體",
+     "items": []
+    },
+    {
+     "text": "檢查。",
+     "items": []
+    },
+    {
+     "text": "安置期間，兒童之原監護人、親友、師長經主管機關許可，得依其指示時",
+     "items": []
+    },
+    {
+     "text": "間、地點、方式探視兒童。不遵守者，主管機關得撤銷其許可。",
+     "items": []
+    },
+    {
+     "text": "安置之原因消滅時，主管機關或原監護人，得向法院聲請裁定停止安置，",
+     "items": []
+    },
+    {
+     "text": "使兒童返回其家庭。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依前條規定保護安置時，應即通知當地地方法院。保護安置不得超過七十",
+     "items": []
+    },
+    {
+     "text": "二小時，非七十二小時以上之安置不足以保護兒童者，得聲請法院裁定繼",
+     "items": []
+    },
+    {
+     "text": "續安置。繼續安置以三個月為限，必要時，法院得裁定延長一次。",
+     "items": []
+    },
+    {
+     "text": "對於前項裁定有不服者，得於裁定送達後五日內提起抗告。對於抗告法院",
+     "items": []
+    },
+    {
+     "text": "之裁定不得再抗告。抗告期間，原安置機關得繼續安置。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童因家庭發生重大變故，致無法正常生活於其家庭者，其父母、養父母",
+     "items": []
+    },
+    {
+     "text": "、監護人、利害關係人或兒童福利機構，得申請當地主管機關安置或輔助",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "第十五條及前項兒童之安置，當地主管機關得辦理家庭寄養或交付適當之",
+     "items": []
+    },
+    {
+     "text": "兒童福利機構收容教養之。受寄養之家庭及收容之機構，應提供必要之服",
+     "items": []
+    },
+    {
+     "text": "務，並得向撫養義務人酌收安置兒童所需之生活費、衛生保健費及其他與",
+     "items": []
+    },
+    {
+     "text": "寄養或收容有關之費用；其收費規定，由直轄市、縣 (市) 主管機關定之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "第一項之家庭情況改善或主管機關認第十五條第一項各款情事已不存在或",
+     "items": []
+    },
+    {
+     "text": "法院裁定停止安置者，被安置之兒童仍得返回其家庭。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 9,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫師、護士、社會工作員、臨床心理工作者、教育人員、保育人員、警察",
+     "items": []
+    },
+    {
+     "text": "、司法人員及其他執行兒童福利業務人員，知悉兒童有第十五條第一項及",
+     "items": []
+    },
+    {
+     "text": "第二十六條各款情形或遭受其他傷害情事者，應於二十四小時內向當地主",
+     "items": []
+    },
+    {
+     "text": "管機關報告。",
+     "items": []
+    },
+    {
+     "text": "前項報告人之身分資料應予保密。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法保護、安置、訪視、調查、輔導兒童或其家庭，應建立個案資料。",
+     "items": []
+    },
+    {
+     "text": "因職務知悉之秘密或隱私及所製作或持有之文書，應予保密，非有正當理",
+     "items": []
+    },
+    {
+     "text": "由，不得洩漏或公開。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央主管機關應會同目的事業主管機關擬訂辦法獎勵公民營機構設置育嬰",
+     "items": []
+    },
+    {
+     "text": "室、托兒所等各類兒童福利設施及實施優待兒童、孕婦之措施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童及孕婦應優先獲得照顧。",
+     "items": []
+    },
+    {
+     "text": "交通、衛生、醫療等公民營事業應訂定及實施兒童及孕婦優先照顧辦法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 福利機構"
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 主管機關，應自行創辦或獎勵民間辦理左列兒童福利機構：",
+     "items": []
+    },
+    {
+     "text": "一、托兒所。",
+     "items": []
+    },
+    {
+     "text": "二、兒童樂園。",
+     "items": []
+    },
+    {
+     "text": "三、兒童福利服務中心。",
+     "items": []
+    },
+    {
+     "text": "四、兒童康樂中心。",
+     "items": []
+    },
+    {
+     "text": "五、兒童心理及其家庭諮詢中心。",
+     "items": []
+    },
+    {
+     "text": "六、兒童醫院。",
+     "items": []
+    },
+    {
+     "text": "七、兒童圖書館。",
+     "items": []
+    },
+    {
+     "text": "八、其他兒童福利機構。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央及直轄市、縣 (市) 主管機關為收容不適於家庭養護或寄養之無依兒",
+     "items": []
+    },
+    {
+     "text": "童，及身心有重大缺陷不適宜於家庭撫養之兒童，應自行創辦或獎勵民間",
+     "items": []
+    },
+    {
+     "text": "辦理左列兒童福利機構：",
+     "items": []
+    },
+    {
+     "text": "一、育幼院。",
+     "items": []
+    },
+    {
+     "text": "二、兒童緊急庇護所。",
+     "items": []
+    },
+    {
+     "text": "三、智能障礙兒童教養院。",
+     "items": []
+    },
+    {
+     "text": "四、傷殘兒童重建院。",
+     "items": []
+    },
+    {
+     "text": "五、發展遲緩兒童早期療育中心。",
+     "items": []
+    },
+    {
+     "text": "六、兒童心理衛生中心。",
+     "items": []
+    },
+    {
+     "text": "七、其他兒童教養處所。",
+     "items": []
+    },
+    {
+     "text": "對於未婚懷孕或分娩而遭遇困境之婦、嬰，應專設收容教養機構。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前二條各兒童福利機構之業務，應遴用專業人員辦理，其待遇、福利等另",
+     "items": []
+    },
+    {
+     "text": "訂定之。",
+     "items": []
+    },
+    {
+     "text": "兒童福利機構設置標準及設立辦法，由中央及直轄市、縣 (市) 主管機關",
+     "items": []
+    },
+    {
+     "text": "定之，直轄市、縣 (市) 主管機關並應報請中央主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私人或團體辦理兒童福利機構，應向主管機關申請立案；並於許可立案之",
+     "items": []
+    },
+    {
+     "text": "日起六個月內辦理財團法人登記。但私人或團體辦理第二十二條之兒童福",
+     "items": []
+    },
+    {
+     "text": "利機構，而不對外接受捐助者，得不辦理財團法人登記。",
+     "items": []
+    },
+    {
+     "text": "前項兒童福利機構不得兼營營利行為或利用其事業為任何不當之宣傳；其",
+     "items": []
+    },
+    {
+     "text": "接受捐助者，應公開徵信，並不得利用捐助為設立目的以外之行為。",
+     "items": []
+    },
+    {
+     "text": "各級主管機關應輔導、監督、檢查及評鑑第二十二條、第二十三條之兒童",
+     "items": []
+    },
+    {
+     "text": "福利機構；成績優良者，應予獎助；辦理不善者，令其限期改善。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 28,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 29,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 保護措施"
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "任何人對於兒童不得有左列行為︰",
+     "items": []
+    },
+    {
+     "text": "一、遺棄。",
+     "items": []
+    },
+    {
+     "text": "二、身心虐待。",
+     "items": []
+    },
+    {
+     "text": "三、利用兒童從事危害健康、危害性活動或欺騙之行為。",
+     "items": []
+    },
+    {
+     "text": "四、利用身心障礙或畸形兒童供人參觀。",
+     "items": []
+    },
+    {
+     "text": "五、利用兒童行乞。",
+     "items": []
+    },
+    {
+     "text": "六、供應兒童觀看閱讀聽聞或使用有礙身心之電影片、錄影節目帶、照片",
+     "items": []
+    },
+    {
+     "text": "、出版品、器物或設施。",
+     "items": []
+    },
+    {
+     "text": "七、剝奪或妨礙兒童接受國民教育之機會或非法移送兒童至國外就學。",
+     "items": []
+    },
+    {
+     "text": "八、強迫兒童婚嫁。",
+     "items": []
+    },
+    {
+     "text": "九、拐騙、綁架、買賣、質押兒童，或以兒童為擔保之行為。",
+     "items": []
+    },
+    {
+     "text": "十、強迫、引誘、容留、容認或媒介兒童為猥褻行為或性交。",
+     "items": []
+    },
+    {
+     "text": "十一、供應兒童毒藥、毒品、管制藥品、刀械、槍砲、彈藥或其他危險物",
+     "items": []
+    },
+    {
+     "text": "品。",
+     "items": []
+    },
+    {
+     "text": "十二、利用兒童攝製猥褻或暴力之影片、圖片。",
+     "items": []
+    },
+    {
+     "text": "十三、帶領或誘使兒童進入有礙其身心健康之場所。",
+     "items": []
+    },
+    {
+     "text": "十四、其他對兒童或利用兒童犯罪或為不正當之行為。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "法院認可兒童收養事件，應考慮兒童之最佳利益。決定兒童之最佳利益時",
+     "items": []
+    },
+    {
+     "text": "，應斟酌收養人之人格、經濟能力、家庭狀況及以往照顧或監護其他兒童",
+     "items": []
+    },
+    {
+     "text": "之紀錄。",
+     "items": []
+    },
+    {
+     "text": "滿七歲之兒童被收養時，兒童之意願應受尊重。兒童堅決反對時，非確信",
+     "items": []
+    },
+    {
+     "text": "認可被收養，乃符合兒童最佳利益之唯一選擇外，法院應不予認可。",
+     "items": []
+    },
+    {
+     "text": "滿七歲之兒童於法院認可前，得准收養人與兒童先行共同生活一段期間，",
+     "items": []
+    },
+    {
+     "text": "供法院決定認可之參考。",
+     "items": []
+    },
+    {
+     "text": "法院為第一、二項認可前，應命主管機關或其他兒童福利機構進行訪視，",
+     "items": []
+    },
+    {
+     "text": "提出調查報告及建議。收養之利害關係人亦得提出相關資料或證據，供法",
+     "items": []
+    },
+    {
+     "text": "院斟酌。",
+     "items": []
+    },
+    {
+     "text": "法院對被遺棄兒童為前項認可前，應命主管機關調查其身分資料。",
+     "items": []
+    },
+    {
+     "text": "父母對於兒童出養之意見不一致，或一方所在不明時，父母之一方仍可向",
+     "items": []
+    },
+    {
+     "text": "法院聲請認可。經法院調查認為收養乃符合兒童之利益時，應予認可。",
+     "items": []
+    },
+    {
+     "text": "法院認可兒童收養者，應通知主管機關定期進行訪視，並作成報告備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "收養兒童經法院認可者，收養關係溯及於收養書面契約成立時發生效力。",
+     "items": []
+    },
+    {
+     "text": "無書面契約者，以向法院聲請時為收養關係成立之時。有試行收養之情形",
+     "items": []
+    },
+    {
+     "text": "者，收養關係溯及於開始共同生活時發生效力。",
+     "items": []
+    },
+    {
+     "text": "聲請認可收養後，法院裁定前兒童死亡者，聲請程序終結。收養人死亡者",
+     "items": []
+    },
+    {
+     "text": "，法院應命主管機關或其委託機構為調查並提出報告及建議，法院認其於",
+     "items": []
+    },
+    {
+     "text": "兒童有利益時，仍得為認可收養之裁定，其效力依前項之規定。",
+     "items": []
+    },
+    {
+     "text": "養父母均不能行使、負擔對於兒童之權利義務或養父母均死亡時，法院得",
+     "items": []
+    },
+    {
+     "text": "依兒童、檢察官、主管機關或其他利害關係人之聲請選定監護人及指定監",
+     "items": []
+    },
+    {
+     "text": "護之方法，不受民法第一千零九十四條之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 9,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "1094-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "養父母對養子女有第二十六條第一款、第二款、第四款、第五款及第七款",
+     "items": []
+    },
+    {
+     "text": "至第十四款之行為者，或有第三款及第六款之行為而情節重大者，利害關",
+     "items": []
+    },
+    {
+     "text": "係人或主管機關得向法院聲請宣告終止其收養關係。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，應禁止兒童從事不正當",
+     "items": []
+    },
+    {
+     "text": "或危險之工作。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，應禁止兒童吸菸、飲酒",
+     "items": []
+    },
+    {
+     "text": "、嚼檳榔、施用毒品、迷幻物品或管制藥品或其他有害身心健康之物質。",
+     "items": []
+    },
+    {
+     "text": "任何人均不得供應前項之物質予兒童。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "婦女懷孕期間應禁止吸菸、酗酒、嚼檳榔、施用毒品、迷幻物品或管制藥",
+     "items": []
+    },
+    {
+     "text": "品或為其他有害胎兒發育之行為。其他人亦不得鼓勵、引誘、強迫或使懷",
+     "items": []
+    },
+    {
+     "text": "孕婦女為有害胎兒發育之行為。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，應禁止兒童出入酒家、",
+     "items": []
+    },
+    {
+     "text": "酒吧、酒館 (店) 、舞廳 (場) 、特種咖啡茶室、賭博性電動遊樂場及其",
+     "items": []
+    },
+    {
+     "text": "他涉及賭博、色情、暴力等其他足以危害其身心健康之場所。",
+     "items": []
+    },
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，應禁止兒童充當前項場",
+     "items": []
+    },
+    {
+     "text": "所之侍應或從事其他足以危害或影響其身心發展之工作。",
+     "items": []
+    },
+    {
+     "text": "第一項場所之負責人及從業人員應拒絕兒童進入。",
+     "items": []
+    },
+    {
+     "text": "任何人不得利用、僱用或誘迫兒童從事第二項之工作。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人不得使兒童獨處於易發生",
+     "items": []
+    },
+    {
+     "text": "危險或傷害之環境，對於六歲以下兒童或需要特別看護之兒童不得使其獨",
+     "items": []
+    },
+    {
+     "text": "處或由不適當之人代為照顧。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "任何人發現有違反第二十六條、第三十條、第三十一條、第三十三條、第",
+     "items": []
+    },
+    {
+     "text": "三十四條之規定或兒童有第十五條第一項之情事者，得通知當地主管機關",
+     "items": []
+    },
+    {
+     "text": "、警察機關或兒童福利機構。警察機關或兒童福利機構發現前述情事或接",
+     "items": []
+    },
+    {
+     "text": "獲通知後，應立即向主管機關報告，至遲不得超過二十四小時。",
+     "items": []
+    },
+    {
+     "text": "前項機關或機構發現前項情事或接獲通知後，應迅即處理，不得超過二十",
+     "items": []
+    },
+    {
+     "text": "四小時，並互予必要之協助。主管機關之承辦人員應於受理案件後四日內",
+     "items": []
+    },
+    {
+     "text": "向其所屬單位提出調查報告。",
+     "items": []
+    },
+    {
+     "text": "前二項處理辦法，由直轄市、縣 (市) 主管機關訂定，報中央主管機關備",
+     "items": []
+    },
+    {
+     "text": "查。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "30-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關就本法規定事項，必要時得自行或委託其他機關或兒童福利有關",
+     "items": []
+    },
+    {
+     "text": "機構進行訪視、調查。",
+     "items": []
+    },
+    {
+     "text": "主管機關或受其委託之機關或機構進行訪視、調查時，兒童之家長、家屬",
+     "items": []
+    },
+    {
+     "text": "、師長、雇主、醫護人員及其他與兒童有關之人應予配合並提供相關資料",
+     "items": []
+    },
+    {
+     "text": "。必要時，得請求警察、醫療、學校或其他相關機關或機構協助，被請求",
+     "items": []
+    },
+    {
+     "text": "之機關或機構應予配合。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童有賣淫或營業性猥褻行為者，主管機關應將其安置於適當場所，觀察",
+     "items": []
+    },
+    {
+     "text": "輔導二週至一個月。若有本法保護措施章規定之其他情事時，併依各該規",
+     "items": []
+    },
+    {
+     "text": "定處理之。",
+     "items": []
+    },
+    {
+     "text": "經前項觀察輔導後，主管機關認為必要時，得將兒童安置於專門機構，強",
+     "items": []
+    },
+    {
+     "text": "制施予六個月之輔導教育，必要時得延長之。但輔導教育期間合計不得超",
+     "items": []
+    },
+    {
+     "text": "過兩年。",
+     "items": []
+    },
+    {
+     "text": "在觀察輔導期間應建立個案資料，予其必要之協助。個案資料應予保密。",
+     "items": []
+    },
+    {
+     "text": "第一項兒童患有性病者，應免費強制治療，必要時得請求警察機關協助。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年法庭處理兒童案件，經調查認其不宜責付於法定代理人者，得命責付",
+     "items": []
+    },
+    {
+     "text": "於主管機關或兒童福利機構；認責付為不適當而需收容者，得命收容於主",
+     "items": []
+    },
+    {
+     "text": "管機關或兒童福利機構。主管機關認有必要時，得將兒童安置或收容於寄",
+     "items": []
+    },
+    {
+     "text": "養家庭、育幼院或其他兒童福利機構。於責付、安置或收容期間，應對兒",
+     "items": []
+    },
+    {
+     "text": "童施予輔導教育。",
+     "items": []
+    },
+    {
+     "text": "少年法庭裁定兒童應交付感化教育者，得將其安置於兒童福利機構或寄養",
+     "items": []
+    },
+    {
+     "text": "家庭，施予必要之輔導。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前二條安置所需之費用，得責由其扶養義務人負擔。",
+     "items": []
+    },
+    {
+     "text": "前項費用扶養義務人不支付者，主管機關得聲請法院裁定後強制執行。扶",
+     "items": []
+    },
+    {
+     "text": "養義務人無支付能力，則自兒童福利經費中支付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母或監護人對兒童疏於保護、照顧情節嚴重或有第十五條第一",
+     "items": []
+    },
+    {
+     "text": "項或第二十六條行為者，兒童最近尊親屬、主管機關、兒童福利機構或其",
+     "items": []
+    },
+    {
+     "text": "他利害關係人，得向法院聲請宣告停止其親權或監護權，另行選定監護人",
+     "items": []
+    },
+    {
+     "text": "。對於養父母，並得聲請法院宣告終止其收養關係。",
+     "items": []
+    },
+    {
+     "text": "法院依前項規定選定監護人時，不受民法第一千零九十四條之限制，得指",
+     "items": []
+    },
+    {
+     "text": "定主管機關、兒童福利機構之負責人或其他適當之人為兒童之監護人。並",
+     "items": []
+    },
+    {
+     "text": "得指定監護之方法及命其父母或養父母支付選定監護人相當之扶養費用及",
+     "items": []
+    },
+    {
+     "text": "報酬。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 26,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "1094-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母離婚者，法院得依職權、兒童之父母、主管機關或其他利害關係人之",
+     "items": []
+    },
+    {
+     "text": "聲請，為兒童之利益，酌定或改定適當之監護人、監護之方法、負擔扶養",
+     "items": []
+    },
+    {
+     "text": "費用之人或其方式，不受民法第一千零五十一條、第一千零五十五條、第",
+     "items": []
+    },
+    {
+     "text": "一千零九十四條之限制。",
+     "items": []
+    },
+    {
+     "text": "法院為前項酌定或改定前，應為必要之調查，得命主管機關或兒童福利有",
+     "items": []
+    },
+    {
+     "text": "關機構調查，向法院提出報告或到場陳述意見。",
+     "items": []
+    },
+    {
+     "text": "法院酌定或改定監護人時，應通知主管機關輔導、觀察其監護，於必要時",
+     "items": []
+    },
+    {
+     "text": "應向法院提出觀察報告及建議。",
+     "items": []
+    },
+    {
+     "text": "依第十五條第三項所定之代行監護權人、第四十條所定之監護人、生父認",
+     "items": []
+    },
+    {
+     "text": "領非婚生子女或父母對監護權行使意見不一致者，準用前三項之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 21,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "1051-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_deleted"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "1055-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 9,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 9,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "40-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府對發展遲緩及身心不健全之特殊兒童，應按其需要，給予早期療育、",
+     "items": []
+    },
+    {
+     "text": "醫療、就學方面之特殊照顧。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 罰則"
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "利用或對兒童犯罪者，加重其刑至二分之一。但各該罪就被害人係兒童已",
+     "items": []
+    },
+    {
+     "text": "設有特別處罰規定者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "對於兒童犯告訴乃論之罪者，主管機關得獨立告訴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第二條第二項規定者，處新臺幣一千元以上三萬元以下罰鍰。",
+     "items": []
+    },
+    {
+     "text": "違反第二十六條、第三十條規定者，處新臺幣一萬元以上十二萬元以下罰",
+     "items": []
+    },
+    {
+     "text": "鍰，並公告其姓名。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "30-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，違反第三十一條第一項",
+     "items": []
+    },
+    {
+     "text": "情節嚴重，或明知兒童在第三十三條第一項場所工作，不加制止者，處新",
+     "items": []
+    },
+    {
+     "text": "臺幣六千元以上三萬元以下罰鍰，並公告其姓名。",
+     "items": []
+    },
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，違反第三十三條第一項",
+     "items": []
+    },
+    {
+     "text": "或第二項者，處新臺幣一千二百元以上六千元以下罰鍰，並公告其姓名。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 32,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 32,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "雇用或誘迫兒童在第三十三條第一項場所工作或供應毒品、迷幻物品或管",
+     "items": []
+    },
+    {
+     "text": "制藥品或其他有害其身心健康之物質予兒童者，處新臺幣三萬元以上三十",
+     "items": []
+    },
+    {
+     "text": "萬元以下罰鍰，並公告其姓名。情節嚴重或經警告仍不改善者，主管機關",
+     "items": []
+    },
+    {
+     "text": "得勒令其停業、歇業，或移請其事業主管機關吊銷執照。",
+     "items": []
+    },
+    {
+     "text": "與從事賣淫或營業性猥褻行為之兒童為性交易者，處新臺幣三萬元以上十",
+     "items": []
+    },
+    {
+     "text": "萬元以下罰鍰，並公告其姓名。",
+     "items": []
+    },
+    {
+     "text": "主管機關應自行或委託其他機構，對前項為性交易者施予輔導教育，其實",
+     "items": []
+    },
+    {
+     "text": "施及處罰準用第四十八條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 8,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "48-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "47-0",
+   "label": "第47條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "供應菸、酒及檳榔予兒童者，處新臺幣三千元以上一萬五千元以下罰鍰。",
+     "items": []
+    },
+    {
+     "text": "違反第三十三條第三項或第四項者，處新臺幣一萬二千元以上六萬元以下",
+     "items": []
+    },
+    {
+     "text": "罰鍰。情節嚴重或經警告仍不改善者，主管機關得勒令其停業、歇業或移",
+     "items": []
+    },
+    {
+     "text": "請其事業主管機關吊銷執照。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "48-0",
+   "label": "第48條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "父母、養父母、監護人或其他實際照顧兒童之人，違反第二十六條、第三",
+     "items": []
+    },
+    {
+     "text": "十條、第三十一條第一項、第三十三條第一項、第二項或第三十四條，情",
+     "items": []
+    },
+    {
+     "text": "節嚴重，或有第十五條第一項所列各種情事者，主管機關應令其接受四小",
+     "items": []
+    },
+    {
+     "text": "時以上之親職教育輔導。",
+     "items": []
+    },
+    {
+     "text": "前項親職教育輔導，如有正當理由，得申請原處罰之主管機關核准後延期",
+     "items": []
+    },
+    {
+     "text": "參加。",
+     "items": []
+    },
+    {
+     "text": "不接受第一項親職教育輔導或時數不足者，處新臺幣一千二百元以上六千",
+     "items": []
+    },
+    {
+     "text": "元以下罰鍰，經再通知仍不接受者，得按次處罰，至其參加為止。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 29,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "49-0",
+   "label": "第49條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第十八條規定者，處新臺幣六千元以上三萬元以下罰鍰。",
+     "items": []
+    },
+    {
+     "text": "兒童之家長、家屬、師長、雇主、醫護人員及其他與兒童有關之人違反第",
+     "items": []
+    },
+    {
+     "text": "三十六條第二項規定而無正當理由者，處新臺幣三千元以上三萬元以下罰",
+     "items": []
+    },
+    {
+     "text": "鍰，並得連續處罰，至其配合或提供相關資料為止。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "50-0",
+   "label": "第50條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "兒童福利機構違反第二十五條第一項、第二項之規定者，處新臺幣三萬元",
+     "items": []
+    },
+    {
+     "text": "以上三十萬元以下罰鍰；其經限期辦理立案或財團法人登記、或停止第二",
+     "items": []
+    },
+    {
+     "text": "項之行為，逾期仍不辦理或停止者，得連續處罰之，並公告其名稱，且得",
+     "items": []
+    },
+    {
+     "text": "令其停辦。",
+     "items": []
+    },
+    {
+     "text": "兒童福利機構辦理不善，經依第二十五條第三項規定限期改善，逾期仍不",
+     "items": []
+    },
+    {
+     "text": "改善者，得令其停辦。",
+     "items": []
+    },
+    {
+     "text": "依前二項規定令其停辦而拒不遵守者，再處新臺幣五萬元以上三十萬元以",
+     "items": []
+    },
+    {
+     "text": "下罰鍰。",
+     "items": []
+    },
+    {
+     "text": "經主管機關依前項規定處罰鍰，仍拒不停辦者，處行為人一年以下有期徒",
+     "items": []
+    },
+    {
+     "text": "刑、拘役或科或併科新臺幣五十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "兒童福利機構停辦、停業、歇業、或決議解散時，主管機關對於該機構收",
+     "items": []
+    },
+    {
+     "text": "容之兒童應即予以適當之安置。兒童福利機構應予配合；不予配合者，強",
+     "items": []
+    },
+    {
+     "text": "制實施之，並處以新臺幣三萬元以上三十萬元以下罰鍰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "51-0",
+   "label": "第51條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法應受處罰者，除依本法處罰外，其有犯罪嫌疑者，應移送司法機關",
+     "items": []
+    },
+    {
+     "text": "處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "52-0",
+   "label": "第52條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法所處之罰鍰，逾期不繳納者，移送法院強制執行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "53-0",
+   "label": "第53條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行細則，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "54-0",
+   "label": "第54條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

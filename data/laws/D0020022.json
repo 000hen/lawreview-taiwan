@@ -1,0 +1,329 @@
+{
+ "pcode": "D0020022",
+ "name": "服制條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 禮服"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "男子禮服依左列之規定：",
+     "items": []
+    },
+    {
+     "text": "一、褂式如第一圖，齊領對襟，長至腹，袖長至手脈，左右及後下端開，",
+     "items": []
+    },
+    {
+     "text": "質用絲麻棉毛織品，色黑，鈕扣五。",
+     "items": []
+    },
+    {
+     "text": "二、袍式如第二圖，齊領前襟右掩，長至踝上二寸，袖與褂袖齊，左右下",
+     "items": []
+    },
+    {
+     "text": "端開，質用絲麻棉毛織品，色藍，鈕扣六。",
+     "items": []
+    },
+    {
+     "text": "三、帽冬式如第三圖之甲，凹頂軟胎下沿略形橢圓，質用絲麻毛織品，色",
+     "items": []
+    },
+    {
+     "text": "黑。夏式如第三圖之乙，頂平頂硬胎下沿略形橢圓，質用草帽綆，色",
+     "items": []
+    },
+    {
+     "text": "白。",
+     "items": []
+    },
+    {
+     "text": "四、鞋質用絲麻棉毛織品或革，色黑。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：第一圖至第三圖請參閱中華民國現行法規彙編 (83年5月",
+     "items": []
+    },
+    {
+     "text": "版) (二) 第 1178 頁",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "女子禮服，依左列甲乙二種之規定：",
+     "items": []
+    },
+    {
+     "text": "甲種",
+     "items": []
+    },
+    {
+     "text": "一、衣式如第四圖，齊領，前襟右掩，長至膝與踝之中點，與褲下端齊，",
+     "items": []
+    },
+    {
+     "text": "袖長過肘，與手脈之中點，質用絲麻棉毛織品，色藍，鈕扣六。",
+     "items": []
+    },
+    {
+     "text": "二、鞋質用絲棉毛織品或革，色黑。",
+     "items": []
+    },
+    {
+     "text": "乙種",
+     "items": []
+    },
+    {
+     "text": "一、衣式如第五圖，齊領，前襟右掩長過腰袖長過肘與手脈之中點，左右",
+     "items": []
+    },
+    {
+     "text": "下端開，質用絲棉毛織品，色藍，鈕扣五。",
+     "items": []
+    },
+    {
+     "text": "二、裙長及踝，質用絲麻棉毛織品，色黑。",
+     "items": []
+    },
+    {
+     "text": "三、鞋質用絲棉毛織品或革，色黑。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：圖四、圖五請參閱中華民國現行法規彙編 (83年5月版) (",
+     "items": []
+    },
+    {
+     "text": "二) 第 1179 頁",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "男女因國際關係服用禮服時，得採用國際間通用禮服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 制服"
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "男公務員制服依左列之規定：",
+     "items": []
+    },
+    {
+     "text": "一、衣式如第六圖，齊領方角，對襟，長過腹，左前襟綴暗袋二，右前襟",
+     "items": []
+    },
+    {
+     "text": "下端綴暗袋一，袖長至手脈，質用樸素之絲麻棉毛織品，色冬黑，夏",
+     "items": []
+    },
+    {
+     "text": "白，鈕扣五。",
+     "items": []
+    },
+    {
+     "text": "二、褲式如第七圖，長及踝，質色同衣。",
+     "items": []
+    },
+    {
+     "text": "三、帽同第一條三之規定。",
+     "items": []
+    },
+    {
+     "text": "四、外套式如第八圖，翻領對襟，長過膝，袖長與衣袖齊，質用樸素之絲",
+     "items": []
+    },
+    {
+     "text": "麻棉毛織品。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：圖六至圖八請參閱中華民國現行法規彙編 (83年5月版) (",
+     "items": []
+    },
+    {
+     "text": "二) 第 1180 頁)",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020022",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "女公務員制服依左列之規定：",
+     "items": []
+    },
+    {
+     "text": "一、衣同第二條甲種一之規定，惟顏色不拘。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020022",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一、二、四、五各條所規定之服制，其質料限用國貨。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外交官、法官、軍人、警察、學生，及其他公務員之制服，有特別規定者",
+     "items": []
+    },
+    {
+     "text": "，得從其規定，惟帽徽限用國徽。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公務員舉行典禮，適用本條例規定之何種服制，由主管機關長官臨時定之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布之日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

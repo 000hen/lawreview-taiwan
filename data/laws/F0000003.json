@@ -1,0 +1,709 @@
+{
+ "pcode": "F0000003",
+ "name": "後備軍人會組織通則",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依兵役法第二十八條制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 12,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "F0040001",
+       "key": "28-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會之組織，依本通則之規定；本通則未規定者，依一般人民團體",
+     "items": []
+    },
+    {
+     "text": "組織法及其他有關法令之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會之任務如左：",
+     "items": []
+    },
+    {
+     "text": "一、依國防部指示協助軍事建設及徵召動員工作。",
+     "items": []
+    },
+    {
+     "text": "二、輔導會員研究學術，鍛鍊體能，並培養同仇敵愾精神，倡導守法重紀",
+     "items": []
+    },
+    {
+     "text": "風氣。",
+     "items": []
+    },
+    {
+     "text": "三、輔導會員就業，舉辦會員福利事業，提倡生活互助，實施災難救濟。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 會員"
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡具有左列後備軍人身份之一者，均應參加所在地後備軍人會為會員。",
+     "items": []
+    },
+    {
+     "text": "一、常備軍官、常備士官在現役期間因故離職或停役者，或退伍為預備役",
+     "items": []
+    },
+    {
+     "text": "者。",
+     "items": []
+    },
+    {
+     "text": "二、常備兵、補充兵在現役期間停役者，或退伍為預備役者。",
+     "items": []
+    },
+    {
+     "text": "三、預備軍官、預備士官之未應召入營者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡依法除役、免役、禁役或喪失國籍已消失後備軍人身份者，不得參加後",
+     "items": []
+    },
+    {
+     "text": "備軍人會；已參加者，應註銷其會員資格。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會會員，得享左列權利，",
+     "items": []
+    },
+    {
+     "text": "一、本會理、監事、會員代表之選舉權與被選舉權。",
+     "items": []
+    },
+    {
+     "text": "二、本會興革事項之建議權。",
+     "items": []
+    },
+    {
+     "text": "三、本會舉辦之福利及救助之享受權。",
+     "items": []
+    },
+    {
+     "text": "四、其他依法應享之權利。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會會員，應盡左列義務：",
+     "items": []
+    },
+    {
+     "text": "一、遵守會章。",
+     "items": []
+    },
+    {
+     "text": "二、執行決議。",
+     "items": []
+    },
+    {
+     "text": "三、擔任本會指派之工作。",
+     "items": []
+    },
+    {
+     "text": "四、繳納會費。",
+     "items": []
+    },
+    {
+     "text": "五、其他依法應盡之義務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 組織"
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 組織後備軍人會，鄉、鎮 (區)  (縣轄市) 組織後備軍人分會，",
+     "items": []
+    },
+    {
+     "text": "各冠以所在縣 (市) 鄉、鎮 (區)  (縣轄市) 之名稱；機關、學校、廳、",
+     "items": []
+    },
+    {
+     "text": "場有後備軍人五十人以上者，得由縣 (市) 後備軍人會組織支會，稱為某",
+     "items": []
+    },
+    {
+     "text": "縣 (市) 後備軍人第某支會；鄉、鎮 (區)  (縣轄市) 及機關、學校、廠",
+     "items": []
+    },
+    {
+     "text": "、場後備軍人不足五十人者，設直屬小組。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會由後備軍人十五人以上之發起，申請所隸縣 (市) 政",
+     "items": []
+    },
+    {
+     "text": "府許可後，組織縣 (市) 後備軍人會籌備會，辦理會員登記，擬定會章，",
+     "items": []
+    },
+    {
+     "text": "輔導建立分 (支) 會等事項，於縣 (市) 後備軍人會組成後撤銷之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會置理事九人至十五人，鄉、鎮分會 (支會) 置理事五",
+     "items": []
+    },
+    {
+     "text": "人至九人，各互選一人為理事長；縣 (市) 後備軍人會置監事三人至五人",
+     "items": []
+    },
+    {
+     "text": "人，鄉、鎮分會 (支會) 置監事一人至三人，各得互選一人為常務監事；",
+     "items": []
+    },
+    {
+     "text": "各級後備軍人會均得酌置候補理、監事，其名額不得超過理監事名額二分",
+     "items": []
+    },
+    {
+     "text": "之一。",
+     "items": []
+    },
+    {
+     "text": "理、監事由會員 (或會員代表) 大會選舉之，任期二年，連選得連任一次",
+     "items": []
+    },
+    {
+     "text": "；必要時得聘請德高望重熱心後備軍人福利之人士為名譽理事或名譽理事",
+     "items": []
+    },
+    {
+     "text": "長。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會及分 (支) 會各置總幹事一人，幹事若干人，並得設",
+     "items": []
+    },
+    {
+     "text": "組織、輔導、總務等三組，處理業務，其人選由理事長就會員中提名，經",
+     "items": []
+    },
+    {
+     "text": "理事會會議通過後聘任之。各組之職掌如左：",
+     "items": []
+    },
+    {
+     "text": "一、組織組：主管會員登記、調查、組訓、考核及有關協助徵召動員工作",
+     "items": []
+    },
+    {
+     "text": "等事宜。",
+     "items": []
+    },
+    {
+     "text": "二、輔導組：主管本通則第三條所列，除協助徵召動員工作外，各項任務",
+     "items": []
+    },
+    {
+     "text": "之策劃、準備、實施等事宜。",
+     "items": []
+    },
+    {
+     "text": "三、總務組：主管文書、出納、交際事務及不屬於其他各組之事宜。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0000003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會為執行本通則第三條所列各項任務，得設各種委員會",
+     "items": []
+    },
+    {
+     "text": "，並得視任務需要，將會員編為小組。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0000003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 指導"
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國防部為後備軍人會之中央指導機關，為便於指導、監督，設中央後備軍",
+     "items": []
+    },
+    {
+     "text": "人指導委員會，由國防部會同內政部及有關機關並聘請將級後備軍官若干",
+     "items": []
+    },
+    {
+     "text": "人組成；其組織規程由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央後備軍人指導委員會於每年年度開始前，依本通則第三條所定，並斟",
+     "items": []
+    },
+    {
+     "text": "酌後備軍人實況，製訂後備軍人會年度工作大綱，經國防部核定頒布實施",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0000003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍管區司令部為轄區後備軍人會之指導機關，為便於指導、監督，應呈准",
+     "items": []
+    },
+    {
+     "text": "國防部設省區 (或特定軍管區轄區，以下同) 後備軍人指導委員會，由軍",
+     "items": []
+    },
+    {
+     "text": "管區及所屬師管區會同省 (市) 政府與有關機關並聘請將 (校) 級後備軍",
+     "items": []
+    },
+    {
+     "text": "官若干人組成；其組織規程由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省 (市) 區後備軍人指導委員會，依中央頒布之後備軍人會年度工作大綱",
+     "items": []
+    },
+    {
+     "text": "，參酌轄區實況製訂轄區後備軍人會年度工作計畫，經軍管區司令部核定",
+     "items": []
+    },
+    {
+     "text": "轉頒實施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會有關協助軍事建設，徵召動員工作，及研究軍事學術",
+     "items": []
+    },
+    {
+     "text": "，鍛鍊體能事項，由團管區司令部主管，其他事項均由縣 (市) 政府主管",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央後備軍人指導委員會得視必要，由國防部核准後，召集全國後備軍人",
+     "items": []
+    },
+    {
+     "text": "代表大會。",
+     "items": []
+    },
+    {
+     "text": "省 (市) 後備軍人指導委員會得視必要，轉報國防部核准，召集轄區後備",
+     "items": []
+    },
+    {
+     "text": "軍人代表大會。",
+     "items": []
+    },
+    {
+     "text": "後備軍人代表大會召集辦法，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 經費"
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會之經費來源如左：",
+     "items": []
+    },
+    {
+     "text": "一、會員會費：依後備軍人會會章繳納之。",
+     "items": []
+    },
+    {
+     "text": "二、會員樂捐：會員得依其財力及愛護團體之熱忱，在會費之外自動捐助",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "三、政府補助：國防部及省 (市) 縣 (市) 政府對各後備軍人會，應按月",
+     "items": []
+    },
+    {
+     "text": "核撥補助費；其補助辦法由行政院定之。",
+     "items": []
+    },
+    {
+     "text": "四、後備軍人會為舉辦會員福利事業或會員災難救濟，得向外發動捐募。",
+     "items": []
+    },
+    {
+     "text": "但須先行擬具辦法呈報主管機關核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國防部及省 (市) 縣 (市) 政府對後備軍人會補助費，應編列預算，後備",
+     "items": []
+    },
+    {
+     "text": "軍人會對經費開支，除經監事會審核外，應依法報請核銷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會有違反本通則之規定者，主管官署得予以左列處分：",
+     "items": []
+    },
+    {
+     "text": "一、警告。",
+     "items": []
+    },
+    {
+     "text": "二、撤銷其決議。",
+     "items": []
+    },
+    {
+     "text": "三、整理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣 (市) 後備軍人會會址得設於縣 (市) 政府內。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人會應訂立會章，呈報當地政府備案並分呈同級管區。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

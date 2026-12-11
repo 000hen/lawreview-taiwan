@@ -1,0 +1,366 @@
+{
+ "pcode": "K0000014",
+ "name": "交通部航政局組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "交通部為處理航政事宜，設置航政局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局直隸於交通部，其設置處所及管轄區域，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局設左列二科：",
+     "items": [
+      {
+       "text": "一、第一科。",
+       "subitems": []
+      },
+      {
+       "text": "二、第二科。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局第一科之職掌如左：",
+     "items": [
+      {
+       "text": "一、關於機要及考績事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、關於收發文件及保管案卷事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、關於公布局令事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、關於典守印信事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、關於本局及辦事處經費之預算、決算及出納事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、關於編製統計報告事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、關於本局庶務事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、其他不屬於第二科事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局第二科之職掌如左：",
+     "items": [
+      {
+       "text": "一、關於船舶之檢驗及丈量事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、關於載線標識事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、關於船舶之登記及發給牌照事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、關於船員及引水人之考核、監督事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、關於造船事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、關於船舶出入查驗證之核發事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、關於航路之疏濬事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、關於航路標識之監督事項。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第一款至第六款事項，以適用海商法規定之船舶為限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0000014",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局設局長一人，簡任或薦任；承交通部之命，督率所屬職員，處理局務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局設科長二人，薦任或委任。承局長之命，督率所屬職員，分掌各該科事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局設技術員四人至八人，薦任或委任；承長官之命，辦理技術事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前三條人員及第十二條之技術員，在航政人員考試未舉行前，除應具有公務員任用法所定各該級公務員之資格外，並應儘左列各項人員任用之：",
+     "items": [
+      {
+       "text": "一、曾在國內外商船或其他航務專門學校畢業者。",
+       "subitems": []
+      },
+      {
+       "text": "二、曾在國內外大學肄習造船或輪機工程之學校畢業者。",
+       "subitems": []
+      },
+      {
+       "text": "三、曾在航政機關辦理技術事務三年以上，成績優良者。",
+       "subitems": []
+      },
+      {
+       "text": "四、曾在航政機關辦理行政三年以上，成績優良者。",
+       "subitems": []
+      },
+      {
+       "text": "五、對於航政有深切研究，而有專門著作，經審查合格者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "K0000014",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局設科員八人至十四人，委任；承長官之命，辦理各科事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局因事務之必要，得酌用雇員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局得於重要海口之各商埠設辦事處，置技術員一人，兼充辦事處主任，薦任或委任；科員一人至三人，委任。",
+     "items": []
+    },
+    {
+     "text": "前項辦事處之設置地點及管轄區域，由交通部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0000014",
+       "key": "12-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "航政局及辦事處辦事細則，由交通部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

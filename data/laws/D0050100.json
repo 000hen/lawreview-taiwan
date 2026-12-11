@@ -1,0 +1,1964 @@
+{
+ "pcode": "D0050100",
+ "name": "商業團體法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體，以推廣國內外貿易，促進經濟發展，協調同業關係，增進共同利益為宗旨。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體為法人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體之分類如左：",
+     "items": [
+      {
+       "text": "一、商業同業公會：",
+       "subitems": [
+        "（一）縣（市）商業同業公會。",
+        "（二）直轄市商業同業公會。",
+        "（三）全國商業同業公會。"
+       ]
+      },
+      {
+       "text": "二、商業同業公會聯合會：",
+       "subitems": [
+        "（一）省商業同業公會聯合會。",
+        "（二）全國商業同業公會聯合會。"
+       ]
+      },
+      {
+       "text": "三、輸出業同業公會及聯合會：",
+       "subitems": [
+        "（一）特定地區輸出業同業公會。",
+        "（二）全國輸出業同業公會聯合會。"
+       ]
+      },
+      {
+       "text": "四、商業會：",
+       "subitems": [
+        "（一）縣（市）商業會。",
+        "（二）省（市）商業會。",
+        "（三）全國商業總會。"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "省（市）、縣（市）各級商業團體，應分別冠以所屬之行政區域名稱。特定地區輸出業同業公會，應冠以特定地區之名稱。全國性商業團體，應冠以中華民國字樣。各業同業公會，應冠以本業之名稱。",
+     "items": []
+    },
+    {
+     "text": "依第一項第一款第三目組織之商業同業公會，以其目的事業主管機關無地方機關者為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各類商業團體分業標準，由經濟部會同內政部定之；調整時亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體之任務如左：",
+     "items": [
+      {
+       "text": "一、關於國內外商業之調查、統計及研究、發展事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、關於國際貿易之聯繫、介紹及推廣事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、關於政府經濟政策與商業法令之協助推行及研究、建議事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、關於同業糾紛之調處事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、關於同業員工職業訓練及業務講習之舉辦事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、關於會員商品之廣告、展覽及證明事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、關於會員與會員代表基本資料之建立及動態之調查、登記事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、關於會員委託證照之申請變更、換領及其他服務事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、關於會員或社會公益事業之舉辦事項。",
+       "subitems": []
+      },
+      {
+       "text": "十、關於會員合法權益之維護事項。",
+       "subitems": []
+      },
+      {
+       "text": "十一、關於接受政府機關、團體之委託服務事項。",
+       "subitems": []
+      },
+      {
+       "text": "十二、關於社會運動之參加事項。",
+       "subitems": []
+      },
+      {
+       "text": "十三、依其他法令規定應辦理之事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣（市）商業會及商業同業公會，其主管機關為縣（市）政府。直轄市商業會及直轄市商業同業公會，其主管機關為直轄市政府。省商業會、省商業同業公會聯合會、全國商業總會、全國商業同業公會、全國商業同業公會聯合會、特定地區輸出業同業公會及全國輸出業同業公會聯合會，其主管機關為內政部。",
+     "items": []
+    },
+    {
+     "text": "前項各類商業團體之目的事業，應受各該目的事業主管機關之指導、監督。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體會址應設於主管機關所在地區。但經主管機關核准者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "商業團體經會員大會決議，得設辦事處。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 商業同業公會"
+  },
+  {
+   "type": "heading",
+   "text": "第 一 節 設立"
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在同一縣（市）、直轄市或全國區域內，依公司法或商業登記法取得登記證照之同業公司、行號達五家以上者，應組織該業商業同業公會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "同一區域內之同類商業同業公會，以一會為限。但於行政區域調整前成立者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會之發起組織，應報經主管機關許可。籌備及成立時，得報請主管機關派員列席，並將章程、會員名冊、職員簡歷冊，報請主管機關備查，並由主管機關轉知目的事業主管機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會章程，應載明左列事項：",
+     "items": [
+      {
+       "text": "一、名稱。",
+       "subitems": []
+      },
+      {
+       "text": "二、宗旨。",
+       "subitems": []
+      },
+      {
+       "text": "三、區域。",
+       "subitems": []
+      },
+      {
+       "text": "四、會址。",
+       "subitems": []
+      },
+      {
+       "text": "五、任務。",
+       "subitems": []
+      },
+      {
+       "text": "六、組織。",
+       "subitems": []
+      },
+      {
+       "text": "七、會員資格及其入會、退會手續。",
+       "subitems": []
+      },
+      {
+       "text": "八、會員之權利與義務。",
+       "subitems": []
+      },
+      {
+       "text": "九、會員代表之名額及其產生標準。",
+       "subitems": []
+      },
+      {
+       "text": "十、理事、監事之名額、職權、任期、選任及解職。",
+       "subitems": []
+      },
+      {
+       "text": "十一、會議。",
+       "subitems": []
+      },
+      {
+       "text": "十二、經費及會計。",
+       "subitems": []
+      },
+      {
+       "text": "十三、章程之訂定及修改。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 節 會員"
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "同一區域內，依公司法或商業登記法取得登記證照之公營或民營商業之公司、行號，均應於開業後一個月內，加入該地區商業同業公會為會員；其兼營二業以上商業者，除其他法律另有規定外，至少應選擇一業加入該業商業同業公會為會員。",
+     "items": []
+    },
+    {
+     "text": "前項會員應指派代表出席商業同業公會，稱為會員代表。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "12-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "工廠設有門市部者，視同商業之公司、行號。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公司、行號因廢業、遷出公會組織區域或受永久停業處分者，應予退會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "每一公司、行號所派之代表，以一人至七人為限，依會費之等級，決定代表人數，於公會章程中定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員代表，應為公司、行號之負責人、經理人或該公司、行號之現任職員，且以成年為限。",
+     "items": []
+    },
+    {
+     "text": "公司、行號因業務需要得隨時改派會員代表。原派之會員代表，於新會員代表派定後，喪失其代表資格。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有下列情形之一，不得為會員代表：",
+     "items": [
+      {
+       "text": "一、犯罪經判決確定，在執行中者。",
+       "subitems": []
+      },
+      {
+       "text": "二、褫奪公權尚未復權者。",
+       "subitems": []
+      },
+      {
+       "text": "三、受監護宣告尚未撤銷者。",
+       "subitems": []
+      },
+      {
+       "text": "四、受破產之宣告尚未復權者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "會員代表有前項各款情事之一者，喪失其代表資格，會員應另派代表補充之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "17-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員代表有表決權、選舉權、被選舉權及罷免權，每一代表為一權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員代表不能親自出席會員大會時，得以書面委託其他會員代表代理。但每一會員代表以代理一人為限，代理人數不得超過親自出席人數之半數。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 節 職員"
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會置理事、監事，均於會員大會時，由會員代表互選之，並分別成立理事會、監事會；其名額規定如下：",
+     "items": [
+      {
+       "text": "一、縣（市）商業同業公會之理事不得逾二十一人。",
+       "subitems": []
+      },
+      {
+       "text": "二、直轄市商業同業公會之理事，不得逾三十三人。",
+       "subitems": []
+      },
+      {
+       "text": "三、全國商業同業公會之理事，不得逾三十九人。",
+       "subitems": []
+      },
+      {
+       "text": "四、理事名額不得逾全體會員代表人數二分之一。",
+       "subitems": []
+      },
+      {
+       "text": "五、監事名額不得逾理事名額三分之一。",
+       "subitems": []
+      },
+      {
+       "text": "六、候補理事、候補監事名額不得逾各該理事、監事名額三分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各款理事、監事名額在三人以上者，得分別互選常務理事及常務監事，其名額不得逾理事或監事總額之三分之一，並由理事就常務理事中選舉一人為理事長；其不設常務理事者，就理事中互選之。常務監事在三人以上者，應互推一人為監事會召集人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "20-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理、監事會，依照會員大會之決議及章程之規定，分別執行職務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事長應具有中華民國國籍，並在中華民國境內有住所者。",
+     "items": []
+    },
+    {
+     "text": "理事、監事及常務理事、常務監事，應各有三分之二以上具有中華民國國籍，並在中華民國境內有住所者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事、監事之任期均為三年，其連選連任者，不得超過二分之一。理事長之連任，以一次為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事、監事為無給職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事、監事有左列各款情事之一者，應即解任，其缺額由候補理事、監事依次遞補：",
+     "items": [
+      {
+       "text": "一、喪失會員代表資格。",
+       "subitems": []
+      },
+      {
+       "text": "二、因故辭職，經理事會或監事會決議通過者。",
+       "subitems": []
+      },
+      {
+       "text": "三、依本法之規定解職、罷免或撤免者。",
+       "subitems": []
+      },
+      {
+       "text": "四、其所代表之公司、行號，依本法之規定退會或經停權或註銷會籍者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會，得依其章程聘僱會務工作人員，承理事長之命，辦理會務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 節 會議"
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員大會分左列會議，均經理事會之決議，由理事長召集之：",
+     "items": [
+      {
+       "text": "一、定期會議，每年至少召開一次。",
+       "subitems": []
+      },
+      {
+       "text": "二、臨時會議，於理事會認為必要，或經會員代表五分之一之請求，或監事會函請召集時召集之。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項會議，不能依法召集時，得由主管機關指定理事一人召集之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "27-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員大會之召集，應於十五日前通知。但因緊急事故，召集臨時會議，經送達通知而能適時到會者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "前項會議得報請主管機關派員列席。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "28-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "會員大會之決議，以會員代表過半數之出席，出席代表過半數之同意行之。但左列各款事項之決議，應以會員代表三分之二以上之出席，出席代表三分之二以上同意行之：",
+     "items": [
+      {
+       "text": "一、章程之變更。",
+       "subitems": []
+      },
+      {
+       "text": "二、會員及會員代表之處分。",
+       "subitems": []
+      },
+      {
+       "text": "三、理事、監事之解職。",
+       "subitems": []
+      },
+      {
+       "text": "四、財產之處分。",
+       "subitems": []
+      },
+      {
+       "text": "五、清算之決議及清算人之選派。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會會員代表人數超過三百人以上時，得就地域之區分，先期分開預備會議；依其會員代表人數比例選出代表，再合開代表大會，行使會員大會之職權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事會、監事會應分別舉行會議，每三個月至少舉行一次；候補理事、候補監事均得列席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "理事會、監事會之決議，各以理事、監事過半數之出席，出席過半數之同意行之。但理事或監事之辭職，應以理事或監事過半數之出席，出席人數三分之二以上同意行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 節 經費"
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會之經費收入如下：",
+     "items": [
+      {
+       "text": "一、入會費：會員入會時一次繳納，其數額於章程中定之。",
+       "subitems": []
+      },
+      {
+       "text": "二、常年會費：依會員資本額並參照其營業額，劃分等級；其級數計算標準及會費繳納辦法，於章程中定之。遇有購置會所、增加設備或舉辦展覽等工作時，應經會員大會決議，由會員按其等級或其他方式酌增繳納之。",
+       "subitems": []
+      },
+      {
+       "text": "三、事業費：得由會員大會決議籌集之。",
+       "subitems": []
+      },
+      {
+       "text": "四、委託收益。",
+       "subitems": []
+      },
+      {
+       "text": "五、基金及其孳息。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公司、行號兼營兩類以上商業，同時加入二以上商業同業公會者，其會費之負擔，依其參加公會部分之業務狀況，按前條規定，分別核計繳納之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 51,
+     "end": 53,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "事業費之總額、每份金額及會員分擔份數，應經會員大會決議後行之；調整時，亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條之事業費，會員退會時，不得請求退還。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "35-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會之預算、決算，每年應編造報告書，送監事會審核後，提報會員大會通過，並報主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會興辦之事業，應另立會計，每年送監事會審核後，提報會員大會通過，並分報主管機關及目的事業主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會解散時，應予清算，其清算人由會員大會決議選派之；不能選派時，由該公會或利害關係人或該公會主管機關，聲請該管地方法院指定之。",
+     "items": []
+    },
+    {
+     "text": "商業同業公會清算賸餘之財產應歸屬於重行組織之商業同業公會；其因會員不足法定數額而解散者，歸屬於其所加入之直轄市或縣（市）商業會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業同業公會興辦事業之停止，須經會員大會之決議，停止後，其權利義務由該公會承擔之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 商業同業公會聯合會"
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在同一省區內，有半數以上縣（市）成立縣（市）商業同業公會者，報經內政部核准，得合組全省各該業商業同業公會聯合會。",
+     "items": []
+    },
+    {
+     "text": "在同一省區內，其成立之商業同業公會未達前項所定數額時，得報經內政部特准後，合組全省各該業商業同業公會聯合會。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 21,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "41-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "全國有三以上省（市）成立省商業同業公會聯合會及直轄市商業同業公會者，經中央主管機關核准，得合組全國該業商業同業公會聯合會。",
+     "items": []
+    },
+    {
+     "text": "省商業同業公會聯合會及直轄市商業同業公會在全國成立之公會未達前項所定數額時，得由中央主管機關會商中央目的事業主管機關同意後，合組全國該業商業同業公會聯合會。",
+     "items": []
+    },
+    {
+     "text": "縣（市）商業同業公會因省商業同業公會聯合會解散或無省商業同業公會聯合會者，得加入全國該業商業同業公會聯合會為會員。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 30,
+     "end": 32,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "42-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業同業公會聯合會之經費，由所屬團體會員，各以其常年會費百分之五至百分之二十，於章程中訂定繳納之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業同業公會聯合會出席之代表，由各該所屬團體會員中選派之；其代表人數，依各該團體會員所負擔經費之比例，於章程中定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業同業公會聯合會置理事、監事，均於會員代表大會時，由會員代表互選之，並分別成立理事會、監事會，其名額規定如下：",
+     "items": [
+      {
+       "text": "一、省各業商業同業公會聯合會之理事不得逾三十三人。",
+       "subitems": []
+      },
+      {
+       "text": "二、全國性各業商業同業公會聯合會之理事不得逾三十九人。",
+       "subitems": []
+      },
+      {
+       "text": "三、理事名額不得逾全體會員代表人數二分之一。",
+       "subitems": []
+      },
+      {
+       "text": "四、監事名額不得逾理事名額三分之一。",
+       "subitems": []
+      },
+      {
+       "text": "五、候補理事、候補監事名額不得逾各該理事、監事名額三分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各款理事、監事名額在三人以上者，應分別互選常務理事及常務監事；其名額不得逾理事或監事總額之三分之一，並由理事就常務理事中，選舉一人為理事長；其不設常務理事者，就理事中互選之。常務監事在三人以上時，應互推一人為監事會召集人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "45-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業同業公會聯合會，對所屬團體會員之目的事業，有採取一致行為之必要者，得經會員代表大會通過，報請目的事業主管機關核准行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "47-0",
+   "label": "第47條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業同業公會聯合會，除本章各條規定外，準用第二章有關各條之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 輸出業同業公會及聯合會"
+  },
+  {
+   "type": "article",
+   "key": "48-0",
+   "label": "第48條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "特定地區輸出業同業公會組織區域之劃分，由內政部會同經濟部定之，調整時亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "49-0",
+   "label": "第49條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "特定地區內依公司法或商業登記法取得登記證照之輸出業同業公司、行號達五家以上者，應報經主管機關核准，組織該業輸出業同業公會。",
+     "items": []
+    },
+    {
+     "text": "特定地區同業之輸出業同業公會達三個以上者，經中央主管機關核准，得組織全國性該業輸出業同業公會聯合會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "50-0",
+   "label": "第50條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "不在特定地區內經營輸出業之公司、行號，得准其加入或命其加入鄰近特定地區內同業或相關之輸出業同業公會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "51-0",
+   "label": "第51條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "特定地區輸出業同業公會得辦理左列業務：",
+     "items": [
+      {
+       "text": "一、輔導會員輸出商品之登記、銷售、保管、選擇、包裝、運送及辦理其他營業之共同設施。",
+       "subitems": []
+      },
+      {
+       "text": "二、協助會員開拓國際市場及報導國際商情事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、輔導會員在國內組設合作外銷機構或在國外設置聯合辦事機構。",
+       "subitems": []
+      },
+      {
+       "text": "四、提供會員商品品質研究及試驗之服務。",
+       "subitems": []
+      },
+      {
+       "text": "五、接受商品檢驗主管機關之委託，實施檢驗。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "特定地區輸出業同業公會辦理前項第四款及第五款事項，得組設研究、試驗及檢驗機構。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 15,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "51-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "52-0",
+   "label": "第52條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未組織輸出業同業公會之特定地區，得由同地區內之工業同業公會，報請中央主管機關，會商中央目的事業主管機關同意後，兼辦前條規定業務。但應於該地區輸出業同業公會成立後終止之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 57,
+     "end": 59,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "53-0",
+   "label": "第53條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "特定地區輸出業同業公會或全國輸出業同業公會聯合會置理事、監事，均於會員或會員代表大會時，由會員代表互選之，並分別成立理事會、監事會，其名額規定如下：",
+     "items": [
+      {
+       "text": "一、特定地區輸出業同業公會之理事不得逾三十三人。",
+       "subitems": []
+      },
+      {
+       "text": "二、全國輸出業同業公會聯合會之理事不得逾三十九人。",
+       "subitems": []
+      },
+      {
+       "text": "三、理事名額不得逾全體會員代表人數二分之一。",
+       "subitems": []
+      },
+      {
+       "text": "四、監事名額不得逾理事名額三分之一。",
+       "subitems": []
+      },
+      {
+       "text": "五、候補理事、候補監事名額不得逾各該理事、監事名額三分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各款理事、監事名額在三人以上者，應分別互選常務理事及常務監事，其名額不得逾理事或監事總額之三分之一，並由理事就常務理事中選舉一人為理事長；其不設常務理事者，就理事中互選之。常務監事在三人以上時，應互推一人為監事會召集人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "53-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "54-0",
+   "label": "第54條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "輸出業同業公會及聯合會，除本章有規定外，準用第二章、第三章之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 商業會"
+  },
+  {
+   "type": "article",
+   "key": "55-0",
+   "label": "第55條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣（市）商業會由左列會員組織之：",
+     "items": [
+      {
+       "text": "一、縣（市）商業同業公會。",
+       "subitems": []
+      },
+      {
+       "text": "二、縣（市）內經政府核給登記證照，而無縣（市）商業同業公會組織之公司、行號。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "56-0",
+   "label": "第56條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省商業會由左列會員組織之：",
+     "items": [
+      {
+       "text": "一、縣（市）商業會。",
+       "subitems": []
+      },
+      {
+       "text": "二、省各業商業同業公會聯合會。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "57-0",
+   "label": "第57條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市商業會由左列會員組織之：",
+     "items": [
+      {
+       "text": "一、直轄市各業商業同業公會。",
+       "subitems": []
+      },
+      {
+       "text": "二、直轄市內經政府核給登記證照，而無商業同業公會組織之公司、行號。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "58-0",
+   "label": "第58條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "全國商業總會由左列會員組織之：",
+     "items": [
+      {
+       "text": "一、省（市）商業會。",
+       "subitems": []
+      },
+      {
+       "text": "二、全國性各業商業同業公會。",
+       "subitems": []
+      },
+      {
+       "text": "三、全國性各業商業同業公會聯合會。",
+       "subitems": []
+      },
+      {
+       "text": "四、全國性各業輸出業同業公會聯合會。",
+       "subitems": []
+      },
+      {
+       "text": "五、未組織全國性聯合會之特定地區各業輸出業同業公會。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "59-0",
+   "label": "第59條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業會之經費收入如左：",
+     "items": [
+      {
+       "text": "一、團體會員，各以其常年會費十分之一至十分之二，於章程中訂定之。",
+       "subitems": []
+      },
+      {
+       "text": "二、公司、行號會員繳納之常年會費，應以不超過各團體會員繳納常年會費之最低金額為準，於章程中訂定之。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "60-0",
+   "label": "第60條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業會之出席代表，其名額規定如左：",
+     "items": [
+      {
+       "text": "一、團體會員各依其所負擔經費之比例，產生代表人數，於章程中定之。",
+       "subitems": []
+      },
+      {
+       "text": "二、公司、行號會員以一人為限，由負責人或經理人充任之；其所產生理事、監事之名額，不得超過該商業會應有理事、監事名額三分之一。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "61-0",
+   "label": "第61條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業會置理事、監事，均於會員代表大會時，由會員代表互選之，並分別成立理事會、監事會，其名額規定如下：",
+     "items": [
+      {
+       "text": "一、縣（市）商業會之理事不得逾二十七人。",
+       "subitems": []
+      },
+      {
+       "text": "二、省（市）商業會之理事不得逾三十三人。",
+       "subitems": []
+      },
+      {
+       "text": "三、全國商業總會之理事不得逾五十一人。",
+       "subitems": []
+      },
+      {
+       "text": "四、理事名額不得逾全體會員代表人數二分之一。",
+       "subitems": []
+      },
+      {
+       "text": "五、監事名額不得逾理事名額三分之一。",
+       "subitems": []
+      },
+      {
+       "text": "六、候補理事、候補監事名額不得逾各該理事、監事名額三分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各款理事、監事名額，在三人以上者，應分別互選常務理事及常務監事，其名額不得逾理事或監事總額之三分之一，並由理事就常務理事中選舉一人為理事長；其不設常務理事者，就理事中互選之。常務監事在三人以上時，應互推一人為監事會召集人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "61-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "62-0",
+   "label": "第62條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級商業會，除本章有規定外，準用第二章之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 監督"
+  },
+  {
+   "type": "article",
+   "key": "63-0",
+   "label": "第63條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體對不依法加入為會員之公司、行號，應以書面通知限期入會，逾期不入會者，報請主管機關通知其於三個月內入會；逾期再不入會者，由主管機關處新臺幣一千五百元以上一萬元以下罰鍰。",
+     "items": []
+    },
+    {
+     "text": "商業團體對不依法加入為會員之團體，應報請主管機關通知其限期入會，逾三個月仍不入會者，依第六十七條之規定處分之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 43,
+     "end": 48,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0050100",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "64-0",
+   "label": "第64條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體對所屬會員，不依章程規定標準繳納會費者，依下列程序處分之：",
+     "items": [
+      {
+       "text": "一、勸告：欠繳會費滿三個月者。",
+       "subitems": []
+      },
+      {
+       "text": "二、警告：欠繳會費滿六個月，經勸告而不履行者。",
+       "subitems": []
+      },
+      {
+       "text": "三、停權：欠繳會費滿九個月，經警告仍不履行者，不得參加各種會議、當選為理事、監事及享受團體一切權益；已當選為理事、監事者，應予解職。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "65-0",
+   "label": "第65條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公司、行號停業滿一年尚未復業，經其所屬團體查明屬實者，應提經理事會通過，註銷其會籍，報請主管機關備查，並分送發證機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "66-0",
+   "label": "第66條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體理事、監事執行職務時，如有違背本法或營私舞弊，得經會員大會會員代表十分之一提出，三分之二以上之出席，出席三分之二以上之通過罷免之，並由主管機關依法處理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "67-0",
+   "label": "第67條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體如有違背法令或章程、逾越權限、妨害公益情事或廢弛會務者，主管機關應為左列之處分：",
+     "items": [
+      {
+       "text": "一、警告。",
+       "subitems": []
+      },
+      {
+       "text": "二、撤銷其決議。",
+       "subitems": []
+      },
+      {
+       "text": "三、停止其業務之一部或全部。",
+       "subitems": []
+      },
+      {
+       "text": "四、撤免其理事、監事。",
+       "subitems": []
+      },
+      {
+       "text": "五、整理。",
+       "subitems": []
+      },
+      {
+       "text": "六、解散。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "商業團體經解散後，應即重行組織。",
+     "items": []
+    },
+    {
+     "text": "下級主管機關為第一項第三款至第六款之處分時，應報經上級主管機關核准。",
+     "items": []
+    },
+    {
+     "text": "第一項第一款至第三款之處分，目的事業主管機關亦得為之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "68-0",
+   "label": "第68條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體本身不得兼營營利事業。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "69-0",
+   "label": "第69條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體，非經會員大會通過，並經主管機關許可，不得向所屬會員勸募捐款。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "70-0",
+   "label": "第70條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法所處罰鍰，經催告仍未繳納者，移送法院強制執行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 七 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "71-0",
+   "label": "第71條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "72-0",
+   "label": "第72條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商業團體會務工作人員之管理及財務之處理，其辦法由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "73-0",
+   "label": "第73條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國外華僑商業團體之組織，準用第五章之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "74-0",
+   "label": "第74條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已成立之商業團體，在本法施行後，其組織與本法規定不相符合者，依本法規定改正之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "75-0",
+   "label": "第75條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行細則，由內政部會同經濟部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "76-0",
+   "label": "第76條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "本法中華民國九十八年五月十二日修正之條文，自九十八年十一月二十三日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

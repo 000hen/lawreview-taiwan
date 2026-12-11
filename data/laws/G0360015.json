@@ -1,0 +1,326 @@
+{
+ "pcode": "G0360015",
+ "name": "臺灣地區平均地權土地債券發行條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央政府為在臺灣地區實施平均地權，授權該區省 (市) 政府依平均地權",
+     "items": []
+    },
+    {
+     "text": "條例第五條之規定，發行各該省 (市) 平均地權土地債券 (以下簡稱本債",
+     "items": []
+    },
+    {
+     "text": "券) ，特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0360015",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券專作依照平均地權條例實施照價收買、區段徵收時，補償士地價款",
+     "items": []
+    },
+    {
+     "text": "之用。",
+     "items": []
+    },
+    {
+     "text": "本債券於償付前項土地價款時，依平均地權條例第六條之規定，按成搭發",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_deleted"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券之發行及還本付息事務，由發行之省 (市) 政府分別委託臺灣土地",
+     "items": []
+    },
+    {
+     "text": "銀行或直轄市銀行辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券發行數額、日期、債券面額及利率，由發行之省 (市) 政府報請行",
+     "items": []
+    },
+    {
+     "text": "政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券由省 (市) 庫保證，並以省 (市) 平均地權基金為還本付息之財源",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "臺灣省各縣 (市) 辦理照價收買、區段徵收，由省撥借土地債券，分年歸",
+     "items": []
+    },
+    {
+     "text": "還；其償還暨收支管理辦法由省政府定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券採無記名式，憑券兌付，其遺失、被盜或滅失者，不得掛失止付，",
+     "items": []
+    },
+    {
+     "text": "並不適用民法第七百二十條第一項但書、第七百二十五條及第七百二十七",
+     "items": []
+    },
+    {
+     "text": "條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "720-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "725-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券之償還，依本息合計均等攤還法，自發行之日起，每屆滿一年，攤",
+     "items": []
+    },
+    {
+     "text": "還本息一次，分五年償清；其還本付息表應由發行之省 (市) 政府按年公",
+     "items": []
+    },
+    {
+     "text": "告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券得轉讓、買賣，及充司法上、稅務上與其他公務上之保證。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券當年本息券持有人，得十足用以承購當年政府出售之照價收買、區",
+     "items": []
+    },
+    {
+     "text": "段徵收之土地，並得抵繳承租上列土地當年之租金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券免徵印花稅及所得稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本債券自最後一次還本付息開付日所屬會計年度終了後，屆滿五年仍未請",
+     "items": []
+    },
+    {
+     "text": "領者，不再兌付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

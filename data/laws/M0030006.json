@@ -1,0 +1,641 @@
+{
+ "pcode": "M0030006",
+ "name": "農倉業法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡為調節人民糧食，流通農村金融，而經營農產品之堆藏及保管者，得依",
+     "items": []
+    },
+    {
+     "text": "本法設立農倉。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉之受寄物，以當地農民生產主要糧食為限。但得按照業務規則堆藏及",
+     "items": []
+    },
+    {
+     "text": "保管其他農產品。",
+     "items": []
+    },
+    {
+     "text": "農倉經主管機關之委託，得保管地方倉儲積谷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉不以營利為目的。但得按照業務規則收取保管費、保險費或其他約定",
+     "items": []
+    },
+    {
+     "text": "之費用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經營農倉事業者，應具左列資格之一：",
+     "items": []
+    },
+    {
+     "text": "一、合作社或合作社聯合社。",
+     "items": []
+    },
+    {
+     "text": "二、縣、鄉、鎮、區農會。",
+     "items": []
+    },
+    {
+     "text": "三、鄉、鎮、區公所。",
+     "items": []
+    },
+    {
+     "text": "四、以發展農業經濟為目的之法人。",
+     "items": []
+    },
+    {
+     "text": "五、經營農業生產事業或與農業生產有直接關係之事業者十二人以上。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "合作社聯合社或五個以上之農倉，得於適當地點設立聯合農倉。",
+     "items": []
+    },
+    {
+     "text": "聯合農倉得按照業務規則堆藏及保管所屬農倉以外之農產品。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉得兼營左列事務：",
+     "items": []
+    },
+    {
+     "text": "一、受寄物之調製、改裝及包裝。",
+     "items": []
+    },
+    {
+     "text": "二、受寄物之運送並為介紹售賣或代為售賣。",
+     "items": []
+    },
+    {
+     "text": "三、以本農倉為其他農倉或聯合農倉所發給之倉單為擔保而放款或介紹借",
+     "items": []
+    },
+    {
+     "text": "款，其利率不得超過按月一分。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉於收受寄託物後，應發給倉單於寄託人。",
+     "items": []
+    },
+    {
+     "text": "倉單得為借款之擔保。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉之受寄物移交聯合農倉堆藏及保管時，其已發之倉單應即收回，由聯",
+     "items": []
+    },
+    {
+     "text": "合農倉換發倉單。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受寄物應個別保管之，其經證明種類、品質確係相同者，得為混合保管。",
+     "items": []
+    },
+    {
+     "text": "但應預得寄託人之同意。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉對於個別保管之物品，應以受寄原物返還寄託人。對於混合保管之物",
+     "items": []
+    },
+    {
+     "text": "品，得以同種類、同品質、同數量之受寄物返還之。",
+     "items": []
+    },
+    {
+     "text": "混合保管之受寄物，因自然乾燥或鼠食蟲蝕而減少者，其應還數量，得按",
+     "items": []
+    },
+    {
+     "text": "照業務規則訂定之百分率扣算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受寄物保管期間，自寄託之日起算，至多以六個月為限。必要時得延長之",
+     "items": []
+    },
+    {
+     "text": "。其延長期間不得逾六個月。但第二條第二項之倉儲積谷，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "寄託物之保管期間，雖經約定，寄託人仍得隨時請求收回，並返還剩餘期",
+     "items": []
+    },
+    {
+     "text": "間保管費三分之二。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經營農倉事業者，應依本法之規定，擬具業務規則及其他應備章程，向所",
+     "items": []
+    },
+    {
+     "text": "在地主管機關申請登記。",
+     "items": []
+    },
+    {
+     "text": "主管機關應將前項核准登記之農倉，報行政院農業委員會及內政部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉非經主管機關核准登記，不得設立。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉經主管機關或主管人之許可，得使用地方官產原有倉儲或其他公共建",
+     "items": []
+    },
+    {
+     "text": "築物，以作倉庫，並得加以修葺或改建。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉得免納營業稅、建築倉庫或購置倉庫用地應課之地方稅及其他地方捐",
+     "items": []
+    },
+    {
+     "text": "稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉所保管之受寄物，於可能範圍內，應一律投保火險。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關必要時，得指定主要農產品，令農倉保管之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關對於農倉之受寄物、帳簿、業務情形及財產狀況，每年至少應檢",
+     "items": []
+    },
+    {
+     "text": "查二次，於必要時得隨時檢查之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉或聯合農倉每半年應編造倉單表冊，詳列受寄物之種類、數量、品質",
+     "items": []
+    },
+    {
+     "text": "及保管情形，報請主管機關備案，並應於年度終了後，編造資產負債表、",
+     "items": []
+    },
+    {
+     "text": "損益計算表及財產目錄，報請主管機關審核，轉請行政院農業委員會及內",
+     "items": []
+    },
+    {
+     "text": "政部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關對於農倉之業務進行或財產狀況，認為不能維持時，得令其停業",
+     "items": []
+    },
+    {
+     "text": "或取銷其登記。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經營農倉者如有違反第三條之規定時，主管機關得科以三百元以下之罰鍰",
+     "items": []
+    },
+    {
+     "text": "，並令其停業，或取銷其登記。違反第六條第三款之規定時，得科以三百",
+     "items": []
+    },
+    {
+     "text": "元以下之罰鍰。違反第十三條、第十四條之規定時，得令其停業，並科以",
+     "items": []
+    },
+    {
+     "text": "三百元以下罰鍰。違反第十七條之規定時，得科以一百元以下之罰鍰。違",
+     "items": []
+    },
+    {
+     "text": "反第二十條之規定時，得科以五十元以下之罰鍰或令其停業。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "M0030006",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農倉事業之獎勵及補助辦法，由行政院農業委員會會同內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於農倉事業，除本法規定者外，準用民法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行條例另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

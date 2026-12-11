@@ -1,0 +1,223 @@
+{
+ "pcode": "A0020057",
+ "name": "立法院各委員會辦事通則",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會事務除依立法院組織法、立法院各委員會組織法及立法院議事規",
+     "items": []
+    },
+    {
+     "text": "則之規定處理外依本通則處理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會事務與其他委員會或各處室有關聯者應協商處理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會會議由召集委員定期或隨時召集之，如經委員三分之一以上之聲",
+     "items": []
+    },
+    {
+     "text": "請亦得召集。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會會議主席由召集委員輪流擔任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會審查或起草法案，得由會議主席提請委員若干人初步審查或起草",
+     "items": []
+    },
+    {
+     "text": "，並指定其中一人為召集人。",
+     "items": []
+    },
+    {
+     "text": "各委員會並得經常分設若干小組，分別擔任法案之初步審查或起草。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會召集委員輪流處理各該委員會日常公務，其輪值辦法由召集委員",
+     "items": []
+    },
+    {
+     "text": "商定之。",
+     "items": []
+    },
+    {
+     "text": "議程之排定由輪值召集委員決定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會職員由院長依法任用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會專門委員承委員會之命，擔任法案之研究及草擬事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會主任秘書承委員會之命，處理各該委員會事務並指揮監督所屬職",
+     "items": []
+    },
+    {
+     "text": "員，秘書襄助主任秘書處理各該委員會事務，科長承主任秘書之命處理各",
+     "items": []
+    },
+    {
+     "text": "該科事務，科員速記員書記官書記分別承主管長官之命辦理事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會職員於必要時得由院長調派至其他委員會辦公。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會之職員辦理事務得受秘書長、副秘書長之指揮監督。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各委員會辦事細則由各該委員會自行擬定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則經院會通過後施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
