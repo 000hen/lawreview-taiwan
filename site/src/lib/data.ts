@@ -92,7 +92,7 @@ export const STATUSES: Record<TriageStatus | "unreviewed", string> = {
   false_positive: "誤報",
   reported: "已通報",
 };
-export const REPO = "https://github.com/000hen/tw-law-lean";
+export const REPO = "https://github.com/000hen/lawreview-taiwan";
 
 const DATA = path.resolve(process.env.DATA_DIR ?? "../data");
 const SNAPSHOTS = path.join(DATA, "snapshots");

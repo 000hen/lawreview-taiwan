@@ -1,4 +1,4 @@
-# tw-law-lean
+# lawreview-taiwan
 
 台灣法規懸空引用的公開審查清單，設計參考 [jp-law-lean](https://github.com/eightman999/jp-law-lean)。
 
@@ -86,12 +86,12 @@ Workers & Pages → 建立 → 匯入存放庫，選這個 repo：
 
 | 設定 | 值 |
 | --- | --- |
-| 專案名稱 | `tw-law-lean`（與 `wrangler.jsonc` 的 `name` 相同） |
+| 專案名稱 | `lawreview-taiwan`（與 `wrangler.jsonc` 的 `name` 相同） |
 | 組建命令 | `npm run build` |
 | 部署命令 | `npx wrangler deploy` |
 | 進階設定 → 根目錄（路徑） | `site` |
 
-建立後可在專案的設定 → 組建中設定組建監看路徑：`site/*`、`data/snapshots/*`、`data/laws/*`、`data/triage.json`。另在組建的環境變數設定 `SITE_URL`（網站網址，例如 `https://tw-law-lean.<帳號>.workers.dev`）。Node 版本由 `site/.node-version` 指定。push 到 `main`（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發部署。
+建立後可在專案的設定 → 組建中設定組建監看路徑：`site/*`、`data/snapshots/*`、`data/laws/*`、`data/triage.json`。另在組建的環境變數設定 `SITE_URL`（網站網址，例如 `https://lawreview-taiwan.<帳號>.workers.dev`）。Node 版本由 `site/.node-version` 指定。push 到 `main`（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發部署。
 
 ## 資料來源
 

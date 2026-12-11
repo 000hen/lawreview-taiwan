@@ -36,7 +36,7 @@ from .parse import (
 )
 
 HTML_URL = "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode={}"
-USER_AGENT = "tw-law-lean/0.1 (cross-reference checker)"
+USER_AGENT = "lawreview-taiwan/0.1 (cross-reference checker)"
 FAILURES = {"target_missing", "target_deleted", "not_in_force"}
 
 
