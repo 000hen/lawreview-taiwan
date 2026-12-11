@@ -115,7 +115,7 @@ npm --prefix site ci && npm --prefix site run build
 | 部署命令 | `npx wrangler deploy` |
 | 進階設定 → 根目錄（路徑） | `site` |
 | 組建監看路徑 | `site/*`、`data/snapshots/*`、`data/laws/*`、`data/triage.json` |
-| 組建環境變數 `SITE_URL` | 網站網址，例如 `https://lawreview-taiwan.<帳號>.workers.dev`；回報按鈕中條文頁網址的前綴 |
+| 組建環境變數 `SITE_URL` | 網站網址，例如 `https://lawreview-taiwan.<帳號>.workers.dev`；回報按鈕中條文頁網址、canonical 與 `sitemap.xml` 的前綴 |
 
 ## 慣例
 

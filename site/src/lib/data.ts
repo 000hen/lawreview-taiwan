@@ -1,3 +1,4 @@
+import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -93,6 +94,16 @@ export const STATUSES: Record<TriageStatus | "unreviewed", string> = {
   reported: "已通報",
 };
 export const REPO = "https://github.com/000hen/lawreview-taiwan";
+export const SITE_URL = (process.env.SITE_URL ?? "").replace(/\/$/, "");
+export const BUILD_SHA = process.env.WORKERS_CI_COMMIT_SHA ?? gitHead();
+
+function gitHead() {
+  try {
+    return execSync("git rev-parse HEAD", { encoding: "utf-8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+  } catch {
+    return undefined;
+  }
+}
 
 const DATA = path.resolve(process.env.DATA_DIR ?? "../data");
 const SNAPSHOTS = path.join(DATA, "snapshots");
@@ -109,6 +120,10 @@ const snapshotFile = (month: string, file: string) => path.join(SNAPSHOTS, month
 export const snapshotOf = (month: string) => readJson<Snapshot>(snapshotFile(month, "issues.json"));
 export const changesOf = (month: string) => readOptional<Changes>(snapshotFile(month, "changes.json"));
 export const diffOf = (month: string) => readOptional<Diff>(snapshotFile(month, "diff.json"));
+export const changeMonths = months.filter((month) => {
+  const changes = changesOf(month);
+  return changes && !changes.baseline;
+});
 export const previousMonth = (month: string) => months[months.indexOf(month) - 1] ?? null;
 
 export const latest = snapshotOf(months.at(-1)!);
@@ -156,8 +171,6 @@ export function segmentText(article: Article, ref: Pick<Ref, "para" | "item" | "
   return ref.subitem ? item.subitems[ref.subitem - 1] : item.text;
 }
 
-const siteUrl = (process.env.SITE_URL ?? "").replace(/\/$/, "");
-
 export function reportUrl(issue: Issue) {
   const body = [
     `- id：${issue.id}`,
@@ -165,7 +178,7 @@ export function reportUrl(issue: Issue) {
     `- 條號：${issue.article}`,
     `- 引用：${refLabel(issue.ref_text)}`,
     `- 原因：${REASONS[issue.reason]}（${issue.reason}）`,
-    `- 條文頁：${siteUrl}${issueHref(issue)}`,
+    `- 條文頁：${SITE_URL}${issueHref(issue)}`,
     "",
     "## 判斷",
     "",
