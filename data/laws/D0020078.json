@@ -1,0 +1,2006 @@
+{
+ "pcode": "D0020078",
+ "name": "政黨法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為建立政黨公平競爭環境，確保政黨之組織及運作符合民主原則，以健全政黨政治，特制定本法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱主管機關為內政部。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱政黨，指由中華民國國民組成，以共同政治理念，維護自由民主憲政秩序，協助形成國民政治意志，推薦候選人參加公職人員選舉之團體。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨以中華民國自由地區為其組織區域，得設立分支機構。",
+     "items": []
+    },
+    {
+     "text": "政黨之主事務所，應設於前項組織區域內。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨之組織及運作，應符合民主原則。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨使用公共場地、大眾傳播媒體及其他公共給付，應受公平之對待，不得為無正當理由之差別待遇。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 政黨之設立"
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設立政黨，應由申請人於政黨成立大會後三十日內，檢具申請書、章程、一百人以上黨員簽名或蓋章之名冊、負責人名冊、成立大會及負責人選任會議紀錄，向主管機關申請備案，經完成備案者，主管機關應發給圖記及證書。",
+     "items": []
+    },
+    {
+     "text": "前項成立大會之召開，應有五十人以上之黨員參加；並應於十五日前通知主管機關，主管機關得派員列席。",
+     "items": []
+    },
+    {
+     "text": "政黨負責人，以具有中華民國國籍，年滿二十歲，在國內設有戶籍，且無下列情事之一者為限：",
+     "items": [
+      {
+       "text": "一、動員戡亂時期終止後，曾犯內亂、外患罪，經判刑確定。",
+       "subitems": []
+      },
+      {
+       "text": "二、曾犯貪污罪，經判刑確定。",
+       "subitems": []
+      },
+      {
+       "text": "三、曾犯總統副總統選舉罷免法第七十九條、第八十條、第八十四條第一項、第二項、第八十五條第一項第一款及其未遂犯、第八十六條第一項、第八十七條第一項第一款、第八十八條第一項之意圖漁利，包攬第八十四條第一項、第二項、第八十六條第一項或第八十七條第一項第一款事務者及其未遂犯、第八十九條第一項、第六項、第七項、公職人員選舉罷免法第九十三條、第九十四條、第九十七條第一項、第二項、第九十八條第一項第一款及其未遂犯、第九十九條第一項、第一百條第一項、第一百零一條第一項、第六項、第七項、第一百零二條第一項第一款、第一百零三條之意圖漁利，包攬第九十七條第一項、第二項、第九十九條第一項、第一百條第一項、第二項或第一百零二條第一項第一款事務者及其未遂犯、刑法第一百四十二條及第一百四十四條之罪，經判刑確定。",
+       "subitems": []
+      },
+      {
+       "text": "四、曾犯組織犯罪防制條例之罪，經判刑確定。",
+       "subitems": []
+      },
+      {
+       "text": "五、犯前四款以外之罪，判處有期徒刑以上之刑確定，尚未執行或執行未畢。但受緩刑宣告、易科罰金或易服社會勞動者，不在此限。",
+       "subitems": []
+      },
+      {
+       "text": "六、受死刑、無期徒刑或十年以上有期徒刑之判決尚未確定。",
+       "subitems": []
+      },
+      {
+       "text": "七、受宣告強制工作之保安處分之裁判確定，尚未執行、執行未畢或執行完畢未滿十年。",
+       "subitems": []
+      },
+      {
+       "text": "八、受其他保安處分之裁判確定，尚未執行或執行未畢。",
+       "subitems": []
+      },
+      {
+       "text": "九、受破產宣告確定，尚未復權。",
+       "subitems": []
+      },
+      {
+       "text": "十、受監護或輔助宣告，尚未撤銷。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "政黨申請備案時，其負責人有前項各款情事之一者，主管機關應不予備案；備案後發生者，政黨應於十五日內函報主管機關，並於三個月內重行選任負責人，未函報者，主管機關應通知其限期重行選任負責人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 4,
+     "end": 19,
+     "kind": "external",
+     "targets": [],
+     "issue": "31ad94077b9acf469d568214440246a5a8dd4dc2",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 20,
+     "end": 24,
+     "kind": "external",
+     "targets": [],
+     "issue": "028c314fdb0f8184967074131c2dcd90b681c079",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 25,
+     "end": 33,
+     "kind": "external",
+     "targets": [],
+     "issue": "0b7b00c292a2c2b1782df36e67f82ddcd3a61fbd",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 38,
+     "end": 49,
+     "kind": "external",
+     "targets": [],
+     "issue": "53348301094fffb9cdbfe915e0bf6400a3523d49",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 55,
+     "end": 63,
+     "kind": "external",
+     "targets": [],
+     "issue": "34b9ced6ebe70c8dfcc76e0b02f711b85c78ac81",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 64,
+     "end": 75,
+     "kind": "external",
+     "targets": [],
+     "issue": "8ede05ebff9616ad75191d2253fb9460cda73693",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 76,
+     "end": 84,
+     "kind": "external",
+     "targets": [],
+     "issue": "9158caa1cb4c0dfc1cb9df239f7c813559e4c1b7",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 92,
+     "end": 100,
+     "kind": "external",
+     "targets": [],
+     "issue": "0b7b00c292a2c2b1782df36e67f82ddcd3a61fbd",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 105,
+     "end": 113,
+     "kind": "external",
+     "targets": [],
+     "issue": "34b9ced6ebe70c8dfcc76e0b02f711b85c78ac81",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 114,
+     "end": 125,
+     "kind": "external",
+     "targets": [],
+     "issue": "8ede05ebff9616ad75191d2253fb9460cda73693",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 134,
+     "end": 142,
+     "kind": "external",
+     "targets": [],
+     "issue": "4c90b578eff73326d3b7ca9a920163d7e57b42b1",
+     "status": "unparsed"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 151,
+     "end": 165,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "93-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 166,
+     "end": 171,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "94-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 172,
+     "end": 180,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "97-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 185,
+     "end": 196,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "98-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 202,
+     "end": 210,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "99-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 211,
+     "end": 218,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "100-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 219,
+     "end": 228,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "101-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 237,
+     "end": 249,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "102-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 250,
+     "end": 256,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "103-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 264,
+     "end": 272,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "97-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 277,
+     "end": 285,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "99-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 286,
+     "end": 293,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "100-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 298,
+     "end": 310,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "102-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 319,
+     "end": 328,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "142-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 3,
+     "subitem": 0,
+     "start": 329,
+     "end": 336,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "144-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 15,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨之名稱或簡稱，不得有下列情形：",
+     "items": [
+      {
+       "text": "一、與已設立之政黨名稱或簡稱相同或類似者。",
+       "subitems": []
+      },
+      {
+       "text": "二、於已設立之政黨名稱或簡稱附加文字者。",
+       "subitems": []
+      },
+      {
+       "text": "三、足以使人誤認為政府機關或營利事業機構者。",
+       "subitems": []
+      },
+      {
+       "text": "四、有歧視性或仇恨性者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "政黨之名稱或簡稱有前項各款情形之一者，主管機關應通知其限期補正；屆期未補正或經補正後仍不符規定者，不予備案。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第七條規定完成備案之政黨，應依法向主事務所所在地地方法院聲請辦理法人設立登記，並於完成法人登記後三十日內，將法人登記證書影本送主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨章程變更或負責人異動時，應於三十日內向主管機關申請備案。",
+     "items": []
+    },
+    {
+     "text": "政黨申請負責人異動備案時，有第七條第三項各款情事之一者，主管機關應不予備案。",
+     "items": []
+    },
+    {
+     "text": "已完成法人登記之政黨，其政黨章程變更或負責人異動，經主管機關備案後，應向法院聲請辦理變更登記，並於完成變更登記後三十日內，將變更後之法人登記證書影本送主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 政黨之組織及活動"
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民有加入或退出政黨之自由。",
+     "items": []
+    },
+    {
+     "text": "政黨不得招收未滿十六歲之國民為黨員；非基於國民之自由意願，不得強制其加入或退出政黨。但對黨員為除名之處分者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "黨員身分之認定，以登載於黨員名冊者為準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨之章程，應載明下列事項：",
+     "items": [
+      {
+       "text": "一、名稱。有簡稱者，其簡稱。",
+       "subitems": []
+      },
+      {
+       "text": "二、有標章者，其標章。",
+       "subitems": []
+      },
+      {
+       "text": "三、宗旨。",
+       "subitems": []
+      },
+      {
+       "text": "四、主事務所所在地。",
+       "subitems": []
+      },
+      {
+       "text": "五、組織及職權。",
+       "subitems": []
+      },
+      {
+       "text": "六、黨員之入黨、退黨、紀律、除名、仲裁及救濟。",
+       "subitems": []
+      },
+      {
+       "text": "七、黨員之權利及義務。",
+       "subitems": []
+      },
+      {
+       "text": "八、負責人與選任人員之職稱、名額、產生方式、任期及解任。",
+       "subitems": []
+      },
+      {
+       "text": "九、黨員大會或黨員代表大會召集之條件、期限及決議方式。",
+       "subitems": []
+      },
+      {
+       "text": "十、章程變更之程序。",
+       "subitems": []
+      },
+      {
+       "text": "十一、黨費之收取方式及數額。",
+       "subitems": []
+      },
+      {
+       "text": "十二、經費來源及會計制度。",
+       "subitems": []
+      },
+      {
+       "text": "十三、其他依法律規定應載明之事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "新設立之政黨得於申請政黨備案時，同時檢具標章備案申請書及標章電子檔，向主管機關申請標章備案。",
+     "items": []
+    },
+    {
+     "text": "已設立之政黨，辦理標章備案或變更標章時，應檢具章程、標章備案申請書及標章電子檔，向主管機關申請標章備案或變更備案。",
+     "items": []
+    },
+    {
+     "text": "政黨標章備案申請書，應載明下列事項：",
+     "items": [
+      {
+       "text": "一、政黨名稱。",
+       "subitems": []
+      },
+      {
+       "text": "二、申請日期。",
+       "subitems": []
+      },
+      {
+       "text": "三、政黨標章設計意涵。",
+       "subitems": []
+      },
+      {
+       "text": "四、政黨標章圖樣。",
+       "subitems": []
+      },
+      {
+       "text": "五、成立大會或黨員大會或黨員代表大會通過日期。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨標章，不得有下列情形：",
+     "items": [
+      {
+       "text": "一、與已設立之政黨標章相同或近似者。",
+       "subitems": []
+      },
+      {
+       "text": "二、有減損已設立政黨標章之識別性者。",
+       "subitems": []
+      },
+      {
+       "text": "三、有歧視性或仇恨性意涵者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "政黨之標章有前項各款情形之一者，主管機關應通知其限期補正；屆期未補正或經補正後仍不符規定者，不予備案。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨以黨員大會為最高權力機關。黨員大會至少每二年召開一次。",
+     "items": []
+    },
+    {
+     "text": "前項黨員大會，得依章程規定由黨員選出代表，召開黨員代表大會，行使黨員大會職權。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "15-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "黨員大會或黨員代表大會之決議，應有黨員或黨員代表二分之一以上之出席，出席人數二分之一以上之同意行之。但下列事項應經出席人數三分之二以上決議：",
+     "items": [
+      {
+       "text": "一、章程之訂定或變更。",
+       "subitems": []
+      },
+      {
+       "text": "二、政黨之合併或解散。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨應設專責單位，處理章程之解釋、黨員之紀律處分、除名處分及救濟事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨不得在政府機關、機構、公營事業機構、行政法人、法院、軍隊或學校設置黨團組織。但在各級民意機關設置者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 政黨之財務"
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨之經費及收入，其來源如下：",
+     "items": [
+      {
+       "text": "一、黨費。",
+       "subitems": []
+      },
+      {
+       "text": "二、依法收受之政治獻金。",
+       "subitems": []
+      },
+      {
+       "text": "三、政黨補助金。",
+       "subitems": []
+      },
+      {
+       "text": "四、政黨為宣揚理念或從事活動宣傳所為之出版品、宣傳品銷售或其權利授與、讓與所得之收入。",
+       "subitems": []
+      },
+      {
+       "text": "五、其他依本法規定所得之收入。",
+       "subitems": []
+      },
+      {
+       "text": "六、由前五款經費及收入所生之孳息。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨之會計年度採曆年制，會計基礎採權責發生制，並應設置帳簿，詳細記錄有關會計事項。",
+     "items": []
+    },
+    {
+     "text": "各項會計憑證，除應永久保存或有關未結會計事項者外，應自該會計年度結束起保存七年；會計帳簿，除有關未結會計事項者外，應自該會計年度結束起保存十年。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨應於每年五月三十一日前，向主管機關提出上一年度財產及財務狀況決算書表。",
+     "items": []
+    },
+    {
+     "text": "前項財產及財務狀況決算書表規定如下：",
+     "items": [
+      {
+       "text": "一、決算報告書。",
+       "subitems": []
+      },
+      {
+       "text": "二、收支決算表。",
+       "subitems": []
+      },
+      {
+       "text": "三、資產負債表。",
+       "subitems": []
+      },
+      {
+       "text": "四、財產目錄。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "第一項財產及財務狀況決算書表，應由政黨負責人簽名或蓋章，委託會計師查核簽證，並提經黨員大會或黨員代表大會通過。但當年度未召開黨員大會或黨員代表大會者，應於書表上加註，並於下一年度黨員大會或黨員代表大會提請追認。",
+     "items": []
+    },
+    {
+     "text": "主管機關應於受理第一項財產及財務狀況決算書表截止後四十五日內彙整列冊，刊登政府公報或新聞紙，並公開於電腦網路。",
+     "items": []
+    },
+    {
+     "text": "政黨未依第一項至第三項規定申報者，主管機關應通知其限期申報；申報資料與規定不符者，主管機關應通知其限期補正；屆期未申報、未補正或補正後仍不符規定者，主管機關得將其情形註記、刊登政府公報或新聞紙，及公開於電腦網路。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "21-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關對於最近一次全國不分區及僑居國外國民立法委員選舉得票率達百分之三以上之政黨，應編列年度預算補助之。",
+     "items": []
+    },
+    {
+     "text": "前項補助，依最近一次全國不分區及僑居國外國民立法委員選舉各該政黨得票數計算之，每年每票補助新臺幣五十元，並按會計年度由主管機關核算補助金額，通知政黨於二個月內掣據向主管機關領取，至該屆立法委員任期屆滿為止。",
+     "items": []
+    },
+    {
+     "text": "政黨未於規定期限內領取補助者，主管機關應催告其於三個月內具領；屆期未領取者，視為放棄。",
+     "items": []
+    },
+    {
+     "text": "政黨依第二項規定領取之補助，應用於競選費用、人事費用、辦公費用、業務費用、政策研究費用及人才培育費用。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "22-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨不得經營或投資營利事業，並不得從事第十九條第四款規定以外之營利行為。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 26,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨不得購置不動產。但供辦公使用之處所，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 政黨之處分、解散及合併"
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關為審議政黨之處分事件、政黨之名稱、簡稱或政黨標章備案疑義之認定及相關事項，應遴聘社會公正人士以合議方式辦理之。",
+     "items": []
+    },
+    {
+     "text": "前項合議制之成員具有同一黨籍者，不得超過總額三分之一，且任一性別不得少於三分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "25-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨有憲法增修條文第五條第五項之情事應予解散者，由主管機關檢具相關事證，聲請司法院憲法法庭審理之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000002",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨有下列情形之一者，廢止其備案：",
+     "items": [
+      {
+       "text": "一、連續四年未召開黨員大會或黨員代表大會，經主管機關限期召開仍不召開。",
+       "subitems": []
+      },
+      {
+       "text": "二、連續四年未依法推薦候選人參加公職人員選舉。",
+       "subitems": []
+      },
+      {
+       "text": "三、備案後一年內未完成法人登記。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨得依黨員大會或黨員代表大會之決議，解散或與其他政黨合併。",
+     "items": []
+    },
+    {
+     "text": "前項政黨解散後，應於三十日內報主管機關備案。",
+     "items": []
+    },
+    {
+     "text": "第一項政黨與其他政黨合併而設立新政黨者，應依第七條第一項規定辦理，原政黨之權利義務並由新政黨承受；因合併而解散者，由合併後存續之政黨，依第十條規定辦理，解散政黨之權利義務並由合併後存續之政黨承受。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 28,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 68,
+     "end": 71,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "28-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨解散或經廢止備案後，應由主管機關公告；完成法人登記之政黨，應囑託法院為解散之登記。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經司法院憲法法庭宣告解散之政黨，應自判決生效之日即停止一切活動，並不得成立目的相同之代替組織。",
+     "items": []
+    },
+    {
+     "text": "前項經宣告解散之政黨，不得以同一政黨之名稱或簡稱，再設立政黨或從事活動。",
+     "items": []
+    },
+    {
+     "text": "政黨解散後，其依政黨比例方式產生之全國不分區及僑居國外國民立法委員，自司法院憲法法庭判決生效之日或主管機關為解散公告之日起，喪失其資格。但其因合併而解散者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "30-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨合併者，其依政黨比例方式產生之全國不分區及僑居國外國民立法委員資格，不受影響。如有出缺時，依出缺人原屬政黨合併前登記之候選人名單按順位依序遞補。",
+     "items": []
+    },
+    {
+     "text": "政黨合併者，其各該合併政黨之得票率未達第二十二條第一項之規定者，不因合併後已達第二十二條第一項規定予以補助。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 39,
+     "end": 47,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未經法人登記之政黨解散或廢止備案後，其財產之清算，應依章程、黨員大會或黨員代表大會決議辦理。章程未規定、黨員大會或黨員代表大會無法召開時，由主管機關選任清算人，並準用民法清算之規定。",
+     "items": []
+    },
+    {
+     "text": "政黨財產清算後，如有賸餘者，其賸餘之財產歸屬國庫。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 罰則"
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政黨辦理負責人、中央、直轄市及縣（市）級選任人員之選舉，有下列情形之一者，處行為人三年以下有期徒刑，得併科新臺幣三十萬元以下罰金：",
+     "items": [
+      {
+       "text": "一、有投票資格之人，要求、期約或收受財物或其他不正利益，而許以不行使其選舉權或為一定之行使。",
+       "subitems": []
+      },
+      {
+       "text": "二、對於有投票資格之人，行求、期約或交付財物或其他不正利益，而約其不行使選舉權或為一定之行使。",
+       "subitems": []
+      },
+      {
+       "text": "三、對於候選人行求、期約或交付財物或其他不正利益，而約其放棄競選或為一定之競選活動。",
+       "subitems": []
+      },
+      {
+       "text": "四、候選人要求、期約或收受財物或其他不正利益，而許以放棄競選或為一定之競選活動。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "政黨辦理負責人、中央、直轄市及縣（市）級選任人員之選舉，應公告其選舉作業相關事宜，並載明起止時間、作業流程、候選人資格及有投票資格之人之認定等事項；政黨於選舉作業公告後，應於五日內報請主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第二十三條規定者，處政黨新臺幣五百萬元以上二千五百萬元以下罰鍰；經限期停止經營或投資而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第二十四條規定者，處政黨新臺幣五百萬元以上二千五百萬元以下罰鍰；經限期轉讓而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第三十條第一項、第二項規定者，處首謀者新臺幣一百萬元以上五百萬元以下罰鍰，其餘參與者處新臺幣五萬元以上二十五萬元以下罰鍰；經主管機關制止而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "30-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第十八條規定者，處政黨新臺幣五十萬元以上二百五十萬元以下罰鍰；經限期解散該黨團組織，屆期仍不解散者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第二十條規定者，處政黨新臺幣五十萬元以上二百五十萬元以下罰鍰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第七條第四項規定者，處政黨新臺幣二十萬元以上一百萬元以下罰鍰；經限期辦理而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第二十一條第一項、第三項規定，不為申報或不依法定方式申報，經主管機關通知其限期申報或補正；屆期未申報者，處政黨新臺幣一百萬元以上五百萬元以下罰鍰，未補正或經補正後仍不符規定者，處政黨新臺幣二十萬元以上一百萬元以下罰鍰；經限期辦理而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第十一條第二項規定者，處政黨新臺幣十萬元以上五十萬元以下罰鍰，經主管機關制止而不遵從者，並得按次處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 七 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法所處之罰鍰，經限期繳納，屆期仍不繳納者，主管機關得於第二十二條第一項規定應撥給政黨補助金款項內，逕予扣除抵充。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 29,
+     "end": 37,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行前已依人民團體法備案之政黨，其組織、章程及相關事項與本法規定不符者，應於本法施行後二年內依本法規定補正；屆期未補正者，經主管機關限期補正而不遵從或經補正後仍不符規定者，得廢止其備案。",
+     "items": []
+    },
+    {
+     "text": "本法施行前已依人民團體法立案之政治團體，應於本法施行後二年內依本法規定修正章程轉換為政黨；屆期未修正者，經主管機關限期修正而不遵從或經修正後仍不符規定者，得廢止其立案。",
+     "items": []
+    },
+    {
+     "text": "前項經廢止立案之政治團體，應予解散，其財產之清算，依本法第三十二條規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 33,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "32-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0020078",
+       "key": "43-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所定書、表及政黨標章電子檔格式，由主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公職人員選舉罷免法第四十三條第六項及人民團體法有關政黨之規定，自本法施行日起，不再適用。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0020010",
+       "key": "43-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

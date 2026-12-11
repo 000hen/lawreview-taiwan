@@ -1,0 +1,221 @@
+{
+ "pcode": "K0050008",
+ "name": "戡亂時期郵電抽查條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戡亂時期，為避免緊急危難，維持社會秩序起見，依據中華民國憲法第二",
+     "items": []
+    },
+    {
+     "text": "章第二十三條之規定，特制定本條例，施行郵電抽查。至戒嚴地區之郵電",
+     "items": []
+    },
+    {
+     "text": "檢查，仍依戒嚴法第十一條第四款辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "K0050008",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0070002",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各重要地方在發現有共匪份子潛伏活動，企圖擾亂地方治安，及其他不法",
+     "items": []
+    },
+    {
+     "text": "行為者，當地衛戍司令部，保安司令部，防守司令部等，或駐軍最高司令",
+     "items": []
+    },
+    {
+     "text": "部，依據情報，認為有實施郵電抽查之必要時。應會同當地最高行政機關",
+     "items": []
+    },
+    {
+     "text": "呈經隸屬之綏靖公署或剿匪總部，層轉行政院核准後實施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經行政院核准執行抽查任務之軍政機關，應將奉准之文件抄送當地郵電兩",
+     "items": []
+    },
+    {
+     "text": "局洽辦，並由行政院將核准之施檢單位隨時令知交通部轉飭當地郵電兩局",
+     "items": []
+    },
+    {
+     "text": "洽辦。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實施郵電抽查之範圍如左：",
+     "items": []
+    },
+    {
+     "text": "子  防護軍事機密之洩露。",
+     "items": []
+    },
+    {
+     "text": "丑  檢查擾亂金融及非法交易之電信。",
+     "items": []
+    },
+    {
+     "text": "寅  檢查企圖造謠惑眾、擾亂治安、破壞軍事、危害國家之電信及刊物。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "施檢單位對於違反第四條各款規定之郵電刊物，應分別送交當地主管機關",
+     "items": []
+    },
+    {
+     "text": "依法處理之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "K0050008",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "施檢人員如有違反本條例之規定者，受害人得報告主管機關依法懲辦。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "郵電兩局對於根據情報抽查郵電時，應有保守秘密之義務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

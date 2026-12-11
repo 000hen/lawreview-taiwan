@@ -1,64 +1,194 @@
 ---
 import IssueTable from "../../components/IssueTable.astro";
+import RefText from "../../components/RefText.astro";
 import Layout from "../../layouts/Layout.astro";
-import { KINDS, latest, lawCodes, lawPage, lawUrl, refLabel } from "../../lib/data";
+import { REF_STATUSES, citationsOf, latest, lawCodes, lawDoc, lawUrl, type Article } from "../../lib/data";
 
 export function getStaticPaths() {
   return lawCodes.map((pcode) => ({ params: { pcode } }));
 }
 
-const law = lawPage(Astro.params.pcode!);
+const law = lawDoc(Astro.params.pcode!);
 const issues = latest.issues.filter((i) => i.pcode === law.pcode);
-const sections = [
-  { title: "引用其他法規", groups: law.outgoing, from: law.name },
-  { title: "被其他法規引用", groups: law.incoming, from: null },
-];
+const issueById = new Map(issues.map((i) => [i.id, i]));
+const citations = citationsOf(law.pcode);
+const articleCount = law.body.filter((e) => e.type === "article").length;
+
+const headingLevel = (text: string) => text.match(/第\s*\S+\s*(編|章|節|款|目)/)?.[1] ?? "章";
+const refsAt = (article: Article, para: number, item: number, subitem: number) =>
+  article.refs.filter((r) => r.para === para && r.item === item && r.subitem === subitem);
 ---
 
 <Layout title={law.name}>
   <p class="muted">
-    {law.pcode}・{law.articles} 條{law.repealed && "・已廢止"}・<a href={lawUrl(law.pcode)}>全國法規資料庫原文</a>
+    {law.pcode}・{articleCount} 條{law.repealed && "・已廢止"}{!law.has_html && "・未取得項款結構，每行視為一項"}・<a
+      href={lawUrl(law.pcode)}>全國法規資料庫原文</a
+    >
   </p>
 
-  <h2>問題 {issues.length}</h2>
-  {issues.length > 0 && <IssueTable issues={issues} showLaw={false} />}
-
   {
-    sections.map((s) => (
-      <>
-        <h2>
-          {s.title} {s.groups.length}
-        </h2>
-        {s.groups.map((g) => (
-          <details>
-            <summary>
-              <a href={`/law/${g.pcode}/`}>{g.name}</a> <span class="muted">{g.refs.length}</span>
-            </summary>
-            <table>
-              <tbody>
-                {g.refs.map((r) => (
-                  <tr>
-                    <td>{s.from ? r.article : `${g.name} ${r.article}`}</td>
-                    <td>{refLabel(r.ref_text)}</td>
-                    <td class="muted">{KINDS[r.kind]}</td>
-                  </tr>
+    issues.length > 0 && (
+      <details>
+        <summary>問題 {issues.length}</summary>
+        <IssueTable issues={issues} showLaw={false} />
+      </details>
+    )
+  }
+
+  <div class="law">
+    {
+      law.body.map((entry) =>
+        entry.type === "heading" ? (
+          <h2 class={`heading level-${headingLevel(entry.text)}`}>{entry.text}</h2>
+        ) : (
+          <article id={`a-${entry.key}`} class:list={{ deleted: entry.deleted, pending: entry.pending }}>
+            <h3>
+              <a href={`#a-${entry.key}`}>{entry.label}</a>
+              {entry.pending && <span class="tag">尚未施行</span>}
+            </h3>
+            {entry.paragraphs.map((para, p) => (
+              <div class="para" id={`a-${entry.key}-${p + 1}`}>
+                {entry.paragraphs.length > 1 && <span class="no">{p + 1}</span>}
+                <p>
+                  <RefText
+                    text={para.text}
+                    refs={refsAt(entry, p + 1, 0, 0)}
+                    pcode={law.pcode}
+                    issues={issueById}
+                    idPrefix={`r-${entry.key}-${p + 1}`}
+                  />
+                </p>
+                {para.items.map((item, i) => (
+                  <div class="item" id={`a-${entry.key}-${p + 1}-${i + 1}`}>
+                    <p>
+                      <RefText
+                        text={item.text}
+                        refs={refsAt(entry, p + 1, i + 1, 0)}
+                        pcode={law.pcode}
+                        issues={issueById}
+                        idPrefix={`r-${entry.key}-${p + 1}-${i + 1}`}
+                      />
+                    </p>
+                    {item.subitems.map((sub, s) => (
+                      <p class="subitem">
+                        <RefText
+                          text={sub}
+                          refs={refsAt(entry, p + 1, i + 1, s + 1)}
+                          pcode={law.pcode}
+                          issues={issueById}
+                          idPrefix={`r-${entry.key}-${p + 1}-${i + 1}-${s + 1}`}
+                        />
+                      </p>
+                    ))}
+                  </div>
                 ))}
-              </tbody>
-            </table>
-          </details>
-        ))}
-      </>
+              </div>
+            ))}
+          </article>
+        ),
+      )
+    }
+  </div>
+
+  <h2>被引用 {citations.reduce((sum, group) => sum + group.length, 0)}</h2>
+  {
+    citations.map((group) => (
+      <details>
+        <summary>
+          <a href={`/law/${group[0].pcode}/`}>{group[0].name}</a> <span class="muted">{group.length}</span>
+        </summary>
+        <ul>
+          {group.map((c) => (
+            <li>
+              <a href={`/law/${c.pcode}/#a-${c.key}`}>{c.label}</a> {c.text}{" "}
+              {c.status !== "ok" && <span class={`reason-${c.status}`}>{REF_STATUSES[c.status]}</span>}
+            </li>
+          ))}
+        </ul>
+      </details>
     ))
   }
 </Layout>
 
 <style>
+  .law {
+    max-width: 48rem;
+    padding-left: 1.75rem;
+  }
+  .heading {
+    margin: 2rem 0 0.5rem;
+  }
+  .level-編 {
+    font-size: 1.25rem;
+  }
+  .level-章 {
+    font-size: 1.1rem;
+  }
+  .level-節,
+  .level-款,
+  .level-目 {
+    font-size: 1rem;
+    color: var(--muted);
+  }
+  article {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 1rem;
+  }
+  article:target {
+    background: #fff8dc;
+  }
+  h3 {
+    font-size: 0.95rem;
+    margin: 0 0 0.25rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: baseline;
+  }
+  h3 a {
+    color: var(--fg);
+  }
+  p {
+    margin: 0.15rem 0;
+    white-space: pre-line;
+  }
+  .para {
+    position: relative;
+  }
+  .no {
+    position: absolute;
+    left: -1.5rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.9;
+  }
+  .item {
+    padding-left: 2em;
+    text-indent: -2em;
+  }
+  .subitem {
+    padding-left: 2em;
+  }
+  .deleted {
+    color: var(--muted);
+  }
+  .pending {
+    border-left: 3px dashed var(--pending);
+    padding-left: 0.75rem;
+  }
+  .tag {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--pending);
+    border: 1px solid var(--pending);
+    border-radius: 0.25rem;
+    padding: 0 0.35rem;
+  }
   details {
     border-bottom: 1px solid var(--line);
     padding: 0.3rem 0;
   }
-  details table {
-    margin: 0.3rem 0 0.6rem 1rem;
-    width: calc(100% - 1rem);
+  details ul {
+    margin: 0.3rem 0 0.6rem;
   }
 </style>

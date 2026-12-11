@@ -1,0 +1,320 @@
+{
+ "pcode": "H0000012",
+ "name": "國立編譯館組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館隸屬於教育部，掌理關於學術文化書籍及教科圖書之編譯事務",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館編譯左列各項圖書：",
+     "items": []
+    },
+    {
+     "text": "一、關於本國文化之重要圖書。",
+     "items": []
+    },
+    {
+     "text": "二、關於世界學術之名著。",
+     "items": []
+    },
+    {
+     "text": "三、關於各國新近出版之科學書籍。",
+     "items": []
+    },
+    {
+     "text": "四、關於各級學校教科及參考圖書。",
+     "items": []
+    },
+    {
+     "text": "五、關於社會教育圖書。",
+     "items": []
+    },
+    {
+     "text": "六、關於學術名詞及其他工具用書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館承教育部之命，得審查左列圖書、儀器、標本：",
+     "items": []
+    },
+    {
+     "text": "一、關於學術專著。",
+     "items": []
+    },
+    {
+     "text": "二、關於教科及參考圖書。",
+     "items": []
+    },
+    {
+     "text": "三、關於社會教育圖書。",
+     "items": []
+    },
+    {
+     "text": "四、關於教科用標本、儀器及其他教育用具。",
+     "items": []
+    },
+    {
+     "text": "前項審查辦法，由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡國內學者自行編譯之圖書，合於第二條各款之規定，經國立編譯館審查",
+     "items": []
+    },
+    {
+     "text": "採用者，得由國立編譯館給予版稅酬金或獎金。",
+     "items": []
+    },
+    {
+     "text": "前項版稅酬金獎金規則，由國立編譯館擬訂，呈請教育部核定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000012",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館置館長一人，簡任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館置編纂十五人至二十五人，編審二十人至三十人，副編審二十",
+     "items": []
+    },
+    {
+     "text": "五人至三十五人，助理編審三十人至四十人，特約編審五人至十人，均由",
+     "items": []
+    },
+    {
+     "text": "館長聘任，呈報教育部備案；秘書一人，薦任；幹事、助理幹事各十人至",
+     "items": []
+    },
+    {
+     "text": "十五人，均委任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館得分組辦事，並得分設委員會，每組置主任一人，每委員會置",
+     "items": []
+    },
+    {
+     "text": "主任委員一人，均由編纂兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "館長綜理館務，秘書承館長之命，處理文書及其他交辦事務，組主任及委",
+     "items": []
+    },
+    {
+     "text": "員會主任委員分掌各該組會事務；編纂、編審、副編審、助理編審及特約",
+     "items": []
+    },
+    {
+     "text": "編審分擔各組、會指定之編譯、審查工作、幹事、助理幹事分任組會事務",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館於必要時，得呈准教育部，設各種專門委員會，聘請學術專家",
+     "items": []
+    },
+    {
+     "text": "充任委員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館設會計室，置會計主任一人，薦任；佐理員一人或二人，委任",
+     "items": []
+    },
+    {
+     "text": "；依法律之規定，辦理歲計、會計、統計事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館置人事管理員一人，助理員一人，均委任。依人事管理條例之",
+     "items": []
+    },
+    {
+     "text": "規定，掌理人事管理事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館因事務上之必要，得酌用雇員三十人至四十人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立編譯館辦事細則，由國立編譯館擬訂，呈請教育部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

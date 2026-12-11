@@ -1,0 +1,1088 @@
+{
+ "pcode": "B0010002",
+ "name": "民事訴訟法施行法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本施行法稱修正民事訴訟法者，謂中華民國五十七年一月九日修正後，公布施行之民事訴訟法。稱舊法者，謂修正民事訴訟法施行前之民事訴訟法及其他關於民事訴訟之法律。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "除本施行法別有規定外，修正民事訴訟法於其施行前發生之事項亦適用之。但因舊法所生之效力，不因此而受影響。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "郵務機構送達訴訟文書實施辦法，由司法院會同行政院訂定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法施行前繫屬之事件，其法院依修正民事訴訟法或舊法有管轄權者，為有管轄權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法新定期間之訴訟行為，而應於其施行之際為之者，其期間自修正民事訴訟法施行之日起算。但修正民事訴訟法施行前，審判長依舊法裁定之期間已進行者，依其期間。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法施行前，依舊法法定期間已進行者，其期間依舊法之所定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法施行前訴訟程序中斷、中止、休止，即本法所定當然停止、裁定停止、合意停止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法施行前所為之判決，依第四百六十六條所定不得上訴之額數，於修正民事訴訟法施行後有增加時，而依增加前之法令許之者，仍得上訴。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "466-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "上訴人有律師為訴訟代理人，或依書狀上之記載可認其明知上訴要件有欠缺者，法院得不行民事訴訟法第四百四十二條第二項及第四百四十四條第一項但書之程序。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 55,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "442-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 56,
+     "end": 66,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "444-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於民事訴訟法第一百六十二條所稱法院所在地之範圍，由司法院斟酌實際情形訂定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "162-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正民事訴訟法第五百條第三項、第五百五十二條第三項之規定，因於戰事不能於五年內起訴者，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "500-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "552-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "支付命令於中華民國一百零四年六月十五日修正之民事訴訟法督促程序編施行後確定者，適用修正後之規定；於施行前確定者，債務人仍得依修正前民事訴訟法第五百二十一條第二項規定提起再審之訴。",
+     "items": []
+    },
+    {
+     "text": "前項後段情形，債務人有債權人於督促程序所提出之證物係偽造或變造之情形，或債務人提出可受較有利益裁判之證物者，仍得向支付命令管轄法院提起再審之訴，並以原支付命令之聲請，視為起訴。",
+     "items": []
+    },
+    {
+     "text": "前項再審之訴應於民事訴訟法督促程序編修正施行後二年內為之，不受民事訴訟法第五百條之限制。本施行法施行起至無行為能力人或限制行為能力人成年後二年內均得為之。",
+     "items": []
+    },
+    {
+     "text": "前二項規定，債務人就已經清償之債務範圍，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 65,
+     "end": 80,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "521-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 31,
+     "end": 40,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "500-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010002",
+       "key": "12-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010002",
+       "key": "12-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百零六年五月二十六日修正之民事訴訟法第二百五十四條施行前，法院業發給已起訴之證明者，仍適用修正前之規定。",
+     "items": []
+    },
+    {
+     "text": "前項情形，訴訟標的非基於物權關係，或有修正之民事訴訟法第二百五十四條第九項但書、第十一項情形者，被告或利害關係人亦得依修正前民事訴訟法第二百五十四條第七項規定提出異議。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "254-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 37,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "254-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 62,
+     "end": 77,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "254-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010002",
+       "key": "13-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百零九年十二月三十日修正之民事訴訟法簡易訴訟程序施行前已繫屬之事件，其法院管轄權及審理程序依下列之規定：",
+     "items": [
+      {
+       "text": "一、未經終局裁判者，適用修正後之規定。",
+       "subitems": []
+      },
+      {
+       "text": "二、曾經終局裁判者，適用修正前之規定。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百零九年十二月三十日修正之民事訴訟法第一百三十三條第二項、第一百四十九條第五項、第二百四十九條之一、第四百四十四條第三項、第四項、第四百四十九條之一施行前已繫屬之事件，於該審級終結前，仍適用修正前之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "133-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 44,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "149-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 45,
+     "end": 54,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "249-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 55,
+     "end": 65,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "444-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 70,
+     "end": 79,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "449-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事訴訟法第一百十四條第一項裁定於中華民國一百十年五月三十一日修正之民事訴訟法第一百十四條之一施行前確定者，受救助人得於修正條文施行之日起三個月內，依修正條文第一項規定為聲請。",
+     "items": []
+    },
+    {
+     "text": "前項規定，受救助人就已清償訴訟費用之範圍，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "114-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 47,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "114-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0010002",
+       "key": "16-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國九十二年一月十四日修正之民事訴訟法第四百四十七條施行前，已繫屬於第二審之事件，於該審級終結前，仍適用修正前之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "447-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國九十二年一月十四日修正之民事訴訟法第四百六十九條之一及第四百七十條施行前，已經第二審法院判決之事件，仍適用修正前之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "469-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 31,
+     "end": 37,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "470-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百十二年十一月十四日修正之民事訴訟法第七十七條之二第二項、第七十七條之十九及第七十七條之二十二第二項施行前已繫屬之事件；第九十一條第一項、第三項施行前，法院為訴訟費用之裁判未確定其費用額，而該裁判有執行力之事件，仍適用修正前之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "77-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 42,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "77-19",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 43,
+     "end": 55,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "77-22",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 65,
+     "end": 73,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "91-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百十二年十一月十四日修正之民事訴訟法第九十條第二項施行時，訴訟不經裁判而終結已逾二十日之不變期間者，不適用修正後之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "90-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百十二年十一月十四日修正之民事訴訟法第七十七條之一第五項規定，於施行前所為之裁判，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "77-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本施行法自修正民事訴訟法施行之日施行。",
+     "items": []
+    },
+    {
+     "text": "民事訴訟法修正條文及本施行法修正條文，除另定施行日期者外，自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國九十二年一月十四日、九十二年六月六日修正之民事訴訟法，其施行日期由司法院定之。",
+     "items": []
+    },
+    {
+     "text": "中華民國九十八年六月十二日修正之民事訴訟法第四十五條之一、第五十條、第五十六條、第六十九條、第七十七條之十九、第五百七十一條、第五百七十一條之一、第五百九十六條至第六百二十四條之八及第九編第三章章名，自九十八年十一月二十三日施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國一百零七年五月二十二日修正之民事訴訟法，自公布後六個月施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國一百十年十一月二十三日修正之民事訴訟法，自一百十一年一月四日施行。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "45-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 29,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 39,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "56-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "69-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 54,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "77-19",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 55,
+     "end": 62,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "571-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 63,
+     "end": 72,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "571-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 73,
+     "end": 90,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0010001",
+       "key": "596-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0010001",
+       "key": "624-8",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
+    }
+   ]
+  }
+ ]
+}

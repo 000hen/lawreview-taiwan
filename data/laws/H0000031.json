@@ -1,0 +1,474 @@
+{
+ "pcode": "H0000031",
+ "name": "國立自然科學博物館組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立自然科學博物館 (以下簡稱本館) 隸屬教育部，掌理自然科學標本與",
+     "items": []
+    },
+    {
+     "text": "資料之蒐集、研究、典藏、展示及對大眾、各級學校自然科學教育之推廣",
+     "items": []
+    },
+    {
+     "text": "、協助等有關事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設左列各組，分別掌理有關事項，並得分科辦事：",
+     "items": []
+    },
+    {
+     "text": "一、動物學組：動物學標本與資料之蒐集、製作、研究、實驗及鑑定等事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "二、植物學組：植物學標本與資料之蒐集、製作、研究、實驗及鑑定等事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "三、地質學組：地質學標本與資料之蒐集、製作、研究、實驗及鑑定等事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "四、人類學組：人類學標本與資料之蒐集、製作、研究、實驗及鑑定等事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "五、典藏管理組：蒐藏品之入館、收藏、交換、維護等業務之統籌督導及",
+     "items": []
+    },
+    {
+     "text": "行政管理事項。",
+     "items": []
+    },
+    {
+     "text": "六、科學教育組：自然科學教育之研究、規劃、推廣、輔導與有關出版品",
+     "items": []
+    },
+    {
+     "text": "之編纂、印製及發行等事項。",
+     "items": []
+    },
+    {
+     "text": "七、展示組：自然科學展示題及劇場節目之規劃、設計、製作、儀器操作",
+     "items": []
+    },
+    {
+     "text": "、保養、維修及展示品管理等事項。",
+     "items": []
+    },
+    {
+     "text": "八、資訊組：自然科學各項蒐藏、研究、教育、圖書、營運等資料之分析",
+     "items": []
+    },
+    {
+     "text": "及處理等事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設秘書室，掌理營運企劃、公共服務、庶務、出納、營繕、機電、法",
+     "items": []
+    },
+    {
+     "text": "制、研考、文書、印信、票務、警衛及其他不屬於各組、室事項，並得分",
+     "items": []
+    },
+    {
+     "text": "科辦事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置館長一人，綜理館務，並指揮監督所屬人員，職務列簡任第十三職",
+     "items": []
+    },
+    {
+     "text": "等，必要時得比照獨立學院院長以上資格聘任；副館長二人，輔助館長處",
+     "items": []
+    },
+    {
+     "text": "理館務，職務列簡任第十二職等，其中一人得由研究員兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置主任秘書一人，職務列簡任第十一職等；組主任八人，職務列薦任",
+     "items": []
+    },
+    {
+     "text": "第九職等至簡任第十職等，其中組主任六人得由研究員或副研究員兼任；",
+     "items": []
+    },
+    {
+     "text": "科長十人，職務列薦任第九職等；秘書二人、技正二人、分析師一人，職",
+     "items": []
+    },
+    {
+     "text": "務均列薦任第八職等至第九職等；專員六人至八人，職務列薦任第七職等",
+     "items": []
+    },
+    {
+     "text": "至第八職等；設計師二人、管理師二人，職務均列薦任第六職等至第八職",
+     "items": []
+    },
+    {
+     "text": "等；導覽員六人至八人，職務列委任第五職等，其中四人得列薦任第六職",
+     "items": []
+    },
+    {
+     "text": "等至第八職等；技士十九人至二十三人，組員十九人至二十一人，職務均",
+     "items": []
+    },
+    {
+     "text": "列委任第五職等或薦任第六職等至第七職等；設計員一人，助理設計師一",
+     "items": []
+    },
+    {
+     "text": "人，助理操作師一人，護士一人，職務均列委任第四職等至第五職等；辦",
+     "items": []
+    },
+    {
+     "text": "事員七人至九人，職務列委任第三職等至第五職等；書記二人至四人，職",
+     "items": []
+    },
+    {
+     "text": "務列委任第一職等至第三職等。",
+     "items": []
+    },
+    {
+     "text": "前項導覽員得依教育人員任用條例規定聘任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館置研究員、副研究員四十七人；助理研究員、研究助理五十三人，均",
+     "items": []
+    },
+    {
+     "text": "依教育人員任用條例規定聘任之。",
+     "items": []
+    },
+    {
+     "text": "本館動物學組主任、植物學組主任、地質學組主任、人類學組主任、科學",
+     "items": []
+    },
+    {
+     "text": "教育組主任、展示組主任，得由研究員、副研究員兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設人事室，置主任一人，職務列薦任第九職等，依法辦理人事管理事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設會計室，置會計主任一人，職務列薦任第九職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計事項，並兼辦統計事項；其餘所需工作人員，就本條例所定員額內派",
+     "items": []
+    },
+    {
+     "text": "充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館設政風室，置主任一人，職務列薦任第九職等，依法辦理政風事項；",
+     "items": []
+    },
+    {
+     "text": "其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四條、第五條、第七條至第九條所定列有官等、職等人員，其職務所適",
+     "items": []
+    },
+    {
+     "text": "用之職系，依公務人員任用法第八條之規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000031",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000031",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 15,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000031",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "H0000031",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館因應業務需要，得依聘用人員聘用條例聘用專業人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館因業務需要得設諮詢委員會，並聘請學者專家為顧問。",
+     "items": []
+    },
+    {
+     "text": "前項委員會之委員及顧問均為無給職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館因應業務需要，得在各地經報准後設立各類研究及服務中心；所需工",
+     "items": []
+    },
+    {
+     "text": "作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本館辦事細則，由本館擬訂，報請教育部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，由行政院以命令定之。",
+     "items": []
+    },
+    {
+     "text": "本條例修正條文自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

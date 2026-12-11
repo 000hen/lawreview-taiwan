@@ -1,0 +1,122 @@
+{
+ "pcode": "F0000082",
+ "name": "榮民總醫院組織通則",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國軍退除役官兵輔導委員會為辦理退除役官兵之就醫保健、社會醫療服務、醫事人員訓練及醫學研究發展業務，特設各榮民總醫院；其名稱以加冠所在地地名為原則。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮民總醫院掌理下列事項：",
+     "items": [
+      {
+       "text": "一、退除役官兵之就醫及保健。",
+       "subitems": []
+      },
+      {
+       "text": "二、一般民眾之就醫及保健。",
+       "subitems": []
+      },
+      {
+       "text": "三、醫療專業之研究及教學訓練。",
+       "subitems": []
+      },
+      {
+       "text": "四、與醫療及研究機構之醫學醫務合作。",
+       "subitems": []
+      },
+      {
+       "text": "五、身心障礙之醫護重建。",
+       "subitems": []
+      },
+      {
+       "text": "六、所屬醫療機構之督導、協調及推動。",
+       "subitems": []
+      },
+      {
+       "text": "七、其他有關醫療業務及經營管理相關事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮民總醫院置院長一人，由師（一）級之醫師兼任；副院長二人至五人，由師（一）級之相關醫事人員兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮民總醫院置主任秘書，職務列簡任第十職等至第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮民總醫院各職稱之官等職等或級別及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,979 @@
+{
+ "pcode": "B0000002",
+ "name": "民法總則施行法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民事在民法總則施行前發生者，除本施行法有特別規定外，不適用民法總則之規定，其在修正前發生者，除本施行法有特別規定外，亦不適用修正後之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外國人於法令限制內，有權利能力。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則第八條、第九條及第十一條之規定，於民法總則施行前失蹤者，亦適用之。",
+     "items": []
+    },
+    {
+     "text": "民法總則施行前已經過民法總則第八條所定失蹤期間者，得即為死亡之宣告，並應以民法總則施行之日為失蹤人死亡之時。",
+     "items": []
+    },
+    {
+     "text": "修正之民法總則第八條之規定，於民法總則施行後修正前失蹤者，亦適用之。但於民法總則修正前，其情形已合於修正前民法總則第八條之規定者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 57,
+     "end": 60,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-1",
+   "label": "第3條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國一百零九年十二月二十五日修正之民法第十二條及第十三條，自一百十二年一月一日施行。",
+     "items": []
+    },
+    {
+     "text": "於中華民國一百十二年一月一日前滿十八歲而於同日未滿二十歲者，自同日起為成年。",
+     "items": []
+    },
+    {
+     "text": "於中華民國一百十二年一月一日未滿二十歲者，於同日前依法令、行政處分、法院裁判或契約已得享有至二十歲或成年之權利或利益，自同日起，除法律另有規定外，仍得繼續享有該權利或利益至二十歲。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則施行前，有民法總則第十四條所定之原因，經聲請有關機關立案者，如於民法總則施行後三個月內向法院聲請宣告禁治產者，自立案之日起，視為禁治產人。",
+     "items": []
+    },
+    {
+     "text": "民法總則中華民國九十七年五月二日修正之條文施行前，已為禁治產宣告者，視為已為監護宣告；繫屬於法院之禁治產事件，其聲請禁治產宣告者，視為聲請監護宣告；聲請撤銷禁治產宣告者，視為聲請撤銷監護宣告；並均於修正施行後，適用修正後之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-1",
+   "label": "第4條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法規定之禁治產或禁治產人，自民法總則中華民國九十七年五月二日修正之條文施行後，一律改稱為監護或受監護宣告之人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-2",
+   "label": "第4條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中華民國九十七年五月二日修正之民法總則第十四條至第十五條之二之規定，自公布後一年六個月施行。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0000001",
+       "key": "15-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依民法總則之規定，設立法人須經許可者，如在民法總則施行前已得主管機關之許可，得於民法總則施行後三個月內聲請登記為法人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則施行前具有財團及以公益為目的社團之性質而有獨立財產者，視為法人，其代表人應依民法總則第四十七條或第六十條之規定作成書狀，自民法總則施行後六個月內聲請主管機關審核。",
+     "items": []
+    },
+    {
+     "text": "前項書狀所記載之事項，若主管機關認其有違背法令或為公益上之必要，應命其變更。",
+     "items": []
+    },
+    {
+     "text": "依第一項規定經核定之書狀，與章程有同一效力。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 51,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "47-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 52,
+     "end": 56,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "60-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依前條規定經主管機關核定者，其法人之代表人，應於核定後二十日內，依民法總則第四十八條或第六十一條之規定，聲請登記。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 37,
+     "end": 42,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "48-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 43,
+     "end": 48,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第六條所定之法人，如未備置財產目錄、社員名簿者，應於民法總則施行後速行編造。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第六條至第八條之規定，於祠堂、寺廟及以養贍家族為目的之獨立財產，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0000002",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依民法總則規定法人之登記，其主管機關為該法人事務所所在地之法院。",
+     "items": []
+    },
+    {
+     "text": "法院對於已登記之事項，應速行公告，並許第三人抄錄或閱覽。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外國法人，除依法律規定外，不認許其成立。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經認許之外國法人，於法令限制內，與同種類之我國法人有同一之權利能力。",
+     "items": []
+    },
+    {
+     "text": "前項外國法人，其服從我國法律之義務，與我國法人同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "12-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外國法人在我國設事務所者，準用民法總則第三十條、第三十一條、第四十五條、第四十六條、第四十八條、第五十九條、第六十一條及前條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "30-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 29,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 30,
+     "end": 35,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "45-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 36,
+     "end": 41,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "46-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 42,
+     "end": 47,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "48-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 48,
+     "end": 53,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 54,
+     "end": 59,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 60,
+     "end": 62,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依前條所設之外國法人事務所，如有民法總則第三十六條所定情事，法院得撤銷之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "36-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未經認許其成立之外國法人，以其名義與他人為法律行為者，其行為人就該法律行為應與該外國法人負連帶責任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則施行前，依民法總則之規定，消滅時效業已完成，或其時效期間尚有殘餘不足一年者，得於施行之日起，一年內行使請求權，但自其時效完成後，至民法總則施行時，已逾民法總則所定時效期間二分之一者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則第七十四條第二項、第九十條、第九十三條之撤銷權，準用前條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "74-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "90-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "93-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 30,
+     "end": 32,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000002",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法總則施行前之法定消滅時效已完成者，其時效為完成。",
+     "items": []
+    },
+    {
+     "text": "民法總則施行前之法定消滅時效，其期間較民法總則所定為長者，適用舊法，但其殘餘期間，自民法總則施行日起算較民法總則所定時效期間為長者，應自施行日起，適用民法總則。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本施行法自民法總則施行之日施行。",
+     "items": []
+    },
+    {
+     "text": "民法總則修正條文及本施行法修正條文之施行日期，除另定施行日期者外，自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

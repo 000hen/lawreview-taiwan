@@ -1,0 +1,261 @@
+{
+ "pcode": "D0020047",
+ "name": "鄉鎮民代表選舉條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣公民年滿二十五歲，經鄉鎮民代表候選人試驗檢覈及格者，得被選為鄉",
+     "items": []
+    },
+    {
+     "text": "鎮民代表會代表。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列各款人員停止其被選舉權。",
+     "items": []
+    },
+    {
+     "text": "一、現任本鄉鎮區域內之公職人員。",
+     "items": []
+    },
+    {
+     "text": "二、服役軍人或警察。",
+     "items": []
+    },
+    {
+     "text": "三、現在學校之肄業生。",
+     "items": []
+    },
+    {
+     "text": "前項第一款之限制，於各級學校校長不適用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鄉鎮民代表之選舉，由各保保長在本保召集保民大會舉行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉事務，由本鄉鎮公所指導各保保長辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各保選舉日期及時間，應於選舉前五日，由鄉鎮長分別在各該保保辦公處",
+     "items": []
+    },
+    {
+     "text": "公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉票應由鄉鎮公所製定，並加蓋鄉鎮公所圖記，分發各保備用，其式樣",
+     "items": []
+    },
+    {
+     "text": "依附表之所定。",
+     "items": []
+    },
+    {
+     "text": "各保選舉人例選舉場所後，應簽名於選舉人名簿，按簽名人數發給選舉票",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉用無記名單記式。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票完華後，應即當場開票。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人預錩票數較多者定之，票數相同，以抽籤定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉完畢後，應由鄉鎮公所指導保長，將當選人姓名、年齡、資歷、所得",
+     "items": []
+    },
+    {
+     "text": "票數，連同選舉人名簿、選舉票、選舉經過，送請鄉鎮長彙報縣政府，由",
+     "items": []
+    },
+    {
+     "text": "縣長確定各保當選人候補當選人後，公布其姓名及所得票數，並通知當選",
+     "items": []
+    },
+    {
+     "text": "人候補當選人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人願否應選，應於接到通知書三日內答覆，逾期不簽覆，視為願應選",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "當選人不願應選時，即以得票次多數之候補當選人遞補。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人願應選後，應由縣政府將當選人姓名列冊彙報省政府備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人證書，由縣政府發給，其式樣依附表之所定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

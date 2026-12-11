@@ -1,0 +1,352 @@
+{
+ "pcode": "D0000051",
+ "name": "內政部兒童局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依兒童福利法第六條第二項及內政部組織法第八條之一規定制定之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "D0050002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 27,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "D0000001",
+       "key": "8-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "內政部兒童局 (以下簡稱本局) 掌理下列事項︰",
+     "items": []
+    },
+    {
+     "text": "一、兒童福利法規及政策之研擬事項。",
+     "items": []
+    },
+    {
+     "text": "二、地方兒童福利行政之監督及指導事項。",
+     "items": []
+    },
+    {
+     "text": "三、兒童福利工作之研究及實驗事項。",
+     "items": []
+    },
+    {
+     "text": "四、兒童福利事業之策劃與獎助及評鑑之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "五、兒童心理衛生及犯罪預防之計劃事項。",
+     "items": []
+    },
+    {
+     "text": "六、特殊兒童輔導、重建之規劃事項。",
+     "items": []
+    },
+    {
+     "text": "七、兒童福利專業人員之規劃訓練事項。",
+     "items": []
+    },
+    {
+     "text": "八、兒童福利機構設置標準之審核事項。",
+     "items": []
+    },
+    {
+     "text": "九、國際兒童福利業務之聯繫及合作事項。",
+     "items": []
+    },
+    {
+     "text": "十、兒童之母語及母語文化教育事項。",
+     "items": []
+    },
+    {
+     "text": "十一、有關兒童福利法令之宣導及推廣事項。",
+     "items": []
+    },
+    {
+     "text": "十二、其他全國性兒童福利之策劃、委辦、督導及與家庭有關之兒童福利",
+     "items": []
+    },
+    {
+     "text": "事項。",
+     "items": []
+    },
+    {
+     "text": "前項第五款、第六款、第十款所定事項，由行政院衛生署、法務部、教育",
+     "items": []
+    },
+    {
+     "text": "部會同本局辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設綜合規劃組、福利服務組、保護重建組、托育服務組，分別掌理前",
+     "items": []
+    },
+    {
+     "text": "條所列事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設秘書室，掌理文書、印信、出納、庶務、議事、編印及其他不屬於",
+     "items": []
+    },
+    {
+     "text": "各組、室事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，職務列簡任第十一職等至第十二職等，綜理局務，並指",
+     "items": []
+    },
+    {
+     "text": "揮監督所屬人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置主任秘書一人，職務列簡任第十職等；組長四人，室主任一人，職",
+     "items": []
+    },
+    {
+     "text": "務列薦任第九職等；視察一人，職務列薦任第八職等至第九職等；專員十",
+     "items": []
+    },
+    {
+     "text": "人，職務列薦任第七職等至第八職等；設計師一人，職務列薦任第六職等",
+     "items": []
+    },
+    {
+     "text": "至第八職等；科員十一人，職務列委任第五職等或薦任第六職等至第七職",
+     "items": []
+    },
+    {
+     "text": "等；辦事員二人，職務列委任第三職等至第五職等；書記一人，職務列委",
+     "items": []
+    },
+    {
+     "text": "任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設人事室，置主任一人，職務列薦任第八職等，依法辦理人事管理事",
+     "items": []
+    },
+    {
+     "text": "項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設會計室，置會計主任一人，職務列薦任第八職等，依法辦理歲計、",
+     "items": []
+    },
+    {
+     "text": "會計及統計事項；其餘所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條至第八條所定列有官等、職等人員，其職務所適用之職系，依公務",
+     "items": []
+    },
+    {
+     "text": "人員任用法第八條規定，就有關職系選用之。",
+     "items": []
+    },
+    {
+     "text": "本局組長以上之人員及視察、三分之二以上之科長、二分之一以上之專員",
+     "items": []
+    },
+    {
+     "text": "，應具社會工作專業之資格。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0000051",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0000051",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局辦事細則，由本局擬訂，報請內政部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

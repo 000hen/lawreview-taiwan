@@ -1,0 +1,393 @@
+{
+ "pcode": "A0040011",
+ "name": "縣行政人員任用條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員之任用，除法律另有規定外，依本條例行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱之縣行政人員，為左列各種：",
+     "items": []
+    },
+    {
+     "text": "一、縣政府秘書。",
+     "items": []
+    },
+    {
+     "text": "二、縣政府科長或局長。",
+     "items": []
+    },
+    {
+     "text": "三、縣政府科員。",
+     "items": []
+    },
+    {
+     "text": "四、縣政府技術人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣政府科長或局長，應就具有左列各款資格之一，並具有與其所任職務相",
+     "items": []
+    },
+    {
+     "text": "當之學識或經驗者任用之：",
+     "items": []
+    },
+    {
+     "text": "一、經普通考試及格，或與普通考試相當之特種考試及格，曾任委任職一",
+     "items": []
+    },
+    {
+     "text": "年以上者。",
+     "items": []
+    },
+    {
+     "text": "二、經相當於普通考試之考試覆核及格，曾任委任職一年以上者。",
+     "items": []
+    },
+    {
+     "text": "三、現任或曾任委任職一年以上，經甄別審查或考績合格者。",
+     "items": []
+    },
+    {
+     "text": "四、現任或曾任縣政府科員，繼續服務三年以上而成績優良者。",
+     "items": []
+    },
+    {
+     "text": "五、曾於普通考試舉行前，在內政部備案之各省縣政訓練機關畢業，並曾",
+     "items": []
+    },
+    {
+     "text": "任委任職一年以上者。",
+     "items": []
+    },
+    {
+     "text": "六、曾在主管教育機關認可之專科以上學校畢業，並曾任委任職一年以上",
+     "items": []
+    },
+    {
+     "text": "者。",
+     "items": []
+    },
+    {
+     "text": "七、曾致力國民革命五年以上而有成績，經證明屬實，並曾在主管教育機",
+     "items": []
+    },
+    {
+     "text": "關認可之中等以上學校畢業者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣政府科員，應就具有左列各款資格之一，並具有與其所任職務相當之學",
+     "items": []
+    },
+    {
+     "text": "識或經驗者任用之：",
+     "items": []
+    },
+    {
+     "text": "一、具有第三條各款資格之一者。",
+     "items": []
+    },
+    {
+     "text": "二、經普通考試及格，或與普通考試相當之特種考試及格者。",
+     "items": []
+    },
+    {
+     "text": "三、經相當於普通考試之考試覆核及格者。",
+     "items": []
+    },
+    {
+     "text": "四、曾致力國民革命五年以上而有成績，經證明屬實，並有相當學識者。",
+     "items": []
+    },
+    {
+     "text": "五、現充或曾充縣政府辦事員或書記，繼續服務三年以上，而成績優良者",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "六、曾在主管教育機關認可之中等以上學校畢業，並曾任行政事務一年以",
+     "items": []
+    },
+    {
+     "text": "上者。",
+     "items": []
+    },
+    {
+     "text": "七、曾任小學教職員二年以上者。",
+     "items": []
+    },
+    {
+     "text": "八、曾辦地方自治二年以上，確著成績，並有相當之學識者。",
+     "items": []
+    },
+    {
+     "text": "九、於普通考試舉行前，在內政部備案之各省縣政訓練機關畢業者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0040011",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣政府專門技術人員之任用，適用技術人員任用條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員應就考試及格分發人員儘先任用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員之敘俸，由各省政府參照委任職公務員俸給之規定，酌量地方",
+     "items": []
+    },
+    {
+     "text": "情形，分別擬訂，呈請內政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第三條及第四條規定任用之各種縣行政人員，其資格之審查，銓敘部得",
+     "items": []
+    },
+    {
+     "text": "委託各該省政府組織之公務員任用資格審查委員會辦理之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0040011",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0040011",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員由縣長遴選合格人員，呈請省政府委任之。",
+     "items": []
+    },
+    {
+     "text": "秘書由縣長呈請省政府任免之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員應就本縣合格人員儘先任用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省政府委任各種縣行政人員，應按月列表彙報內政部、銓敘部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣行政人員經考試合格依法任用者，非依法律不得停職或免職。但違法或",
+     "items": []
+    },
+    {
+     "text": "失職者，得由縣長先令停職，派員暫行代理，仍呈省政府核准，依法交付",
+     "items": []
+    },
+    {
+     "text": "懲戒。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所未規定事項，適用公務員任用法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

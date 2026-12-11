@@ -1,26 +1,57 @@
 ---
-import IssueTable from "../components/IssueTable.astro";
+import IssueGroups from "../components/IssueGroups.astro";
 import Layout from "../layouts/Layout.astro";
-import { diff, latest, previous } from "../lib/data";
+import { KINDS, REASONS, latest, latestChanges, latestDiff, statusOf, type Kind, type Reason } from "../lib/data";
 
-const added = diff ? latest.issues.filter((i) => diff.added.includes(i.id)) : [];
-const resolved = diff && previous ? previous.issues.filter((i) => diff.resolved.includes(i.id)) : [];
+const { stats, issues } = latest;
+const kinds = Object.keys(KINDS) as Kind[];
+const reasons = Object.keys(REASONS) as Reason[];
+const checked = kinds.reduce((sum, kind) => sum + stats.by_kind[kind].checked, 0);
+const reasonCount = (reason: Reason) => issues.filter((i) => i.reason === reason).length;
+
+const changedLaws = latestChanges?.laws ?? [];
+const changedArticles = changedLaws.reduce((sum, law) => sum + law.articles.length, 0);
+
+const confirmed = issues.filter((i) => statusOf(i) === "confirmed");
+const pending = issues.filter((i) => statusOf(i) === "unreviewed" && i.reason !== "unparsed");
 ---
 
-<Layout title={`${latest.snapshot} 差異`}>
+<Layout title="總覽">
+  <p>
+    這裡列出台灣現行法律中，條文引用指向不存在、已刪除或尚未施行條文的地方，供公開審查。結果由程式自動比對，可能有誤，不是法律意見。
+  </p>
+
+  <div class="stats">
+    <div><strong>{stats.current.toLocaleString()}</strong><span>現行法規（共 {stats.laws.toLocaleString()} 部）</span></div>
+    <div><strong>{checked.toLocaleString()}</strong><span>檢查的引用</span></div>
+    {kinds.map((kind) => (
+      <div><strong>{stats.by_kind[kind].checked.toLocaleString()}</strong><span>{KINDS[kind]}引用</span></div>
+    ))}
+  </div>
+  <div class="stats">
+    <div><strong><a href="/issues/?all=on">{issues.length}</a></strong><span>問題</span></div>
+    {reasons.map((reason) => (
+      <div>
+        <strong class={`reason-${reason}`}>{reasonCount(reason)}</strong><span>{REASONS[reason]}</span>
+      </div>
+    ))}
+  </div>
+
+  <h2>本月變化（資料日期 {latest.source_date}）</h2>
   {
-    diff ? (
-      <>
-        <p class="muted">與 {previous?.snapshot} 相比；現有問題共 {latest.issues.length} 筆。</p>
-        <h2>新增 {diff.counts.added}</h2>
-        {added.length > 0 && <IssueTable issues={added} />}
-        <h2>已解決 {diff.counts.resolved}</h2>
-        {resolved.length > 0 && <IssueTable issues={resolved} />}
-      </>
+    latestChanges?.baseline || !latestChanges ? (
+      <p>這是第一份快照，作為之後每月比較的基準。</p>
     ) : (
       <p>
-        這是第一份快照，沒有可比較的前一份。現有問題 <a href="/issues/">{latest.issues.length} 筆</a>。
+        修正 {changedLaws.length} 部法規、{changedArticles} 條；問題新增 {latestDiff?.counts.added ?? "–"} 筆、解決{" "}
+        {latestDiff?.counts.resolved ?? "–"} 筆。<a href={`/changes/${latest.snapshot}/`}>看修正內容</a>
       </p>
     )
   }
+
+  <h2>已確認的錯誤 {confirmed.length}</h2>
+  <IssueGroups issues={confirmed} />
+
+  <h2>待審的問題 {pending.length}</h2>
+  <IssueGroups issues={pending} />
 </Layout>

@@ -1,0 +1,285 @@
+{
+ "pcode": "F0040033",
+ "name": "後備軍人召集優待條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為保障後備軍人接受召集之相關權益，增加後備軍人召集期間優惠及福利措施，並減少召集期間對機關（構）、事業單位、學校、法人、團體營運之衝擊，特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例之主管機關為國防部。",
+     "items": []
+    },
+    {
+     "text": "本條例所定事項，涉及各目的事業主管機關職掌者，由各目的事業主管機關辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所定召集，為依兵役法或其他法律，接受教育召集及臨時召集入營服現役達一定期間以上者。",
+     "items": []
+    },
+    {
+     "text": "前項臨時召集，以後備軍人應兵役法第三十七條第二款所定平時為現役補缺之召集為限。但依法志願再服現役者，不適用之。",
+     "items": []
+    },
+    {
+     "text": "第一項所定一定期間，由國防部視軍事需要公告之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0040001",
+       "key": "37-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040033",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人志願參加召集、接受教育召集或臨時召集入營，並完成訓練合計達五次者，應自第五次起，每次完成訓練後，由召訓機關或部隊發給召集獎金。",
+     "items": []
+    },
+    {
+     "text": "前項召集獎金之核發對象、條件、金額、認定基準、志願參加召集程序及其他相關事項之辦法，由國防部擬訂，報請行政院核定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040033",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人自當年度解除召集之日起一年內，持全民健康保險憑證及解除召集證明書至國軍醫療院所就醫，得享有免掛號費之優惠。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人於前條所定期間內，得憑解除召集證明書至國防部福利事業管理處所屬福利站購物及社團法人中華民國軍人之友社所屬國軍英雄館自費住宿。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040033",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "後備軍人接受召集期間，其所屬機關（構）、事業單位、學校、法人、團體應給予公假，薪資照給。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "機關（構）、事業單位、學校、法人、團體給付員工依前條規定請假期間之薪資，得就該薪資金額之百分之一百五十，自申報當年度所得稅之所得額中減除。但該薪資金額已適用其他法律規定之租稅優惠者，不適用之。",
+     "items": []
+    },
+    {
+     "text": "前項本文請假期間、員工、給付薪資金額範圍、所得額範圍與減除方式、申請期限、申請程序、應檢附之證明文件及其他相關事項之辦法，由主管機關會同財政部定之。",
+     "items": []
+    },
+    {
+     "text": "第一項租稅優惠實施，年限為八年；其年限屆期前半年，行政院得視情況延長一次，並以八年為限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 26,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040033",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040033",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所需經費，由國防部及各目的事業主管機關編列預算支應。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自中華民國一百十一年一月一日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

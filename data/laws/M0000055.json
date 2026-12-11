@@ -1,0 +1,134 @@
+{
+ "pcode": "M0000055",
+ "name": "農業部農田水利署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理農田水利業務，特設農田水利署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、農田水利政策與法規之規劃、研擬、協調、執行及推動。",
+       "subitems": []
+      },
+      {
+       "text": "二、農田水利事業灌溉管理組織設置、監督、輔導與管理規章之研擬及推動。",
+       "subitems": []
+      },
+      {
+       "text": "三、農田水利之研究及國際交流。",
+       "subitems": []
+      },
+      {
+       "text": "四、農田水利事業作業基金使用、收益、處分、保管制度之研擬、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、農田水利資源調查之規劃、推動及協調。",
+       "subitems": []
+      },
+      {
+       "text": "六、農業灌溉水源工程之規劃、執行及推動。",
+       "subitems": []
+      },
+      {
+       "text": "七、農田水利災害防救業務之規劃、執行及推動。",
+       "subitems": []
+      },
+      {
+       "text": "八、農田灌溉、農田排水與農地重劃完成地區等農業工程更新改善計畫之規劃、督導、執行及推動。",
+       "subitems": []
+      },
+      {
+       "text": "九、農業灌溉水質管理、農業灌溉用水之調度與協調、農田水利設施維護與管理之規劃、執行、推動及督導。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關農田水利事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

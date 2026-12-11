@@ -1,0 +1,879 @@
+{
+ "pcode": "D0020034",
+ "name": "墳墓設置管理條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "墳墓之設置及管理，依本條例規定；本條例未規定者，適用其他法律規定",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱墳墓，包括公墓及私人墳墓。",
+     "items": []
+    },
+    {
+     "text": "前項所稱公墓，係指公立或私立供公眾營葬之公共設施；所稱私人墳墓，",
+     "items": []
+    },
+    {
+     "text": "係指私人報經主管機關核准營葬或在私有土地上設置，供特定人營葬之設",
+     "items": []
+    },
+    {
+     "text": "施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱主管機關：在中央為內政部；在直轄市為直轄市政府；在縣 (",
+     "items": []
+    },
+    {
+     "text": "市) 為縣 (市) 政府；在鄉 (鎮、市) 為鄉 (鎮、市) 公所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 墳墓設置"
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市、縣 (市) 政府及鄉 (鎮、市) 公所應於轄區內或轄區外選擇適當",
+     "items": []
+    },
+    {
+     "text": "地點，依本條例之規定，設置公立公墓。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私人或團體得設置私立公墓。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設置公墓，應備具左列文件報請直轄市、縣 (市) 主管機關核准；其由直",
+     "items": []
+    },
+    {
+     "text": "轄市、縣 (市) 主管機關設置者，應報請中央主管機關備查：",
+     "items": []
+    },
+    {
+     "text": "一、設置地點位置圖。",
+     "items": []
+    },
+    {
+     "text": "二、設置範圍之地籍圖。",
+     "items": []
+    },
+    {
+     "text": "三、配置圖說。",
+     "items": []
+    },
+    {
+     "text": "四、經費、概算。",
+     "items": []
+    },
+    {
+     "text": "五、管理辦法及收費標準。",
+     "items": []
+    },
+    {
+     "text": "六、無妨礙區域計畫、都市計畫證明書。",
+     "items": []
+    },
+    {
+     "text": "七、土地權利證明或使用同意書及地籍謄本。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設置公墓或擴充墓地，應選擇不影響水土保持、不破壞自然景觀、不妨礙",
+     "items": []
+    },
+    {
+     "text": "耕作、軍事設施、公共衛生或其他公共利益之適當地點為之。與左列第一",
+     "items": []
+    },
+    {
+     "text": "款地點距離不得少於一千公尺，與其餘各款地點距離不得少於五百公尺：",
+     "items": []
+    },
+    {
+     "text": "一  公共飲水井或飲用水之水源地。",
+     "items": []
+    },
+    {
+     "text": "二  學校、醫院、幼稚園、托兒所暨戶口繁盛區或其他公共場所。",
+     "items": []
+    },
+    {
+     "text": "三  河川。",
+     "items": []
+    },
+    {
+     "text": "四  工廠、礦場、貯藏或製造爆炸物之場所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第四條所設置之公墓及其對外通道之用地，得依土地法規定徵收。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓應有左列設施：",
+     "items": []
+    },
+    {
+     "text": "一  對外通道。",
+     "items": []
+    },
+    {
+     "text": "二  公共衛生設備。",
+     "items": []
+    },
+    {
+     "text": "三  排水系統。",
+     "items": []
+    },
+    {
+     "text": "四  墓道。",
+     "items": []
+    },
+    {
+     "text": "五  公墓標誌。",
+     "items": []
+    },
+    {
+     "text": "六  停車場。",
+     "items": []
+    },
+    {
+     "text": "七  其他必要之設施，並多植花木，力求美化環境。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓內應依地形劃分墓區，每區內劃定若干墓基，編定墓基號次，每一墓",
+     "items": []
+    },
+    {
+     "text": "基面積不得超過十六平方公尺。但兩棺以上合葬者，每棺得放寬十平方公",
+     "items": []
+    },
+    {
+     "text": "尺。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓埋葬棺木時，其棺面應深入地面七十公分以下，傳染病死亡者，應在",
+     "items": []
+    },
+    {
+     "text": "一公尺二十公分以下，墓頂至高不得超過地面一公尺五十公分，墓穴並應",
+     "items": []
+    },
+    {
+     "text": "嚴密封固。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓費用收取標準及方式，由直轄市、縣 (市) 主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓之設置，應由直轄市、縣 (市) 主管機關將公墓名稱、地點、所屬區",
+     "items": []
+    },
+    {
+     "text": "域暨設置者之名稱或姓名公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "私人墳墓之設置，應報請當地主管機關核准，其應備文件及地點之選擇，",
+     "items": []
+    },
+    {
+     "text": "依第六條第一款、第六款、第七款及第七條之規定。每一墓基面積不得超",
+     "items": []
+    },
+    {
+     "text": "過第十條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 墳墓管理"
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市及縣 (市) 政府得設公墓管理機構。鄉 (鎮、市) 公所得置公墓管",
+     "items": []
+    },
+    {
+     "text": "理員 (人) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "墳墓非經當地主管機關核發埋 (火) 葬許可證者，不得收葬。",
+     "items": []
+    },
+    {
+     "text": "申請埋 (火) 葬許可證者，應檢附死亡證明書二份。當地主管機關除留存",
+     "items": []
+    },
+    {
+     "text": "一份外，並應以一份函送當地衛生主管機關備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "墳墓內棺柩或屍體，非經當地主管機關之核准不得起掘。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓內之無主墳墓，管理機構或管理員 (人) ，因更新、管理需要，得報",
+     "items": []
+    },
+    {
+     "text": "經直轄市、縣 (市) 主管機關之許可，起掘火葬或安置於靈 (納) 骨堂 (",
+     "items": []
+    },
+    {
+     "text": "塔) 內。並應於起掘三個月前公告，必要時，得縮短為一個月。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "骨灰或骨骸安置於靈 (納) 骨堂 (塔) 內者，減免收費；其標準及方式，",
+     "items": []
+    },
+    {
+     "text": "由直轄市、縣 (市) 主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓得依本條例之規定更新之。其一部或全部因地形變更或其他特殊情形",
+     "items": []
+    },
+    {
+     "text": "必須遷移者，遷移之。但應擬具更新或遷移計畫，報請縣 (市) 主管機關",
+     "items": []
+    },
+    {
+     "text": "核准；其由直轄市、縣 (市) 主管機關辦理者，應報請中央主管機關備查",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓管理員 (人) 應備簿冊登記左列事項：",
+     "items": []
+    },
+    {
+     "text": "一  墓基編號。",
+     "items": []
+    },
+    {
+     "text": "二  葬期。",
+     "items": []
+    },
+    {
+     "text": "三  受葬者之姓名、性別、籍貫及生死年月日。",
+     "items": []
+    },
+    {
+     "text": "四  營葬者或墓主之姓名、籍貫、住址與通訊處及其與受葬者之關係。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓內之墳墓應妥為維護，如有損壞，管理員 (人) 應即通知營葬者或墓",
+     "items": []
+    },
+    {
+     "text": "主逕行整修。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公墓管理員 (人) 應於每年年底，將公墓管理情形，報請鄉(鎮、市、區",
+     "items": []
+    },
+    {
+     "text": ") 公所轉報直轄市、縣 (市) 主管機關查核。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 墓棺遷葬"
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經當地主管機關查明墳墓地點足以妨礙軍事設施、公共衛生、更新規劃、",
+     "items": []
+    },
+    {
+     "text": "都市發展或其他公共利益者，應予遷葬。但經政府指定之名勝古墓，不在",
+     "items": []
+    },
+    {
+     "text": "此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例規定應行遷葬之墓棺，當地主管機關應於遷葬三個月前公告，並以",
+     "items": []
+    },
+    {
+     "text": "書面通知營葬者或墓主，同時在墓棺前樹立標誌。",
+     "items": []
+    },
+    {
+     "text": "營葬者或墓主如逾期未遷，當地主管機關應依行政執行法規定代遷葬於公",
+     "items": []
+    },
+    {
+     "text": "墓內，設有火葬場者，得火葬之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 罰則"
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "設置墳墓違反本條例之規定者，應由當地主管機關會同有關機關制止之。",
+     "items": []
+    },
+    {
+     "text": "其已埋葬之墳墓，除得令其補辦手續者外，應限期於三個月內遷葬；逾期",
+     "items": []
+    },
+    {
+     "text": "未遷葬者，處三千元以上一萬元以下之罰鍰。",
+     "items": []
+    },
+    {
+     "text": "前項未遷葬之墳墓，由直轄市、縣 (市) 主管機關代為遷葬於公墓內，其",
+     "items": []
+    },
+    {
+     "text": "遷葬費用向墓地經營人、營葬者或墓主徵收之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖營利，違反第六條規定擅自設置公墓者，處三年以下有期徒刑，得併",
+     "items": []
+    },
+    {
+     "text": "科十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "法人之負責人、法人或自然人之代理人，受僱人或其他從業人員因執行業",
+     "items": []
+    },
+    {
+     "text": "務犯前項之罪者，除處罰其行為人外，對該法人或自然人科以前項之罰金",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例所處罰鍰，其經催告限期繳納而逾期仍未繳納者，由該管主管機",
+     "items": []
+    },
+    {
+     "text": "關移送法院強制執行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "殯儀館、火葬場、靈 (納) 骨堂 (塔) 及其他喪葬設施之設置，須經直轄",
+     "items": []
+    },
+    {
+     "text": "市、縣 (市) 主管機關核准；其管理規定，由直轄市、縣 (市) 主管機關",
+     "items": []
+    },
+    {
+     "text": "定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行前，私人或團體已設立之公墓，應於本條例施行後一年內依本",
+     "items": []
+    },
+    {
+     "text": "條例之規定補行申請；逾期未申請者，依第二十六條及第二十七條規定辦",
+     "items": []
+    },
+    {
+     "text": "理，必要時，得徵收之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 29,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0020034",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

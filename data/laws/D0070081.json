@@ -1,0 +1,1677 @@
+{
+ "pcode": "D0070081",
+ "name": "國民住宅條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為統籌規劃辦理國民住宅，以安定國民生活及增進社會福祉，特制定本條",
+     "items": []
+    },
+    {
+     "text": "例；本條例未規定者，適用其他有關法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱之國民住宅，係指由政府計劃，依左列方式，用以出售、出租",
+     "items": []
+    },
+    {
+     "text": "、貸款自建或提供貸款利息補貼，供收入較低家庭居住之住宅：",
+     "items": []
+    },
+    {
+     "text": "一、政府直接興建。",
+     "items": []
+    },
+    {
+     "text": "二、貸款人民自建。",
+     "items": []
+    },
+    {
+     "text": "三、獎勵投資興建。",
+     "items": []
+    },
+    {
+     "text": "四、輔助人民自購。",
+     "items": []
+    },
+    {
+     "text": "前項收入較低家庭之標準，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民住宅之主管機關：在中央為內政部；在直轄市為直轄市政府；在縣 (",
+     "items": []
+    },
+    {
+     "text": "市) 為縣 (市) 政府。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "內政部應於每年年度開始前一年，會商有關機關，審酌各直轄市、縣 (市",
+     "items": []
+    },
+    {
+     "text": ") 實際需要，依照第二條之規定，統籌規劃訂定該年度各種方式之國民住",
+     "items": []
+    },
+    {
+     "text": "宅數量、建築融資數額、住宅貸款金額、政府編列概算數額及各金融機構",
+     "items": []
+    },
+    {
+     "text": "配合提供之資金數額。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "經承購或承租政府直接興建、貸款自建、獎勵投資興建國民住宅或辦理輔",
+     "items": []
+    },
+    {
+     "text": "助人民自購住宅之家庭，不得另行承購、承租政府直接興建、貸款自建、",
+     "items": []
+    },
+    {
+     "text": "獎勵投資興建國民住宅或辦理輔助人民自購住宅。但承購轉售之國民住宅",
+     "items": []
+    },
+    {
+     "text": "者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 政府直接興建"
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府直接興建之國民住宅，係指由政府取得土地、規劃設計、施工、分配",
+     "items": []
+    },
+    {
+     "text": "之住宅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建社區性國民住宅，得由政府編列預算配合規劃興建必要之公共設",
+     "items": []
+    },
+    {
+     "text": "施。並得視實際需要，興建商業、服務設施及其他建築物。",
+     "items": []
+    },
+    {
+     "text": "前項社區內政府興建之商業、服務設施及其他建築物得單獨興建或利用國",
+     "items": []
+    },
+    {
+     "text": "民住宅部分樓層設置，並得由國民住宅主管機關連同土地標售或標租，其",
+     "items": []
+    },
+    {
+     "text": "盈餘價款抵充國民住宅社區之公共設施費用或撥充國民住宅基金。",
+     "items": []
+    },
+    {
+     "text": "政府直接興建之國民住宅，其承購、承租資格、優先承購、承租資格與比",
+     "items": []
+    },
+    {
+     "text": "例、辦理程序、權利義務及商業設施、服務設施與其他建築物等之標售、",
+     "items": []
+    },
+    {
+     "text": "標租等事項之辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府開發之工業區，得視實際需要，在工業住宅社區內，興建國民住宅，",
+     "items": []
+    },
+    {
+     "text": "優先租售與在該工業區內工作之員工居住。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非公用之公有土地適宜興建國民住宅者，應作價優先讓售國民住宅主管機",
+     "items": []
+    },
+    {
+     "text": "關興建國民住宅。其作價方式由雙方協議；協議不成時，報請行政院決定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    },
+    {
+     "text": "公營事業機構欲出售之土地，適宜興建國民住宅者，可比照前項辦理之。",
+     "items": []
+    },
+    {
+     "text": "政府興建國民住宅之用地，因整體規劃使用之需要，必需與鄰地交換分合",
+     "items": []
+    },
+    {
+     "text": "者，除經雙方同意外，並應層報內政部核准。",
+     "items": []
+    },
+    {
+     "text": "前項土地之交換分合不受土地法第一百零四條及第一百零七條之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 7,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 20,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0060001",
+       "key": "104-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 7,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0060001",
+       "key": "107-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府為興建國民住宅，得選擇適當地區劃定國民住宅用地，施行區段徵收",
+     "items": []
+    },
+    {
+     "text": "。其範圍由直轄市、縣 (市) 國民住宅主管機關劃定，層報行政院核定。",
+     "items": []
+    },
+    {
+     "text": "前項經核定徵收之國民住宅用地，當地直轄市或縣 (市) 政府，應公告三",
+     "items": []
+    },
+    {
+     "text": "十日，並分別通知土地所有權人。必要時，並得報經上級主管機關核定後",
+     "items": []
+    },
+    {
+     "text": "，公告禁止該地區內土地所有權之移轉、分割、設定負擔、新建、增建、",
+     "items": []
+    },
+    {
+     "text": "改建及採取土石或變更地形。其禁止期間，最長不得逾一年六個月。",
+     "items": []
+    },
+    {
+     "text": "區段徵收土地時，其改良物應一併徵收。其為建築改良物者，按重置價格",
+     "items": []
+    },
+    {
+     "text": "補償。其為未屆成熟期之農作改良物，如其成熟期距公告徵收之日一年以",
+     "items": []
+    },
+    {
+     "text": "內者，按成熟時收穫量折價補償，其在一年以上者，依其種植費用，並參",
+     "items": []
+    },
+    {
+     "text": "酌現值估定之。",
+     "items": []
+    },
+    {
+     "text": "施行區段徵收之土地，其徵收地價由雙方協議定之。如協議不成，得由該",
+     "items": []
+    },
+    {
+     "text": "管國民住宅主管機關報請上級主管機關核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依前條規定施行區段徵收之國民住宅用地，應於完成徵收後，一年內開發",
+     "items": []
+    },
+    {
+     "text": "使用。徵收之土地，除供第七條第一項各類公共設施、及單獨興建之商業",
+     "items": []
+    },
+    {
+     "text": "、服務設施以及其他建築物之使用外，其餘可供建築之土地，得由原土地",
+     "items": []
+    },
+    {
+     "text": "所有權人按被徵收土地面積比例買回，以折抵補償地價。",
+     "items": []
+    },
+    {
+     "text": "原土地所有權人，依前項規定買回土地之總面積，不得超過開發完成後可",
+     "items": []
+    },
+    {
+     "text": "供建築使用土地總面積百分之五十。",
+     "items": []
+    },
+    {
+     "text": "原土地所有權人買回土地之價值與應得之補償費有差價者，應以現金給付",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    },
+    {
+     "text": "原土地所有權人買回之土地，不足最小建築單位面積者，應於規定期限內",
+     "items": []
+    },
+    {
+     "text": "申請合併，使達最小建築單位面積，或依申購國民住宅之規定，准予優先",
+     "items": []
+    },
+    {
+     "text": "承購國民住宅一戶。未於規定期間內申請者，發給現金補償之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "原土地所有權人，依前條規定買回土地時，其地價應按徵收補償地價、開",
+     "items": []
+    },
+    {
+     "text": "發費用、公共設施費用、利息負擔等合併計算。並應於徵收公告期間內預",
+     "items": []
+    },
+    {
+     "text": "行登記。",
+     "items": []
+    },
+    {
+     "text": "原土地所有權人買回之土地，該管國民住宅主管機關，得訂定計畫，限期",
+     "items": []
+    },
+    {
+     "text": "建築使用；逾期未建築使用者，由國民住宅主管機關照價收買之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建國民住宅用地內之改良物，得辦理徵收；其程序準用土地法有關",
+     "items": []
+    },
+    {
+     "text": "規定。",
+     "items": []
+    },
+    {
+     "text": "前項土地改良物之徵收、補償，準用第十條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建國民住宅之土地，自動工興建或取得所有權之日起，其地價稅依",
+     "items": []
+    },
+    {
+     "text": "自用住宅用地稅率課徵。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府直接興建之國民住宅，其為政府出售者，免徵不動產買賣契稅；其為",
+     "items": []
+    },
+    {
+     "text": "政府出租者，依住家用房屋稅率課徵房屋稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建之國民住宅及其基地之售價，由國民住宅主管機關參照附近房地",
+     "items": []
+    },
+    {
+     "text": "產市價酌予折減在成本以下訂定之，並得依十五年以上分期攤還之方式辦",
+     "items": []
+    },
+    {
+     "text": "理貸款。其貸款額度不得低於售價之百分之七十。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府出售國民住宅及其基地，於買賣契約簽訂後，應即將所有權移轉與承",
+     "items": []
+    },
+    {
+     "text": "購人。其因貸款所生之債權，自契約簽訂之日起，債權人對該住宅及其基",
+     "items": []
+    },
+    {
+     "text": "地，享有第一順位之法定抵押權，優先受償。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-1",
+   "label": "第18條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例中華民國九十四年一月四日修正之條文施行前之國民住宅社區依公",
+     "items": []
+    },
+    {
+     "text": "寓大廈管理條例成立管理委員會或推選管理負責人及完成報備後，直轄市",
+     "items": []
+    },
+    {
+     "text": "、縣 (市) 政府應將既有國民住宅管理維護基金提撥該社區作為公共基金",
+     "items": []
+    },
+    {
+     "text": "，不適用公寓大廈管理條例第十八條第一項第一款規定。",
+     "items": []
+    },
+    {
+     "text": "前項國民住宅管理維護基金之提撥期限，由內政部定之；其提撥金額、方",
+     "items": []
+    },
+    {
+     "text": "式、移交申請條件及程序等事項之規定，由直轄市及縣 (市) 政府定之。",
+     "items": []
+    },
+    {
+     "text": "國民住宅管理維護基金未提撥前，第一項國民住宅社區之管理維護，仍依",
+     "items": []
+    },
+    {
+     "text": "本條例中華民國九十四年一月四日修正之條文施行前之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0070118",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府直接興建之國民住宅，其承購人居住滿一年後，得將該住宅及基地出",
+     "items": []
+    },
+    {
+     "text": "售、出典、贈與或交換。其承購、承典、受贈或交換人，如具有國民住宅",
+     "items": []
+    },
+    {
+     "text": "購買資格者，得按原承購人之國民住宅貸款餘額及剩餘期限，申請國民住",
+     "items": []
+    },
+    {
+     "text": "宅貸款。",
+     "items": []
+    },
+    {
+     "text": "取得使用執照滿十五年以上之國民住宅，其出售、出典、贈與或交換該住",
+     "items": []
+    },
+    {
+     "text": "宅及基地，不受前項規定之限制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建之國民住宅出售後，有左列情事之一者，國民住宅主管機關得收",
+     "items": []
+    },
+    {
+     "text": "回該住宅及基地，並得移送法院裁定後強制執行：",
+     "items": []
+    },
+    {
+     "text": "一、作非法使用。",
+     "items": []
+    },
+    {
+     "text": "二、積欠貸款本息達三個月，經催告仍不清償。",
+     "items": []
+    },
+    {
+     "text": "三、出售、出典、贈與或交換違反第十九條第一項規定。",
+     "items": []
+    },
+    {
+     "text": "四、同一家庭辦理國民住宅貸款或輔助人民自購住宅貸款之住宅超過一戶",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "五、變更為非居住使用或出租，經通知後逾三十日未予回復或退租。",
+     "items": []
+    },
+    {
+     "text": "六、承購後滿三個月，經催告仍未進住。",
+     "items": []
+    },
+    {
+     "text": "前項收回之住宅，其價格按該房屋之原承購價格扣除房屋折舊後之餘額計",
+     "items": []
+    },
+    {
+     "text": "算之。房屋如有損毀者，並應減除所需修復費用。如有欠繳房地稅捐或到",
+     "items": []
+    },
+    {
+     "text": "期未還之貸款本息與未到期之貸款本金者，並應扣繳抵付。其基地之收回",
+     "items": []
+    },
+    {
+     "text": "以原承購價格為準。",
+     "items": []
+    },
+    {
+     "text": "前項房屋之折舊，依行政院所定之固定資產折舊率表按平均法計算。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-1",
+   "label": "第21條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例中華民國九十四年一月四日修正之條文施行前政府直接興建之國民",
+     "items": []
+    },
+    {
+     "text": "住宅，其承購人積欠管理費者，依公寓大廈管理條例第二十一條規定辦理",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 28,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0070118",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-1",
+   "label": "第22條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民住宅社區之地下室、巷道、兒童遊戲場、綠地與法定空地外之空地及",
+     "items": []
+    },
+    {
+     "text": "其他設施，已納入國民住宅售價並登記為公有者，由國民住宅社區全體所",
+     "items": []
+    },
+    {
+     "text": "有權人使用，並由社區管理委員會或管理負責人管理之。",
+     "items": []
+    },
+    {
+     "text": "前項國民住宅社區辦理重建時，由管理委員會或管理負責人向國民住宅主",
+     "items": []
+    },
+    {
+     "text": "管機關申請，將前項地下室、巷道、兒童遊戲場、綠地與法定空地外之空",
+     "items": []
+    },
+    {
+     "text": "地及其他設施更名登記為社區區分所有建築物及土地所有權人所有，並由",
+     "items": []
+    },
+    {
+     "text": "國民住宅主管機關囑託地政機關辦理更名登記；並按個別所有權價值與國",
+     "items": []
+    },
+    {
+     "text": "民住宅社區全部所有權價值之比例，計算其權利範圍。",
+     "items": []
+    },
+    {
+     "text": "前項所定所有權價值，以重建當年度之房屋課稅現值及土地公告現值合併",
+     "items": []
+    },
+    {
+     "text": "計算。",
+     "items": []
+    },
+    {
+     "text": "第二項區分所有建築物及土地之更名登記，免繕發權利書狀。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府興建出租之國民住宅出租後，有左列情事之一者，國民住宅主管機關",
+     "items": []
+    },
+    {
+     "text": "得終止租賃契約，收回該住宅，並得移送法院裁定後強制執行：",
+     "items": []
+    },
+    {
+     "text": "一、作非法使用者。",
+     "items": []
+    },
+    {
+     "text": "二、積欠租金達三個月，經催告仍不清償者。",
+     "items": []
+    },
+    {
+     "text": "三、轉租他人者。",
+     "items": []
+    },
+    {
+     "text": "四、改建、增建或變更為居住以外之使用者。",
+     "items": []
+    },
+    {
+     "text": "五、違反租賃契約規定者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 貸款人民自建"
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "貸款人民自建之國民住宅係指由政府貸款，人民自備土地，自行興建管理",
+     "items": []
+    },
+    {
+     "text": "維護之住宅。",
+     "items": []
+    },
+    {
+     "text": "前項貸款以農村、漁村、鹽區、廠礦區及偏遠地區興建之農民、漁民、鹽",
+     "items": []
+    },
+    {
+     "text": "民、勞工住宅及經國民住宅主管機關核准之住宅為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "申請貸款自建國民住宅，須備有建築用地，其申請資格、辦理期限與程序",
+     "items": []
+    },
+    {
+     "text": "及興建面積等事項之辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "申請貸款自建國民住宅，得依十五年以上分期攤還之方式辦理貸款，其貸",
+     "items": []
+    },
+    {
+     "text": "款額度不得低於造價之百分之七十。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "申請貸款自建之國民住宅，其因貸款所生之債權，自簽訂契約之日起，貸",
+     "items": []
+    },
+    {
+     "text": "款機關對該住宅及其基地，享有第一順位之法定抵押權，優先受償。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "申請貸款自建國民住宅居住滿一年者，得於清償國民住宅貸款本息後，將",
+     "items": []
+    },
+    {
+     "text": "該住宅及基地出售、出典、贈與或交換。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "貸款自建之國民住宅有左列情事之一者，國民住宅主管機關得收回貸款，",
+     "items": []
+    },
+    {
+     "text": "並得移送法院裁定後強制執行：",
+     "items": []
+    },
+    {
+     "text": "一、作非法使用。",
+     "items": []
+    },
+    {
+     "text": "二、積欠貸款本息達三個月，經催告仍不清償。",
+     "items": []
+    },
+    {
+     "text": "三、出售、出典、贈與或交換違反前條規定。",
+     "items": []
+    },
+    {
+     "text": "四、同一家庭辦理國民住宅貸款或輔助人民自購住宅貸款超過一戶。",
+     "items": []
+    },
+    {
+     "text": "五、變更為非居住使用或出租，經通知後逾三十日未予回復或退租。但依",
+     "items": []
+    },
+    {
+     "text": "法經營民宿者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 獎勵投資興建"
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "獎勵投資興建之國民住宅，係指由民間自備土地，並依本條例予以獎勵投",
+     "items": []
+    },
+    {
+     "text": "資興建之國民住宅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡公司組織之住宅興建業，取得土地所有權或使用權，其土地面積可供集",
+     "items": []
+    },
+    {
+     "text": "中興建國民住宅五十戶以上，其計畫經國民住宅主管機關核准者，得依本",
+     "items": []
+    },
+    {
+     "text": "條例之規定獎勵之。",
+     "items": []
+    },
+    {
+     "text": "前項計畫內容應包括地價、造價、售價及中央國民住宅主管機關規定之其",
+     "items": []
+    },
+    {
+     "text": "他有關事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條興建國民住宅之公司，得以其興建國民住宅之基地為擔保品，向銀行",
+     "items": []
+    },
+    {
+     "text": "申請建築融資。其所建住宅之承購人，得向政府指定之銀行申請貸款。",
+     "items": []
+    },
+    {
+     "text": "前項住宅之承購人參加購屋儲蓄存款者，得依長期分期還款方式辦理貸款",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "第一項住宅之承購人，符合國民住宅承購戶資格者，得比照第十六條之規",
+     "items": []
+    },
+    {
+     "text": "定給予國民住宅貸款。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-1",
+   "label": "第32條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "獎勵投資興建國民住宅之住宅興建業申請資格、辦理期限、程序與興建面",
+     "items": []
+    },
+    {
+     "text": "積、住宅承購人辦理國民住宅貸款額度之計算基準、申請資格、辦理期限",
+     "items": []
+    },
+    {
+     "text": "及程序等事項之辦法，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公司組織之住宅興建業，其興建國民住宅部分之營利事業所得稅及附加捐",
+     "items": []
+    },
+    {
+     "text": "總額，不得超過該部分全年課稅所得額百分之二十五。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民間自備土地投資興建國民住宅社區，其用地內如有公有畸零地，必須與",
+     "items": []
+    },
+    {
+     "text": "鄰地合併使用者，得洽請公地管理機關議價讓售，供其整體規劃使用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "獎勵投資興建之國民住宅，其承購人免徵不動產買賣契稅。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "已核發投資許可證明之投資計畫，如有左列情事之一，國民住宅主管機關",
+     "items": []
+    },
+    {
+     "text": "應廢止其投資許可證明：",
+     "items": []
+    },
+    {
+     "text": "一、未於取得投資許可證明之次日起九個月內開工者。",
+     "items": []
+    },
+    {
+     "text": "二、未依核發投資許可證明之投資計畫書辦理者。",
+     "items": []
+    },
+    {
+     "text": "三、未依法辦理變更設計者。",
+     "items": []
+    },
+    {
+     "text": "四、投資人以其他社區名稱廣告銷售者。",
+     "items": []
+    },
+    {
+     "text": "五、因故未能依投資計畫書所載預定期限完工經申請展期，致建造執照失",
+     "items": []
+    },
+    {
+     "text": "其效力者。",
+     "items": []
+    },
+    {
+     "text": "投資人之投資許可證明經依前項規定廢止者，國民住宅主管機關於五年內",
+     "items": []
+    },
+    {
+     "text": "不再受理其獎勵投資興建國民住宅之申請。",
+     "items": []
+    },
+    {
+     "text": "第一項廢止，如興建工作業已開始，半途停工者，中央、直轄市國民住宅",
+     "items": []
+    },
+    {
+     "text": "主管機關得接辦之。但接辦前所發生之一切損失，應由投資人賠償之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章之一 輔助人民自購"
+  },
+  {
+   "type": "article",
+   "key": "37-1",
+   "label": "第37條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "輔助人民自購之國民住宅，係指經政府核定，由人民自行購置自用住宅，",
+     "items": []
+    },
+    {
+     "text": "並向金融機構貸款，且由政府補貼部分貸款利息之住宅。",
+     "items": []
+    },
+    {
+     "text": "前項補貼貸款利息之申請資格、特定對象保留比率、辦理期限與程序、購",
+     "items": []
+    },
+    {
+     "text": "置住宅面積、貸款額度、貸款年限及計算基準等事項之辦法，由內政部定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-2",
+   "label": "第37條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "辦理輔助人民自購住宅者，有左列情事之一，應終止利息補貼；承辦貸款",
+     "items": []
+    },
+    {
+     "text": "行庫應將承貸人自轉讓之日起或積欠期間，國民住宅主管機關已撥付之利",
+     "items": []
+    },
+    {
+     "text": "息補貼，返還國民住宅主管機關：",
+     "items": []
+    },
+    {
+     "text": "一、購置之住宅轉讓予配偶以外之第三人者。",
+     "items": []
+    },
+    {
+     "text": "二、積欠貸款本息達六個月者。",
+     "items": []
+    },
+    {
+     "text": "承貸人有前項第一款之情事時，應主動告知貸款銀行及國民住宅主管機關",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "依第一項第二款規定終止利息補貼者，承辦貸款行庫於處分供擔保之不動",
+     "items": []
+    },
+    {
+     "text": "產前，承貸人全數清償所積欠之貸款本息後，恢復其利息補貼。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-3",
+   "label": "第37條之3",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "辦理輔助人民自購住宅者，受政府輔助期間，有左列情形之一，經向國民",
+     "items": []
+    },
+    {
+     "text": "住宅主管機關申請更換擔保品並經核准者，得另行購置符合規定之住宅，",
+     "items": []
+    },
+    {
+     "text": "並以不高於原貸款餘額及剩餘期數，繼續辦理貸款：",
+     "items": []
+    },
+    {
+     "text": "一、因公共工程或都市更新需拆除其住宅。",
+     "items": []
+    },
+    {
+     "text": "二、因天然災害毀損其住宅。",
+     "items": []
+    },
+    {
+     "text": "三、經鑑定其住宅有安全之虞者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第十六條規定之政府直接興建國民住宅貸款、第二十六條規定之貸款自建",
+     "items": []
+    },
+    {
+     "text": "國民住宅貸款及第三十二條規定之建築融資及獎勵投資興建國民住宅貸款",
+     "items": []
+    },
+    {
+     "text": "，其貸款之利率、撥款期數、償還年限及違約金之收取等事項之辦法，由",
+     "items": []
+    },
+    {
+     "text": "行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 25,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0070081",
+       "key": "32-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡在政府指定之銀行參加購屋儲蓄存款達一定標準者，其依規定申請貸款",
+     "items": []
+    },
+    {
+     "text": "自建國民住宅或承購政府直接興建之國民住宅時，得優先核准之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府機關依本條例就土地所為之處分，設定負擔或超過十年期間之租賃，",
+     "items": []
+    },
+    {
+     "text": "不受土地法第二十五條之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0060001",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應受強制執行人，對於移送機關已依法定程序就應受強制執行之",
+     "items": []
+    },
+    {
+     "text": "事由有實體上之異議者，得提供擔保，聲請法院裁定停止強制執行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民住宅之興辦，應設置基金；其收支保管及運用辦法，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民住宅社區之規劃及國民住宅之設計應訂定標準；其規則由內政部定之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

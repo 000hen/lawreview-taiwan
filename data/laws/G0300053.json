@@ -1,0 +1,144 @@
+{
+ "pcode": "G0300053",
+ "name": "財政部關務署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部為辦理全國關務業務，特設關務署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、關務政策之規劃、推動、督導及關務法規之擬訂。",
+       "subitems": []
+      },
+      {
+       "text": "二、關稅稅則、稅率政策與制度之規劃及進口稅則分類案件之處理。",
+       "subitems": []
+      },
+      {
+       "text": "三、貨物通關、稅費徵免與代徵、邊境管理之代辦及通關相關業者之管理。",
+       "subitems": []
+      },
+      {
+       "text": "四、查緝走私、邊境管制、情資分析、風險管理、緝毒犬隊建置等查緝業務之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "五、退稅、保稅區、免稅區關務業務政策之規劃、推動及督導。",
+       "subitems": []
+      },
+      {
+       "text": "六、關務資訊業務之規劃、推動、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "七、貨物價格調查與事後稽核業務之規劃、執行及督導。",
+       "subitems": []
+      },
+      {
+       "text": "八、關務統計業務之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關關務事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等關務監或技術監；副署長二人，職務列簡任第十二職等關務監或技術監。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等關務監或技術監。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署為應轄區業務需要，得設各關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等官稱及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

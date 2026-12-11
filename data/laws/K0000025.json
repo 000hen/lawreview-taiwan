@@ -1,0 +1,385 @@
+{
+ "pcode": "K0000025",
+ "name": "交通部中央氣象局組織條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依交通部組織法第十五條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "K0000001",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "40479cc3f17962544182c85caabaef682ed103b6",
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "交通部中央氣象局（以下簡稱本局）掌理左列事項：",
+     "items": [
+      {
+       "text": "一、氣象業務發展之規劃事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、氣象之觀測、預報、警報及其督導、查核事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、地震、火山、海嘯、波浪及與氣象有關之天文觀測等報導事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、氣象業務技術標準規範之釐訂及推行事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、本局所屬氣象測報機構之管理、專用氣象觀測站之登記、輔導及船舶、民用航空器氣象測報之技術輔導事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、氣象資料之蒐集、研判、處理及供應事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、氣象觀測、衛星遙測、資訊傳輸等儀器設備之維護事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、航空、水文、海洋、農業、漁業、自然生態、水土保持、森林資源、大氣污染及其他有關氣象因素事項之報導與氣象專業服務諮詢及大眾氣象知識之宣導事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、基本氣象儀器之校驗及證書之核發事項。",
+       "subitems": []
+      },
+      {
+       "text": "十、國際間氣象合作之促進及資料交換事項。",
+       "subitems": []
+      },
+      {
+       "text": "十一、氣象技術人才之培育及訓練事項。",
+       "subitems": []
+      },
+      {
+       "text": "十二、氣象、地震、火山、海嘯、及波浪等事實之鑑定事項。",
+       "subitems": []
+      },
+      {
+       "text": "十三、其他有關氣象業務事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設四組，分掌前條所列事項，並得分科辦事。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0000025",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設秘書室，掌理文書、印信、事務、出納、議事、財產保管及其他不屬於各組事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，職務列簡任第十一職等至第十三職等，綜理局務，並指揮、監督所屬人員及機構；副局長二人，職務均列簡任第十職等至第十二職等，襄理局務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置主任秘書一人，組長四人，主任一人，職務均列薦任第九職等至簡任第十一職等；專門委員二人至四人，職務列薦任第八職等至簡任第十職等；科長十六人至二十人，職務列薦任第九職等；秘書一人，技正七人至十三人，職務均列薦任第七職等至第九職等，其中技正三人至五人，職務得列簡任第十職等至第十一職等；視察一人或二人，編審一人或二人，專員五人至九人，職務均列薦任第六職等至第八職等；科員二十一人至三十五人，技士十人至十六人，職務均列委任第三職等至第五職等，其中科員八人至十二人，技士三人至五人，職務得列薦任第六職等至第七職等；技佐九人至十三人，辦事員四人至六人，職務均列委任第三職等至第四職等；書記十四人至二十人，職務列委任第一職等至第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設人事室，置主任一人，職務列薦任第八職等至第九職等，依法辦理人事管理事項；其餘所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設會計室，置會計主任一人，職務列薦任第八職等至第九職等，依法律規定辦理歲計、會計及統計事項。",
+     "items": []
+    },
+    {
+     "text": "會計室所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-1",
+   "label": "第8條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局設政風室，置主任一人，職務列薦任第八職等至第九職等，依法辦理政風事項；其餘所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局為加強研究氣象災害之預報方法與警報技術，得設氣象科技研究中心；所需工作人員，就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條至第八條所定各職稱人員，其職務所適用之職系，依公務人員任用法第八條規定，就有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "K0000025",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "K0000025",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 36,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局於必要時，得依聘用人員聘用條例之規定，聘用專業或技術人員為顧問。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局關於學術研究事項，得洽商國內外有關學術機關合作辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局視業務需要，得設各種委員會；所需工作人員，應就本條例所定員額內調用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局於必要時，得設附屬氣象測報機構；其組織通則另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局辦事細則，由局擬訂，報請交通部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

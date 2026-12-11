@@ -1,0 +1,1067 @@
+{
+ "pcode": "I0040018",
+ "name": "少年觀護所設置及實施通則",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則依少年事件處理法第二十六條之二第五項制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 21,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "26-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所隸屬於高等檢察署，其設置地點及管轄，由高等檢察署報請法務部核定之。",
+     "items": []
+    },
+    {
+     "text": "關於少年保護事件少年之收容及少年刑事案件審理中少年之羈押事項，並受該管法院及該管檢察署之督導。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所以協助調查依法收容少年之品性、經歷、身心狀況、教育程度、家庭情形、社會環境及其他必要之事項，供處理時之參考。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所之組織及被收容少年之處理，依本通則之規定。",
+     "items": []
+    },
+    {
+     "text": "依少年事件處理法第七十一條收容之刑事被告，與依同法第二十六條收容之少年，應予分界。",
+     "items": []
+    },
+    {
+     "text": "女性少年與男性少年，應分別收容。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "71-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 30,
+     "kind": "external",
+     "targets": [],
+     "issue": "23e47ab1ca4f6fad59f3c67f82a28bc0066a4208",
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 組織"
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所分設鑑別、教導及總務三組；容額在三百人以上者，並設醫務組。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鑑別組掌理事項如下：",
+     "items": [
+      {
+       "text": "一、少年之個案調查事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、少年之心理測驗事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、少年指紋、照相等事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、少年處遇之建議事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、少年社會環境之協助調查事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、其他鑑別事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教導組掌理事項如下：",
+     "items": [
+      {
+       "text": "一、少年生活之指導事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、少年之教學事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、少年習藝之指導事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、少年之康樂活動事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、少年之同行護送及戒護事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、少年接見、發受書信及送入物品之處理事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、少年紀律之執行事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、少年之飲食、衣類、臥具用品之分給、保管事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、所內戒護勤務之分配及管理事項。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他教導事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫務組掌理事項如下：",
+     "items": [
+      {
+       "text": "一、全所衛生計畫設施事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、少年之健康檢查事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、傳染病之預防事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、少年疾病之醫治事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、病室之管理事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、藥品調劑、儲備及醫療器材之管理事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、藥物濫用之防治及輔導等事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、少年疾病、死亡之陳報及通知事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他醫務事項。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "未設醫務組者，前項業務由教導組兼辦。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "總務組掌理事項如下：",
+     "items": [
+      {
+       "text": "一、文件之收發、撰擬及保存事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、印信之典守事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、經費之出納事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、建築修繕事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、少年之入所、出所登記事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、名籍簿、身分簿之編製及管理事項。",
+       "subitems": []
+      },
+      {
+       "text": "七、糧食之收支、保管、核算及造報事項。",
+       "subitems": []
+      },
+      {
+       "text": "八、其他不屬於各組之事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所之類別及員額，依附表之規定。",
+     "items": []
+    },
+    {
+     "text": "各少年觀護所應適用之類別，由法務部視其容額擬訂，報請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所置所長一人，職務列薦任第九職等至簡任第十職等，承監督長官之命，綜理全所事務，並指揮監督所屬職員；置副所長一人，職務列薦任第八職等至第九職等，襄助所長處理全所事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所置組長，職務列薦任第七職等至第八職等；專員、調查員、導師，職務均列薦任第六職等至第八職等；管理師，職務列薦任第七職等；組員、技士，職務均列委任第五職等或薦任第六職等至第七職等；主任管理員、操作員，職務均列委任第四職等至第五職等，其中二分之一職務得列薦任第六職等；管理員、辦事員，職務均列委任第三職等至第五職等；書記，職務列委任第一職等至第三職等。",
+     "items": []
+    },
+    {
+     "text": "醫務組組長，列師（二）級；醫師、藥師、醫事檢驗師、護理師均列師（三）級，藥劑生、醫事檢驗生、護士，均列士（生）級。",
+     "items": []
+    },
+    {
+     "text": "本通則修正施行前僱用之管理員、雇員，其未具公務人員任用資格者，得繼續僱用至其離職為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所設女所者，置主任一人，職務列薦任第七職等至第八職等，管理女所事務。",
+     "items": []
+    },
+    {
+     "text": "女所之主任、主任管理員及管理員均以女性擔任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所所長、副所長、鑑別、教導組組長及女所主任，應就具有下列資格之一者遴任之：",
+     "items": [
+      {
+       "text": "一、經觀護人考試或觀護官考試及格者。",
+       "subitems": []
+      },
+      {
+       "text": "二、經少年調查官、少年保護官考試及格者。",
+       "subitems": []
+      },
+      {
+       "text": "三、經監獄官考試或犯罪防治人員特考及格者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項所稱人員，應遴選具有少年保護之學識、經驗及熱忱者充任之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所設人事室，置主任一人，職務列薦任第七職等至第八職等，依法辦理人事管理事項；所需工作人員應就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所設會計室，置會計主任一人，職務列薦任第七職等至第八職等，依法辦理歲計、會計事項；所需工作人員應就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所設統計室，置統計主任一人，職務列薦任第七職等至第八職等，依法辦理統計事項；所需工作人員應就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所設政風室，置主任一人，職務列薦任第七職等至第八職等，依法辦理政風事項；事務較簡者，其政風業務由其上級機關之政風機構統籌辦理；所需工作人員應就本通則所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第十一條至第十三條、第十五條至第十八條所定列有官等職等人員，其所適用之職系，依公務人員任用法之規定，就有關職系選用之。",
+     "items": []
+    },
+    {
+     "text": "醫事人員依醫事人員人事條例規定進用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0040018",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "I0040018",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 入所及出所"
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所於少年入所時，應辦理下列事項：",
+     "items": [
+      {
+       "text": "一、查驗身分證及法官或檢察官簽署之文件。",
+       "subitems": []
+      },
+      {
+       "text": "二、製作調查表及身分單，並捺印指紋及照相。",
+       "subitems": []
+      },
+      {
+       "text": "三、檢查身體、衣物。女性少年之檢查由女管理員為之。",
+       "subitems": []
+      },
+      {
+       "text": "四、指定所房並編號。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所非有該管法官或檢察官之通知，不得將被收容之少年釋放。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年應釋放者，觀護所於接到釋放通知書之當日，即予釋放。釋放前，應令其按捺指紋，並與調查表詳為對照。移送法院之少年，經法院法官或檢察官當庭將其釋放者，應即通知觀護所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年移送感化教育機構者，應附送調查表、身分單及觀護鑑別之紀錄。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年在所死亡者，應即陳報該管法官、檢察官，並通知其家屬。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 處遇及賞罰"
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容少年之飲食，由所供應，並注意其營養。衣被及日常必需品自備，其無力負擔或自備者，由所供應。",
+     "items": []
+    },
+    {
+     "text": "前項經諭知保護處分，並受裁定負擔全部或一部教養費用，已先由所供應飲食、衣被或日常必需品者，應依少年事件處理法第六十條之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 47,
+     "end": 58,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "60-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "25-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年禁用菸、酒。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年得閱讀書報。但私有之書報，須經檢查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年得接見親友、發受書信。但少年觀護所所長認為有礙於案情之調查與被收容少年之利益者，得不許其接見。",
+     "items": []
+    },
+    {
+     "text": "被收容少年之書信，觀護所所長認為必要時，得檢閱之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "接見時間，自上午九時至下午五時止，每次不得逾三十分鐘。但經少年觀護所所長許可者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依少年事件處理法第三條第二款收容之在校少年，應通知其所肄業之學校，在觀護期內，學校應保留其學籍。",
+     "items": []
+    },
+    {
+     "text": "前項被收容之少年，經依同法第二十六條之二第一項撤銷收容裁定者，其原肄業之學校，應許其返校就讀。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 23,
+     "kind": "external",
+     "targets": [],
+     "issue": "0fa20398773d0f195d1b1e6e148deb1bf51f9f1a",
+     "status": "unparsed"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "30-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "少年觀護所得令被收容之少年，學習適當技藝，每日以二小時至四小時為限。",
+     "items": []
+    },
+    {
+     "text": "前項習藝所需之工具材料費用，由觀護所供給之，其習藝成品之盈餘，得充獎勵習藝少年之用。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "31-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年，其在學校肄業者，得減少其學習技藝時間，督導進修學校所規定之課程。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年罹患疾病，認為在所內不能適當之醫治者，得斟酌情形，報請該管法官或檢察官許可，保外醫治或移送病院。觀護所所長認為有緊急情形時，得先為前項處分，再行報核。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 71,
+     "end": 73,
+     "kind": "relative",
+     "targets": [],
+     "issue": "98e3203f5675e589ba8155647ef550e0d557074f",
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年有下列各款行為之一時，應予獎賞：",
+     "items": [
+      {
+       "text": "一、學習教育課程或技藝，成績優良者。",
+       "subitems": []
+      },
+      {
+       "text": "二、行為善良，足為其他收容少年之表率者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條之獎賞方法如下：",
+     "items": [
+      {
+       "text": "一、公開嘉獎。",
+       "subitems": []
+      },
+      {
+       "text": "二、給與獎金、書籍或其他獎品。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040018",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被收容之少年有違背觀護所所規之行為時，得施以下列一款或數款之處罰：",
+     "items": [
+      {
+       "text": "一、告誡。",
+       "subitems": []
+      },
+      {
+       "text": "二、勞動服務一日至三日，每日以二小時為限。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本通則自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

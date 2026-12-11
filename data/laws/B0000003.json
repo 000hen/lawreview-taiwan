@@ -1,0 +1,1292 @@
+{
+ "pcode": "B0000003",
+ "name": "民法債編施行法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前發生之債，除本施行法有特別規定外，不適用民法債編之規定；其在修正施行前發生者，除本施行法有特別規定外，亦不適用修正施行後之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前，依民法債編之規定，消滅時效業已完成，或其時效期間尚有殘餘不足一年者，得於施行之日起，一年內行使請求權。但自其時效完成後，至民法債編施行時，已逾民法債編所定時效期間二分之一者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "依民法債編之規定，消滅時效，不滿一年者，如在施行時，尚未完成，其時效自施行日起算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編修正施行前之法定消滅時效已完成者，其時效為完成。",
+     "items": []
+    },
+    {
+     "text": "民法債編修正施行前之法定消滅時效，其期間較民法債編修正施行後所定為長者，適用修正施行前之規定。但其殘餘期間自民法債編修正施行日起算，較民法債編修正施行後所定期間為長者，應自施行日起，適用民法債編修正施行後之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前二條之規定，於民法債編所定，無時效性質之法定期間，準用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第一百六十四條之規定，於民法債編修正施行前成立之懸賞廣告，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "164-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第一百六十五條第二項之規定，於民法債編修正施行前所為之廣告定有完成行為之期間者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "165-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第一百六十五條之一至第一百六十五條之四之規定，於民法債編修正施行前成立之優等懸賞廣告，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "165-1",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0000001",
+       "key": "165-4",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第一百八十七條第三項之規定，於民法債編修正施行前無行為能力人或限制行為能力人不法侵害他人之權利者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "187-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第一百九十五條之規定，於民法債編修正施行前，不法侵害他人信用、隱私、貞操，或不法侵害其他人格法益或基於父、母、子、女、配偶關係之身分法益而情節重大者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "195-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法第二百零四條之規定，於民法債編施行前，所約定之利率，逾週年百分之十二者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "204-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-1",
+   "label": "第10條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第二百零五條之規定，於民法債編修正施行前約定，而於修正施行後發生之利息債務，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 11,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "205-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前，發生之利息債務，於施行時尚未履行者，亦依民法債編之規定，定其數額。但施行時未付之利息總額已超過原本者，仍不得過一本一利。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第二百十三條第三項之規定，於民法債編修正施行前因負損害賠償責任而應回復原狀者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "213-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第二百十六條之一之規定，於民法債編修正施行前發生之債，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "216-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法第二百十七條第一項、第二項及第二百十八條之規定，於民法債編施行前，負損害賠償義務者，亦適用之。",
+     "items": []
+    },
+    {
+     "text": "修正之民法第二百十七條第三項之規定，於民法債編修正施行前被害人之代理人或使用人與有過失者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 11,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "217-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "218-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "217-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第二百二十七條之二之規定，於民法債編修正施行前發生之債，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "227-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前發生之債務，至施行後不履行時，依民法債編之規定，負不履行之責任。",
+     "items": []
+    },
+    {
+     "text": "前項規定，於債權人拒絕受領或不能受領時，準用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000003",
+       "key": "16-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第二百四十七條之一之規定，於民法債編修正施行前訂定之契約，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "247-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法第二百五十條至第二百五十三條之規定，於民法債編施行前約定之違約金，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "250-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "B0000001",
+       "key": "253-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法第三百零八條之公認證書，由債權人作成，聲請債務履行地之公證人、警察機關、商業團體或自治機關蓋印簽名。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "308-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法第三百十八條之規定，於民法債編施行前所負債務，亦適用之。",
+     "items": []
+    },
+    {
+     "text": "修正之民法第三百十八條第二項之規定，於民法債編修正施行前所負債務，並適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "318-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "318-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前之債務，亦得依民法債編之規定為抵銷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前，所定買回契約定有期限者，依其期限，但其殘餘期限，自施行日起算，較民法第三百八十條所定期限為長者，應自施行日起，適用民法第三百八十條之規定，如買回契約未定期限者，自施行日起，不得逾五年。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 48,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "380-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 65,
+     "end": 73,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "380-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第四百二十二條之一之規定，於民法債編修正施行前租用基地建築房屋者，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "422-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編施行前所定之租賃契約，於施行後其效力依民法債編之規定。",
+     "items": []
+    },
+    {
+     "text": "前項契約，訂有期限者，依其期限，但其殘餘期限，自施行日起算，較民法第四百四十九條所規定之期限為長者，應自施行日起，適用民法第四百四十九條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 31,
+     "end": 40,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "449-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 59,
+     "end": 68,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "449-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "B0000003",
+       "key": "24-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第四百六十五條之一之規定，於民法債編修正施行前成立之使用借貸預約，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "465-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第四百七十五條之一之規定，於民法債編修正施行前成立之消費借貸預約，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "475-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第四百九十五條第二項之規定，於民法債編修正施行前成立之承攬契約，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "495-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編所定之拍賣，在拍賣法未公布施行前，得照市價變賣，但應經公證人、警察機關、商業團體或自治機關之證明。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "民法債編修正施行前成立之旅遊，其未終了部分自修正施行之日起，適用修正之民法債編關於旅遊之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第六百十八條之一之規定，於民法債編修正施行前遺失、被盜或滅失之倉單，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "618-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第六百二十九條之一之規定，於民法債編修正施行前遺失、被盜或滅失之提單，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "629-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第七百二十二條之規定，於民法債編修正施行前取得證券出於惡意之無記名證券持有人，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 12,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "722-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第七百三十九條之一之規定，於民法債編修正施行前成立之保證，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "739-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正之民法第七百四十二條之一之規定，於民法債編修正施行前成立之保證，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "742-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "新增第二十四節之一之規定，除第七百五十六條之二第二項外，於民法債編修正施行前成立之人事保證，亦適用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 26,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "756-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本施行法自民法債編施行之日施行。",
+     "items": []
+    },
+    {
+     "text": "民法債編修正條文及本施行法修正條文，除另定施行日期者外，自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國八十八年四月二十一日修正公布之民法債編修正條文及本施行法修正條文，自八十九年五月五日施行。但民法第一百六十六條之一施行日期，由行政院會同司法院另定之。",
+     "items": []
+    },
+    {
+     "text": "中華民國九十八年十二月十五日修正之民法第六百八十七條及第七百零八條，自九十八年十一月二十三日施行。",
+     "items": []
+    },
+    {
+     "text": "中華民國一百零九年十二月二十九日修正之民法第二百零五條，自公布後六個月施行。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 50,
+     "end": 61,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "166-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 26,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "687-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 27,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "708-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "205-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  }
+ ]
+}

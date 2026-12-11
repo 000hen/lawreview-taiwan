@@ -1,0 +1,389 @@
+{
+ "pcode": "H0070002",
+ "name": "強迫入學條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依國民教育法第二條第二項規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "H0070001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "六歲至十五歲國民（以下稱適齡國民）之強迫入學，依本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市、縣（市）為辦理強迫入學事宜，設直轄市、縣（市）強迫入學委員會，由直轄市、縣（市）長、教育、民政、財政、主計、警政、社政等單位主管及鄉（鎮、市、區）長組織之；以直轄市、縣（市）長為主任委員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鄉（鎮、市、區）為辦理強迫入學事宜，設鄉（鎮、市、區）強迫入學委員會，由鄉（鎮、市、區）長、民政、財政、戶政、衛生、社政等單位主管及國民中、小學校長組織之；以鄉（鎮、市、區）長為主任委員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鄉（鎮、市、區）強迫入學委員會，負責宣導及督促本鄉（鎮、市、區）適齡國民入學。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "適齡國民之父母或監護人有督促子女或受監護人入學之義務，並配合學校實施家庭教育；收容或受託監護適齡國民之機構或個人，亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "六歲應入國民小學之國民，由當地戶政機關於每年五月底前調查造冊，送經主管教育行政機關於六月十五日前依學區分發，並由鄉（鎮、市、區）公所於七月十五日前按學區通知入學。",
+     "items": []
+    },
+    {
+     "text": "前項所定之調查造冊，必要時戶政機關得協調當地國民小學協助辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0070002",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民小學應於每年五月底前，造具當年度畢業生名冊，報請主管教育行政機關辦理分發，並於七月十五日前按學區通知入國民中學。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-1",
+   "label": "第8條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國民小學及國民中學發現學生有未經請假或不明原因未到校上課達三天以上，或轉學生未向轉入學校報到者，應通報主管教育行政機關，並輔導其復學；其通報及復學輔導辦法，由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡應入學而未入學、已入學而中途輟學或長期缺課之適齡國民，學校應報請鄉（鎮、市、區）強迫入學委員會派員作家庭訪問，勸告入學、復學；其因家庭清寒或家庭變故而不能入學、已入學而中途輟學或長期缺課者，報請當地直轄市、縣（市）政府，依社會福利法規或以特別救助方式協助解決其困難。",
+     "items": []
+    },
+    {
+     "text": "前項適齡國民，除有第十二條、第十三條所定情形或有特殊原因經鄉（鎮、市、區）強迫入學委員會核准者外，其父母或監護人經勸告後仍不送入學、復學者，應由學校報請鄉（鎮、市、區）強迫入學委員會予以書面警告，並限期入學、復學。",
+     "items": []
+    },
+    {
+     "text": "經警告並限期入學、復學，仍不遵行者，由鄉（鎮、市、區）公所處一百元以下罰鍰，並限期入學、復學；如未遵限入學、復學，得繼續處罰至入學、復學為止。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0070002",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0070002",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0070002",
+       "key": "9-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例規定所處罰鍰，逾期不繳者，移送法院強制執行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "適齡國民因身心障礙或健康條件達到不能入學之程度，經公立醫療機構證明者，得核定暫緩入學。但健康恢復後仍應入學。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "身心障礙之適齡國民，應經直轄市及縣（市）主管教育行政機關特殊教育學生鑑定及就學輔導委員會鑑定後，安置入學實施特殊教育。但經鑑定確有暫緩入學之必要者，得予核定暫緩入學，最長以一年為限，並應副知鄉（鎮、市、區）強迫入學委員會。",
+     "items": []
+    },
+    {
+     "text": "前項暫緩入學之核定基準、程序及其他相關事項之辦法，由直轄市、縣（市）主管教育行政機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0070002",
+       "key": "13-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市及縣（市）主管教育行政機關應主動調查因地區偏遠路途遙遠無法當日往返上學之學生，學校應提供膳宿設備、交通或其他有效措施。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "適齡國民隨同家庭遷移戶籍者，由遷入地戶政機關以副本通知當地強迫入學委員會執行強迫入學或轉學事宜。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則由教育部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "pcode": "R0000001",
+ "name": "考選部組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院為辦理全國公務人員與專門職業及技術人員考選行政事宜，特設考選部（以下簡稱本部）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部對於承辦考選行政事務之機關有指示監督之權。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部掌理下列事項：",
+     "items": [
+      {
+       "text": "一、考選政策、制度、法規之資料蒐集、規劃、擬訂、研究發展及公務人才招募。",
+       "subitems": []
+      },
+      {
+       "text": "二、公務人員考試之典試、試務及業務法令之擬議、解釋。",
+       "subitems": []
+      },
+      {
+       "text": "三、專門職業及技術人員考試之典試、試務及業務法令之擬議、解釋。",
+       "subitems": []
+      },
+      {
+       "text": "四、國家考試試題之編製、管理、分析及測驗技術之研究發展。",
+       "subitems": []
+      },
+      {
+       "text": "五、國家考試數位發展及資通安全防護之規劃及管理。",
+       "subitems": []
+      },
+      {
+       "text": "六、其他有關考選行政事宜之政策規劃、執行及發展。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部置部長一人，特任；政務次長一人，職務比照簡任第十四職等；常務次長一人，職務列簡任第十四職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部置主任秘書，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部為強化國家考試測驗評量研究功能，提升測驗技術及試題品質，得依聘用人員聘用條例之規定，聘用具測驗評量專長之專業研究人員三人至七人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本部各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由考試院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "pcode": "F0070011",
+ "name": "金門馬祖東沙南沙地區安全及輔導條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為確保金門、馬祖、東沙、南沙地區安全，促進地方發展繁榮及軍民分治",
+     "items": []
+    },
+    {
+     "text": "精神，特制定本條例。",
+     "items": []
+    },
+    {
+     "text": "本條例未規定者，適用其他有關法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區如左：",
+     "items": []
+    },
+    {
+     "text": "一、金門地區：大金門、小金門、烏坵及其週邊各島嶼。",
+     "items": []
+    },
+    {
+     "text": "二、馬祖地區：南竿、北竿、東莒、西莒、東引及其週邊各島嶼。",
+     "items": []
+    },
+    {
+     "text": "三、東沙、南沙地區。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "臺澎金馬地區人民，入出本條例適用地區，應憑身分證明文件經查驗後入",
+     "items": []
+    },
+    {
+     "text": "出。",
+     "items": []
+    },
+    {
+     "text": "前項人民，具有軍人身分者，應向該地區之防衛司令 (指揮) 部報備。",
+     "items": []
+    },
+    {
+     "text": "入境本國之人，得憑有效護照或有關證件，依第一項規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區之海域、空域及重要軍事設施地區，得由地區最高司令官",
+     "items": []
+    },
+    {
+     "text": "或指揮官呈報國防部會同內政部劃為管制區，並公告之。",
+     "items": []
+    },
+    {
+     "text": "人民或船舶、航空器或其他運輸工具入出前項管制區，應向地區最高司令",
+     "items": []
+    },
+    {
+     "text": "部或指揮部申請許可。",
+     "items": []
+    },
+    {
+     "text": "第一項重要軍事設施管制區，得實施限建、禁建；其範圍及規定，由國防",
+     "items": []
+    },
+    {
+     "text": "部會同內政部及有關機關定之。",
+     "items": []
+    },
+    {
+     "text": "前項限建或禁建土地之稅捐，應依法予以減免。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "大陸地區船舶、航空器或其他運輸工具或人員，未經許可進入本條例適用",
+     "items": []
+    },
+    {
+     "text": "地區之限制海域、空域，該管軍事單位對運輸工具得實施警告、驅離、扣",
+     "items": []
+    },
+    {
+     "text": "留；對人員得予以留置。必要時並得採行防衛處置。",
+     "items": []
+    },
+    {
+     "text": "前項扣留之船舶、航空器或其他運輸工具、物品及留置之人員，地區最高",
+     "items": []
+    },
+    {
+     "text": "司令部或指揮部應於三個月內，為左列之處分：",
+     "items": []
+    },
+    {
+     "text": "一、扣留之船舶、航空器或其他運輸工具、物品沒入或發還。",
+     "items": []
+    },
+    {
+     "text": "二、留置之人員經調查後移送有關機關依法處理或強制其出境。",
+     "items": []
+    },
+    {
+     "text": "第一項之限制海域、空域，由國防部公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區最高司令部或指揮部，對入出第四條第一項管制區之人員",
+     "items": []
+    },
+    {
+     "text": "、物品及運輸工具，得指定軍事單位實施檢查。",
+     "items": []
+    },
+    {
+     "text": "入出本條例適用地區機場、港口、碼頭之人員、物品及運輸工具，由警察",
+     "items": []
+    },
+    {
+     "text": "機關會同軍事單位實施檢查。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 26,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區人民之集會、遊行，不得妨害軍事安全。",
+     "items": []
+    },
+    {
+     "text": "前項不得妨害軍事安全之範圍，由地區最高司令部會同縣政府警察局共同",
+     "items": []
+    },
+    {
+     "text": "訂定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第三條規定，入出本條例適用地區者，處一年以下有期徒刑、拘役或",
+     "items": []
+    },
+    {
+     "text": "科或併科新臺幣二萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反第四條第二項未經許可，入出管制區者，處一年以下有期徒刑、拘役",
+     "items": []
+    },
+    {
+     "text": "或科或併科新臺幣二萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "違反第四條第三項限建、禁建規定，經限期拆除而逾期不辦理者，處新臺",
+     "items": []
+    },
+    {
+     "text": "幣一萬元以下罰鍰，並得強制拆除之，其費用由義務人負擔。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "拒絕或逃避第六條規定之檢查者，處六月以下有期徒刑、拘役或科或併科",
+     "items": []
+    },
+    {
+     "text": "新臺幣一萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "集會、遊行違反第七條規定，經警察機關命令解散而不遵從者，負責人或",
+     "items": []
+    },
+    {
+     "text": "其代理人或主持人或首謀者，處二年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070011",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人在本條例適用地區犯罪者，由軍事審判機關追訴審判。但所犯為",
+     "items": []
+    },
+    {
+     "text": "陸海空軍刑法及其特別法以外之罪，而屬刑法第六十一條所列各罪者，不",
+     "items": []
+    },
+    {
+     "text": "在此限。",
+     "items": []
+    },
+    {
+     "text": "軍事審判機關審判前項但書之刑事案件，於解嚴之日，其軍事審判程序尚",
+     "items": []
+    },
+    {
+     "text": "未終結或刑事裁判已確定而有再審或非常上訴之原因者；其處理規定，由",
+     "items": []
+    },
+    {
+     "text": "行政院會同司法院定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "福建省金門、馬祖地區，於戰地政務終止後，省縣自治法律制定前，其地",
+     "items": []
+    },
+    {
+     "text": "方自治暫由內政部訂定方案實施之。",
+     "items": []
+    },
+    {
+     "text": "前項金門、馬祖地區縣以下之自治，應與臺灣地區之地方自治同時法制化",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區之教育、經濟、交通、警政及其他建設所需經費，由中央",
+     "items": []
+    },
+    {
+     "text": "依其實際需要編列預算專款優予補助。",
+     "items": []
+    },
+    {
+     "text": "前項建設辦法，由各相關主管機關或目的事業主管機關訂之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-1",
+   "label": "第14條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區之土地，於實施戰地政務期間，非因有償徵收登記為公有",
+     "items": []
+    },
+    {
+     "text": "者，原土地所有人或合於民法規定時效完成取得請求登記所有權之人或其",
+     "items": []
+    },
+    {
+     "text": "繼承人，得於本條例修正施行之日起三年內，檢具有關權利證明文件，向",
+     "items": []
+    },
+    {
+     "text": "土地所在地管轄地政機關申請歸還或取得所有權；其經審查無誤後，公告",
+     "items": []
+    },
+    {
+     "text": "六個月，期滿無人提出異議者，由該管地政機關逕為辦理土地所有權移轉",
+     "items": []
+    },
+    {
+     "text": "登記，如有異議，依照土地法第五十九條規定處理。",
+     "items": []
+    },
+    {
+     "text": "本條例適用地區之未登記土地，因軍事原因喪失占有者，原土地所有權人",
+     "items": []
+    },
+    {
+     "text": "或合於民法規定時效完成取得請求登記所有權之人或其繼承人，得檢具權",
+     "items": []
+    },
+    {
+     "text": "利證明文件或經土地四鄰證明，申請為土地所有權之登記。",
+     "items": []
+    },
+    {
+     "text": "前二項歸還或取得所有權登記審查辦法，由內政部會商財政部擬訂，報請",
+     "items": []
+    },
+    {
+     "text": "行政院核定之。",
+     "items": []
+    },
+    {
+     "text": "未登記土地，於辦理土地總登記期間，應設土地總登記委員會，處理總登",
+     "items": []
+    },
+    {
+     "text": "記有關事宜；其組織規程，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0060001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-2",
+   "label": "第14條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為加速推動地方建設，國防部應於本條例修正公布施行後會同內政部、有",
+     "items": []
+    },
+    {
+     "text": "關機關及民意機關，全盤檢討解除不必要之軍事管制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-3",
+   "label": "第14條之3",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區之人民，取得該地區來源所得，自中華民國八十三年一月",
+     "items": []
+    },
+    {
+     "text": "一日起，暫緩課徵綜合所得稅三年。",
+     "items": []
+    },
+    {
+     "text": "戰地政務終止前，金馬地區自衛隊員傷亡未曾辦理撫卹者，由國防部比照",
+     "items": []
+    },
+    {
+     "text": "軍人撫卹條例標準發給撫慰金。",
+     "items": []
+    },
+    {
+     "text": "金馬自衛隊員補償辦法，由內政部會同國防部，於本條例修正公布後六個",
+     "items": []
+    },
+    {
+     "text": "月內訂定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

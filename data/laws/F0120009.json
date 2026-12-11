@@ -1,0 +1,143 @@
+{
+ "pcode": "F0120009",
+ "name": "軍事審判法施行法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法稱舊法者，謂中華民國四十五年十月一日軍事審判法施行前之陸海空軍審判法及其有關軍事審判程序之命令。",
+     "items": []
+    },
+    {
+     "text": "本法稱軍事審判法者，謂中華民國四十五年十月一日施行之軍事審判法。",
+     "items": []
+    },
+    {
+     "text": "本法稱修正軍事審判法者，謂中華民國八十八年十月三日修正施行之軍事審判法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "修正軍事審判法施行前，已開始偵查或審判之案件，除有特別規定外，其以後之訴訟程序，適用修正軍事審判法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍事審判法施行前，經依舊法確定之案件，不得聲請上訴。但合於軍事審判法之規定者，得聲請再審或提起非常上訴。",
+     "items": []
+    },
+    {
+     "text": "軍事審判法施行前，非現役軍人依舊法判決案件，合於戒嚴法第十條之規定者，從其規定。但法律另有規定者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 30,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0070002",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第一項之再審案件，由該管事實審軍事法院管轄。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120009",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "刑事訴訟法施行法之規定，與本法不相牴觸者，準用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自修正軍事審判法施行之日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

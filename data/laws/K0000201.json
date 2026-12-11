@@ -1,0 +1,148 @@
+{
+ "pcode": "K0000201",
+ "name": "數位發展部資通安全署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "數位發展部（以下簡稱本部）為辦理國家資通安全政策規劃、計畫核議及督導考核，執行國家資通安全防護、演練與稽核業務及通訊傳播基礎設施防護，特設資通安全署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國家資通安全政策與法規之規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "二、國家資通安全重大計畫與資源分配之規劃、協調、推動及督導考核。",
+       "subitems": []
+      },
+      {
+       "text": "三、國家關鍵基礎設施資通安全管理與防護機制之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、國家資通安全事件偵測與通報應變機制之推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、資通安全相關演練與稽核之推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、資通安全教育、訓練與宣導之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "七、資通安全國際交流及合作之推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "八、政府機關（構）與公營事業機構資通安全業務之評鑑及考核。",
+       "subitems": []
+      },
+      {
+       "text": "九、統籌政府機關（構）與公營事業機構資安人員之教育訓練及業務評鑑。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關資通安全業務事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務比照簡任第十三職等或列簡任第十三職等；副署長二人，職務列簡任第十二職等，其中一人必要時得比照專科以上學校副教授或教授之資格聘任，其退休、撫卹比照教師相關規定辦理，並由本部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署為業務需要，得依聘用人員聘用條例之規定，聘用資通安全科技與應用及管理等相關領域專業人員，其聘用員額不得超過一百人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

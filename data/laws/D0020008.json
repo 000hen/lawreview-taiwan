@@ -1,0 +1,589 @@
+{
+ "pcode": "D0020008",
+ "name": "監察院監察委員選舉罷免法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監察院監察委員之選舉罷免，依憲法及本法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監察委員，由各省市議會，蒙古、西藏地方議會及華僑團體，依憲法第九",
+     "items": []
+    },
+    {
+     "text": "十一條規定之名額，分別選舉之。",
+     "items": []
+    },
+    {
+     "text": "在各省市議會未正式成立以前，首屆監察委員依憲法實施之準備程序規定",
+     "items": []
+    },
+    {
+     "text": "，由各省市現有之參議會選舉之；其任期以各省市正式議會選出監察委員",
+     "items": []
+    },
+    {
+     "text": "之日為止。",
+     "items": []
+    },
+    {
+     "text": "在蒙古地方議會未正式成立以前，監察委員由蒙古各聯合選舉區之各旗代",
+     "items": []
+    },
+    {
+     "text": "表會分別選舉之，各旗代表會，以每旗代表一人，每特別旗代表四人組織",
+     "items": []
+    },
+    {
+     "text": "之，其聯合選舉區之劃分及名額之分配，依附表一之所定。",
+     "items": []
+    },
+    {
+     "text": "在西藏地方議會未正式成立以前，監察委員依制定憲法國民大會代表選舉",
+     "items": []
+    },
+    {
+     "text": "之成例選出之，其名額之分配如左：",
+     "items": []
+    },
+    {
+     "text": "一、西藏地方選出者五名。",
+     "items": []
+    },
+    {
+     "text": "二、暫居內地之藏民選出者三名。",
+     "items": []
+    },
+    {
+     "text": "關於僑居國外國民之監察委員，依附表二所規定之各選舉區內華僑團體分",
+     "items": []
+    },
+    {
+     "text": "別選舉之，每一選舉區之各華僑團體，合併選舉一人。",
+     "items": []
+    },
+    {
+     "text": "華僑團體以由僑居國外國民組織依法成立，或會向僑務委員會備案者為限",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：附表一、二請參閱中華民國現行法規彙編 (83年5月版) (",
+     "items": []
+    },
+    {
+     "text": "二) 第 930  頁)",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "每省監察委員名額中，婦女當選名額定為一名。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各省市議會、蒙古、西藏地方議會及華僑團體，應分別舉行選舉會，選舉",
+     "items": []
+    },
+    {
+     "text": "監察委員。",
+     "items": []
+    },
+    {
+     "text": "選舉會召集日期及投票日期，以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉監察委員之選舉人在各省市為各省市議會議員，在蒙古、西藏為蒙古",
+     "items": []
+    },
+    {
+     "text": "西藏地方議會議員，在華僑團體為各該選舉區內華僑團體會員之代表，其",
+     "items": []
+    },
+    {
+     "text": "屬於兩個以上華僑團體者，應向主管選舉機關自行聲明，擇定其一。",
+     "items": []
+    },
+    {
+     "text": "在各省市議會、蒙古、西藏地方議會未正式成立以前，以現有之各省市參",
+     "items": []
+    },
+    {
+     "text": "議會或臨時參議或蒙古各選舉區之各代表會代表為選舉人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依法有選舉權，年滿三十五歲者，得被選為監察委員。但僑居國外國民監",
+     "items": []
+    },
+    {
+     "text": "察委員候選人，並應居住該區內合計三年以上者。",
+     "items": []
+    },
+    {
+     "text": "每一候選人之選出，在各省市及蒙古、西藏應經選舉人五人以上之連署，",
+     "items": []
+    },
+    {
+     "text": "在華僑團體應經選舉人十人以上之連署。但蒙古監察委員在由各選舉區之",
+     "items": []
+    },
+    {
+     "text": "各旗代表會選舉時，候選人應經代表會以外依法有選舉權之蒙民三十人以",
+     "items": []
+    },
+    {
+     "text": "上之連署，省市選舉人如未滿二十五人者，得由二人以上之連署提出候選",
+     "items": []
+    },
+    {
+     "text": "人。",
+     "items": []
+    },
+    {
+     "text": "婦女候選人之提出，其簽署人數不受前二項之限制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監察委員之選舉，以左列人員分別為當然選舉監督：",
+     "items": []
+    },
+    {
+     "text": "一、在各省市為各該省市行政首長。",
+     "items": []
+    },
+    {
+     "text": "二、在蒙古為蒙藏委員會委員長或其所指定之人員。",
+     "items": []
+    },
+    {
+     "text": "三、在西藏為蒙藏委員會委員長或其所指定之人員。",
+     "items": []
+    },
+    {
+     "text": "四、在華僑團體為附表三所定之人員。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：附表三請參閱中華民國現行法規彙編 (83年5月版) (二)",
+     "items": []
+    },
+    {
+     "text": "第 931  頁)",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各省市蒙古、西藏選舉會召集後之第三日，應完成候選人之提名，各由選",
+     "items": []
+    },
+    {
+     "text": "舉監督公告之，華僑團體選舉會舉行以前十日，應完成候選人之提名，由",
+     "items": []
+    },
+    {
+     "text": "各選舉監督公告之。",
+     "items": []
+    },
+    {
+     "text": "候選人名單，應以提名時連署人數之多寡為先後，開列候選人姓名，並應",
+     "items": []
+    },
+    {
+     "text": "於婦女候選人姓名下標一女字。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉人就候選人名單中以無記名法圈選一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各省監察委員五名，其中四名以得票比較多數之男子候選人首四名為當選",
+     "items": []
+    },
+    {
+     "text": "；其餘一名以得票比較多數之婦女候選人一名為當選；各婦女候選人所得",
+     "items": []
+    },
+    {
+     "text": "票數，單獨計算；如無婦女候選人，或無婦女侯選人當選時，任其缺額，",
+     "items": []
+    },
+    {
+     "text": "應選出名額為二名者，以候選人中得票比較多數之首二名為當選；應選出",
+     "items": []
+    },
+    {
+     "text": "名額為一名者，以候選人得票比較多數之一名為當選。",
+     "items": []
+    },
+    {
+     "text": "選舉結果，當選人不足法定名額時，應依法再投票，至補足名額時為止，",
+     "items": []
+    },
+    {
+     "text": "票數相同時，以抽籤定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "每省市議會議員當選為監察委員者，以一名為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監察委員當選後，應由各省市、蒙古、西藏及華僑團體之選舉監督分別發",
+     "items": []
+    },
+    {
+     "text": "給當選證書，並申報國民政府。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監察委員出缺後，繼任人之補選日期，以命令定之；繼任監察委員任職至",
+     "items": []
+    },
+    {
+     "text": "原任期屆滿之日為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於就任未滿六個有之監察委員，不得為罷免之聲請。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各選舉會選舉人總額四分之一以上選舉人對各該選舉會所選出之監察委員",
+     "items": []
+    },
+    {
+     "text": "，得連署提出罷免聲請書。",
+     "items": []
+    },
+    {
+     "text": "在蒙古各聯合選舉區之各旗代表會為選舉會時，四分之一連署人不得同屬",
+     "items": []
+    },
+    {
+     "text": "於一旗，在華僑團體以原選舉會投票總數四分之一計算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "罷免申請書，應敘述理由，送達原選舉各該省市議會參議會議長或蒙藏委",
+     "items": []
+    },
+    {
+     "text": "員會僑務委員會首長。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條議長或首長，於收到聲請書三十日內，查明連署屬實及其人數合於規",
+     "items": []
+    },
+    {
+     "text": "定後，應將聲請書副本一份通知被聲請罷免之監察委員，並施三十日內召",
+     "items": []
+    },
+    {
+     "text": "集罷免會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被聲請罷免之監察委員，得於收到前條通知後，十日內提出答辯書，送交",
+     "items": []
+    },
+    {
+     "text": "收受該罷免聲請書之議長或首長。",
+     "items": []
+    },
+    {
+     "text": "聲請書與答辯書應同時由前項議長或首長公布之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "罷免案用無記名投票法，以所投票數總額之過半數贊成票通過之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "罷免案通過後，即由議長或首長公告之，並依法補選，補選監察委員之任",
+     "items": []
+    },
+    {
+     "text": "期至原任期屆滿日為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "罷免案如經否決，原聲請人對於同一監察委員在原任期內不得再為罷免之",
+     "items": []
+    },
+    {
+     "text": "聲請。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法之規定，在各省市議會及蒙古地方議會未正式成立以前，於各省、市",
+     "items": []
+    },
+    {
+     "text": "現有之參議會及蒙古各聯合選舉區之各旗代表會適用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於選舉罷免如有觸犯刑法行為時，依刑法處斷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行條例另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

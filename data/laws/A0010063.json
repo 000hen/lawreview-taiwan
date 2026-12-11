@@ -1,0 +1,375 @@
+{
+ "pcode": "A0010063",
+ "name": "考試院組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法依憲法第八十九條制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "89-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院掌理憲法增修條文第六條第一項所定事項及憲法所賦予之職權。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院考試委員之名額，定為七人至九人。",
+     "items": []
+    },
+    {
+     "text": "考試院院長、副院長及考試委員之任期為四年。",
+     "items": []
+    },
+    {
+     "text": "總統應於前項人員任滿三個月前提名之；前項人員出缺時，繼任人員之任期至原任期屆滿之日為止。",
+     "items": []
+    },
+    {
+     "text": "考試委員具有同一黨籍者，不得超過委員總額二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "3-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 20,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "3-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試委員應具有下列各款資格之一：",
+     "items": [
+      {
+       "text": "一、曾任大學教授十年以上，聲譽卓著，有專門著作者。",
+       "subitems": []
+      },
+      {
+       "text": "二、高等考試及格二十年以上，曾任簡任職滿十年，成績卓著，而有專門著作者。",
+       "subitems": []
+      },
+      {
+       "text": "三、學識豐富，有特殊著作或發明者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項資格之認定，以提名之日為準。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試委員不得赴中國大陸地區兼職。",
+     "items": []
+    },
+    {
+     "text": "違反前項規定者，即喪失考試委員之資格。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院設下列各部、會：",
+     "items": [
+      {
+       "text": "一、考選部。",
+       "subitems": []
+      },
+      {
+       "text": "二、銓敘部。",
+       "subitems": []
+      },
+      {
+       "text": "三、公務人員保障暨培訓委員會。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院設考試院會議，以院長、副院長、考試委員及前條各部會首長組織之，決定憲法所定職掌之政策及其有關重大事項。",
+     "items": []
+    },
+    {
+     "text": "前項會議以院長為主席。",
+     "items": []
+    },
+    {
+     "text": "考試院就其掌理或全國性人事行政事項，得召集有關機關會商解決之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 25,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0010063",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院院長綜理院務，並監督所屬機關。",
+     "items": []
+    },
+    {
+     "text": "考試院院長因事故不能視事時，由副院長代理其職務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院置秘書長一人，特任，承院長之命，處理本院事務，並指揮監督所屬職員。",
+     "items": []
+    },
+    {
+     "text": "秘書長應列席考試院會議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試院各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由考試院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

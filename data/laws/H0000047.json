@@ -1,0 +1,458 @@
+{
+ "pcode": "H0000047",
+ "name": "行政院文化建設委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院為統籌規劃國家文化建設，發揚中華文化，提高國民精神生活，特",
+     "items": []
+    },
+    {
+     "text": "設文化建設委員會 (以下簡稱本會) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會掌理左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、文化建設基本方針及重要措施之研擬事項。",
+     "items": []
+    },
+    {
+     "text": "二、文化建設統籌規劃及推動事項。",
+     "items": []
+    },
+    {
+     "text": "三、文化建設方案與有關施政計畫之審議及其執行之協調、聯繫、考評事",
+     "items": []
+    },
+    {
+     "text": "項。",
+     "items": []
+    },
+    {
+     "text": "四、文化建設人才培育、獎掖之策劃及推動事項。",
+     "items": []
+    },
+    {
+     "text": "五、文化交流、合作之策劃、審議、推動及考評事項。",
+     "items": []
+    },
+    {
+     "text": "六、文化資產保存、文化傳播與發揚之策劃、審議、推動及考評事項。",
+     "items": []
+    },
+    {
+     "text": "七、重要文化活動與對敵文化作戰之策劃及推動事項。",
+     "items": []
+    },
+    {
+     "text": "八、文化建設資料之蒐集、整理及研究事項。",
+     "items": []
+    },
+    {
+     "text": "九、其他有關文化建設及行政院交辦事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設三處，分掌前條所列事項，並得分科辦事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-1",
+   "label": "第3條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為加強維護保存傳統文化之精華及推動藝文創作展演，本會得設各種文化",
+     "items": []
+    },
+    {
+     "text": "機構，其組織以法律定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-2",
+   "label": "第3條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會為促進國際文化交流，得報請行政院核准後，派員駐國外辦事。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設秘書室，掌理議事、文書、印信、出納、庶務、公共關係及不屬於",
+     "items": []
+    },
+    {
+     "text": "各處、室事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置主任委員一人，特任，綜理會務；副主任委員二人，其中一人職務",
+     "items": []
+    },
+    {
+     "text": "比照簡任第十四職等，另一人職務列簡任第十四職等，襄助主任委員處理",
+     "items": []
+    },
+    {
+     "text": "會務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置委員十五人至十九人，為無給職，由行政院就左列人員遴聘之：",
+     "items": []
+    },
+    {
+     "text": "一、有關部、會、局及機關首長。",
+     "items": []
+    },
+    {
+     "text": "二、學者專家及文化界人士。",
+     "items": []
+    },
+    {
+     "text": "前項第二款人員之聘期為二年，連聘得連任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置主任秘書一人，參事三人或四人，處長三人，職務均列簡任第十二",
+     "items": []
+    },
+    {
+     "text": "職等；副處長三人，職務列簡任第十一職等；主任一人，專門委員四人至",
+     "items": []
+    },
+    {
+     "text": "八人，編纂二人，職務均列簡任第十職等至第十一職等；秘書二人或三人",
+     "items": []
+    },
+    {
+     "text": "，技正一人或二人，視察二人至四人，職務均列薦任第八職等至第九職等",
+     "items": []
+    },
+    {
+     "text": "，其中秘書一人，技正一人，視察一人得列簡任第十職等至第十一職等；",
+     "items": []
+    },
+    {
+     "text": "科長六人至十人，職務列薦任第九職等；編審三人至五人，專員六人至八",
+     "items": []
+    },
+    {
+     "text": "人，職務均列薦任第七職等至第九職等；科員六人至八人，職務列委任第",
+     "items": []
+    },
+    {
+     "text": "五職等，其中二人得列薦任第六職等至第七職等；辦事員六人至十人，職",
+     "items": []
+    },
+    {
+     "text": "務列委任第三職等至第四職等；書記六人至十人，職務列委任第一職等至",
+     "items": []
+    },
+    {
+     "text": "第三職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設人事室，置主任一人，職務列簡任第十職等至第十一職等，依法辦",
+     "items": []
+    },
+    {
+     "text": "理人事管理事項。",
+     "items": []
+    },
+    {
+     "text": "前項所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設會計室，置會計主任一人，職務列簡任第十職等至第十一職等，依",
+     "items": []
+    },
+    {
+     "text": "法辦理歲計、會計及統計事項。",
+     "items": []
+    },
+    {
+     "text": "前項所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-1",
+   "label": "第9條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會設政風室，置主任一人，職務列簡任第十職等至第十一職等，依法辦",
+     "items": []
+    },
+    {
+     "text": "理政風事項。",
+     "items": []
+    },
+    {
+     "text": "前項所需工作人員，應就本條例所定員額內派充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會為應業務需要，經行政院核准，得聘用顧問或研究委員五人至十一人",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五條及第七條至第九條所定各職稱人員，其職位之職系，依公務職位分",
+     "items": []
+    },
+    {
+     "text": "類法及職系說明書就一般行政管理、社會教育行政、新聞行政、一般教育",
+     "items": []
+    },
+    {
+     "text": "行政、公共關係、交通行政、一般民政、社會行政、議事、編輯、圖書管",
+     "items": []
+    },
+    {
+     "text": "理、博物管理、技藝、人事行政、法制、會計、統計、事務管理、文書及",
+     "items": []
+    },
+    {
+     "text": "其他有關職系選用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000047",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000047",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "H0000047",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會為業務需要，得設各種委員會，聘請學者、專家及文化界人士為委員",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "前項委員會委員人選，由本會主任委員提經本會委員會會議通過後聘請之",
+     "items": []
+    },
+    {
+     "text": "，任期二年，連聘得連任，均為無給職。各委員會所需工作人員，應就本",
+     "items": []
+    },
+    {
+     "text": "條例所定員額內調用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會會議規則、辦事細則由會擬訂，報請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

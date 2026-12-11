@@ -1,0 +1,134 @@
+{
+ "pcode": "G0300052",
+ "name": "財政部賦稅署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部為辦理全國賦稅業務，特設賦稅署（以下簡稱本署），並指揮、監督各地區國稅局。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、所得稅法規之訂定、修正、解釋之研議及稽徵業務之規劃、解答。",
+       "subitems": []
+      },
+      {
+       "text": "二、營業稅、證券交易稅、期貨交易稅、印花稅、貨物稅、菸酒稅各稅法規之訂定、修正、解釋之研議及稽徵業務之規劃、解答。",
+       "subitems": []
+      },
+      {
+       "text": "三、遺產及贈與稅、土地稅、房屋稅、使用牌照稅、契稅、娛樂稅各稅法規之訂定、修正、解釋之研議及稽徵業務之規劃、解答。",
+       "subitems": []
+      },
+      {
+       "text": "四、國稅稽徵業務之規劃、指揮、監督、考核、解答及地方稅稽徵業務之規劃、督導、考核、解答。",
+       "subitems": []
+      },
+      {
+       "text": "五、各地區國稅局監察業務之指揮、監督、考核。",
+       "subitems": []
+      },
+      {
+       "text": "六、新增稅目法規之擬訂及稽徵業務之規劃、解答。",
+       "subitems": []
+      },
+      {
+       "text": "七、免稅、減稅、退稅之審核。",
+       "subitems": []
+      },
+      {
+       "text": "八、涉外稅捐。",
+       "subitems": []
+      },
+      {
+       "text": "九、地方稅法通則修正、解釋之研議及地方政府開徵臨時稅、附加稅、特別稅之審議。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關賦稅事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

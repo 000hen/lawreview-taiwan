@@ -1,0 +1,242 @@
+{
+ "pcode": "G0300048",
+ "name": "財政部各區鹽務管理局組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依財政部鹽務總局組織法第十三條之規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 18,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "G0300047",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部各區鹽務管理局隸屬財政部，並受鹽務總局之指揮、監督，掌理各",
+     "items": []
+    },
+    {
+     "text": "該區鹽務行政及業務，並兼管鹽警事宜。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局置局長一人，綜理局務，並指揮監督所屬職員及長警，業",
+     "items": []
+    },
+    {
+     "text": "務繁重地方，得置副局長一人，輔助局長辦理事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局，設左列各科，分掌各事項：",
+     "items": []
+    },
+    {
+     "text": "一、產銷科：掌理製鹽之許可，鹽質之檢定，農工漁業用鹽變性變色之督",
+     "items": []
+    },
+    {
+     "text": "導，收購、運儲、銷售之籌劃，鹽價及有關成本之審議，產銷各地倉",
+     "items": []
+    },
+    {
+     "text": "坨之籌設管理及其他有關產銷事項。",
+     "items": []
+    },
+    {
+     "text": "二、財務科：掌理徵繳稅款之稽核報解，業務資金之籌劃運用，官鹽成本",
+     "items": []
+    },
+    {
+     "text": "之審核，現金票據之保管及其他有關財務事項。",
+     "items": []
+    },
+    {
+     "text": "三、警務科：掌理鹽警事項。",
+     "items": []
+    },
+    {
+     "text": "四、總務科：掌理文書、出納、庶務及不屬他科事項。",
+     "items": []
+    },
+    {
+     "text": "在行政及業務簡單之各區，得將產銷、財務兩科併為業務科，並將警務科",
+     "items": []
+    },
+    {
+     "text": "改為警務組。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局置秘書一人，科長四人，視察三人至五人，技術員二人至",
+     "items": []
+    },
+    {
+     "text": "五人，科員十六人至二十六人，助理員十八人至二十八人，並得用雇員十",
+     "items": []
+    },
+    {
+     "text": "五人至二十五人。",
+     "items": []
+    },
+    {
+     "text": "在行政及業務簡單之各區，設科長二人，警務組組長一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局置會計主任一人，科員四人，助理員六人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局置統計員一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局置人事管理員一人，助理員二人或三人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局因行政及業務需要，得於各該局轄境內，呈准設置分局及",
+     "items": []
+    },
+    {
+     "text": "場署，其組織另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務管理局辦事細則，由鹽務總局擬訂，呈請財政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

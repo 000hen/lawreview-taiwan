@@ -1,0 +1,166 @@
+{
+ "pcode": "A0010014",
+ "name": "戰略顧問委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依總統府組織法第二十五條之規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "A0010012",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰略顧問委員會由總統就具有左列資格之一者特任上將或任命中將戰略顧",
+     "items": []
+    },
+    {
+     "text": "問十九人至二十九人組織之，並特任一人為主任、一人為副主任。",
+     "items": []
+    },
+    {
+     "text": "一  抵禦外侮或敉平禍亂，有勳勞於國家者。",
+     "items": []
+    },
+    {
+     "text": "二  曾任重要軍職，富有軍事經驗者。",
+     "items": []
+    },
+    {
+     "text": "三  富有軍事學術研究，聲譽卓著者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰略顧問委員會開會時，由主任召集之，並為會議時之主席；主席因事不",
+     "items": []
+    },
+    {
+     "text": "能出席時，由副主任代理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰略顧問委員會除總統交議者外，對於戰略及有關國防事項，得隨時向總",
+     "items": []
+    },
+    {
+     "text": "統提供意見。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰略顧問委員會於必要時，得請有關機關提供參考資料或於會議時派員列",
+     "items": []
+    },
+    {
+     "text": "席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰略顧問委員會設辦公室，其編制如附表。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(備      註：請參閱中華民國現行法規彙編 (一) (83年5月版) 第 119",
+     "items": []
+    },
+    {
+     "text": "～120 頁)",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

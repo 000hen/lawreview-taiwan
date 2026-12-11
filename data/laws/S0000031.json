@@ -1,0 +1,149 @@
+{
+ "pcode": "S0000031",
+ "name": "公務人員退休撫卹基金管理局組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "銓敘部為辦理公務人員退休撫卹基金（以下簡稱基金）之收支、管理、運用及其他依法令受委任或委託辦理之事項，特設公務人員退休撫卹基金管理局（以下簡稱本局）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局掌理下列事項：",
+     "items": [
+      {
+       "text": "一、基金之收支、保管、運用、風險管理及規劃。",
+       "subitems": []
+      },
+      {
+       "text": "二、基金之收支、保管及運用機構之決定。",
+       "subitems": []
+      },
+      {
+       "text": "三、基金年度預算及決算報告之編製。",
+       "subitems": []
+      },
+      {
+       "text": "四、基金年度稽核計畫之研擬及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、基金收支、保管及運用機構之績效考核。",
+       "subitems": []
+      },
+      {
+       "text": "六、基金提撥費率之調整及其調整幅度之建議。",
+       "subitems": []
+      },
+      {
+       "text": "七、基金資訊作業之規劃、開發及管理。",
+       "subitems": []
+      },
+      {
+       "text": "八、依法接受委任（託）辦理其他業務之事項。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關基金及前款業務之管理事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 9,
+     "subitem": 0,
+     "start": 9,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0000031",
+       "key": "2-0",
+       "para": 1,
+       "item": 8
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置局長一人，職務列簡任第十三職等；副局長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本局各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由考試院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -3,8 +3,9 @@ import { latest } from "../lib/data";
 
 const { title } = Astro.props;
 const nav = [
-  ["/", "本月差異"],
+  ["/", "總覽"],
   ["/issues/", "問題清單"],
+  ["/laws/", "法規"],
   ["/about/", "關於"],
 ];
 ---
@@ -14,11 +15,11 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · 法規引用檢查</title>
+    <title>{title} · 台灣法規引用審查</title>
   </head>
   <body>
     <header>
-      <a class="brand" href="/">法規引用檢查</a>
+      <a class="brand" href="/">台灣法規引用審查</a>
       <nav>
         {nav.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{label}</a>)}
       </nav>
@@ -119,6 +120,35 @@ const nav = [
   .status-false_positive { color: var(--muted); text-decoration: line-through; }
   .status-confirmed { border-color: var(--missing); color: var(--missing); }
   .status-reported { border-color: var(--accent); color: var(--accent); }
+  .report {
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 2.5rem;
+    margin: 1rem 0;
+  }
+  .stats div {
+    display: flex;
+    flex-direction: column;
+  }
+  .stats strong {
+    font-size: 1.5rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .stats span {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  ins {
+    background: #dcefdc;
+    text-decoration: none;
+  }
+  del {
+    background: #f6d6d3;
+  }
   .muted { color: var(--muted); }
   footer {
     margin: 3rem 0 1.5rem;

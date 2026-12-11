@@ -1,0 +1,700 @@
+{
+ "pcode": "L0000011",
+ "name": "中央衛生實驗院組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院，隸屬於衛生部，掌理衛生技術之研究設計及檢驗鑑定等",
+     "items": []
+    },
+    {
+     "text": "事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院設左列各所組：",
+     "items": []
+    },
+    {
+     "text": "一、流行病預防實驗所。",
+     "items": []
+    },
+    {
+     "text": "二、營養實驗所。",
+     "items": []
+    },
+    {
+     "text": "三、醫事組織組。",
+     "items": []
+    },
+    {
+     "text": "四、實驗醫理組。",
+     "items": []
+    },
+    {
+     "text": "五、化學藥物組。",
+     "items": []
+    },
+    {
+     "text": "六、衛生工程組。",
+     "items": []
+    },
+    {
+     "text": "七、婦嬰衛生組。",
+     "items": []
+    },
+    {
+     "text": "八、衛生教導組。",
+     "items": []
+    },
+    {
+     "text": "九、護理組。",
+     "items": []
+    },
+    {
+     "text": "十、衛生資料組。",
+     "items": []
+    },
+    {
+     "text": "前項各所組，得呈請衛生部核准緩設之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "流行病預防實驗所掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於傳染病管理及流行病之調查、研究、設計事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於細菌與免疫之實驗、研究事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於寄生蟲之實驗研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於生物製品之鑑定事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於病理之檢驗與研究事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於各種地方病之調查與研究事項。",
+     "items": []
+    },
+    {
+     "text": "七、關於各級衛生設施生物檢驗標準及其設備之設計研究事項。",
+     "items": []
+    },
+    {
+     "text": "八、關於其他流行病之檢驗與研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "營養實驗所掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於國民營養之調查與研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於國民膳食之研究與改良事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於食物之化驗與研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於生物化學之實驗研究事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於營養宣傳事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於其他營養之研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫事組織組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於衛生機構之研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於衛生行政效率之研究事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於衛生設施之設計事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於公醫制度之研究事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於健康保險設施之調查與研究事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於衛生器材之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "七、關於其他醫事組織之研究與設計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實驗醫理組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於優生及民族生理之實驗研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於臨症及預防醫理之實驗研究事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於工業及職業病之調查研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於精神病及精神衛生之調查研究事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於其他有關實驗醫理之研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "化學藥物組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於生藥及藥物之檢驗與研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於藥理及製藥之實驗研究事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於各級衛生設施之化驗標準及其設備之設計與研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於衛生化學之檢驗鑑定與研究事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於其他化學藥物之研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生工程組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於給水污水工程之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於垃圾及糞便處置之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於抗瘧工程之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於撲滅疾病傳染媒介蟲獸之研究事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於住宅與公共場所環境衛生之研究事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於其他衛生工程與環境衛生之研究與設計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "婦嬰衛生組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於產前產時及產後衛生之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於嬰兒及幼童衛生之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於助產士工作監督方法之研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於其他婦嬰衛生工作之研究設計與聯繫事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生教導組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於學校衛生之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於民眾衛生之研究與設計事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於衛生圖書用品之研究與編製事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於衛生陳列館之籌設事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於現任衛生行政人員之進修訓練事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於其他衛生教導事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "護理組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於臨症護理之研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於公共衛生護理之研究事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於護士工作監督方法之研究事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於其他護理工作之研究與設計事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛生資料組掌左列事項：",
+     "items": []
+    },
+    {
+     "text": "一、關於衛生資料之搜集事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於衛生資料之分析事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於生命統計之研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各所組之實驗與研究，應與醫學教育機關取得聯絡與合作。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院，於必要時，得設各項衛生專門人員講習班或衛生幹部人",
+     "items": []
+    },
+    {
+     "text": "員訓練所，並協助省市衛生機關辦理各項衛生幹部人員之訓練事宜，其規",
+     "items": []
+    },
+    {
+     "text": "章由衛生部擬訂，呈請行政院會同考試院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院，為應研究及訓練之需要，得設衛生器材製造之廠所，並",
+     "items": []
+    },
+    {
+     "text": "得於適宜地點，設立衛生實驗區，其規章由衛生部擬訂，呈請行政院核定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院置院長、副院長各一人。",
+     "items": []
+    },
+    {
+     "text": "院長承衛生部部長之命，綜理全院事務，監督所屬職員及各機關，副院長",
+     "items": []
+    },
+    {
+     "text": "輔助院長處理院務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院，各所組各置主任一人，研究員一人至三人，技師三人至",
+     "items": []
+    },
+    {
+     "text": "五人，技術員三人至五人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院各所組及實驗區，得置醫師、藥師、衛生工程師、護士",
+     "items": []
+    },
+    {
+     "text": "助產士、衛生工程員及衛生稽查員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院置秘書二人至四人，以一人為主任秘書，總務主任一人，",
+     "items": []
+    },
+    {
+     "text": "分理文書、出納、事務等事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院，得酌置事務員、辦事員、助理員、雇員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院人員之任用，依衛生事業人員任用條例之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院於必要時，得呈准衛生部聘請顧問。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院為便利衛生專科技術人員之深造起見，得設置進修員及進",
+     "items": []
+    },
+    {
+     "text": "修生。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院設會計室，置會計主任一人，依法律之規定，辦理歲計",
+     "items": []
+    },
+    {
+     "text": "會計及統計事務。會計佐理員額，就本條例第二十條名額中決定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "L0000011",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "中央衛生實驗院處務規程，由院擬訂，呈請衛生部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

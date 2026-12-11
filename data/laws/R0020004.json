@@ -1,0 +1,129 @@
+{
+ "pcode": "R0020004",
+ "name": "監試法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "舉行考試時，除檢覈外，依本法之規定，由考試院或考選機關分請監察院或監察委員行署派員監試。",
+     "items": []
+    },
+    {
+     "text": "凡組織典試委員會辦理之考試，應咨請監察院派監察委員監試。",
+     "items": []
+    },
+    {
+     "text": "凡考試院派員或委託有關機關辦理之考試，得由監察機關就地派員監試。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "典試委員長應造具典試委員會人員名冊，送交監試人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列事項，應於監試人員監視中為之：",
+     "items": []
+    },
+    {
+     "text": "一、試卷之彌封。",
+     "items": []
+    },
+    {
+     "text": "二、彌封姓名冊之固封、保管。",
+     "items": []
+    },
+    {
+     "text": "三、試題之繕印、封存及分發。",
+     "items": []
+    },
+    {
+     "text": "四、試卷之點封。",
+     "items": []
+    },
+    {
+     "text": "五、彌封姓名冊之開拆及對號。",
+     "items": []
+    },
+    {
+     "text": "六、應考人考試成績之審查。",
+     "items": []
+    },
+    {
+     "text": "七、及格人員之榜示及公布。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監試時如發現有潛通關節、改換試卷或其他舞弊情事者，應由監試人員報請監察院依法處理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "考試事竣，監試人員應將監試經過情形呈報監察機關。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

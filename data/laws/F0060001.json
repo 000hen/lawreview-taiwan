@@ -1,0 +1,1033 @@
+{
+ "pcode": "F0060001",
+ "name": "海軍服制條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍軍人之服制，依本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役海軍及海軍陸戰隊兵、業科軍官、學員生、士官、士兵、軍用文職人",
+     "items": []
+    },
+    {
+     "text": "員及在海軍服務之陸、空軍軍官，均應服用本條例服制圖說所規定之服裝",
+     "items": []
+    },
+    {
+     "text": "，並佩帶規定之標誌。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍軍官服裝分左列八種：",
+     "items": []
+    },
+    {
+     "text": "一、大禮服。",
+     "items": []
+    },
+    {
+     "text": "二、禮服。",
+     "items": []
+    },
+    {
+     "text": "三、公服。",
+     "items": []
+    },
+    {
+     "text": "四、晚禮服。",
+     "items": []
+    },
+    {
+     "text": "五、晚公服。",
+     "items": []
+    },
+    {
+     "text": "六、晚常服。",
+     "items": []
+    },
+    {
+     "text": "七、軍常服。",
+     "items": []
+    },
+    {
+     "text": "八、軍便服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "大禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、國慶日慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "二、元旦慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "三、軍人節慶賀或宴會時。",
+     "items": []
+    },
+    {
+     "text": "四、受領勳章或參列其典禮時。",
+     "items": []
+    },
+    {
+     "text": "五、隨從總統參列閱兵或校閱艦隊時。",
+     "items": []
+    },
+    {
+     "text": "六、參加本國或外國大典時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、迎送總統時。",
+     "items": []
+    },
+    {
+     "text": "二、受任命後謁見總統或長官時。",
+     "items": []
+    },
+    {
+     "text": "三、就職或卸職時。",
+     "items": []
+    },
+    {
+     "text": "四、隨從總統蒞臨機關、部隊、艦艇、學校時。",
+     "items": []
+    },
+    {
+     "text": "五、訪候或答候外國軍艦或其他重要文武官員時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、國慶日、元旦日或軍人節在機關或部隊、艦艇、學校時。",
+     "items": []
+    },
+    {
+     "text": "二、公假日或機關、部隊、艦艇、學校舉行校閱檢驗時。",
+     "items": []
+    },
+    {
+     "text": "三、隨從總統日間宴會時。",
+     "items": []
+    },
+    {
+     "text": "四、謁見長官時。",
+     "items": []
+    },
+    {
+     "text": "五、參列軍艦進水典禮或海軍學校證書授與典禮時。",
+     "items": []
+    },
+    {
+     "text": "六、參列軍事審判時。",
+     "items": []
+    },
+    {
+     "text": "七、除第五條第五款外，訪候或答候中外文武官員時。",
+     "items": []
+    },
+    {
+     "text": "八、艦艇造成初懸海軍軍旗或除役下海軍軍旗時。",
+     "items": []
+    },
+    {
+     "text": "九、參與海軍軍官葬儀時。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 8,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0060001",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "晚禮服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、國慶日、元旦日或軍人節晚間宴會時。",
+     "items": []
+    },
+    {
+     "text": "二、隨從總統晚間宴會時。",
+     "items": []
+    },
+    {
+     "text": "三、國家有大典晚間宴會時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡遇上級長官晚間宴會時，均應服晚公服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "除服晚禮服、晚公服時外，通常晚間宴會，均服晚常服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "夏季依照第七條至第九條之所規定，應服晚禮服、晚公服或晚常服時，均",
+     "items": []
+    },
+    {
+     "text": "應服夏晚禮服、夏晚公服、夏晚常服。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0060001",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0060001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於迎送及謁見外國元首或參加有外國元首出席之典禮與宴會時應服之服",
+     "items": []
+    },
+    {
+     "text": "裝，與對本國總統同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "除服大禮服、禮服、公服或晚公服時外，通常均服軍常服或軍便服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍常服分冬、夏二種，其服用時間，應按國防部之規定；如遇特殊情形，",
+     "items": []
+    },
+    {
+     "text": "得由所在地海軍資深官臨時指定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服冬季軍常服時，海軍軍官用黑襪、黑皮鞋；陸戰隊軍官用黑襪、黃皮靴",
+     "items": []
+    },
+    {
+     "text": "，並得用黃皮手套。",
+     "items": []
+    },
+    {
+     "text": "服夏常服時，海軍軍官用白襪、白皮鞋；陸戰隊軍官仍用黑襪、黃皮靴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依照第四條至第十條所規定應服各種禮服、公服或晚常服時，得以軍常服",
+     "items": []
+    },
+    {
+     "text": "代之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0060001",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0060001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當盛暑應服各種禮服、公服或晚常服時，得以夏季軍常服代之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服大禮服、禮服、公服時，應用白手套及黑漆皮鞋。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服大禮服、禮服、公服或應服大禮服、禮服、公服而代以軍常服時，應佩",
+     "items": []
+    },
+    {
+     "text": "帶軍刀。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服大禮服、禮服、公服時，其刀帶結束於上褂之外，服軍常服時，結束於",
+     "items": []
+    },
+    {
+     "text": "上褂之內。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍將官、海軍參謀、總統府海軍參軍及駐外海軍武官，均應繫參謀帶於",
+     "items": []
+    },
+    {
+     "text": "右肩，海軍副官繫副官帶於右肩。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍軍官曾受航空或潛艇訓練合格者，應在左胸佩帶航空徽或潛艇徽，以",
+     "items": []
+    },
+    {
+     "text": "資識別。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服軍便服時，應佩帶領章、並用黑襪、黑皮鞋，遇有正式集會、訪問或外",
+     "items": []
+    },
+    {
+     "text": "出，均應結黑領帶，加服外衣時，應結黑領帶，並帶肩章；陸戰隊軍官服",
+     "items": []
+    },
+    {
+     "text": "軍便服時，用黃領帶、黑襪、黃皮靴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍官兵於服輪機及船工勤務時，得服工作服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受有勳章、獎章、紀念章者，服大禮服、禮服及依照第十五條及第十六條",
+     "items": []
+    },
+    {
+     "text": "所規定代以軍常服時，均應依式佩帶。但服公服或軍常服時，得佩勳獎表",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0060001",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 32,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0060001",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍學員受訓期間之服裝制式，與原有服裝同，另有規定者，從其規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍學生服裝分左列三種：",
+     "items": []
+    },
+    {
+     "text": "一、軍常服。",
+     "items": []
+    },
+    {
+     "text": "二、軍便服。",
+     "items": []
+    },
+    {
+     "text": "三、操作服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍士官、士兵服裝分左列三種：",
+     "items": []
+    },
+    {
+     "text": "一、軍常服。",
+     "items": []
+    },
+    {
+     "text": "二、軍便服。",
+     "items": []
+    },
+    {
+     "text": "三、工作服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍學生、士官、士兵軍常服之服用時如左：",
+     "items": []
+    },
+    {
+     "text": "一、公假日。",
+     "items": []
+    },
+    {
+     "text": "二、謁見長官時。",
+     "items": []
+    },
+    {
+     "text": "三、校閱時。",
+     "items": []
+    },
+    {
+     "text": "四、參加正式集會時。",
+     "items": []
+    },
+    {
+     "text": "五、服外勤時。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍學生、士官、士兵依前條規定應服軍常服時，如值盛暑，得服軍便服",
+     "items": []
+    },
+    {
+     "text": "，當操作時，學生得服操作服，士官、士兵得服軍便服；學生應佩其年級",
+     "items": []
+    },
+    {
+     "text": "標誌，士官、士兵應佩其科別、階級臂章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍各廠、所之技工，應服本條例服制圖說規定之技工服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍各機關之雜務士兵，應服本條例服制圖說規定之特種服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍學生、士官、士兵在體育運動時，得服本條例服制圖說規定之運動服",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍女職員，應服本條例服制圖說規定之服裝。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍士官、士兵服軍常服、軍便服時，無論冬、夏，均用黑襪、黑皮鞋；",
+     "items": []
+    },
+    {
+     "text": "陸戰隊士官、士兵，均用黑襪、黃皮靴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍軍官及學生用黑皮腿裹，上士以下用白帆布綁腿。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍及海軍陸戰隊士官、士兵受有勳章、獎章、紀念章者，於參加大典時",
+     "items": []
+    },
+    {
+     "text": "應佩帶之；於校閱日、公假日或外勤時得佩帶勳獎表。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍官、兵之科別與階 (等) 級，以袖章、肩章、領章或臂章等區別之，",
+     "items": []
+    },
+    {
+     "text": "其制式與佩用，如本條例服制圖說之所定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍士官長及上士停年屆滿成績優良未能晉級者，得准加佩年資帶，以資",
+     "items": []
+    },
+    {
+     "text": "識別，其識別及佩帶規則，如本條例服制圖說之所定；海軍及海軍陸戰隊",
+     "items": []
+    },
+    {
+     "text": "士官、士兵，於服役屆滿三年以上者，准加佩年資標誌，其式樣及佩帶規",
+     "items": []
+    },
+    {
+     "text": "則，如圖說之所定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "艦隊官兵當日應服之服裝，由所在資深官規定之，凡當值官員、士官、士",
+     "items": []
+    },
+    {
+     "text": "兵，均應遵照服用，艦艇進出港時，艙面其他人員，亦應依照規定服用，",
+     "items": []
+    },
+    {
+     "text": "惟各艦指揮官為工作便利計，得令工作人員服用軍便服或工作服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍陸上機關、部隊、學校官兵及學員生，何時應服用何種服裝，由當地",
+     "items": []
+    },
+    {
+     "text": "海軍資深官依照當地季候或特殊情形規定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍值更官兵，除應服用當日服裝及攜帶所需望遠鏡外，如氣候寒冷，得",
+     "items": []
+    },
+    {
+     "text": "帶手套及服用外衣。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "海軍士官、士兵當值小艇勤務時，應服救生服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所規定應服之服裝，如與外國交際上有不適用時，得由海軍資深官",
+     "items": []
+    },
+    {
+     "text": "臨時指定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有關國際性禮儀上所需組成儀隊之服裝，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "pcode": "A0000005",
+ "name": "動員戡亂時期臨時條款",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "一、總統在動員戡亂時期，為避免國家或人民遭遇緊急危難，或應付財政",
+     "items": []
+    },
+    {
+     "text": "經濟上重大變故，得經行政院會議之決議，為緊急處分，不受憲法第",
+     "items": []
+    },
+    {
+     "text": "三十九條或第四十三條所規定程序之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0000005",
+       "key": "43-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "二、前項緊急處分，立法院得依憲法第五十七條第二款規定之程序變更或",
+     "items": []
+    },
+    {
+     "text": "廢止之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "57-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "三、動員戡亂時期，總統副總統得連選連任，不受憲法第四十七條連任一",
+     "items": []
+    },
+    {
+     "text": "次之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 29,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "47-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "四、動員戡亂時期本憲政體制授權總統得設置動員戡亂機構，決定動員戡",
+     "items": []
+    },
+    {
+     "text": "亂有關大政方針，並處理戰地政務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "五、總統為適應動員戡亂需要，得調整中央政府之行政機構，人事機構及",
+     "items": []
+    },
+    {
+     "text": "其組織。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "六、動員戡亂時期，總統得依下列規定，訂頒辦法充實中央民意代表機構",
+     "items": []
+    },
+    {
+     "text": "，不受憲法第二十六條、第六十四條及第九十一條之限制：",
+     "items": []
+    },
+    {
+     "text": "（一）在自由地區增加中央民意代表名額，定期選舉，其須由僑居國外國",
+     "items": []
+    },
+    {
+     "text": "民選出之立法委員及監察委員，事實上不能辦理選舉者，得由總統",
+     "items": []
+    },
+    {
+     "text": "訂定辦法遴選之。",
+     "items": []
+    },
+    {
+     "text": "（二）第一屆中央民意代表，係經全國人民選舉所產生，依法行使職權，",
+     "items": []
+    },
+    {
+     "text": "其增選、補選者亦同。",
+     "items": []
+    },
+    {
+     "text": "大陸光復地區次第辦理中央民意代表之選舉。",
+     "items": []
+    },
+    {
+     "text": "（三）增加名額選出之中央民意代表，與第一屆中央民意代表，依法行使",
+     "items": []
+    },
+    {
+     "text": "職權。",
+     "items": []
+    },
+    {
+     "text": "增加名額選出之國民大會代表，每六年改選，立法委員每三年改選",
+     "items": []
+    },
+    {
+     "text": "，監察委員每六年改選。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "64-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "91-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "七、動員戡亂時期，國民大會得制定辦法，創制中央法律原則與複決中央",
+     "items": []
+    },
+    {
+     "text": "法律，不受憲法第二十七條第二項之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0000001",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "八、在戡亂時期，總統對於創制案或複決案認為有必要時，得召集國民大",
+     "items": []
+    },
+    {
+     "text": "會臨時會討論之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "九、國民大會於閉會期間，設置研究機構，研討憲政有關問題。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "十、動員戡亂時期之終止，由總統宣告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "十一、臨時條款之修訂或廢止，由國民大會決定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

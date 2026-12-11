@@ -26,6 +26,7 @@ const filters = [
       ))
     }
     <label>法規 <input name="law" type="search" /></label>
+    <label><input name="all" type="checkbox" /> 顯示全部</label>
     <output id="count">{latest.issues.length} 筆</output>
   </form>
   <IssueTable issues={latest.issues} />
@@ -41,7 +42,12 @@ const filters = [
     const law = String(data.get("law") ?? "").trim();
     let shown = 0;
     for (const row of rows) {
+      const hiddenByDefault =
+        !data.get("all") &&
+        ((!data.get("reason") && row.dataset.reason === "unparsed") ||
+          (!data.get("status") && row.dataset.status === "false_positive"));
       const match =
+        !hiddenByDefault &&
         ["reason", "kind", "status"].every((key) => !data.get(key) || row.dataset[key] === data.get(key)) &&
         (!law || row.dataset.law!.includes(law));
       row.hidden = !match;
@@ -54,7 +60,8 @@ const filters = [
 
   for (const [key, value] of new URLSearchParams(location.search)) {
     const field = form.elements.namedItem(key) as HTMLInputElement | HTMLSelectElement | null;
-    if (field) field.value = value;
+    if (field instanceof HTMLInputElement && field.type === "checkbox") field.checked = value === "on";
+    else if (field) field.value = value;
   }
   form.addEventListener("input", apply);
   form.addEventListener("submit", (e) => e.preventDefault());

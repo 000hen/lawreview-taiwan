@@ -1,0 +1,130 @@
+{
+ "pcode": "G0300051",
+ "name": "財政部國庫署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部為辦理國庫及支付業務，特設國庫署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國庫制度之規劃與管理、中央政府歲入預算籌編及國庫財務調度。",
+       "subitems": []
+      },
+      {
+       "text": "二、國庫集中支付業務之管制及庫款撥付作業。",
+       "subitems": []
+      },
+      {
+       "text": "三、公共債務制度之規劃與管理、中央債務舉借及還本付息。",
+       "subitems": []
+      },
+      {
+       "text": "四、政府重大經建、社會福利等財務規劃之核議與公益彩券發行、運用之管理及監督。",
+       "subitems": []
+      },
+      {
+       "text": "五、公股股權及非稅課收入之管理。",
+       "subitems": []
+      },
+      {
+       "text": "六、地方財政之輔導及監督。",
+       "subitems": []
+      },
+      {
+       "text": "七、菸酒管理制度之規劃、管理及查緝。",
+       "subitems": []
+      },
+      {
+       "text": "八、國庫資訊業務規劃、設計、分析、維護與電腦設備安全防護、管制及維修管理。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關國庫與支付業務之規劃及管理事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等；副署長二人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

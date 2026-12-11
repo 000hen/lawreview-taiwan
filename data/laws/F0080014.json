@@ -1,0 +1,378 @@
+{
+ "pcode": "F0080014",
+ "name": "全民國防教育法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為推動全民國防教育，以增進全民之國防知識及全民防衛國家意識，健全國防發展，確保國家安全，特制定本法。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱主管機關：在中央為國防部；在直轄市為直轄市政府；在縣（市）為縣（市）政府。",
+     "items": []
+    },
+    {
+     "text": "本法所定事項，涉及各目的事業主管機關職掌者，由各目的事業主管機關辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "下列事項，由中央主管機關掌理：",
+     "items": [
+      {
+       "text": "一、全民國防教育法規、政策之研訂事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、全民國防教育之研究、發展事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、全民國防教育工作之策劃及考核事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、全民國防教育工作之獎助及評鑑事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、全民國防教育人員培訓及在職訓練事項。",
+       "subitems": []
+      },
+      {
+       "text": "六、全國性全民國防教育之宣導、推展事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直轄市、縣（市）主管機關掌理轄區下列事項：",
+     "items": [
+      {
+       "text": "一、全民國防教育工作之策劃、辦理及督導事項。",
+       "subitems": []
+      },
+      {
+       "text": "二、所屬學校、機關（構）等辦理全民國防教育工作之獎助及評鑑事項。",
+       "subitems": []
+      },
+      {
+       "text": "三、所屬全民國防教育人員之在職訓練事項。",
+       "subitems": []
+      },
+      {
+       "text": "四、全民國防教育之宣導、推展事項。",
+       "subitems": []
+      },
+      {
+       "text": "五、其他全民國防教育有關事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱全民國防教育，以經常方式實施為原則，其範圍包括：",
+     "items": [
+      {
+       "text": "一、學校教育。",
+       "subitems": []
+      },
+      {
+       "text": "二、政府機關（構）在職教育。",
+       "subitems": []
+      },
+      {
+       "text": "三、社會教育。",
+       "subitems": []
+      },
+      {
+       "text": "四、國防文物保護、宣導及教育。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院應訂定全民國防教育日，並舉辦各種相關活動，以強化全民國防教育。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級學校應推動全民國防教育，並視實際需要，納入教學課程，實施多元教學活動。",
+     "items": []
+    },
+    {
+     "text": "前項課程內容及實施辦法，由教育部會同中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0080014",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府各機關（構）應依據其工作性質，對所屬人員定期實施全民國防教育。",
+     "items": []
+    },
+    {
+     "text": "前項教育內容及實施辦法，由行政院人事行政局會同公務人員保障暨培訓委員會、中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0080014",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管機關及目的事業主管機關應製作全民國防教育電影片、錄影節目帶或文宣資料，透過大眾傳播媒體播放、刊載，積極凝聚社會大眾之全民國防共識，建立全民國防理念。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管機關應配合動員演習，規劃辦理全民防衛動員演習之教育活動或課程，並於動員演習時配合實施全民國防教育。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管機關應妥善管理各類具全民國防教育功能之軍事遺址、博物館、紀念館及其他文化場所，並加強其對具國防教育意義文物之蒐集、研究、解說與保護工作。",
+     "items": []
+    },
+    {
+     "text": "前項之實施辦法，由行政院文化建設委員會會同教育部、中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0080014",
+       "key": "11-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府機關（構）、學校、事業單位之人員，參加全民國防教育者，應給予公假。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級主管機關及目的事業主管機關應編列經費，推行全民國防教育相關事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實施全民國防教育工作具有傑出貢獻之機關（構）、團體或個人，應給予適當獎勵。",
+     "items": []
+    },
+    {
+     "text": "前項獎勵辦法，由中央主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0080014",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日一年內施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

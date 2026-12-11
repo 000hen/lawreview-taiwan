@@ -22,37 +22,24 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Lean
-        run: |
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-          "$HOME/.elan/bin/lean" --version
-
       - name: Unit tests
         run: python -m unittest discover -s tests -v
 
       - name: Download law ZIP and HTML pages
-        run: python -m tw_law_lean.cli fetch-html
+        run: python -m lawreview.cli fetch-html
 
       # check exits 1 when issues are found; only a crash should fail this step.
       - name: Write snapshot
-        run: python -c "import sys; from tw_law_lean.cli import main; sys.exit(0 if main(['check']) in (0, 1) else 2)"
+        run: python -c "import sys; from lawreview.cli import main; sys.exit(0 if main(['check']) in (0, 1) else 2)"
 
       - name: Diff against the previous snapshot
         shell: bash
         run: |
           mapfile -t months < <(ls -d data/snapshots/????-?? | sort | tail -n 2)
           if [ "${#months[@]}" -eq 2 ]; then
-            python -m tw_law_lean.cli diff "${months[0]}" "${months[1]}" --out "${months[1]}/diff.json"
+            python -m lawreview.cli diff "${months[0]}" "${months[1]}" --out "${months[1]}/diff.json"
             cat "${months[1]}/diff.json" | head -n 20
           fi
-
-      - name: Generate and verify Lean files
-        continue-on-error: true
-        shell: bash
-        run: |
-          mkdir -p report
-          python -m tw_law_lean.cli lean --verify | tee report/lean.log
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -60,7 +47,6 @@ jobs:
           name: law-reference-report
           path: |
             data/snapshots/
-            report/
             data/html/errors.tsv
           if-no-files-found: warn
 
@@ -68,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/snapshots
+          git add data/snapshots data/laws
           if git diff --cached --quiet; then
             echo "snapshot unchanged"
           else

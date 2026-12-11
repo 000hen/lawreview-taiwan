@@ -1,0 +1,329 @@
+{
+ "pcode": "D0080006",
+ "name": "省保安警察隊組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊隸屬於省警保處，依本條例之規定執行任務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊之任務如左：",
+     "items": []
+    },
+    {
+     "text": "一、清剿匪類。",
+     "items": []
+    },
+    {
+     "text": "二、鎮壓地方變動。",
+     "items": []
+    },
+    {
+     "text": "三、有關治安必要地區之警備。",
+     "items": []
+    },
+    {
+     "text": "四、有關倉庫廠場之駐衛。",
+     "items": []
+    },
+    {
+     "text": "五、其他有關治安部隊之調派事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊分左列各種：",
+     "items": []
+    },
+    {
+     "text": "一、保安警察總隊。",
+     "items": []
+    },
+    {
+     "text": "二、直屬保安警察大隊。",
+     "items": []
+    },
+    {
+     "text": "三、直屬保安警察中隊。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "保安警察總隊轄三個大隊，一個迫擊砲中隊，一個通訊分隊；每大隊轄四",
+     "items": []
+    },
+    {
+     "text": "個中隊，其中一個得為機槍中隊；每中隊轄三個分隊，每分隊分三班，每",
+     "items": []
+    },
+    {
+     "text": "班以警長二人分任正副班長，及警士十四人編成之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直屬保安警察大隊轄四個中隊，其中一個得為機砲中隊，每中隊轄三個分",
+     "items": []
+    },
+    {
+     "text": "隊，每分隊分三班，每班以警長二人分任正副班長，及警士十四人編成之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "直屬保安警察中隊轄四個分隊，每分隊分三班，每班以警長二人分任正副",
+     "items": []
+    },
+    {
+     "text": "班長，及警士十四人編成之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊各種隊編制員額及製備配賦依附表之所定。",
+     "items": []
+    },
+    {
+     "text": "",
+     "items": []
+    },
+    {
+     "text": "(編      註：附表請參閱中華民國現行法規彙編 83 年 5 月版 (七)",
+     "items": []
+    },
+    {
+     "text": "第 3476～3499 頁) 。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊因事實需要，得就規定編制內，配備摩托車隊、自行車隊、",
+     "items": []
+    },
+    {
+     "text": "騎隊等，其必須增設人員、裝具由省政府擬訂，報由內政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊各種隊設置數量，由省政府勘酌地方情形擬訂，報由內政部",
+     "items": []
+    },
+    {
+     "text": "核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊各種隊番號，以數字順序定之，冠以省名。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊受省警保處命令，分駐各地，並得受當地行政長官之指揮，",
+     "items": []
+    },
+    {
+     "text": "對於有關治安之請求，並有盡力執行或援助之責。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊清剿匪患，應分界域，並與當地警察機關及鄉鎮保甲取得聯",
+     "items": []
+    },
+    {
+     "text": "繫，在兩省接壤地方駐巡時，應確實協防會剿。",
+     "items": []
+    },
+    {
+     "text": "各省遇有重大事件，需用保安警察隊兩個總隊以上者，由省警保處長或指",
+     "items": []
+    },
+    {
+     "text": "派高級人員統率指揮，涉及兩省以上時，協商指派之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊每年應舉行校閱一次或二次，由省警保處主持辦理，轉報內",
+     "items": []
+    },
+    {
+     "text": "政部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊為便利輸送，得配備運輸車輛。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省保安警察隊之人事、經理、獎懲、撫卹等事宜，依各級警察機關之規定",
+     "items": []
+    },
+    {
+     "text": "辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

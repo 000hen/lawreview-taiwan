@@ -1,0 +1,568 @@
+{
+ "pcode": "F0030008",
+ "name": "陸海空軍勳賞條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸、海、空軍軍人著有戰功或勳績者，其敘勳行賞，除法律別有規定外，依本條例行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳賞之種類如左：",
+     "items": [
+      {
+       "text": "一、國光勳章。",
+       "subitems": []
+      },
+      {
+       "text": "二、青天白日勳章。",
+       "subitems": []
+      },
+      {
+       "text": "三、寶鼎勳章。",
+       "subitems": []
+      },
+      {
+       "text": "四、忠勇勳章。",
+       "subitems": []
+      },
+      {
+       "text": "五、雲麾勳章。",
+       "subitems": []
+      },
+      {
+       "text": "六、忠勤勳章。",
+       "subitems": []
+      },
+      {
+       "text": "七、勳刀。",
+       "subitems": []
+      },
+      {
+       "text": "八、榮譽旗。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國光勳章不分等級，凡陸、海、空軍軍人，捍禦外侮，保衛國家，著有特殊戰功者頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "青天白日勳章不分等級，凡陸、海、空軍軍人，捍禦外侮，保衛國家，戰功卓著者頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "寶鼎勳章分為九等，凡陸、海、空軍軍人，保衛國家著有戰功，或執行任務對國家有重大貢獻者，依下列規定，分別頒給之：",
+     "items": [
+      {
+       "text": "一、將官：一等至四等。",
+       "subitems": []
+      },
+      {
+       "text": "二、校官：三等至六等。",
+       "subitems": []
+      },
+      {
+       "text": "三、尉官：四等至七等。",
+       "subitems": []
+      },
+      {
+       "text": "四、士官及士兵：六等至九等。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "忠勇勳章不分等級，凡陸、海、空軍軍人，捍禦外侮，英勇作戰，負傷不退者頒給之。",
+     "items": []
+    },
+    {
+     "text": "陸、海、空軍軍人於執行任務時，為保衛民眾，忠於職守，表現超越尋常之英勇行為，足資矜式者頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "雲麾勳章分為九等，凡陸、海、空軍軍人，保衛國家著有功績，或對於國家建有勳績者，依下列規定，分別頒給之：",
+     "items": [
+      {
+       "text": "一、將官：一等至四等。",
+       "subitems": []
+      },
+      {
+       "text": "二、校官：三等至六等。",
+       "subitems": []
+      },
+      {
+       "text": "三、尉官：四等至七等。",
+       "subitems": []
+      },
+      {
+       "text": "四、士官及士兵：六等至九等。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "忠勤勳章不分等級，凡陸、海、空軍軍人，連續服現役十年以上，其服務成績，足資矜式者頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳刀分為三等。凡陸、海、空軍將等官，所授勳章晉至最高等，而復建有戰功或勳績者頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮譽旗不分等級，凡陸、海、空軍部隊，特著忠勇戰功者，頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非陸、海、空軍軍人或外籍人員，得準用本條例之規定，頒給寶鼎或雲麾勳章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳章、勳刀，由  總統以明令頒給，並填給勳章、勳刀證書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳章、勳刀，除由  總統特令頒給外，得由各主管長官，將立功人員之功績事實，造具勳賞建議冊，按照行政系統，層報國防部核定，呈請行政院轉呈總統頒給之；戰時得交由最高軍事長官，先行授與，補呈總統備案，並交該管機關註冊。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳章、勳刀，將等官，由總統或最高軍事長官親授或派員代授之；校等官以下及士兵，由主管長官或原呈請機關授與之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "榮譽旗，由最高軍事長官報請總統審核頒發，交由最高軍事長官親授，或派員代授之。但功勳特異者，得由總統派員親往戰地或所在地頒給之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受勳人員或部隊，受頒勳章勳刀或榮譽旗後，應將受領日期，層報國防部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "初授寶鼎勳章、雲麾勳章、勳刀，應依第五條、第七條、第九條、第十一條之規定，由最低等起頒給。但由總統特令頒給者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 28,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 29,
+     "end": 33,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，繳銷其勳章、勳刀：",
+     "items": [
+      {
+       "text": "一、褫奪公權終身者。",
+       "subitems": []
+      },
+      {
+       "text": "二、明令褫奪勳章、勳刀者。",
+       "subitems": []
+      },
+      {
+       "text": "三、喪失中華民國國籍者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，停止佩帶勳章、勳刀：",
+     "items": [
+      {
+       "text": "一、褫奪公權尚未復權者。",
+       "subitems": []
+      },
+      {
+       "text": "二、受有期徒刑未滿期者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受勳人員身故時，勳章、勳刀均免繳銷。身故人員，生前建立功績，符合第三條至第八條或第十條規定屬應受勳人，經特令或核定應頒給勳章，其補頒之勳章，得由其配偶、直系親屬或兄弟姊妹推派一人代領。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 32,
+     "end": 39,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0030008",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 43,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030008",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸、海、空軍部隊撤銷番號時，所受榮譽旗，應繳還原頒發機關註銷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳章、勳刀如有遺失時，得呈請補發。但原件查獲時，應立即呈報註銷。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "勳章、勳刀不得轉讓他人或抵借財物，違者除將勳章、勳刀追繳註銷外，並科以相當之處分；佩帶他人勳章、勳刀者，應一併處分之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

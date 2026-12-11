@@ -1,0 +1,260 @@
+{
+ "pcode": "G0360027",
+ "name": "省（市）政府建設公債發行條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省及直轄市 (以下簡稱省市) 政府為支應省市重大建設，得發行建設公債",
+     "items": []
+    },
+    {
+     "text": "(以下簡稱公債) ，特制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債之發行總餘額，不得超過當年度各該省市總預算歲出總額百分之四",
+     "items": []
+    },
+    {
+     "text": "十；其中屬一般性建設公債不得超過百分之二十五，具自償性投資支出建",
+     "items": []
+    },
+    {
+     "text": "設公債不得超過百分之十五。",
+     "items": []
+    },
+    {
+     "text": "本公債年度發行數額，由省市政府依當年度各該省市總預算及特別預算所",
+     "items": []
+    },
+    {
+     "text": "列數額擬訂，報行政院核定後發行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債發行期滿一年後，得依前條預算所列數額提前償還一部或全部及另",
+     "items": []
+    },
+    {
+     "text": "發新公債。其提前償還或另發新公債辦法，由省布政府擬訂，報行政院核",
+     "items": []
+    },
+    {
+     "text": "定。",
+     "items": []
+    },
+    {
+     "text": "前項另發之新公債，原公債持有人得以原債票，調換新債票。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債照票面十足發行，其發行種類、期次、日期、利率、面額及本息償",
+     "items": []
+    },
+    {
+     "text": "還期限與方法，由省市政府分別審酌發行時之實際狀況擬訂，報行政院核",
+     "items": []
+    },
+    {
+     "text": "定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債到期還本付息及提前償還所需款項，由省市庫分別按照需要，列入",
+     "items": []
+    },
+    {
+     "text": "各年度省市總預算或特別預算，預期撥交經理銀行專戶，儲存備付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債皆為無記名式。但承購人於承購時，得申請記名。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債債票遺失、被盜或滅失者，不得掛失止付，並不適用民法第七百二",
+     "items": []
+    },
+    {
+     "text": "十條第一項但書、第七百二十五條及第七百二十七條之規定。但記名者，",
+     "items": []
+    },
+    {
+     "text": "得向原經售機構辦理掛失手續，申請補發債票。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 15,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0360027",
+       "key": "725-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "G0360027",
+       "key": "727-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債之發行及還本、付息，由各該省市公庫代理銀行經理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債各期、次債票自最後一次還本付息開付日所屬會計年度終了後，屆",
+     "items": []
+    },
+    {
+     "text": "滿五年仍未請領者，不再兌付。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本公債均得自由買賣、質押及充公務上之保證。但記名債票，須先向原經",
+     "items": []
+    },
+    {
+     "text": "售機構辦理過戶手續後，方得為之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

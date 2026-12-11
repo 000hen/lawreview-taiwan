@@ -1,0 +1,238 @@
+{
+ "pcode": "G0300049",
+ "name": "財政部各區鹽務辦事處組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依財政部鹽務總局組織法第十三條之規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 18,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "G0300047",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "財政部各區鹽務辦事處隸屬財政部，並受鹽務總局之指揮、監督，掌理各",
+     "items": []
+    },
+    {
+     "text": "該區鹽務行政及業務，並兼管鹽警事宜。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處置處長一人，綜理處務，並指揮監督所屬職員及長警，業",
+     "items": []
+    },
+    {
+     "text": "務繁重地方，得置副處長一人，輔助處長辦理事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處，設左列各科，分掌各事項：",
+     "items": []
+    },
+    {
+     "text": "一、運銷科：掌理鹽斤運銷之籌劃，處理鹽價及其有關成本之審議，銷地",
+     "items": []
+    },
+    {
+     "text": "庫坨之籌設管理及其他有關運銷事項。",
+     "items": []
+    },
+    {
+     "text": "二、財務科：掌理徵繳稅款之稽核報解，業務資金之籌劃運用，官鹽成本",
+     "items": []
+    },
+    {
+     "text": "之審核，現金票據之保管及其他有關財務事項。",
+     "items": []
+    },
+    {
+     "text": "三、警務科：掌理鹽警事項。",
+     "items": []
+    },
+    {
+     "text": "四、總務科：掌理文書、出納、庶務及不屬他科事項。",
+     "items": []
+    },
+    {
+     "text": "在行政及業務簡單之各區，得將產銷、財務兩科併為業務科，並將警務科",
+     "items": []
+    },
+    {
+     "text": "改為警務組。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處置秘書一人，科長四人，視察二人至四人，技術員二人或",
+     "items": []
+    },
+    {
+     "text": "三人，科員十一人至二十一人，助理員十七人至二十七人，並得用雇員十",
+     "items": []
+    },
+    {
+     "text": "二人至二十四人。",
+     "items": []
+    },
+    {
+     "text": "在行政及業務簡單之各區，設科長二人，警務組組長一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處置會計員一人，助理員一人或二人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處置統計員一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處置人事管理員一人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處因行政及業務需要，得於各該處轄境內，呈准設置分處，",
+     "items": []
+    },
+    {
+     "text": "其組織由財政部擬訂，呈請行政院核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各區鹽務辦事處辦事細則，由鹽務總局擬訂，呈請財政部核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

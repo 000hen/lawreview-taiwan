@@ -1,0 +1,258 @@
+{
+ "pcode": "J0070004",
+ "name": "商標審查官資格條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依商標法第三十九條規定制定之。",
+     "items": []
+    },
+    {
+     "text": "本條例未規定事項，適用公務人員任用法及其他有關法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 12,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "J0070001",
+       "key": "39-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商標之審查官分為商標高級審查官、商標審查官及商標助理審查官。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商標高級審查官應具備下列資格：",
+     "items": [
+      {
+       "text": "一、符合公務人員任用法第九條規定，並具薦任第九職等任用資格者。",
+       "subitems": []
+      },
+      {
+       "text": "二、擔任商標審查官三年以上或於本條例施行前在商標審查機關擔任薦任第八職等商標審查工作三年以上，成績優良並具證明者。",
+       "subitems": []
+      },
+      {
+       "text": "三、經商標高級審查官專業訓練合格者。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商標審查官應具備下列資格：",
+     "items": [
+      {
+       "text": "一、符合公務人員任用法第九條規定，並具薦任第八職等任用資格者。",
+       "subitems": []
+      },
+      {
+       "text": "二、擔任商標助理審查官五年以上，成績優良並具證明者。",
+       "subitems": []
+      },
+      {
+       "text": "三、經商標審查官專業訓練合格者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "本條例施行前在商標審查機關擔任商標審查工作五年以上，成績優良並具證明者，於取得薦任第七職等任用資格時，得權理商標審查官職務。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商標助理審查官應符合公務人員任用法第九條規定，並具薦任第六職等任用資格。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 20,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "商標審查官於本條例施行前曾在商標審查機關擔任商標審查工作之年資超過五年之部分，得採計為擔任商標審查官之年資。",
+     "items": []
+    },
+    {
+     "text": "商標助理審查官於本條例施行前曾在商標審查機關擔任商標審查工作之年資，得採計為擔任商標助理審查官之年資。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱專業訓練合格，指研習商標主管機關舉辦之商標高級審查官或商標審查官專業訓練課程，成績合格並取得證明者。",
+     "items": []
+    },
+    {
+     "text": "前項訓練，於晉升官等時，不得取代考試院辦理之晉升官等訓練。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0070004",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

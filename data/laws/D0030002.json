@@ -1,0 +1,496 @@
+{
+ "pcode": "D0030002",
+ "name": "國籍法施行條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在國籍法，及本條例施行前，依前國籍法及其施行規則，已取得或喪失，",
+     "items": []
+    },
+    {
+     "text": "或回復中華民國國籍者，一律有效。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第二條第一款至第四款，及第八條取得中華民國國籍者，由本人",
+     "items": []
+    },
+    {
+     "text": "或父母聲請住居地方之該管官署核明轉報內政部備案，並由內政部於國民",
+     "items": []
+    },
+    {
+     "text": "政府公報公布之，其住居外國者，得聲請最近中國使領館轉報。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0030002",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第二條第五款願取得中華民國國籍者，應由本人出具左列書件，",
+     "items": []
+    },
+    {
+     "text": "聲請居住地方之該管官署，轉請內政部核辦：",
+     "items": []
+    },
+    {
+     "text": "一、願書。",
+     "items": []
+    },
+    {
+     "text": "二、住居地方公民二人以上之保證書。",
+     "items": []
+    },
+    {
+     "text": "內政部核准歸化時，應發給許可證書，並於國民政府公報公布之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第十條第一項第二款、第三款喪失中華民國國籍者，應由本人或",
+     "items": []
+    },
+    {
+     "text": "父或母聲請住居地方之該管官署，核明轉報內政部備案，並由內政部於國",
+     "items": []
+    },
+    {
+     "text": "民政府公報公布之；其住居外國者得聲請最近中國使領館轉報。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第十條第一項第一款第十一條規定願喪失中華民國國籍者，應由",
+     "items": []
+    },
+    {
+     "text": "本人出具聲請書，呈請住居地方之該管官署，轉請內政部核辦，其居住外",
+     "items": []
+    },
+    {
+     "text": "國者，得聲請最近中國使領館核轉內政部核准，喪失國籍時，應發給許可",
+     "items": []
+    },
+    {
+     "text": "證書，並於國民政府公報公布之；自公布之日起發生效力。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第二條第五款及第十一條取得或喪失中華民國國籍者，內政部須",
+     "items": []
+    },
+    {
+     "text": "指定新聞紙二種，令聲請人登載取得或喪失國籍之事實。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依國籍法第十五條至第十七條回復中華民國國籍者，準用本條例第二條、",
+     "items": []
+    },
+    {
+     "text": "第三條及第六條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 13,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "D0030001",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0030001",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0030002",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0030002",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0030002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "取得回復，或喪失中華民國國籍後，發現有與國籍法之規定不合情事，其",
+     "items": []
+    },
+    {
+     "text": "經內政部許可者，應將已給之許可證書撤銷。經內政部備案者，應將原案",
+     "items": []
+    },
+    {
+     "text": "註銷，並於國民政府公報公布之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國籍法施行前，中國人已取得外國國籍者，未依前國籍法，及其施行規則",
+     "items": []
+    },
+    {
+     "text": "呈明者，應依本條例第五條之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0030002",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國籍法施行前，及施行後中國人已取得外國國籍，仍任中華民國公職者，",
+     "items": []
+    },
+    {
+     "text": "由該管長官查明撤銷其公職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所引之聲請書、願書、保證書、及許可證書程式另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

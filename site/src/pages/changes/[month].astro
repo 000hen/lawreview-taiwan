@@ -1,0 +1,87 @@
+---
+import IssueTable from "../../components/IssueTable.astro";
+import Layout from "../../layouts/Layout.astro";
+import { charDiff } from "../../lib/lcs";
+import { changesOf, diffOf, lawCodes, months, previousMonth, snapshotOf, type Issue } from "../../lib/data";
+
+export function getStaticPaths() {
+  return months
+    .filter((month) => {
+      const changes = changesOf(month);
+      return changes && !changes.baseline;
+    })
+    .map((month) => ({ params: { month } }));
+}
+
+const month = Astro.params.month!;
+const changes = changesOf(month)!;
+const diff = diffOf(month);
+const previous = previousMonth(month);
+const issues = new Map<string, Issue>();
+if (previous) for (const issue of snapshotOf(previous).issues) issues.set(issue.id, issue);
+for (const issue of snapshotOf(month).issues) issues.set(issue.id, issue);
+const amended = (diff?.by_amendment ?? []).map((id) => issues.get(id)).filter((i): i is Issue => !!i);
+const resolved = new Set(diff?.resolved ?? []);
+
+const LAW_CHANGES = { added: "新增", repealed: "廢止", modified: "修正" };
+const ARTICLE_CHANGES = { added: "新增", deleted: "刪除", modified: "修正" };
+---
+
+<Layout title={`${month} 修正內容`}>
+  <p class="muted">
+    與資料日期 {changes.previous_source_date} 相比：{changes.laws.length} 部法規、{
+      changes.laws.reduce((sum, law) => sum + law.articles.length, 0)
+    } 條。條文重新編號時會顯示為一刪一增。
+  </p>
+
+  {
+    changes.laws.map((law) => (
+      <section>
+        <h2>
+          {lawCodes.includes(law.pcode) ? <a href={`/law/${law.pcode}/`}>{law.name}</a> : law.name}{" "}
+          <span class="muted">{LAW_CHANGES[law.change]}</span>
+        </h2>
+        {law.articles.map((a) => (
+          <div class="article">
+            <h3>
+              {a.change === "deleted" && !a.new ? a.label : <a href={`/law/${law.pcode}/#a-${a.key}`}>{a.label}</a>}{" "}
+              <span class="muted">{ARTICLE_CHANGES[a.change]}</span>
+            </h3>
+            <p>
+              {charDiff(a.old ?? "", a.new ?? "").map((part) =>
+                part.type === "del" ? <del>{part.text}</del> : part.type === "ins" ? <ins>{part.text}</ins> : part.text,
+              )}
+            </p>
+          </div>
+        ))}
+      </section>
+    ))
+  }
+
+  <h2>與修正有關的問題 {amended.length}</h2>
+  {
+    amended.length > 0 && (
+      <>
+        <h3>解決</h3>
+        <IssueTable issues={amended.filter((i) => resolved.has(i.id))} />
+        <h3>新增</h3>
+        <IssueTable issues={amended.filter((i) => !resolved.has(i.id))} />
+      </>
+    )
+  }
+</Layout>
+
+<style>
+  .article {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 {
+    font-size: 0.95rem;
+    margin: 0.5rem 0 0.25rem;
+  }
+  p {
+    margin: 0;
+    white-space: pre-line;
+  }
+</style>

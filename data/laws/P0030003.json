@@ -1,0 +1,370 @@
+{
+ "pcode": "P0030003",
+ "name": "出版獎助條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依出版法第二十三條第二項規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院新聞局，對於出版事業或出版品之獎助，依本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條側稱出版事業者，指依出版法第九條及第十六條規定核准登記之出版",
+     "items": []
+    },
+    {
+     "text": "事業；稱出版品者，依出版法第一條及第二條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 20,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "出版事業或出版品之獎勵及補助，由行政院新聞局編列預算，每年分項、",
+     "items": []
+    },
+    {
+     "text": "分期辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "出版事業或出版品之獎勵或補助，須合於出版法第二十三條第一項所列各",
+     "items": []
+    },
+    {
+     "text": "款情形之一，並在最近一年內未受同法第三十六條第二款至第五款或著作",
+     "items": []
+    },
+    {
+     "text": "權法有關規定之處分。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 29,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 25,
+     "kind": "external",
+     "targets": [],
+     "issue": null,
+     "status": "unparsed"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "出版事業或出版品之獎勵方式如左：",
+     "items": []
+    },
+    {
+     "text": "一、發給獎狀。",
+     "items": []
+    },
+    {
+     "text": "二、發給獎座。",
+     "items": []
+    },
+    {
+     "text": "三、發給獎金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "出版事業或出版品之補助方式如左：",
+     "items": []
+    },
+    {
+     "text": "一、重要學術專門著作出版之補助。",
+     "items": []
+    },
+    {
+     "text": "二、優良出版品輸出國外郵資或運費之補助。",
+     "items": []
+    },
+    {
+     "text": "三、出版事業參與文化交流活動之補助。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "出版事業或出版品之獎助案，由行政院新聞局邀請專家、學者組織評審委",
+     "items": []
+    },
+    {
+     "text": "員會評定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院新聞局，對於出資獎助出版事業或出版品者，得給與第六條第一款",
+     "items": []
+    },
+    {
+     "text": "或第二款之獎勵。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 32,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "P0030003",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "華僑在國外經營之出版事業或發行之出版品，經駐外機構推薦者，得準用",
+     "items": []
+    },
+    {
+     "text": "本條例關於獎助之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例之規定，於地方政府辦理該管出版事業及出版品之獎助準用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

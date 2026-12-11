@@ -1,0 +1,191 @@
+{
+ "pcode": "G0340041",
+ "name": "中華民國八十年度所得稅稅率條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依所得稅法第五條規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 11,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例規定之各種金額，均以新臺幣計算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "所得稅法第十七條規定之免稅額，每人全年五萬元。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 8,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "綜合所得稅課稅級距及累進稅率如左：",
+     "items": []
+    },
+    {
+     "text": "一　全年綜合所得淨額在三十萬元以下者，課徵百分之六。",
+     "items": []
+    },
+    {
+     "text": "二　超過三十萬元至八十萬元者，課徵一萬八千元，加超過三十萬元以",
+     "items": []
+    },
+    {
+     "text": "上部分之百分之十三。",
+     "items": []
+    },
+    {
+     "text": "三　超過八十萬元至一百六十萬元者，課徵八萬三千元，加超過八十萬",
+     "items": []
+    },
+    {
+     "text": "元以上部分之百分之二十一。",
+     "items": []
+    },
+    {
+     "text": "四　超過一百六十萬元至三百萬元者，課徵二十五萬一千元，加超過一",
+     "items": []
+    },
+    {
+     "text": "百六十萬元以上部分之百分之三十。",
+     "items": []
+    },
+    {
+     "text": "五　超過三百萬元者，課徵六十七萬一千元，加超過三百萬元以上部分",
+     "items": []
+    },
+    {
+     "text": "之百分之四十。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "營利事業所得稅起徵額、課稅級距及累進稅率如左：",
+     "items": []
+    },
+    {
+     "text": "一　營利事業全年課稅所在額在五萬元以下者，免徵營利事業所得稅。",
+     "items": []
+    },
+    {
+     "text": "二　營利事業全年課稅所得額在十萬元以下者，就其全部課稅所得額課",
+     "items": []
+    },
+    {
+     "text": "徵百分之十五。但其應納稅額不得超過營利事業課稅所得額超過五",
+     "items": []
+    },
+    {
+     "text": "萬元以上部分之半數。",
+     "items": []
+    },
+    {
+     "text": "三　超過十萬元以上者，就其超過額課徵百分之二十五。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行期間，自中華民國八十年一月一日起，至同年十二月三十一日",
+     "items": []
+    },
+    {
+     "text": "止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

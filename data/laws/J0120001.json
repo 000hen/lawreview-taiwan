@@ -1,0 +1,1299 @@
+{
+ "pcode": "J0120001",
+ "name": "國營事業管理法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之管理，依本法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業以發展國家資本，促進經濟建設，便利人民生活為目的。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱國營事業如下：",
+     "items": [
+      {
+       "text": "一、政府獨資經營者。",
+       "subitems": []
+      },
+      {
+       "text": "二、依事業組織特別法之規定，由政府與人民合資經營者。",
+       "subitems": []
+      },
+      {
+       "text": "三、依公司法之規定，由政府與人民合資經營，政府資本超過百分之五十者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "其與外人合資經營，訂有契約者，依其規定。",
+     "items": []
+    },
+    {
+     "text": "政府資本未超過百分之五十，但由政府指派公股代表擔任董事長或總經理者，立法院得要求該公司董事長或總經理至立法院報告股東大會通過之預算及營運狀況，並備詢。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業應依照企業方式經營，以事業養事業，以事業發展事業，並力求有盈無虧，增加國庫收入。但專供示範或經政府特別指定之事業，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "政府對於國營事業之投資，由國庫撥付，如依法發行股票，其股票由國庫保管。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業除依法律有特別規定者外，應與同類民營事業有同等之權利與義務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之主管機關，依行政院各部會署組織法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "主管機關之職權如左：",
+     "items": [
+      {
+       "text": "一、所管國營事業機構之組設、合併、改組或撤銷。",
+       "subitems": []
+      },
+      {
+       "text": "二、所管國營事業業務計劃及方針之核定。",
+       "subitems": []
+      },
+      {
+       "text": "三、所管國營事業重要人員之任免。",
+       "subitems": []
+      },
+      {
+       "text": "四、所管國營事業管理制度之訂定。",
+       "subitems": []
+      },
+      {
+       "text": "五、所管國營事業業務之檢查及考核。",
+       "subitems": []
+      },
+      {
+       "text": "六、所管國營事業資金之籌劃。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第三款重要人員之任免，如事業組織有特別法之規定者，依其規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業有左列情形之一者，得斟酌實際需要，設置總管理機構以管理之：",
+     "items": [
+      {
+       "text": "一、性質相同之事業。",
+       "subitems": []
+      },
+      {
+       "text": "二、事務密切關聯之事業。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之組織，應由主管機關呈請行政院核轉立法院審定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 財務"
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業應根據主管機關核准之創業或擴充計劃編製預算，確定所需之資本，經政府核定後，由國庫一次或分期撥發。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業應於年度開始前擬具營業預算，呈請主管機關核定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業年終營業決算，其盈餘應繳解國庫，但依本法第四條專供示範或經政府指定之特別事業，如有虧損，得報由主管機關請政府撥補。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業應撙節開支，其人員待遇及福利，應由行政院規定標準，不得為標準以外之開支。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業經政府核准，得發行指定用途之公司債，不受公司法第二百四十七條、第二百四十九條第二款及第二百五十條第二款規定之限制。但其指定用途、年度發行總額，應循預算程序，送立法院審議。",
+     "items": []
+    },
+    {
+     "text": "前項國營事業公司債款募集後，未依指定用途而用於規定事項以外者，處國營事業負責人二年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 34,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "247-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 35,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "249-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 55,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "250-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "15-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之會計制度，由主計部依照企業方式，會商事業主管機關訂定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業各項收支，由審計機關辦理事後審計，其業務較大之事業，得由審計機關派員就地辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 業務"
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（年度業務計畫之呈核）　國營事業每年業務計劃，應於年度開始前，由總管理機構或事業機構擬呈主管機關核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業產品之銷售，由事業機構辦理；遇有統籌之必要時，其統籌辦法由主管機關另定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營之公用事業費率，應由總管理機構或事業機構擬具計算公式，層轉立法院審定，變更時亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業機關非經主管機關之核准，不得為業務無關之設備或建築之支出。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-1",
+   "label": "第21條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業有於港區或碼頭區外興建、營運特種貨物之裝卸及其他特殊設施者，應報請主管機關會商交通部核定。",
+     "items": []
+    },
+    {
+     "text": "國營事業於港區或碼頭區外興建、營運特種貨物之裝卸及其他特殊設施區域，由國營事業擬訂，報請主管機關會商內政部及有關機關劃定。",
+     "items": []
+    },
+    {
+     "text": "第一項裝卸及特殊設施之船舶出入、安全管理、港區管理及污染防治，準用商港法第十三條、第十五條、第十六條、第十八條至第二十二條、第二十四條至第二十九條、第三十一條、第三十二條、第三十四條至第四十條、第五十四條及第七十五條規定。",
+     "items": []
+    },
+    {
+     "text": "第二項區域內之治安秩序維護及違反前項準用商港法規定事項之處理，有由港務警察機關協助執行必要者，由國營事業報請主管機關會商內政部同意，準用商港法第五條第一項規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 33,
+     "end": 40,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 41,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 50,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 51,
+     "end": 61,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "K0080001",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 62,
+     "end": 73,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "K0080001",
+       "key": "29-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 74,
+     "end": 79,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 80,
+     "end": 85,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "32-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 86,
+     "end": 96,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "34-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "K0080001",
+       "key": "40-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 97,
+     "end": 102,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 103,
+     "end": 108,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "75-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 68,
+     "end": 77,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 18,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "21-1",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-2",
+   "label": "第21條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反前條第三項準用商港法相關規定者，依其違反之行為由主管機關依商港法第六十一條至第六十四條、第六十五條第一款至第四款、第六十六條第一項第二款、第四款、第二項、第六十七條第一款至第三款、第五款至第八款、第十款、第十一款、第六十九條及第七十一條規定處罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 31,
+     "end": 45,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "K0080001",
+       "key": "64-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 46,
+     "end": 54,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "65-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 59,
+     "end": 70,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "66-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 79,
+     "end": 87,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 109,
+     "end": 114,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "69-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 115,
+     "end": 120,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "K0080001",
+       "key": "71-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "21-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業訂立超過一定數量或長期購售契約，應先經主管機關之核准。",
+     "items": []
+    },
+    {
+     "text": "前項數量及期限之標準，由主管機關定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "22-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業所需原料及器材之宜於集中採購者，由主管機關或總管理機構彙總辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之採購或營造，其投標訂約等程序，由各級事業機構，依其主管機關之規定辦理，其審計手續，依照本法第十七條規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 50,
+     "end": 54,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之安全設施、員工訓練及技術管理等項，應採用最有效率之方法與制度。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業之員工，得推選代表參加有關生產計劃之業務會議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業與外國技術合作，應經主管機關核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業工作之考核，應由主管機關按其性質，分別訂定標準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡政府認為必需主辦之事業，而在經營初期無利可圖者，得在一定期內，不以盈虧為考核之標準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 人事"
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業人員之進用，除特殊技術及重要管理人員外，應以公開甄試方法行之。",
+     "items": []
+    },
+    {
+     "text": "前項甄試，以筆試為原則。其甄試方式、應考資格、應試科目、成績計算與錄取標準等事項，由國營事業主管機關定之。",
+     "items": []
+    },
+    {
+     "text": "第一項特殊技術及重要管理人員，應由國營事業建立項目、職位及所需資格條件陳報主管機關，並上網公告。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "31-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在本法施行前，國營事業現有人員應予甄審，其升遷、調補，應依經歷、年資及服務成績為標準。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業人員之進用、考核、退休、撫卹、資遣及其他人事管理事項，除法律另有規定外，由國營事業主管機關擬訂辦法，報請行政院核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非公司組織之國營事業，行政院認為必要時，得令設置理、監事，由主管機關聘派之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業董事、監察人或理、監事，不得兼任其他國營事業董事、監察人或理、監事。但為推動合併或成立控股公司而兼任者，僅得兼任一職，且擔任董事或理事者不得兼任監察人或監事，反之亦然；並得被選任為董事長、副董事長或相當之職位。",
+     "items": []
+    },
+    {
+     "text": "前項董事或理事，其代表政府股份者，應至少有五分之一席次，由國營事業主管機關聘請工會推派之代表擔任。",
+     "items": []
+    },
+    {
+     "text": "前項工會推派之代表，有不適任情形者，該國營事業工會得另行推派之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "35-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0120001",
+       "key": "35-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業人員除遵照公務員服務法第十三條之規定外，不得經營或投資於其所從事之同類企業。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020038",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國營事業人員進用之迴避，準用公務人員任用法第二十六條規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 26,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "本法修正條文施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

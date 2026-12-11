@@ -1,0 +1,339 @@
+{
+ "pcode": "F0060002",
+ "name": "陸軍服制條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍服制依本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍軍官、學員、學生、士官、士兵，均應服用本條例所規定之服裝，並",
+     "items": []
+    },
+    {
+     "text": "佩帶規定之標識。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍服制，分左列四種：",
+     "items": []
+    },
+    {
+     "text": "一、禮服。",
+     "items": []
+    },
+    {
+     "text": "二、晚禮服。",
+     "items": []
+    },
+    {
+     "text": "三、軍常服。",
+     "items": []
+    },
+    {
+     "text": "四、軍便服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列時間應服用禮服：",
+     "items": []
+    },
+    {
+     "text": "一、參加本國與外國大典或日間宴會。",
+     "items": []
+    },
+    {
+     "text": "二、晉謁總統與友邦元首。",
+     "items": []
+    },
+    {
+     "text": "三、正式訪問或答拜友邦高級文武官員。",
+     "items": []
+    },
+    {
+     "text": "四、參加軍人各種重要儀節或其他典禮。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列時間應服用晚禮服：",
+     "items": []
+    },
+    {
+     "text": "一、參加國家大典晚間宴會。",
+     "items": []
+    },
+    {
+     "text": "二、隨從總統參加晚間宴會。",
+     "items": []
+    },
+    {
+     "text": "三、參加國際性晚間宴會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列時間應服用軍常服：",
+     "items": []
+    },
+    {
+     "text": "一、侍從總統出巡。",
+     "items": []
+    },
+    {
+     "text": "二、平時辦公及外出。",
+     "items": []
+    },
+    {
+     "text": "三、參加各種集會。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列時間應服用軍便服：",
+     "items": []
+    },
+    {
+     "text": "一、平時辦公及外出。",
+     "items": []
+    },
+    {
+     "text": "二、營內未操作。",
+     "items": []
+    },
+    {
+     "text": "三、戰地巡視。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "禮服、晚禮服如未具備時，得以軍常服代替之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "禮服、晚禮服適用於少尉以上之軍官；軍常服、軍便服適用於陸軍全體軍",
+     "items": []
+    },
+    {
+     "text": "官、士官、士兵及學生。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍學員依其原階級服用各種服裝，其受訓期間之特別標識，由國防部定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍服裝制式及應佩帶之標識，如本條例所附圖說 (一) 至 (七) 之規定",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍儀隊、樂隊之服裝，各種工作服及其他特種服式與標識，本條例未規",
+     "items": []
+    },
+    {
+     "text": "定者，得依需要由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受有勳章、獎章者，各從其規定佩帶。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服裝換季時間，由國防部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍人員調派海、空軍服務，或海、空軍人員調派陸軍服務者，其服制仍",
+     "items": []
+    },
+    {
+     "text": "照原隸軍種服制條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸軍後備軍人參加大典時，得適用本條例所規定之服制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

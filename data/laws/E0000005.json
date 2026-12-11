@@ -1,0 +1,142 @@
+{
+ "pcode": "E0000005",
+ "name": "僑務委員會組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "行政院為辦理僑務行政及輔導華僑事業事務，特設僑務委員會（以下簡稱本會）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會掌理下列事項：",
+     "items": [
+      {
+       "text": "一、僑民教育與經濟事務之規劃、辦理、輔導及聯繫。",
+       "subitems": []
+      },
+      {
+       "text": "二、僑團、僑社、僑生與海外華裔青年事務之規劃、辦理、輔導及聯繫。",
+       "subitems": []
+      },
+      {
+       "text": "三、僑民權益之維護及身分證明之核發。",
+       "subitems": []
+      },
+      {
+       "text": "四、僑務資訊之蒐集及僑情之報導。",
+       "subitems": []
+      },
+      {
+       "text": "五、其他有關僑務工作事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置委員長一人，特任；副委員長二人，其中一人職務比照簡任第十四職等，另一人職務列簡任第十四職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置僑務委員九十人至一百八十人，任期三年，為無給職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會置主任秘書，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會為應業務需要，得報請行政院核准，派員駐境外辦事，並依駐外機構組織通則規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本會各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "pcode": "D0060014",
+ "name": "水陸地圖審查條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡出版之本國水陸地圖，除由內政部、國防部編製者外，非經審查認可，",
+     "items": []
+    },
+    {
+     "text": "不得註冊發行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "水陸地圖審查事務，由內政部辦理之。",
+     "items": []
+    },
+    {
+     "text": "前項審查事務，內政部應召集國防部、教育部、外交部、地政部專門人員",
+     "items": []
+    },
+    {
+     "text": "會同審查之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本國水陸地圖在外國印行者，非經審查認可，不得在國內發行或經售。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "審查地圖之種類如左。",
+     "items": []
+    },
+    {
+     "text": "一、本國疆域地圖。",
+     "items": []
+    },
+    {
+     "text": "二、本國水道航行圖表。",
+     "items": []
+    },
+    {
+     "text": "三、本國出版國際通用圖表。",
+     "items": []
+    },
+    {
+     "text": "四、其他有關本國地理圖表。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "審查圖表之事項如左：",
+     "items": []
+    },
+    {
+     "text": "一、疆界位置。",
+     "items": []
+    },
+    {
+     "text": "二、地方名稱。",
+     "items": []
+    },
+    {
+     "text": "三、記載及量度。",
+     "items": []
+    },
+    {
+     "text": "四、圖式及顏色。",
+     "items": []
+    },
+    {
+     "text": "五、認可之負責測繪機關。",
+     "items": []
+    },
+    {
+     "text": "六、其他有關事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "業經出版之地圖水道圖，如國防部認為兵要或於兵要有關者，請內政部禁",
+     "items": []
+    },
+    {
+     "text": "止其發行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反本條例第一條及第三條之規定者，得科五百元以下之罰金，並得沒收",
+     "items": []
+    },
+    {
+     "text": "其出版物。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0060014",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0060014",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反本條例第六條禁止發行之處分者，依刑法治罪並沒收其出版物。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "D0060014",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則由內政部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

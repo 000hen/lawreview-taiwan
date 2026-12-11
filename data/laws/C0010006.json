@@ -1,0 +1,664 @@
+{
+ "pcode": "C0010006",
+ "name": "中華民國六十年罪犯減刑條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為紀念中華民國開國六十年，予罪犯更新向善之機，制定本條例。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯罪在中華民國六十年八月十六日以前者，予以減刑。但犯左列各罪者，不適用之：",
+     "items": [
+      {
+       "text": "一、懲治叛亂條例第二條至第七條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "二、戡亂時期貪污治罪條例第四條至第八條及第十三條至第十六條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "三、戡亂時期肅清煙毒條例第五條至第九條及第十四條、第十五條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "四、妨害國幣懲治條例第一條至第三條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、盜匪及結夥搶劫罪。",
+       "subitems": []
+      },
+      {
+       "text": "六、刑法第二百七十一條第一項、第二百七十二條第一項及第二百二十三條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "七、陸海空軍刑法第六十三條至第六十七條之罪。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 2,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000010",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000010",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 6,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000007",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000007",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 20,
+     "end": 29,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000007",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000007",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 2,
+     "end": 19,
+     "kind": "external",
+     "targets": [],
+     "issue": "9067df091607457ed84a3f74a4da0208add4a664",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 20,
+     "end": 24,
+     "kind": "external",
+     "targets": [],
+     "issue": "4e8f598c8e3428a9ca7ea08101777189d681e143",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 25,
+     "end": 29,
+     "kind": "external",
+     "targets": [],
+     "issue": "57c46fb6849f6e55dda8b93aca47412f78cb6b90",
+     "status": "unparsed"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 2,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000003",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000003",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 2,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "271-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 15,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "272-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 26,
+     "end": 33,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "223-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "db92041201e38dba166a2c86c8c949a4215056f4",
+     "status": "target_deleted"
+    },
+    {
+     "para": 1,
+     "item": 7,
+     "subitem": 0,
+     "start": 2,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "63-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條應減刑之人犯，已經判決確定尚未執行或尚未執行完畢者，依左列規定減刑：",
+     "items": [
+      {
+       "text": "一、死刑減為無期徒刑。",
+       "subitems": []
+      },
+      {
+       "text": "二、無期徒刑減為有期徒刑十年。",
+       "subitems": []
+      },
+      {
+       "text": "三、有期徒刑、拘役或罰金減其刑期或金額二分之一。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "緩刑或假釋中之人犯仍應依前項規定減刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 14,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例應減刑之案件，未經判決確定者，適用前條第一項之規定，於裁判時行之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 23,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應減刑之罪，其褫奪公權，比照主刑減刑標準審酌之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "保安處分不適用本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第三條應減刑之案件由檢察官、軍事檢察官或應減刑之人犯聲請最後審理事實之法院或軍事審判機關裁定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判確定前犯數罪均應減刑而未定執行刑者，就各罪依第三條、第四條規定減刑後，適用刑法第五十一條定其應執行之刑。",
+     "items": []
+    },
+    {
+     "text": "裁判確定前犯數罪，均應減刑，而已定執行刑者，仍依前項規定另定應執行之刑。刑法第五十四條之餘罪，均應減刑者亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 39,
+     "end": 46,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 36,
+     "end": 43,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "54-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 26,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "裁判確定前犯數罪，有應減刑與不應減刑者，就應減刑之罪，依第三條、第四條及前條規定減刑後，與不應減刑之罪之宣告刑，適用刑法第五十一條定其應執行之刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 32,
+     "end": 35,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 58,
+     "end": 65,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 36,
+     "end": 38,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010006",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "減刑前已執行之刑期，算入減刑後之刑期。但因算入而其刑期於減刑裁定達到監獄前已屆滿者，其超過部分不算入之。",
+     "items": []
+    },
+    {
+     "text": "減刑前已繳納之罰金金額，算入減刑後之罰金金額。但其已繳納之金額超過減刑後之金額者，其超過部分不算入之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自中華民國六十年十月十日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

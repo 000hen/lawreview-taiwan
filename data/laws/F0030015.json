@@ -1,0 +1,474 @@
+{
+ "pcode": "F0030015",
+ "name": "軍人婚姻條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人之婚姻，依本條例之規定；本條例未規定者，依其他法律之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例所稱軍人，指陸海空軍現役軍官、士官、士兵及各軍事院校之學員",
+     "items": []
+    },
+    {
+     "text": "、生。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人有左列情形之一者，不得結婚：",
+     "items": []
+    },
+    {
+     "text": "一、接戰地域直接參加作戰，或擔任緊急防務者。",
+     "items": []
+    },
+    {
+     "text": "二、各軍事院、校學生在受軍官、士官教育尚未畢業者。",
+     "items": []
+    },
+    {
+     "text": "前項人員具有特殊情形，經國防部特准者，得不限制；其辦法由國防部定",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人遇對方有左列情形之一者，不得結婚：",
+     "items": []
+    },
+    {
+     "text": "一、因犯內亂、外患罪經判決確定者。",
+     "items": []
+    },
+    {
+     "text": "二、外籍人士有事實足認有危害國家安全者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人之結婚，最遲應於一個月前繕具結婚報告表，報請核准後行之。於報",
+     "items": []
+    },
+    {
+     "text": "請後屆滿三十天，上級主官未做成不准結婚之決定並予通知理由者，視同",
+     "items": []
+    },
+    {
+     "text": "核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人結婚之核准權責規定如左：",
+     "items": []
+    },
+    {
+     "text": "一、將官依其隸屬由國防部部長、參謀總長或各總司令核准。",
+     "items": []
+    },
+    {
+     "text": "二、校官、尉官、士官及士兵由少將以上編階主官核准。",
+     "items": []
+    },
+    {
+     "text": "軍官、士官及士兵在不隸屬於國防部之機關服務者，其結婚由各該機關主",
+     "items": []
+    },
+    {
+     "text": "官核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人舉行結婚時，如無尊親屬在場，得由所屬長官為主婚人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": true,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "（刪除）",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "接戰地域直接參加作戰或擔任緊急防務之軍人或其配偶，不得向法院請求",
+     "items": []
+    },
+    {
+     "text": "離婚。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人及其配偶兩願離婚者，適用民法第一千零四十九條至第一千零五十一",
+     "items": []
+    },
+    {
+     "text": "條之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 24,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "1049-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍人違反第三條、第四條之規定而結婚者，其結婚無效。",
+     "items": []
+    },
+    {
+     "text": "軍人違反第五條之規定而結婚者，除經查明有前項之情形外，應予行政處",
+     "items": []
+    },
+    {
+     "text": "分後，准許補辦申請手續。",
+     "items": []
+    },
+    {
+     "text": "軍人或其配偶違反第十條之規定而與人結婚者，其結婚無效。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "敵前或執行作戰命令或服務最艱苦地區之軍人或其配偶，犯刑法第二百三",
+     "items": []
+    },
+    {
+     "text": "十七條、第二百三十九條之罪者，加重其刑至二分之一；其相婚或相姦者",
+     "items": []
+    },
+    {
+     "text": "亦同。",
+     "items": []
+    },
+    {
+     "text": "對敵前或執行作戰命令或服務最艱苦地區軍人之妻，犯刑法第二百二十一",
+     "items": []
+    },
+    {
+     "text": "條、第二百三十一條或第二百九十八條之罪者，除軍人犯強制性交罪依陸",
+     "items": []
+    },
+    {
+     "text": "海空軍刑法之規定處罰外，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "對敵前或執行作戰命令或服務最艱苦地區軍人之配偶，犯刑法第二百四十",
+     "items": []
+    },
+    {
+     "text": "條第二項或第三項之罪者，加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "239-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "231-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0030015",
+       "key": "298-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯前條所列各罪須告訴乃論者，軍人或其配偶因故不能親自告訴時，該管",
+     "items": []
+    },
+    {
+     "text": "檢察官得依利害關係人之聲請，指定代行告訴人。但不得與本人明示之意",
+     "items": []
+    },
+    {
+     "text": "思相反。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

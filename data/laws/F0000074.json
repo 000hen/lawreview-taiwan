@@ -1,0 +1,195 @@
+{
+ "pcode": "F0000074",
+ "name": "國防部參謀本部組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國防部為執行軍隊指揮，特設參謀本部（以下簡稱參謀本部）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部掌理下列事項：",
+     "items": [
+      {
+       "text": "一、國軍軍事訓練（含聯合作戰訓練）與兵棋系統運用等全般政策、制度、計畫、作業程序之擬訂、執行及指導；國軍準則發展政策之指導及執行。",
+       "subitems": []
+      },
+      {
+       "text": "二、國軍人事管理、人事勤務及軍事教育之執行。",
+       "subitems": []
+      },
+      {
+       "text": "三、軍事情報蒐集研判之規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、建軍備戰需求之規劃；國防軍事資源分配之建議及執行。",
+       "subitems": []
+      },
+      {
+       "text": "五、戰備整備之規劃及執行；作戰序列、作戰計畫之擬訂及執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、軍隊部署運用、訓練、協助反恐制變、災害防救之規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "七、後勤管理、裝備與補給品分配運用之規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "八、國防通信、電子、電子戰與資訊戰之規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "九、後備部隊運用之指導與後備部隊編組、管理及召集訓練之協助。",
+       "subitems": []
+      },
+      {
+       "text": "十、其他有關軍隊指揮之規劃及執行事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部為掌理前條所列事項，得設次長室，並得視業務需要分處、中心辦事。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0000074",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部置參謀總長一人，上將；副參謀總長執行官一人，上將；副參謀總長二人，均中將。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部對依國防部命令編配之機關、作戰部隊，執行軍隊指揮事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部為執行軍隊指揮，得設特業機構、執行機構與支援機構及部隊；其組織以編組裝備表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部各職稱之官階及員額，另以編組裝備表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參謀本部因業務需要，得進用國軍聘雇人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

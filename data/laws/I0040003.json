@@ -1,0 +1,2254 @@
+{
+ "pcode": "I0040003",
+ "name": "行刑累進處遇條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依監獄行刑法第二十條受累進處遇者，適用本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 10,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "I0040001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於累進處遇之事項，本條例未規定者，仍依監獄行刑法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 受刑人之調查及分類"
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於新入監者，應就其個性、心身狀況、境遇、經歷、教育程度及其他本身關係事項，加以調查。",
+     "items": []
+    },
+    {
+     "text": "前項調查期間，不得逾二月。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "3-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查受刑人之個性及心身狀況，應依據醫學、心理學、教育學及社會學等判斷之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為調查之必要，得向法院調閱訴訟卷宗，並得請自治團體、警察機關、學校或與有親屬、雇傭或保護關係者為報告。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查事項，應記載於調查表。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查期間內之受刑人，除防止其脫逃、自殺、暴行或其他違反紀律之行為外，應於不妨礙發見個性之範圍內施以管理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查期間內，對於與受刑人接近之人，均應注意其語言、動作，如發見有影響受刑人個性或心身狀況之情形，應即報告主管人員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查期間內之受刑人，應按其情形使從事作業，並考察其體力、忍耐、勤勉、技巧、效率，以定其適當之工作。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "調查完竣後，關於受刑人應否適用累進處遇，由典獄長迅予決定，其適用累進處遇者，應將旨趣告知本人，不適宜於累進處遇者，應報告監務委員會議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "適用累進處遇之受刑人，應分別初犯、再犯、累犯，並依其年齡、罪質、刑期，及其他調查所得之結果為適當之分類，分別處遇。",
+     "items": []
+    },
+    {
+     "text": "受刑人調查分類辦法，由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於第一級、第二級之受刑人，得不為前條之分類。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 19,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 累進處遇"
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇分左列四級，自第四級依次漸進：\n第四級。\n第三級。\n第二級。\n第一級。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人如富有責任觀念，且有適於共同生活之情狀時，經監務委員會議之議決，得不拘前條規定，使進列適當之階級。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 38,
+     "end": 40,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級受刑人應佩標識。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人由他監移入者，應照原級編列。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因撤銷假釋或在執行中脫逃後又入監者，以新入監論。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人遇有移轉他監時，應將關於累進審查之一切文件，一併移轉。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇依受刑人之刑期及級別，定其責任分數如下：",
+     "items": []
+    },
+    {
+     "text": "┌──┬───────────┬───┬───┬───┬───┐",
+     "items": []
+    },
+    {
+     "text": "│類別│  刑  名  及  刑  期  │第一級│第二級│第三級│第四級│",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│一  │有期徒刑六月以上一年六│三六分│三○分│二四分│一八分│",
+     "items": []
+    },
+    {
+     "text": "│    │月未滿                │      │      │      │      │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│二  │有期徒刑一年六月以上三│六○分│四八分│三六分│二四分│",
+     "items": []
+    },
+    {
+     "text": "│    │年未滿                │      │      │      │      │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│三  │有期徒刑三年以上六年未│一四四│一○八│七二分│三六分│",
+     "items": []
+    },
+    {
+     "text": "│    │滿                    │分    │分    │      │      │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│四  │有期徒刑六年以上九年未│一八○│一四四│一○八│七二分│",
+     "items": []
+    },
+    {
+     "text": "│    │滿                    │分    │分    │分    │      │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│五  │有期徒刑九年以上十二年│二一六│一八○│一四四│一○八│",
+     "items": []
+    },
+    {
+     "text": "│    │未滿                  │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│六  │有期徒刑十二年以上十五│二五二│二一六│一八○│一四四│",
+     "items": []
+    },
+    {
+     "text": "│    │年未滿                │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│七  │有期徒刑十五年以上十八│二八八│二五二│二一六│一八○│",
+     "items": []
+    },
+    {
+     "text": "│    │年未滿                │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│八  │有期徒刑十八年以上二十│三二四│二八八│二五二│二一六│",
+     "items": []
+    },
+    {
+     "text": "│    │一年未滿              │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│九  │有期徒刑二十一年以上二│三六○│三二四│二八八│二五二│",
+     "items": []
+    },
+    {
+     "text": "│    │十四年未滿            │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十  │有期徒刑二十四年以上二│三九六│三六○│三二四│二八八│",
+     "items": []
+    },
+    {
+     "text": "│    │十七年未滿            │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十一│有期徒刑二十七年以上三│四三二│三九六│三六○│三二四│",
+     "items": []
+    },
+    {
+     "text": "│    │十年未滿              │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十二│有期徒刑三十年以上三十│四六八│四三二│三九六│三六○│",
+     "items": []
+    },
+    {
+     "text": "│    │三年未滿              │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十三│有期徒刑三十三年以上三│五○四│四六八│四三二│三九六│",
+     "items": []
+    },
+    {
+     "text": "│    │十六年未滿            │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十四│有期徒刑三十六年以上三│五四○│五○四│四六八│四三二│",
+     "items": []
+    },
+    {
+     "text": "│    │十九年未滿            │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十五│有期徒刑三十九年以上  │五七六│五四○│五○四│四六八│",
+     "items": []
+    },
+    {
+     "text": "│    │                      │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "├──┼───────────┼───┼───┼───┼───┤",
+     "items": []
+    },
+    {
+     "text": "│十六│無期徒刑              │六一二│五七六│五四○│五○四│",
+     "items": []
+    },
+    {
+     "text": "│    │                      │分    │分    │分    │分    │",
+     "items": []
+    },
+    {
+     "text": "└──┴───────────┴───┴───┴───┴───┘",
+     "items": []
+    },
+    {
+     "text": "前項表列責任分數，於少年受刑人減少三分之一計算。",
+     "items": []
+    },
+    {
+     "text": "累犯受刑人之責任分數，按第一項表列標準，逐級增加其責任分數三分之一。",
+     "items": []
+    },
+    {
+     "text": "撤銷假釋受刑人之責任分數，按第一項表列標準，逐級增加其責任分數二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 53,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-1",
+   "label": "第19條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "於中華民國八十六年十一月二十八日刑法第七十七條修正生效前犯罪者，其累進處遇責任分數，適用八十三年六月八日修正生效之本條例第十九條規定。但其行為終了或犯罪結果之發生在八十六年十一月二十八日後者，其累進處遇責任分數，適用八十六年十一月二十八日修正生效之本條例第十九條規定。",
+     "items": []
+    },
+    {
+     "text": "因撤銷假釋執行殘餘刑期，其撤銷之原因事實發生在八十六年十一月二十八日刑法第七十九條之一修正生效前者，其累進處遇責任分數，適用八十三年六月八日修正生效之本條例第十九條規定。但其原因事實行為終了或犯罪結果之發生在八十六年十一月二十八日後者，其累進處遇責任分數，適用八十六年十一月二十八日修正生效之本條例第十九條規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "77-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 60,
+     "end": 64,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 127,
+     "end": 131,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 43,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "79-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 78,
+     "end": 82,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 149,
+     "end": 153,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-2",
+   "label": "第19條之2",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "於中華民國八十六年十一月二十八日刑法第七十七條修正生效後，九十五年七月一日刑法第七十七條修正生效前犯罪者，其累進處遇責任分數，適用八十六年十一月二十八日修正生效之本條例第十九條規定。但其行為終了或犯罪結果之發生在九十五年七月一日後者，其累進處遇責任分數，適用九十五年七月一日修正生效之本條例第十九條規定。",
+     "items": []
+    },
+    {
+     "text": "因撤銷假釋執行殘餘刑期，其撤銷之原因事實發生在八十六年十一月二十八日刑法第七十九條之一修正生效後，九十五年七月一日刑法第七十九條之一修正生效前者，其累進處遇責任分數，適用八十六年十一月二十八日修正生效之本條例第十九條規定。但其原因事實行為終了或犯罪結果之發生在九十五年七月一日後者，其累進處遇責任分數，適用九十五年七月一日修正生效之本條例第十九條規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 23,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "77-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 37,
+     "end": 44,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "77-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 84,
+     "end": 88,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 145,
+     "end": 149,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 43,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "79-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 57,
+     "end": 66,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "79-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 104,
+     "end": 108,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 169,
+     "end": 173,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級受刑人每月之成績分數，按左列標準分別記載：",
+     "items": [
+      {
+       "text": "一、一般受刑人：",
+       "subitems": [
+        "（一）教化結果最高分數四分。",
+        "（二）作業最高分數四分。",
+        "（三）操行最高分數四分。"
+       ]
+      },
+      {
+       "text": "二、少年受刑人：",
+       "subitems": [
+        "（一）教化結果最高分數五分。",
+        "（二）操行最高分數四分。",
+        "（三）作業最高分數三分。"
+       ]
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級受刑人之責任分數，以其所得成績分數抵銷之，抵銷淨盡者，令其進級。",
+     "items": []
+    },
+    {
+     "text": "本級責任分數抵銷淨盡後，如成績分數有餘，併入所進之級計算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "進級之決定，至遲不得逾應進級之月之末日。",
+     "items": []
+    },
+    {
+     "text": "前項決定，應即通知本人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "22-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於進級者，應告以所進之級之處遇，並令其對於應負之責任具結遵行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "責任分數雖未抵銷淨盡，而其差數在十分之一以內，操行曾得最高分數者，典獄長如認為必要時，得令其假進級，進級之月成績佳者，即為確定，否則令復原級。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於受刑人應給以定式之記分表，使本人記載其每月所得之分數。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 監禁及戒護"
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四級及第三級之受刑人，應獨居監禁。但處遇上有必要時，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上之受刑人，晝間應雜居監禁，夜間得獨居監禁。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人，應收容於特定處所，並得為左列之處遇：",
+     "items": [
+      {
+       "text": "一、住室不加鎖。",
+       "subitems": []
+      },
+      {
+       "text": "二、不加監視。",
+       "subitems": []
+      },
+      {
+       "text": "三、准與配偶及直系血親在指定處所及期間內同住。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第三款實施辦法，由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "28-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "28-1",
+   "label": "第28條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇進至第三級以上之有期徒刑受刑人，每月成績總分在十分以上者，得依左列規定，分別縮短其應執行之刑期：",
+     "items": [
+      {
+       "text": "一、第三級受刑人，每執行一個月縮短刑期二日。",
+       "subitems": []
+      },
+      {
+       "text": "二、第二級受刑人，每執行一個月縮短刑期四日。",
+       "subitems": []
+      },
+      {
+       "text": "三、第一級受刑人，每執行一個月縮短刑期六日。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項縮短刑期，應經監務委員會決議後告知其本人，並報法務部核備。",
+     "items": []
+    },
+    {
+     "text": "經縮短應執行之刑期者，其累進處遇及假釋，應依其縮短後之刑期計算。",
+     "items": []
+    },
+    {
+     "text": "受刑人經縮短刑期執行期滿釋放時，由典獄長將受刑人實際服刑執行完畢日期，函知指揮執行之檢察官。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "28-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級之少年受刑人，遇有直系血親尊親屬病危或其他事故時，得經監務委員會議決議，限定期間，許其離監。",
+     "items": []
+    },
+    {
+     "text": "前項許其離監之少年受刑人，在指定期間內未回監者，其在外日數，不算入執行刑期。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "29-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "典獄長得使各工場之受刑人，於第二級受刑人中選舉有信望者若干人，由典獄長圈定，使其整理工場或從事其他必要任務，但每一工場不得超過二人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人至少每月一次從事於監內之洒掃、整理事務，不給勞作金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於第一級受刑人，非有特別事由，不得為身體及住室之搜檢。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人於不違反監獄紀律範圍內許其交談，並在休息時間得自由散步於監獄內指定之處所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人，為維持全體之紀律及陳述其希望，得互選代表。",
+     "items": []
+    },
+    {
+     "text": "前項代表人數，至多不得逾三人，經受刑人加倍互選後，由典獄長圈定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "34-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人關於其本級全體受刑人住室之整理及秩序之維持，對典獄長連帶負責。",
+     "items": []
+    },
+    {
+     "text": "前項受刑人有不履行責任者，得經監務委員會議之決議，於一定期間，對於其全體或一部停止本章所定優待之一種或數種。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "35-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 作業"
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人於調查完竣後，應即使其作業。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四級及第三級之受刑人不許轉業，但因處遇上或其他有轉業之必要時，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四級受刑人，得准其於每月所得作業勞作金五分之一範圍內，第三級受刑人於四分之一範圍內，自由使用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人，得使用自備之作業用具，並得以其所得之作業勞作金購用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人中，如有技能而作業成績優良者，得使其為作業指導之輔助。",
+     "items": []
+    },
+    {
+     "text": "前項受刑人，得於作業時間外，為自己之勞作，但其勞作時間，每日以二小時為限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "40-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人，得准其於每月所得作業勞作金三分之一範圍內，自由使用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人作業熟練者，得許其轉業。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人作業時，得不加監視。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人中，如有技能而作業成績優良者，得使為作業之指導或監督之輔助。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人，得准其於每月所得作業勞作金二分之一範圍內，自由使用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三十九條、第四十條第二項及第四十二條之規定，於第一級受刑人準用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "39-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "40-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "42-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 教化"
+  },
+  {
+   "type": "article",
+   "key": "47-0",
+   "label": "第47條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於第一級及第四級之受刑人，應施以個別教誨。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "48-0",
+   "label": "第48條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三級以上之受刑人，得聽收音機及留聲機。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "49-0",
+   "label": "第49條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上之受刑人得為集會。但第二級每月以一次，第一級每月以二次為限。",
+     "items": []
+    },
+    {
+     "text": "少年受刑人得不受前項限制。",
+     "items": []
+    },
+    {
+     "text": "集會時，典獄長及教化科職員均應到場。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "49-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "50-0",
+   "label": "第50條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級之受刑人，許其在圖書室閱覽圖書。",
+     "items": []
+    },
+    {
+     "text": "圖書室得備置適當之報紙及雜誌。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "51-0",
+   "label": "第51條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上之受刑人，於不違反監獄紀律範圍內，許其閱讀自備之書籍，對於第三級以下之受刑人，於教化上有必要時，亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "52-0",
+   "label": "第52條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上之受刑人，得使其競技遊戲或開運動會，但第二級每月以一次，第一級每月以二次為限。",
+     "items": []
+    },
+    {
+     "text": "少年受刑人，得不受前項之限制。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "52-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "53-0",
+   "label": "第53條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上受刑人之獨居房內，得許其置家屬照片，如教化上認為有必要時，得許其置家屬以外之照片。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 七 章 接見及寄發書信"
+  },
+  {
+   "type": "article",
+   "key": "54-0",
+   "label": "第54條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四級受刑人，得准其與親屬接見及發受書信。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "55-0",
+   "label": "第55條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三級以上之受刑人，於不妨害教化之範圍內，得准其與非親屬接見，並發受書信。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "56-0",
+   "label": "第56條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "各級受刑人接見及寄發書信次數如左：",
+     "items": [
+      {
+       "text": "一、第四級受刑人每星期一次。",
+       "subitems": []
+      },
+      {
+       "text": "二、第三級受刑人每星期一次或二次。",
+       "subitems": []
+      },
+      {
+       "text": "三、第二級受刑人每三日一次。",
+       "subitems": []
+      },
+      {
+       "text": "四、第一級受刑人不予限制。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "57-0",
+   "label": "第57條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以下之受刑人，於接見所接見。",
+     "items": []
+    },
+    {
+     "text": "第一級受刑人，得准其於適當場所接見。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "58-0",
+   "label": "第58條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級以上之受刑人，於接見時，得不加監視。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "59-0",
+   "label": "第59條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "典獄長於教化上或其他事由，認為必要時，得准受刑人不受本章之限制。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 八 章 給養"
+  },
+  {
+   "type": "article",
+   "key": "60-0",
+   "label": "第60條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人之飲食及其他保持健康所必需之物品，不因級別而有差異。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "61-0",
+   "label": "第61條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人，得准其著用所定之普通衣服。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "62-0",
+   "label": "第62條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人，得准其在住室內備置花草或書畫，對於第二級以下之少年受刑人亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "63-0",
+   "label": "第63條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於第一級受刑人，得供用共同食器或其他器具，第二級以下之少年受刑人亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "64-0",
+   "label": "第64條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例所得自由使用之物品，以經法務部核定者為限。",
+     "items": []
+    },
+    {
+     "text": "前項物品之種類及數量，由典獄長依其級別定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "64-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 九 章 累進處遇之審查"
+  },
+  {
+   "type": "article",
+   "key": "65-0",
+   "label": "第65條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "監獄設累進處遇審查會，審查關於交付監務委員會會議之累進處遇事項。",
+     "items": []
+    },
+    {
+     "text": "累進處遇審查會，審查受刑人之個性、心身狀況、境遇、經歷、教育程度、人格成績及其分類編級與進級、降級等事項，並得直接向受刑人考詢。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "66-0",
+   "label": "第66條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇審查會以教化科、調查分類科、作業科、衛生科、戒護科及女監之主管人員組織之，由教化科科長擔任主席，並指定紀錄。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "67-0",
+   "label": "第67條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇審查會認第二級以上之受刑人有獨居之必要時，應聲敘理由，報請典獄長核准，但獨居期間不得逾一月。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "68-0",
+   "label": "第68條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "累進處遇審查會每月至少開會一次，其審查意見取決於多數。",
+     "items": []
+    },
+    {
+     "text": "前項審查意見，應速報告典獄長，提交監務委員會議。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "68-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 十 章 留級及降級"
+  },
+  {
+   "type": "article",
+   "key": "69-0",
+   "label": "第69條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受刑人違反紀律時，得斟酌情形，於二個月內停止進級，並不計算分數；其再違反紀律者，得令降級。",
+     "items": []
+    },
+    {
+     "text": "前項停止進級期間，不得縮短刑期；受降級處分者，自當月起，六個月內不予縮短刑期。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "69-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "70-0",
+   "label": "第70條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應停止進級之受刑人，典獄長認為情有可恕，得於一定期間內，不為停止進級之宣告，但在指定期間內再違反紀律者，仍應宣告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "71-0",
+   "label": "第71條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被停止進級之受刑人，於停止期間有悛悔實據時，得撤銷停止進級之處分。",
+     "items": []
+    },
+    {
+     "text": "被降級之受刑人，有悛悔實據時，得不按分數，令復原級，並重新計算分數。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "72-0",
+   "label": "第72條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "留級之受刑人，有紊亂秩序之情事者，得予降級。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "73-0",
+   "label": "第73條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在最低級之受刑人有紊亂秩序情事，認為不適宜於累進處遇者，得不為累進處遇。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "74-0",
+   "label": "第74條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於本章之處分，由監務委員會議議決之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 十一 章 假釋"
+  },
+  {
+   "type": "article",
+   "key": "75-0",
+   "label": "第75條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第一級受刑人合於法定假釋之規定者，應速報請假釋。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "76-0",
+   "label": "第76條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第二級受刑人已適於社會生活，而合於法定假釋之規定者，得報請假釋。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "76-1",
+   "label": "第76條之1",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由法務部定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 十二 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "77-0",
+   "label": "第77條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    },
+    {
+     "text": "本條例中華民國九十五年五月十九日修正之第十九條、第十九條之一及第十九條之二，自中華民國九十五年七月一日施行。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 31,
+     "end": 37,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "I0040003",
+       "key": "19-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  }
+ ]
+}

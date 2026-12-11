@@ -1,0 +1,231 @@
+{
+ "pcode": "A0020040",
+ "name": "國立中央研究院基金條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依國立中央研究院組織法第八條定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0010016",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究基金之來源，分左列各種：",
+     "items": []
+    },
+    {
+     "text": "一、依國立中央研究院組織法第八條之規定，由政府撥付之款。",
+     "items": []
+    },
+    {
+     "text": "二、積存基金之孳息。",
+     "items": []
+    },
+    {
+     "text": "三、私人或團體之捐助。",
+     "items": []
+    },
+    {
+     "text": "四、各項興辦事業及其他之收入。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0010016",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究院基金之保管，由國立中央研究院基金委員會行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究院基金委員會，以左列人員組織之：",
+     "items": []
+    },
+    {
+     "text": "一、國立中央研究院院長、總幹事、總務主任、會計主任並由院長指定之",
+     "items": []
+    },
+    {
+     "text": "所長二人。",
+     "items": []
+    },
+    {
+     "text": "二、教育部代表一人。",
+     "items": []
+    },
+    {
+     "text": "三、主計處代表一人。",
+     "items": []
+    },
+    {
+     "text": "國立中央研究院基金委員會，以國立中央研究院院長為主席，總幹事為秘",
+     "items": []
+    },
+    {
+     "text": "書，會計主任為會計。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究院基金之投資，應儘先購置政府各項債券；其他投資辦法，",
+     "items": []
+    },
+    {
+     "text": "應由基金委員會會計提出委員會通過。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究院因辦理左列各事業，得動用每年基金孳息之一部份：",
+     "items": []
+    },
+    {
+     "text": "一、有特殊重要性質之講座及研究生名額。",
+     "items": []
+    },
+    {
+     "text": "二、有促成學術進步功用之獎學金。",
+     "items": []
+    },
+    {
+     "text": "三、院內有利事業之投資。",
+     "items": []
+    },
+    {
+     "text": "四、其他之特別建築、設備或事業。",
+     "items": []
+    },
+    {
+     "text": "前項用途，應由國立中央研究院院長提出基金委員會通過，並呈國民政府",
+     "items": []
+    },
+    {
+     "text": "備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國立中央研究院基金之預算、會計、決算及審計，依法律關於特種基金之",
+     "items": []
+    },
+    {
+     "text": "規定辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

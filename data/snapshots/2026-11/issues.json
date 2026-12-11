@@ -1,6 +1,49 @@
 {
  "snapshot": "2026-11",
  "source_date": "2026-11-27",
+ "stats": {
+  "laws": 1351,
+  "current": 1029,
+  "missing_html": [],
+  "by_kind": {
+   "internal": {
+    "checked": 18328,
+    "ok": 18281,
+    "historical": 33,
+    "target_missing": 9,
+    "target_deleted": 4,
+    "not_in_force": 1,
+    "unparsed": 0
+   },
+   "relative": {
+    "checked": 17497,
+    "ok": 17490,
+    "historical": 0,
+    "target_missing": 7,
+    "target_deleted": 0,
+    "not_in_force": 0,
+    "unparsed": 0
+   },
+   "external": {
+    "checked": 5039,
+    "ok": 4691,
+    "historical": 25,
+    "target_missing": 28,
+    "target_deleted": 28,
+    "not_in_force": 1,
+    "unparsed": 266
+   },
+   "authority": {
+    "checked": 130,
+    "ok": 113,
+    "historical": 0,
+    "target_missing": 11,
+    "target_deleted": 0,
+    "not_in_force": 0,
+    "unparsed": 6
+   }
+  }
+ },
  "issues": [
   {
    "id": "900fd2b8b1423a3de8adef7a61a05c912eb26d2a",
@@ -9,7 +52,8 @@
    "article": "第57條之1",
    "kind": "external",
    "ref_text": "司法院大法官審理案件法第五條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "66e1f2d44202c1ab7e6b0c563c63908eb494779e",
@@ -18,7 +62,8 @@
    "article": "第16條之1",
    "kind": "external",
    "ref_text": "司法院大法官審理案件法第五條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c02d23717057c6677b04969f52df19aae9ea8cde",
@@ -27,7 +72,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "司法院組織法第二十二條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0010051:22-1"
   },
   {
    "id": "5ac08a3dcd98ef0de187981ae76f06fe5985fc57",
@@ -36,7 +82,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "公務人員退休法施行細則第七條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "23e56b2bf1e0147f1ce583e11fed5fa16cf73d31",
@@ -45,7 +92,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "憲法增修條文第十四條第二項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0000002:14-0"
   },
   {
    "id": "425e3d65e3a42d24c3cc2064cd4c795e499473e5",
@@ -54,7 +102,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "憲法增修條文第十三條第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0000002:13-0"
   },
   {
    "id": "7b89fc5377aacd33c830b5508300185baca815ec",
@@ -63,7 +112,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "憲法增修條文第十五條第二項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0000002:15-0"
   },
   {
    "id": "07debd04b397340a13c4e3607a9cb2c4b6bb5256",
@@ -72,7 +122,8 @@
    "article": "第22條",
    "kind": "external",
    "ref_text": "除舊法第二百三十五條之一",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "bdcdaa0232fc52754eb02b5e7c4575866bab8834",
@@ -81,7 +132,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "除舊法第二百三十五條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b8555cce227c31f35f396706507714541fc9fc03",
@@ -90,7 +142,8 @@
    "article": "第34條",
    "kind": "external",
    "ref_text": "行政訴訟法第二百四十一條之一第三項",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "A0030154:241-1"
   },
   {
    "id": "16c3502c109adccd5ef650b27650cf924c562532",
@@ -99,7 +152,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:91-1"
   },
   {
    "id": "e53f92288134a6335eacd41ec1ad49270aa65c12",
@@ -108,7 +162,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "槍砲彈藥刀械管制條例第十一條第四項",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "D0080047:11-0"
   },
   {
    "id": "e94db26fcc21d877354403f4f7146600cdb0cbda",
@@ -117,7 +172,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第九十條之一第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:90-1"
   },
   {
    "id": "24557201edf03b4c426e5f604aec1daddfd34e42",
@@ -126,7 +182,8 @@
    "article": "第29條",
    "kind": "external",
    "ref_text": "該法第六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "36fb8ead5ef20b245d20713c6463b90fe6069dd1",
@@ -135,7 +192,8 @@
    "article": "第29條",
    "kind": "external",
    "ref_text": "該法第七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "795a8b76770b97ef69cc9829413fb4adb2ef78de",
@@ -144,7 +202,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該條例第十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7c3b19c467988ee3c6055a205df695e407978fb0",
@@ -153,7 +212,8 @@
    "article": "第29條",
    "kind": "external",
    "ref_text": "該法第八條之一第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d199dc03112c420135b1267d45f9fb7b8ed24d88",
@@ -162,7 +222,8 @@
    "article": "第5條",
    "kind": "external",
    "ref_text": "該法第四十六條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f049c8139801ac4380e559236d220e48f6649304",
@@ -171,7 +232,8 @@
    "article": "第28條",
    "kind": "external",
    "ref_text": "該法第六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f749b46a87817f35b847ce51e742302ea745c644",
@@ -180,7 +242,8 @@
    "article": "第28條",
    "kind": "external",
    "ref_text": "該法第七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "4ceace716612848c15103dbcdae08eff084391e9",
@@ -189,7 +252,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "該法第十六條第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "70f6d2d6b5022faef463ad272578ad2a71669594",
@@ -198,7 +262,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "該法第二十條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9b56bc1950a9aeffe6c2113782ddd4da9295ea7a",
@@ -207,7 +272,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "該法第二條第八項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3f90eabac8cae70c300dba1452920bf25bbbd178",
@@ -216,7 +282,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "為總統副總統選舉罷免法第四十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a2b24abc4c93a9492b4b6e94624b8a98922106af",
@@ -225,7 +292,8 @@
    "article": "第5條",
    "kind": "external",
    "ref_text": "民法第九百八十七條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "B0000001:987-0"
   },
   {
    "id": "6e3e64b18fdb714028652a2dd7d1861a3a07142e",
@@ -234,7 +302,8 @@
    "article": "第5條",
    "kind": "external",
    "ref_text": "民事訴訟法第二十九條至第三十一條之三",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "B0010001:31-3"
   },
   {
    "id": "2c2b5b83051fbf2090647abc2f8026dbe0fa75de",
@@ -243,7 +312,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "同法第五十六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b6bbf044cab4777383984b9a6c0b3d0c0e521c3c",
@@ -252,7 +322,8 @@
    "article": "第74條",
    "kind": "external",
    "ref_text": "同法第四百八十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ce11942962372c642ab5f9436b7a059cb2867049",
@@ -261,7 +332,8 @@
    "article": "第74條",
    "kind": "external",
    "ref_text": "同法第四百八十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d0277ab3342ac04ea223336125dbfb908f517713",
@@ -270,7 +342,8 @@
    "article": "第9條",
    "kind": "external",
    "ref_text": "刑法第二百三十九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:239-0"
   },
   {
    "id": "7d76fed5a62f6d780e3bdc3d89546c27692229e9",
@@ -279,7 +352,8 @@
    "article": "第284條之1",
    "kind": "external",
    "ref_text": "洗錢防制法第十五條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "G0380131:15-1"
   },
   {
    "id": "4e8f598c8e3428a9ca7ea08101777189d681e143",
@@ -288,7 +362,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "57c46fb6849f6e55dda8b93aca47412f78cb6b90",
@@ -297,7 +372,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9067df091607457ed84a3f74a4da0208add4a664",
@@ -306,7 +382,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "db92041201e38dba166a2c86c8c949a4215056f4",
@@ -315,7 +392,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "刑法第二百二十三條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
   },
   {
    "id": "5e7f9e7cb06ff55035c496c69d0cb66f85ca4c68",
@@ -324,7 +402,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8e772bc849840a3462addf88c2f17a9781c82517",
@@ -333,7 +412,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "陸海空軍刑法第八十四條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
   },
   {
    "id": "8fa0d17e3f2cf1109408da4f15defa0af5000232",
@@ -342,7 +422,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dd2f2969c25efefe4b9455ce6b4aea6fd94e548a",
@@ -351,7 +432,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "刑法第二百二十三條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
   },
   {
    "id": "e31180e35e58b9acffa71ae4d4397fbdde8eddd2",
@@ -360,7 +442,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "34889592a19a5e6d15ab9c2f69fc6b1c39291485",
@@ -369,7 +452,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "刑法第二百二十三條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
   },
   {
    "id": "9880e39e89b86786ea66585cd9426fb6996a7781",
@@ -378,7 +462,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a8adbedb56c6b40a12d7e90efe503910ed8d2d79",
@@ -387,7 +472,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "cc62d10bd98c75af3df0e5952e1ffa678a34d488",
@@ -396,7 +482,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "eb4d72b182c19bd8994177f0f1852998c42acf30",
@@ -405,7 +492,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "陸海空軍刑法第八十四條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
   },
   {
    "id": "0cfbbacc6fca689bd91de101759ba5138ddaebd8",
@@ -414,7 +502,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "藥物藥商管理法第七十三條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "432b7bc90bba95243d98b83c92d1e64751844084",
@@ -423,7 +512,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "陸海空軍刑法第八十四條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
   },
   {
    "id": "67cad4ef10ca86ad8e5604f6cfeca20a5136a349",
@@ -432,7 +522,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "707894cdf44726ca5984772b4860ab7af9e4eafe",
@@ -441,7 +532,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "刑法第二百二十一條至第二百二十三條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
   },
   {
    "id": "7ae15763599f3882a02a37e17b3eef332f4797fd",
@@ -450,7 +542,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第五條至第八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "82139b1226f8fcd9b4ec04c46f6ac8c62f587ac4",
@@ -459,7 +552,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "藥物藥商管理法第七十二條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "91ce7bf761519d856cb70af7f1e88ae667af94ee",
@@ -468,7 +562,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "麻醉藥品管理條例第十三條之一第二項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d5cd0e22ee662024319b2c4962f4e0b5230e2856",
@@ -477,7 +572,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e200b20e8717e7ffb5457b209789ef63ed2c9977",
@@ -486,7 +582,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "懲治走私條例第八條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000006:8-0"
   },
   {
    "id": "f71907ad957b7e414786cca7fefa35a1dc535fe5",
@@ -495,7 +592,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "77938f03059455e84eeddfea8538980dec05d417",
@@ -504,7 +602,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "監獄行刑法第二十六條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "I0040001:26-1"
   },
   {
    "id": "04e8cab97338629c06fc1ac28ec87bfe56ac7237",
@@ -513,7 +612,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "089864e4bf85ba8708ebc635716fc2573d85cb1a",
@@ -522,7 +622,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第九十條之二第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:90-2"
   },
   {
    "id": "11f546ae90d80b0cf7d50454402a4d5a4f6abfc2",
@@ -531,7 +632,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第三十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1af102b8f66cbed344aeb25f68a8a19af1131f6a",
@@ -540,7 +642,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "修正公布前之麻醉藥品管理條例第十三條之一第二項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "226e7210d58c9779dbac80e395656354dffb9911",
@@ -549,7 +652,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "22768342e5efc3e23c9e18e7ede86fe6eebcdc05",
@@ -558,7 +662,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第三十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "36a289c4527dff71ff7a1529622845856d44296b",
@@ -567,7 +672,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "42a9b60dc4d52c68411a6245fa5170d9004a92b7",
@@ -576,7 +682,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "682c33fa5567005a5cbcb16f819102b153837703",
@@ -585,7 +692,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第八十七條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:87-1"
   },
   {
    "id": "710f08b9a8e9889149a9d2502c966277d1995c94",
@@ -594,7 +702,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "77979953b9d8d11020df0639d7e120760c41ea76",
@@ -603,7 +712,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:91-1"
   },
   {
    "id": "7c49658c2568dddb1aa6ab4fdab2e6eea553d246",
@@ -612,7 +722,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十七條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "963fbff0150acb7611538c04f44259d0f0c01155",
@@ -621,7 +732,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十三條至第二十六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a3a5f70057eea9c20ec00c4968797f171aee658c",
@@ -630,7 +742,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十五條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "aa61839feeb4745d6023b912cfd97afa80c33862",
@@ -639,7 +752,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第八十七條之二第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:87-2"
   },
   {
    "id": "aab3da2e909323f3072d6c00eb30d8b3140446da",
@@ -648,7 +762,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十四條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "af54634f45d7b450e751414f9aee993836ef8945",
@@ -657,7 +772,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c55ec757ec18faff2ef8d916b19abe9e718daea6",
@@ -666,7 +782,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十二條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ced741b7b5275a105385c02e253d83d518e1bbcd",
@@ -675,7 +792,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "同條例第十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d5a73db6d912e2a63adaed5f616678196d43b302",
@@ -684,7 +802,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十三條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d6777116c022eac93ae51de8a50ab99939a8d7b6",
@@ -693,7 +812,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "db5db3a1d48fd24d86b12e300e536a740e6a9378",
@@ -702,7 +822,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "db8bedfb1cc66ff41cf472e5ff72120ee59d0f6e",
@@ -711,7 +832,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "十日修正公布前之肅清煙毒條例第五條至第八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f02c448363923133aa398803dc6d26e746cb549c",
@@ -720,7 +842,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "公職人員選舉罷免法第九十條之一第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0020010:90-1"
   },
   {
    "id": "23081356687fa839a94ea976fb6ba263dd5e3e97",
@@ -729,7 +852,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "內政部組織法第八條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0000001:8-0"
   },
   {
    "id": "adb81584a246e3a951189a42e4b2ce7050d6e38e",
@@ -738,7 +862,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "內政部組織法第五條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0000001:5-1"
   },
   {
    "id": "3bea08847b6a1eea6adfcac1d1d458f5df4d120f",
@@ -747,7 +872,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3e9445c6ec4520cf9c2a416b5cd3769ffef7f3b2",
@@ -756,7 +882,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8e20348d97f3a798b523a26873d79b8736773265",
@@ -765,7 +892,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a1333faf360972717f98e16602fcce953b5a4536",
@@ -774,7 +902,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d3da15097d8323a200e95086387fc5440a005d9e",
@@ -783,7 +912,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d7781562de09a56a55649d8dbc1f83b8d6f7daf8",
@@ -792,7 +922,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dda77999383751606bbe329af7a100a818335b5e",
@@ -801,7 +932,8 @@
    "article": "第59條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第五十五條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "28599b3f978351c397e29a32121f45e4af355cfd",
@@ -810,7 +942,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第三十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "35fef8bf143e5dc6b778fa1696cb4d047db59a0e",
@@ -819,7 +952,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第九十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8f31cfd28b94d05d6d768601930835d6a9eb400e",
@@ -828,7 +962,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c78e7e3c4da2eae0196aae601593deb4754ddc75",
@@ -837,7 +972,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第三十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ed54caa1688383c9c36ffb75f01c852b9217ece0",
@@ -846,7 +982,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第四十條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "028c314fdb0f8184967074131c2dcd90b681c079",
@@ -855,7 +992,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0b7b00c292a2c2b1782df36e67f82ddcd3a61fbd",
@@ -864,7 +1002,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "31ad94077b9acf469d568214440246a5a8dd4dc2",
@@ -873,7 +1012,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第七十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "34b9ced6ebe70c8dfcc76e0b02f711b85c78ac81",
@@ -882,7 +1022,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "4c90b578eff73326d3b7ca9a920163d7e57b42b1",
@@ -891,7 +1032,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "53348301094fffb9cdbfe915e0bf6400a3523d49",
@@ -900,7 +1042,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十五條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8ede05ebff9616ad75191d2253fb9460cda73693",
@@ -909,7 +1052,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十七條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9158caa1cb4c0dfc1cb9df239f7c813559e4c1b7",
@@ -918,7 +1062,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "49062fe6d65d579ca0546d8bfe04d544f31c9473",
@@ -927,7 +1072,8 @@
    "article": "第52條之1",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "cadeb80130d068debb09f6b07d550a4f036fdbc2",
@@ -936,7 +1082,8 @@
    "article": "第43條",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "a98c557e1d47c1e6cb155ec07a474abc47738539",
@@ -945,7 +1092,8 @@
    "article": "第120條",
    "kind": "external",
    "ref_text": "民法第八百四十六條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "B0000001:846-0"
   },
   {
    "id": "bbc6524bc844978adf2b8564fdcec13f5dc80c25",
@@ -954,7 +1102,8 @@
    "article": "第120條",
    "kind": "external",
    "ref_text": "民法第八百四十五條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "B0000001:845-0"
   },
   {
    "id": "36785202f4aba8dcbca79ed6964ff59f43b47715",
@@ -963,7 +1112,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "土地法第三十三條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "D0060001:33-0"
   },
   {
    "id": "b79f5dbc8f509f7d1168f1bebc2d3c87744fd4a2",
@@ -972,7 +1122,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "土地法第三十四條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "D0060001:34-0"
   },
   {
    "id": "bae93f22211b9b5f3a4c99d7daf1a28b889f7246",
@@ -981,7 +1132,8 @@
    "article": "第20條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十三條至第二十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "217262e53edde71379a5f8063e28b59cd7c11f30",
@@ -990,7 +1142,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "土地登記規則第一百零四條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "87e82c42549b14f62c180d5a0acbb1a9491b000a",
@@ -999,7 +1152,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "土地登記規則第一百零四條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e4ea733d9e9083fc653906a6ba2cb2a63bacc02c",
@@ -1008,7 +1162,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "請取得戶籍資料或土地登記規則第二十四條之一",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "16fa82ef34480ccd76f9958a6cfb11f79c9a79ad",
@@ -1017,7 +1172,8 @@
    "article": "第91條之1",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十三條至第二十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "836ba7882b126a2478949b1d6487a3a2cf2186c3",
@@ -1026,7 +1182,8 @@
    "article": "第91條之1",
    "kind": "external",
    "ref_text": "刑法第二百八十五條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:285-0"
   },
   {
    "id": "29009d62fee9fb9771efb18fcb370d558b950d76",
@@ -1035,7 +1192,8 @@
    "article": "第23條",
    "kind": "external",
    "ref_text": "該法第十五條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c3c10792ab369625d4b4c0cdfd5928cd66a9b745",
@@ -1044,7 +1202,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "該法第二十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "da64ca0105e93065879a91a475cde8982277f2bd",
@@ -1053,7 +1212,8 @@
    "article": "第2條",
    "kind": "external",
    "ref_text": "該法第十五條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0f90ce460f9e2d2c3f109ea78aa481ed0ee06590",
@@ -1062,7 +1222,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "該法第八十四條之二",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3cda7594b627f46c53251889aee42eb06c936d19",
@@ -1071,7 +1232,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "該法第十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5e2d80b4f5b5babc4c3febf7e4a2fa8cc702a4ac",
@@ -1080,7 +1242,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "該法第五十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9770d51f96e5fb285c802b46b3d89b8ab21743d3",
@@ -1089,7 +1252,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "國家安全法第五條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0030028:5-1"
   },
   {
    "id": "2f6accd572d2ce3780e00467badd818062160054",
@@ -1098,7 +1262,8 @@
    "article": "第19條",
    "kind": "external",
    "ref_text": "大陸地區人民來臺投資許可辦法第三條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c1db04b7fb4281ecc8adab9bca739fc6c21a92c0",
@@ -1107,7 +1272,8 @@
    "article": "第6條",
    "kind": "external",
    "ref_text": "國家安全法第五條之一第一項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "A0030028:5-1"
   },
   {
    "id": "37d29eadf66f2c2d19a3da14fef00f92239b0a78",
@@ -1116,7 +1282,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第二百七十八條第二項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:278-0"
   },
   {
    "id": "4c7ddd5611667a20fb4cbae83278ab66aa4f12ce",
@@ -1125,7 +1292,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百八十五條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:185-1"
   },
   {
    "id": "4c8e358dc66be03176107f3ada6b5c0d6a12ddd8",
@@ -1134,7 +1302,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百九十一條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:191-1"
   },
   {
    "id": "8771eb164847eeaccba9f759b4bb965217760d55",
@@ -1143,7 +1312,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百八十五條之四",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:185-4"
   },
   {
    "id": "a1183105a1ae182f1c26ccb02bd3a7ed4d241ee6",
@@ -1152,7 +1322,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百零九條至第一百十二條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:109-0"
   },
   {
    "id": "a12cc8d33d4b99ece5062c1612b33f6cccab9642",
@@ -1161,7 +1332,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百七十三條至第一百七十七條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:173-0"
   },
   {
    "id": "c1d3b1e6cb19e4099ae959b25fbceb11eb5dd2f3",
@@ -1170,7 +1342,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百八十五條之二",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:185-2"
   },
   {
    "id": "d3d924649cd9cbc9704abd28301025bfebdea02c",
@@ -1179,7 +1352,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第一百九十條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:190-1"
   },
   {
    "id": "ea6489b7db59d036ef0b0405e2e304d63e87d339",
@@ -1188,7 +1362,8 @@
    "article": "第76條",
    "kind": "internal",
    "ref_text": "第二百七十七條第二項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "F0120001:277-0"
   },
   {
    "id": "22e1cf8b79b4ce7ec9015a020291805749ee9f29",
@@ -1197,7 +1372,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "銀行法第六十三條至第六十九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:63-0"
   },
   {
    "id": "596656de9c815d46bc7ee7bace30ada9866759ea",
@@ -1206,7 +1382,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "同條例第十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5b88400474627f56254e3ca613e3b62c08fcc2dc",
@@ -1215,7 +1392,8 @@
    "article": "第43條之3",
    "kind": "internal",
    "ref_text": "第四十三條之四",
-   "reason": "not_in_force"
+   "reason": "not_in_force",
+   "target": "G0340003:43-4"
   },
   {
    "id": "668ac675282c13ca1b4524270023c8a5ea10e2ee",
@@ -1224,7 +1402,8 @@
    "article": "第8條",
    "kind": "external",
    "ref_text": "同法第二十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b1b837e5f9973ed14ac397c35f920d6ffff9b847",
@@ -1233,7 +1412,8 @@
    "article": "第9條",
    "kind": "external",
    "ref_text": "同法第五十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "06b4b392fc15199bc3594e4bca58e6bce97c7932",
@@ -1242,7 +1422,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "科學工業園區設置管理條例第十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7a64cab88b15f72e6c3a2f179d8ee33d34662de9",
@@ -1251,7 +1432,8 @@
    "article": "第9條",
    "kind": "external",
    "ref_text": "所得稅法第六十六條之三",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0340003:66-3"
   },
   {
    "id": "7fef8849765111124ab889ec1bc001f66519d3f5",
@@ -1260,7 +1442,8 @@
    "article": "第12條之1",
    "kind": "external",
    "ref_text": "所得稅法第四十三條之四",
-   "reason": "not_in_force"
+   "reason": "not_in_force",
+   "target": "G0340003:43-4"
   },
   {
    "id": "b7f83d5dd236e4f1642f0a49db6c57e107c71d8c",
@@ -1269,7 +1452,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "行前科學工業園區設置管理條例第十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "891a112898684767a7316594dd0c90b1cbcf3d00",
@@ -1278,7 +1462,8 @@
    "article": "第9條",
    "kind": "external",
    "ref_text": "用復員後辦理民事訴訟補充條例第十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fa9ff48c51430df99847ad0b1b3a9c0cfb1c6864",
@@ -1287,7 +1472,8 @@
    "article": "第36條",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "83e6e9e0e986af11841a1bf9aa14d40490dc7b8f",
@@ -1296,7 +1482,8 @@
    "article": "第142條",
    "kind": "external",
    "ref_text": "刑法第五十六條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "C0000001:56-0"
   },
   {
    "id": "8f5da2ccfe5652574b85db65499436c19acae8c3",
@@ -1305,7 +1492,8 @@
    "article": "第34條",
    "kind": "external",
    "ref_text": "銀行法第六十條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:60-0"
   },
   {
    "id": "1cb55a2584d66597566f5aeb8def458ceb33d670",
@@ -1314,7 +1502,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "營業稅法第八條第一項第十款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3963440c5fcd3c6c08b20c4f2a841a7ebc9d3ca7",
@@ -1323,7 +1512,8 @@
    "article": "第33條",
    "kind": "external",
    "ref_text": "公司法第四百二十條第一項",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "J0080001:420-0"
   },
   {
    "id": "5aebfeee9e31c36722b8c68e658b4ba637c0fb28",
@@ -1332,7 +1522,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "銀行法第七十九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:79-0"
   },
   {
    "id": "9ba4806bcde8ff3ccd625d44a3dc0c238879dacc",
@@ -1341,7 +1532,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "銀行法第五條至第九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:9-0"
   },
   {
    "id": "a8f7ca6ffa19ff8c6aa1b0b9945839ff29243377",
@@ -1350,7 +1542,8 @@
    "article": "第33條",
    "kind": "external",
    "ref_text": "公司法第四百十九條第一項",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "J0080001:419-0"
   },
   {
    "id": "d1f69905e41e50e6c16de7ddbc1f095be2b45afd",
@@ -1359,7 +1552,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "銀行法第十一條至第十七條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:17-0"
   },
   {
    "id": "f14b5c778aa1824b275b13f486fa39e95d54d32e",
@@ -1368,7 +1562,8 @@
    "article": "第11條",
    "kind": "external",
    "ref_text": "營業稅法第八條第一項第十款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "250a029e4fd6b621e8c502e646b5952451323386",
@@ -1377,7 +1572,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "該條例第十七條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "34fe18767c79789c933fe6cf0124e05821158385",
@@ -1386,7 +1582,8 @@
    "article": "第10條",
    "kind": "external",
    "ref_text": "金融機構合併法第十八條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "G0380098:18-0"
   },
   {
    "id": "a96569c006c2612ce25031ca3a83d24835802097",
@@ -1395,7 +1592,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "該條例第十五條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ac8ddfc98e0c328a785de28f131fbf11a01aa8f2",
@@ -1404,7 +1602,8 @@
    "article": "第10條",
    "kind": "external",
    "ref_text": "金融機構合併法第十七條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "G0380098:17-0"
   },
   {
    "id": "b2f25cc404320bea3f49f6e47d258a17d48cff67",
@@ -1413,7 +1612,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "該條例第九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d47bb767bfb8ad14c8828bd4018698fbf8ba5697",
@@ -1422,7 +1622,8 @@
    "article": "第13條",
    "kind": "external",
    "ref_text": "存款保險條例第十五條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "G0380039:15-1"
   },
   {
    "id": "90fc893b7416ee7492f9cfa233140ee52f723c94",
@@ -1431,7 +1632,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "總統副總統選舉罷免法第八十八條之一第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e2e4d99e6d31d492245ed88336a7066284e6ddf8",
@@ -1440,7 +1642,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "同條例第三十八條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "047de1a5ca6f9f7e4b7002ace85edac24c126086",
@@ -1449,7 +1652,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第三十二條之一",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "17184aeda9068043f626d154d367243ab59c2362",
@@ -1458,7 +1662,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同法第四十五條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1b70b03e82b5d8af0e49690fa4dd426d968da76d",
@@ -1467,7 +1672,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第二十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1ce9dab3553a3b26eb366d4940644aa6766d89a8",
@@ -1476,7 +1682,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同法第一百七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "2cce5d65a5cb0e5f1cb56570930095cf19d8cb55",
@@ -1485,7 +1692,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第十三條之一",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "315291d240c7aaa7333fb8d298d22a023023141e",
@@ -1494,7 +1702,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "392f4de5c6d600967c3c25fd6c2dd32be7705a68",
@@ -1503,7 +1712,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同條例第四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5d9561a2cb80060d000b1e56d8e5c9495c506323",
@@ -1512,7 +1722,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同法第四十四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "71e499a3169a3776ef1a6148ff7ea6c75da46d16",
@@ -1521,7 +1732,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同法第十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7eb367413deafd8c77cc5994937218b326de8877",
@@ -1530,7 +1742,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第十七條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "90c0df35e5184841b3560f75c71aa38786eb53aa",
@@ -1539,7 +1752,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第十九條至第二十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a13a1bdba7558bbfe997ca19a216e9c924d5cf0e",
@@ -1548,7 +1762,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第十五條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b975d8a7924ea5f137acaade89c34f18e3b778e8",
@@ -1557,7 +1772,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "同法第六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f300b9b3a9de273cb09e0f55a07123bad51ac54b",
@@ -1566,7 +1782,8 @@
    "article": "第24條",
    "kind": "external",
    "ref_text": "該法第三十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "415e52b3daad297557d5737aec06787042261d29",
@@ -1575,7 +1792,8 @@
    "article": "第28條之3",
    "kind": "external",
    "ref_text": "公司法第二百七十八條第一項",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "J0080001:278-0"
   },
   {
    "id": "7fce8856679b7e3fc521782147b6ae333314affa",
@@ -1584,7 +1802,8 @@
    "article": "第43條",
    "kind": "external",
    "ref_text": "公司法第一百七十六條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "J0080001:176-0"
   },
   {
    "id": "d11ab7e0ae6fe4c6bf0f6280869bfa8b6dceb009",
@@ -1593,7 +1812,8 @@
    "article": "第33條",
    "kind": "external",
    "ref_text": "同法第一百四十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fcff9feec3464b6a04f9ad74ac8f63ab926a4efd",
@@ -1602,7 +1822,8 @@
    "article": "第111條",
    "kind": "external",
    "ref_text": "同法第四十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b148ce7aa5568ff8e5b00ff279a7387472bf4821",
@@ -1611,7 +1832,8 @@
    "article": "第1條",
    "kind": "external",
    "ref_text": "文化藝術獎助條例第十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ceb1dc16573e65c33f612917d57c73a8b814bda3",
@@ -1620,7 +1842,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "文化藝術獎助條例第二十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c5f2482c9d811ddad36d7111bb96df296b8f437f",
@@ -1629,7 +1852,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "教育人員任用條例第二十五條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "H0150017:25-0"
   },
   {
    "id": "935ba880502daaeac3bb600eccef615e32c6bb27",
@@ -1638,7 +1862,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "除屬國有財產法施行細則第二十九條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b61bd9a5c8176917a853223a3bc2afc54c72e213",
@@ -1647,7 +1872,8 @@
    "article": "第22條",
    "kind": "external",
    "ref_text": "園或幼兒教育及照顧法施行細則第六條第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "330e96b7948dc9edc6c77c289abdef857878ea97",
@@ -1656,7 +1882,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "性別工作平等法第二十三條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3a7a9253616d8635a6bf0605273ea03ab896c1d6",
@@ -1665,7 +1892,8 @@
    "article": "第25條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第七項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "88c969e38199c474258d6b9461fb4bc90f5e4890",
@@ -1674,7 +1902,8 @@
    "article": "第25條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第一項第一款",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "cd6f019c65b8ac29906731f7e406875468bbde42",
@@ -1683,7 +1912,8 @@
    "article": "第25條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第一項第二款",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "86b074d6a9a0c3d4c07879262cd0d6651b23c11c",
@@ -1692,7 +1922,8 @@
    "article": "第25條",
    "kind": "external",
    "ref_text": "同法第五十三條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b078146939489bd8a8ebcb7fb5efa51a5966375d",
@@ -1701,7 +1932,8 @@
    "article": "第8條",
    "kind": "external",
    "ref_text": "該法第四十六條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e4d57c9e1f628ab035e9f7e18d48465b4047ced5",
@@ -1710,7 +1942,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "該法第四十六條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "02fe70e7f8b6ce3863011451d836479bf33cfae7",
@@ -1719,7 +1952,8 @@
    "article": "第5條",
    "kind": "external",
    "ref_text": "國民教育法第八條之二",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0070001:8-2"
   },
   {
    "id": "9e3bde360634deb835ad9cc2194c506c028080c7",
@@ -1728,7 +1962,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "該法第四十六條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "065729a3adaf56a8eef87ff426d1b1c9a08cc099",
@@ -1737,7 +1972,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "有幼照法第二十五條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0dc5f8f53a405641d9bcaca3eed29d6254c90fe4",
@@ -1746,7 +1982,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "幼照法第二十五條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "162b8a2c81cc3e4580c290b6fceb273ca5b68d38",
@@ -1755,7 +1992,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第一項第一款",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "546d73b47fae04d31489b4b3abaa91f6f3fb3eba",
@@ -1764,7 +2002,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "有幼照法第二十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "621d6d9a1ad5bda408feba6d843372f6b3f9b6e2",
@@ -1773,7 +2012,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "指幼兒教育及照顧法第三條第五款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "63d26933be91a6df56a0cd4e30120524d01b1ceb",
@@ -1782,7 +2022,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第七項",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "8d0bd0236e415e238a854eee5ff11911a1eb0c1f",
@@ -1791,7 +2032,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "性別平等教育法第二十七條之一第一項第二款",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
   },
   {
    "id": "a422404d9950402a8fccdf484623d099bc500511",
@@ -1800,7 +2042,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "幼照法第二十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c3ec88cbcb0acb99fbfaca4fb717c84bc781d489",
@@ -1809,7 +2052,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "有幼照法第二十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e441c318c688cd34f8662e6d41f9da7c94ab6944",
@@ -1818,7 +2062,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "有幼照法第二十五條第一項第一款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f8c05d766aeb30e1fb91c603fe514e30417dee4a",
@@ -1827,7 +2072,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "幼照法第二十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fc2edb57a40ad997079bcaf30eb90974163dab02",
@@ -1836,7 +2082,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "幼照法第二十七條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "473c9ac3b62381cb45d11c7754ceb2c2f26ec9e9",
@@ -1845,7 +2092,8 @@
    "article": "第27條",
    "kind": "external",
    "ref_text": "同法第三十六條至第四十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ede4eaecb6602044905fcd26c3f2fa43be79f780",
@@ -1854,7 +2102,8 @@
    "article": "第26條之1",
    "kind": "external",
    "ref_text": "同法第十七條第一項第二款第二目",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "db7fba67683f1546738b05ed28fe85f5e4bfc7ec",
@@ -1863,7 +2112,8 @@
    "article": "第13條",
    "kind": "external",
    "ref_text": "教育人員留職停薪辦法第四條第一項第五款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0ab88a06509358dfafdcf396000f8c97bcdec0f9",
@@ -1872,7 +2122,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫條例第五十四條第二項第二款第二目",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "178a00da581c76280aecd3940a9ab0d3138878d3",
@@ -1881,7 +2132,8 @@
    "article": "第18條",
    "kind": "external",
    "ref_text": "職員退休資遣撫卹條例施行細則第十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "23a32216962e88a967f918676b300dd42781eda2",
@@ -1890,7 +2142,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第七十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "29d9190dc6f3720e4b3a675bb2bd624c9447f24e",
@@ -1899,7 +2152,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫條例第三十三條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "316a4b760a9eaa1eee393047eb3081087a08355d",
@@ -1908,7 +2162,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫條例第五十六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "347008bb82d49278267fd5b7db1efcc0c86dd7ac",
@@ -1917,7 +2172,8 @@
    "article": "第44條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第八十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "435d408eb9942a6636c02be402b629d6ccdda5d6",
@@ -1926,7 +2182,8 @@
    "article": "第22條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第二十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "4d007dbcedc97abfd843b4878bd8eccf9ee955be",
@@ -1935,7 +2192,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第六十七條至第七十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "59e8d671bbd0ede052404ffa1f96c2213ba73c9e",
@@ -1944,7 +2202,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫條例第三十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5bdf0d7ebf4a963d09296b32c0ff0c897058741c",
@@ -1953,7 +2212,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫條例第三十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "6fe2ffbaa7527c71c04a99bc191e35c5f7a20d02",
@@ -1962,7 +2222,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫條例第五十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8c1c66d91fa77be5e5bfddc5cc1309a23edddfe9",
@@ -1971,7 +2232,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "教育人員留職停薪辦法第四條第一項第五款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8eae80eb92b72f8cf36c018f8902d7a858c9ac24",
@@ -1980,7 +2242,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫條例第三十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "90af05b2458f96a0eb54dc12da6ad0a5f8f8cfde",
@@ -1989,7 +2252,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫條例第二十三條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "942c2c240bdcd42c470e0b8a35de74c5450f8ef0",
@@ -1998,7 +2262,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫條例第六十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "944588e8ab141d18adbaded7c5b6b1f6481d952e",
@@ -2007,7 +2272,8 @@
    "article": "第44條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第八十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "969ff50377468bbd12780aa845726b93355bbd73",
@@ -2016,7 +2282,8 @@
    "article": "第23條",
    "kind": "external",
    "ref_text": "退撫條例第二十三條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9af487946c5fd76342b2cc5b435d6e8090c3f2a7",
@@ -2025,7 +2292,8 @@
    "article": "第32條",
    "kind": "external",
    "ref_text": "退撫條例第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a01e5b0cf7dd43c5b50e899951f13796f09cc5b9",
@@ -2034,7 +2302,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫條例第五十三條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a739846a45a51876bd87409fcd1b6d8edf799a7a",
@@ -2043,7 +2312,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "及其施行細則第三十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a8462eebb7fbabae57d829a99c5c83018053f85d",
@@ -2052,7 +2322,8 @@
    "article": "第23條",
    "kind": "external",
    "ref_text": "退撫條例第五十三條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a9bf7c90265cfaf9fef77eaa73f3935462ad8607",
@@ -2061,7 +2332,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫條例第五十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ae842d62997980b1d9f4f7e7c4a43251df17d12e",
@@ -2070,7 +2342,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫條例第二十八條第二項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b2ad824e22e2c9e53db9a8bb6c0b8fce22123be2",
@@ -2079,7 +2352,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "及其施行細則第七十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b7a8c320f3ecb9131912a3c8943d0c54135f896b",
@@ -2088,7 +2362,8 @@
    "article": "第56條",
    "kind": "external",
    "ref_text": "應比照退撫條例第七十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b81bbde68b7b29871b9cf574102a039e7fbb4267",
@@ -2097,7 +2372,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫條例第五十五條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d745463d0016b4af7c865a29f19061548650c2e5",
@@ -2106,7 +2382,8 @@
    "article": "第36條",
    "kind": "external",
    "ref_text": "原服務學校得於退撫條例第四十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dbc24e4ee12465490b7089577f88cb7169a8b390",
@@ -2115,7 +2392,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫條例第五十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "de4c7cf5a36089d66da473fbe9ac57986e8f27fb",
@@ -2124,7 +2402,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "及其施行細則第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e05fe992f7f41144a19489a8269de16f2f3ae597",
@@ -2133,7 +2412,8 @@
    "article": "第21條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e36287125c6830389ce0b16be22280217a45fa92",
@@ -2142,7 +2422,8 @@
    "article": "第23條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第二十一條至第二十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f3d713ae896556465871afe66da445e33961ca43",
@@ -2151,7 +2432,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫條例施行細則第七十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f9892deb86492b6243eee1a3595c610f79dbba60",
@@ -2160,7 +2442,8 @@
    "article": "第18條",
    "kind": "external",
    "ref_text": "退撫條例第十八條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3a1bc9bfd78cd6a459509d09e99ed6fc29ddfb91",
@@ -2169,7 +2452,8 @@
    "article": "第20條",
    "kind": "external",
    "ref_text": "同條例第十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "6636724cbd7ea9590ff96853101ee94abaca6546",
@@ -2178,7 +2462,8 @@
    "article": "第140條",
    "kind": "external",
    "ref_text": "性侵害犯罪防治法第二十二條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "D0080079:22-1"
   },
   {
    "id": "d981e68ae4ce8ddcb2f9679933e637c1126b59dc",
@@ -2187,7 +2472,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "同條例第十四條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ddfd7d6a4567909b465f1213ce3a336d45d15b81",
@@ -2196,7 +2482,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "同條例第十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e5b6833f8699223c8e4b07748fd6c77545c182a0",
@@ -2205,7 +2492,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "同條例第十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0fa20398773d0f195d1b1e6e148deb1bf51f9f1a",
@@ -2214,7 +2502,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "同法第二十六條之二第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "23e47ab1ca4f6fad59f3c67f82a28bc0066a4208",
@@ -2223,7 +2512,8 @@
    "article": "第4條",
    "kind": "external",
    "ref_text": "同法第二十六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "98e3203f5675e589ba8155647ef550e0d557074f",
@@ -2232,7 +2522,8 @@
    "article": "第33條",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "576ea0ba0933f6ab8989864c29c8acb0bb236824",
@@ -2241,7 +2532,8 @@
    "article": "第36條",
    "kind": "external",
    "ref_text": "該法第一百零一條之二",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "98d631023df70646dc31f53fa5ae80d5d603f4c7",
@@ -2250,7 +2542,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "同法第一百零五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1f41cfe91bfcbd48a4bec9281cbfb72b6c7f4cdd",
@@ -2259,7 +2552,8 @@
    "article": "第13條",
    "kind": "external",
    "ref_text": "同法第十四條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "2f3ab135c7797f9c22c29abbc313c74c59fae7e6",
@@ -2268,7 +2562,8 @@
    "article": "第13條",
    "kind": "external",
    "ref_text": "該法第二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c41c45f6067ca07f5388a060f117eb9dfb630348",
@@ -2277,7 +2572,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "該法第二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fb3ee99e54648bb467763f8d11ba55cc85c64a7b",
@@ -2286,7 +2582,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "經濟部組織法第十三條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "J0000001:13-0"
   },
   {
    "id": "55a5ee30afad71364b2bb49bff2b717d2575b915",
@@ -2295,7 +2592,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "加工出口區設置管理條例第七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "f1b8d100a1c144cfd700d51ab6446cc2994c4ef5",
@@ -2304,7 +2602,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "分掌加工出口區設置管理條例第八條第九款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "2c64e12fdeff7a2fe1a81b12608aaa8f0c8488f0",
@@ -2313,7 +2612,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "經濟部組織法第十二條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "J0000001:12-0"
   },
   {
    "id": "2ea942da8f410c1f0be71be65c570d366d7c3a20",
@@ -2322,7 +2622,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "經濟部組織法第十一條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "J0000001:11-0"
   },
   {
    "id": "57411d5a6c1e205e8693ade1165a30e58ec32d3d",
@@ -2331,7 +2632,8 @@
    "article": "第27條",
    "kind": "external",
    "ref_text": "退撫法第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "df1158855e7b5b418bf1b78cae343582acc09958",
@@ -2340,7 +2642,8 @@
    "article": "第28條",
    "kind": "external",
    "ref_text": "退撫法第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c17413fe6d1a9bad0fb2e62c874e5b55f8046103",
@@ -2349,7 +2652,8 @@
    "article": "第50條",
    "kind": "external",
    "ref_text": "該法第二十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "05afe919f307088f412403437885465a975ae15e",
@@ -2358,7 +2662,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "同法第一百二十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5d0ae4f2d6fea5c98d41b9b636935347eb04d854",
@@ -2367,7 +2672,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "同法第二百十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8c155d90f77651272d05c122c95112ccdcd00327",
@@ -2376,7 +2682,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "同法第一百零八條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a301d7fa2d0d0eeb60446e150906dd27abb57a7b",
@@ -2385,7 +2692,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "同法第二百零八條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b8bd95b1f5001e6c64d08310182a2aaf1137266f",
@@ -2394,7 +2702,8 @@
    "article": "第16條",
    "kind": "external",
    "ref_text": "同法第九十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "672d3c594f89c3b4eae8bc877e9ed2fd28f942a7",
@@ -2403,7 +2712,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "同法第九十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "831887766c388490cd4f60c49a93951608741a8d",
@@ -2412,7 +2722,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "同法第二百十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a2e1b84209bf2ad3975746e9d99e693f40984bbe",
@@ -2421,7 +2732,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "同法第一百零八條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e409374585475a3fb85a12bb8fb6e814a64e7e20",
@@ -2430,7 +2742,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "同法第一百二十八條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e4db3b19f3a92a3d11549b4d0268dfce92e8c0a1",
@@ -2439,7 +2752,8 @@
    "article": "第15條",
    "kind": "external",
    "ref_text": "同法第二百零八條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "01c1597a6070b204060392a29ce14b7ae3cda7f5",
@@ -2448,7 +2762,8 @@
    "article": "第23條之1",
    "kind": "external",
    "ref_text": "同法第三十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "26a2e91568cd00c61c5ca7e0de2feb6dc71ccb4d",
@@ -2457,7 +2772,8 @@
    "article": "第23條之1",
    "kind": "external",
    "ref_text": "同法第四十二條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "2bfdd6179791ddee0fa4eae7f8bb6181bd326895",
@@ -2466,7 +2782,8 @@
    "article": "第23條之1",
    "kind": "external",
    "ref_text": "同法第十五條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3fe29f72331636aa897f48b5b2a435af49638f87",
@@ -2475,7 +2792,8 @@
    "article": "第23條之1",
    "kind": "external",
    "ref_text": "同法第六十六條之九",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "635ee9a293d91132708cc4b0e7bc623ee5e90b24",
@@ -2484,7 +2802,8 @@
    "article": "第23條之1",
    "kind": "external",
    "ref_text": "同法第一百零二條之二第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "6da032e5832453a021c0af714d73138ab90c087c",
@@ -2493,7 +2812,8 @@
    "article": "第12條之2",
    "kind": "external",
    "ref_text": "同法第六條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "cda93d49380c2ec3029a055a6b4f0b543758245e",
@@ -2502,7 +2822,8 @@
    "article": "第67條之2",
    "kind": "external",
    "ref_text": "同法第七十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "34c0284b43c8189e313fc9d74c41cdcfb8e823c1",
@@ -2511,7 +2832,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "巴黎公約第六條之三第三款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0766b9d26a9c79e5be4d72cedd673ceac5205eb7",
@@ -2520,7 +2842,8 @@
    "article": "第106條之1",
    "kind": "external",
    "ref_text": "保護文學與藝術著作之伯恩公約第五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3240a1a4385e3de09b494940f8b561c83a37eee1",
@@ -2529,7 +2852,8 @@
    "article": "第27條",
    "kind": "external",
    "ref_text": "以符合證券交易法施行細則第二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b8edc9360dc27311dd4a3d94c1ad8263f19dab32",
@@ -2538,7 +2862,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部組織法第十四條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "K0000001:14-0"
   },
   {
    "id": "40479cc3f17962544182c85caabaef682ed103b6",
@@ -2547,7 +2872,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部組織法第十五條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "K0000001:15-0"
   },
   {
    "id": "aea2525f364157c829bb19784f627a4ba3092411",
@@ -2556,7 +2882,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "組織條例第十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dbbc0f279c5b64295c748475d12b0bed68b411f4",
@@ -2565,7 +2892,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部組織法第十八條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "K0000001:18-0"
   },
   {
    "id": "10e034cd503ed706577ab77e17926ed2998092e7",
@@ -2574,7 +2902,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部組織法第十一條",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "K0000001:11-0"
   },
   {
    "id": "14981c2490791e248e4b9c3b208e65738248b094",
@@ -2583,7 +2912,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部公路總局組織條例第六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1b27fd7bcfe4a57a0e55d69cf1b022bd0db4efb3",
@@ -2592,7 +2922,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部公路總局組織條例第十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "40d8930c11b267178a1d775a517850595b7c53bc",
@@ -2601,7 +2932,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部公路總局組織條例第八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fc873c31d7e9b22c5ae34ef29885b72f94cbced4",
@@ -2610,7 +2942,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "組織條例第十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fac9f8421f0edf56f005d9ddac1d2fdca8d25608",
@@ -2619,7 +2952,8 @@
    "article": "第1條",
    "kind": "authority",
    "ref_text": "交通部組織法第二十六條之一",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "K0000001:26-1"
   },
   {
    "id": "a39d97f70dc23d45ace83bf865d3bdb4ac1ca160",
@@ -2628,7 +2962,8 @@
    "article": "第3條",
    "kind": "external",
    "ref_text": "機場公司營業範圍為機場條例第十二條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b22ec37c631c9ccc00e9ad7e41d76ba3de3118bf",
@@ -2637,7 +2972,8 @@
    "article": "第26條",
    "kind": "external",
    "ref_text": "銀行法第八十四條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "G0380001:84-0"
   },
   {
    "id": "bb8ea8d595b56f4434408d237a0156ef83d5a347",
@@ -2646,7 +2982,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "兒童及少年性交易防制條例第二十四條至第二十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "03412b5580141fc9aa59c7f95e04de609ce2eee9",
@@ -2655,7 +2992,8 @@
    "article": "第29條",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "05c6d9a6e48dc8177f46c653df3b92cfb26a464c",
@@ -2664,7 +3002,8 @@
    "article": "第7條",
    "kind": "external",
    "ref_text": "都巿計畫法第五十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "b90c6b59a4bc78aa606eb2917e2f811441ee6416",
@@ -2673,7 +3012,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "退撫法第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d97d340a7312f03caefd8c93f19a926c2adc660d",
@@ -2682,7 +3022,8 @@
    "article": "第34條",
    "kind": "external",
    "ref_text": "退撫法第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dda061cc559e0007d14068423c07968a2949ad18",
@@ -2691,7 +3032,8 @@
    "article": "第25條",
    "kind": "internal",
    "ref_text": "第二十九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "L0020164:29-0"
   },
   {
    "id": "fc6a52ef5414206e884e3e6038d82b16d1e3f401",
@@ -2700,7 +3042,8 @@
    "article": "第38條",
    "kind": "relative",
    "ref_text": "同款->第38條第5項第2款",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": "M0050051:38-0"
   },
   {
    "id": "c109f2ce9c363e2b0993a6f64c185e9d758e3f8c",
@@ -2709,7 +3052,8 @@
    "article": "第5條",
    "kind": "external",
    "ref_text": "年農民福利津貼申領及核發辦法第二條第一項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "cc001017deaeb3725ebb6ba11d05242f361856c5",
@@ -2718,7 +3062,8 @@
    "article": "第37條",
    "kind": "external",
    "ref_text": "該條例第八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "af7a6a8ee21bac466c84f5d8201928f13ddba235",
@@ -2727,7 +3072,8 @@
    "article": "第42條",
    "kind": "internal",
    "ref_text": "第三十三條至第三十八條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "M0130015:38-0"
   },
   {
    "id": "65b0a50190884a3376286a81d9ce63b0b9da9de2",
@@ -2736,7 +3082,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "同法第八十四條之二",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "83c58b402b3d998697702ffecbe2ddec7fd4ffcb",
@@ -2745,7 +3092,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "同法第十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ab2541218bb9e1705af7165b23740227b5c3e425",
@@ -2754,7 +3102,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "同法第五十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9135aee4ffcb5e6180a78aee965d22b4cbbc8ade",
@@ -2763,7 +3112,8 @@
    "article": "第29條",
    "kind": "external",
    "ref_text": "勞工請假規則第四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3ab42d9d589487dfafded4491ee1e363689096d7",
@@ -2772,7 +3122,8 @@
    "article": "第42條",
    "kind": "internal",
    "ref_text": "第二十條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "P0050001:20-0"
   },
   {
    "id": "84888c2fc7ec272e29c6fd2b08562bbd1d7382e8",
@@ -2781,7 +3132,8 @@
    "article": "第10條",
    "kind": "relative",
    "ref_text": "前項->none",
-   "reason": "target_missing"
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "1a13f299f2da015bf305e015394b3ca35fff2c2c",
@@ -2790,7 +3142,8 @@
    "article": "第73條",
    "kind": "external",
    "ref_text": "同法第二百十六條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7c9ce065c4548b8a5a0ae9f9af93ea54cf036aa3",
@@ -2799,7 +3152,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "商務仲裁條例第三十條至第三十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3a003e8e47dd0639f8d1e52827bd4841d93567ed",
@@ -2808,7 +3162,8 @@
    "article": "第33條之1",
    "kind": "external",
    "ref_text": "該條例第十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "8cb5691e6484fb2e64615acc8d84c5e8a34e3751",
@@ -2817,7 +3172,8 @@
    "article": "第33條之1",
    "kind": "external",
    "ref_text": "該條例第五條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a94ef29659938861996b372987e306f86af40f90",
@@ -2826,7 +3182,8 @@
    "article": "第33條之1",
    "kind": "external",
    "ref_text": "該條例第五條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dd69843e059f84e09d84fcfd5f1bd51eae64bcab",
@@ -2835,7 +3192,8 @@
    "article": "第11條",
    "kind": "external",
    "ref_text": "原規定及任用法第二十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "553968d0e5ba5da18c1508a3cba4d8e7220aa9c4",
@@ -2844,7 +3202,8 @@
    "article": "第12條",
    "kind": "external",
    "ref_text": "公務人員留職停薪辦法第四條第一項第四款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "02406034ecffc5eef645a02b1ec203aef9e4934e",
@@ -2853,7 +3212,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "退撫法第二十七條第二項第二款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "0d764834c783ee2106d5e8522b7d84ecbcc8d30b",
@@ -2862,7 +3222,8 @@
    "article": "第39條",
    "kind": "external",
    "ref_text": "退撫法施行細則第六十七條至第七十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "11c7d660e3d0283def50707fff6ee48648aae3b4",
@@ -2871,7 +3232,8 @@
    "article": "第14條",
    "kind": "external",
    "ref_text": "公務人員留職停薪辦法第四條第一項第四款",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1385dc499ce61809a74f360d8ac7d8e6dc0784ed",
@@ -2880,7 +3242,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "應參考退撫法第五十三條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "148bc23612ffbe13bf0aac7dea794bbd4759a844",
@@ -2889,7 +3252,8 @@
    "article": "第44條",
    "kind": "external",
    "ref_text": "退撫法施行細則第八十一條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1afe4e5ec5d6d6c6fc4d803cc923510fe70ed597",
@@ -2898,7 +3262,8 @@
    "article": "第21條",
    "kind": "external",
    "ref_text": "退撫法施行細則第十九條至第二十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "1b50b2c3f137d4575528f04fc03ef7028aaef8b0",
@@ -2907,7 +3272,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "退撫法第三十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "23e63cf8eaa076ae0c3a0874e6b5a5be8cfb3b66",
@@ -2916,7 +3282,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "退撫法第三十二條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "279241090ef86bab35371377f8042d247061adb4",
@@ -2925,7 +3292,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "及其施行細則第三十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "27b50edb20e8b52e407890373787448b5c6b1bfc",
@@ -2934,7 +3302,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫法第五十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "29b99e25aed192c2b12abdf72af8a3a36a2b5a00",
@@ -2943,7 +3312,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "施行細則第十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "3008e0f0dbd2fe759d0c701feadb85a8538fe1f8",
@@ -2952,7 +3322,8 @@
    "article": "第20條",
    "kind": "external",
    "ref_text": "退撫法施行細則第十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5b1a4fec6c15db2cf40b07708b198a214d6cf337",
@@ -2961,7 +3332,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "退撫法第二十九條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "5be092b572b99c9a062aca234546c654516bcc8d",
@@ -2970,7 +3342,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "及其施行細則第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "676428a0a909cb9c0468778176735016d013b30a",
@@ -2979,7 +3352,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫法第五十三條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "679ae0796da52b6adcf5e2fe40ffafbf6e3e59f3",
@@ -2988,7 +3362,8 @@
    "article": "第19條",
    "kind": "external",
    "ref_text": "退撫法第十七條第八項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "71328d8075a9cd2fd8999630d7acea6d71e3af03",
@@ -2997,7 +3372,8 @@
    "article": "第31條",
    "kind": "external",
    "ref_text": "退撫法第七十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "760348e26144f4901bde687f16d1dd3449866f33",
@@ -3006,7 +3382,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫法第二十一條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "775868b58d2ddca2cbd6b28312a0925b3e3a0e58",
@@ -3015,7 +3392,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫法施行細則第七十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7b2aeb154ca4e072919081abee4f182f3d5e17a7",
@@ -3024,7 +3402,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫法第五十七條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "7db5995c1b9db5d1b26ad2cdfc822bdcaad5b86c",
@@ -3033,7 +3412,8 @@
    "article": "第21條",
    "kind": "external",
    "ref_text": "退撫法第二十一條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "806be2e5c81309aa064a47f6fba36edf04d22bb7",
@@ -3042,7 +3422,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "退撫法第十七條第六項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "9f0d45929a43153832199e2d354e077f87e76a7d",
@@ -3051,7 +3432,8 @@
    "article": "第40條",
    "kind": "external",
    "ref_text": "退撫法施行細則第七十三條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a4d194f669f64fb87154e1a23039a8628da9a4a3",
@@ -3060,7 +3442,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫法第五十四條第二項第二款第二目",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "a930d8f9565738e791b60beff130285998db887d",
@@ -3069,7 +3452,8 @@
    "article": "第19條",
    "kind": "external",
    "ref_text": "退撫法第十九條第二項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ae172f3e19eccc13bb01f15dcaff5a7fdee780dd",
@@ -3078,7 +3462,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "退撫法第十七條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "afa0ad9a735d17088ad2592e9518d92a4f5fa978",
@@ -3087,7 +3472,8 @@
    "article": "第17條",
    "kind": "external",
    "ref_text": "退撫法第十七條第八項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "be497ea1ecd147dca8130a8769b295f49a91e092",
@@ -3096,7 +3482,8 @@
    "article": "第30條",
    "kind": "external",
    "ref_text": "退撫法第三十八條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c081862d5498bb7c1c734dbf8e90df7dccdc9c9e",
@@ -3105,7 +3492,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫法第六十條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "c40426e273aa1bb448564241f1cb122e3727e796",
@@ -3114,7 +3502,8 @@
    "article": "第56條",
    "kind": "external",
    "ref_text": "應比照退撫法第七十九條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "cbe401acecd5a1609a148396a5a532cc3bc47616",
@@ -3123,7 +3512,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫法第五十六條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "cf0b9247285440e6a5cea236bd00a7efc8d00278",
@@ -3132,7 +3522,8 @@
    "article": "第21條",
    "kind": "external",
    "ref_text": "退撫法第五十三條第四項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "d1818b3445414f7fbfd14fffc7de2aed91d73dc0",
@@ -3141,7 +3532,8 @@
    "article": "第21條",
    "kind": "external",
    "ref_text": "得參考退撫法第五十三條第五項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "dba417a939d944689ef615de4c669fbab215b810",
@@ -3150,7 +3542,8 @@
    "article": "第35條",
    "kind": "external",
    "ref_text": "原服務機關得於退撫法第四十七條第一項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "e8718349ee89bceaf33d66a3c26fc851f35b5263",
@@ -3159,7 +3552,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "及其施行細則第七十五條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "edbad214a27f28605e33b9898d2be8ec6ba38ed2",
@@ -3168,7 +3562,8 @@
    "article": "第41條",
    "kind": "external",
    "ref_text": "退撫法第五十四條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "ee7d312bea06e8ee61327454b04b13886d17f3a4",
@@ -3177,7 +3572,8 @@
    "article": "第44條",
    "kind": "external",
    "ref_text": "退撫法施行細則第八十二條",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "fc0396907758bac7a9d764f32951cdcbbe247eee",
@@ -3186,7 +3582,8 @@
    "article": "第42條",
    "kind": "external",
    "ref_text": "退撫法第五十五條第三項",
-   "reason": "unparsed"
+   "reason": "unparsed",
+   "target": null
   },
   {
    "id": "97d1fb9a786aba6acb5ffee900e5f4c6dea5c223",
@@ -3195,7 +3592,8 @@
    "article": "第44條",
    "kind": "internal",
    "ref_text": "第二十九條",
-   "reason": "target_deleted"
+   "reason": "target_deleted",
+   "target": "T0030001:29-0"
   }
  ]
 }

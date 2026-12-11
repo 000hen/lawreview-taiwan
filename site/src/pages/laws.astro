@@ -1,0 +1,82 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { latest, lawSummaries } from "../lib/data";
+
+const counts = Map.groupBy(latest.issues, (i) => i.pcode);
+const laws = [...lawSummaries()].sort(
+  (a, b) => Number(a.repealed) - Number(b.repealed) || a.name.localeCompare(b.name, "zh-Hant-TW"),
+);
+---
+
+<Layout title="法規">
+  <form id="search">
+    <label>名稱 <input name="q" type="search" autofocus /></label>
+    <output id="count">{laws.length} 部</output>
+  </form>
+  <ul id="laws">
+    {
+      laws.map((law) => (
+        <li data-name={law.name} class:list={{ repealed: law.repealed }}>
+          <a href={`/law/${law.pcode}/`}>{law.name}</a>
+          {law.repealed && <span class="muted">已廢止</span>}
+          {counts.has(law.pcode) && <span class="issues" title="問題數">{counts.get(law.pcode)!.length}</span>}
+        </li>
+      ))
+    }
+  </ul>
+</Layout>
+
+<script>
+  const form = document.getElementById("search") as HTMLFormElement;
+  const count = document.getElementById("count")!;
+  const items = [...document.querySelectorAll<HTMLLIElement>("#laws li")];
+
+  function apply() {
+    const q = String(new FormData(form).get("q") ?? "").trim();
+    let shown = 0;
+    for (const item of items) {
+      item.hidden = !item.dataset.name!.includes(q);
+      shown += Number(!item.hidden);
+    }
+    count.textContent = `${shown} 部`;
+  }
+
+  form.addEventListener("input", apply);
+  form.addEventListener("submit", (e) => e.preventDefault());
+  apply();
+</script>
+
+<style>
+  form {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  input {
+    font: inherit;
+    padding: 0.2rem 0.4rem;
+  }
+  output {
+    margin-left: auto;
+    color: var(--muted);
+  }
+  ul {
+    columns: 18rem;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.1rem 0;
+    break-inside: avoid;
+  }
+  li.repealed a {
+    color: var(--muted);
+  }
+  .issues {
+    color: var(--missing);
+    font-variant-numeric: tabular-nums;
+  }
+</style>

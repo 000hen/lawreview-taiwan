@@ -1,0 +1,2394 @@
+{
+ "pcode": "F0070004",
+ "name": "軍事徵用法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸、海、空軍於戰事發生或將發生時，為軍事上緊急之需要，得依本法徵",
+     "items": []
+    },
+    {
+     "text": "用軍需物及勞力。",
+     "items": []
+    },
+    {
+     "text": "陸、海、空軍機動演習之徵用，依第五章之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第一項軍需物及勞力，具備左列各款情形時，始得徵用之：",
+     "items": []
+    },
+    {
+     "text": "一、確為軍事上所必需者。",
+     "items": []
+    },
+    {
+     "text": "二、確為應徵人所能供給，而不致妨害本人及其家屬之基本生活者。",
+     "items": []
+    },
+    {
+     "text": "三、不能依其他方法取得，或雖能依其他方法取得而需時過久足以貽誤軍",
+     "items": []
+    },
+    {
+     "text": "機者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業上所必需之物不得徵用。但於緊急危難之時，已無從執行其職業，或",
+     "items": []
+    },
+    {
+     "text": "該物之徵用並不妨害本人或其家屬之基本生活者，不在此限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍事徵用權限於，左列各長官行使之：",
+     "items": []
+    },
+    {
+     "text": "一、陸、海、空軍總司令。",
+     "items": []
+    },
+    {
+     "text": "二、軍政部長、海軍部長、航空委員會委員長。",
+     "items": []
+    },
+    {
+     "text": "三、陸軍總司令、總指揮、軍長、師長、獨立旅旅長。",
+     "items": []
+    },
+    {
+     "text": "四、海軍艦隊司令、分遣艦長、陸戰隊獨立旅旅長。",
+     "items": []
+    },
+    {
+     "text": "五、要塞或要港司令。",
+     "items": []
+    },
+    {
+     "text": "六、空軍區司令、指揮官。",
+     "items": []
+    },
+    {
+     "text": "七、兵站總監。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "軍事徵用，應視徵用標的之性質，人民之便利及地方之供給力，適宜劃分",
+     "items": []
+    },
+    {
+     "text": "區域行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實施徵用之時期及區域，由最高軍事機關決定之。但遇戰機緊迫，不及由",
+     "items": []
+    },
+    {
+     "text": "其決定時，有徵用權者，得先行決定，呈請補行核准。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 徵用標的"
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列之物，除本法有特別規定外，得徵用之：",
+     "items": []
+    },
+    {
+     "text": "一、彈藥、槍砲、電信器具、材料及其他作戰之工具。",
+     "items": []
+    },
+    {
+     "text": "二、糧食、飲用水、飼料、燃料、飲食及烹飪器具。",
+     "items": []
+    },
+    {
+     "text": "三、服裝及服裝材料。",
+     "items": []
+    },
+    {
+     "text": "四、衛生醫藥之器具材料。",
+     "items": []
+    },
+    {
+     "text": "五、房屋廄圉或倉庫。",
+     "items": []
+    },
+    {
+     "text": "六、乘馱輓用之牲畜、車輛、船舶、鐵道、火車、電車、航空器暨各種搬",
+     "items": []
+    },
+    {
+     "text": "運及交通設備。",
+     "items": []
+    },
+    {
+     "text": "七、造船廠、航空器製造廠及其他可供軍用之工廠。",
+     "items": []
+    },
+    {
+     "text": "八、醫院。",
+     "items": []
+    },
+    {
+     "text": "九、土地。",
+     "items": []
+    },
+    {
+     "text": "十、其他軍事上所必需之動產及不動產，經國民政府以命令指定者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用物以徵用區域或應徵人現有者為限。但製造物得由有徵用權者，酌量",
+     "items": []
+    },
+    {
+     "text": "製造者之能力，限令於相當時期內製就，以便徵用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "養老院、盲啞院、慈幼院、托兒所、貧兒院、孤兒院、棲留所、戰時救護",
+     "items": []
+    },
+    {
+     "text": "組織及其他慈善機關使用之必要場所、建築物及設備，不得徵用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列各款，非在合圍地內或緊急危難之時而確有徵用之必要者，不得徵用",
+     "items": []
+    },
+    {
+     "text": "之：",
+     "items": []
+    },
+    {
+     "text": "一、政府及自治機關使用之場所、建築物及執行職務所必要之物。",
+     "items": []
+    },
+    {
+     "text": "二、消防機關使用之場所、建築物及執行職務所必要之物。",
+     "items": []
+    },
+    {
+     "text": "三、圖書館、博物館、學校、習藝所及其他教育、藝術機關使用之場所、",
+     "items": []
+    },
+    {
+     "text": "建築物及設備。",
+     "items": []
+    },
+    {
+     "text": "四、公務或交通用必要之車、馬及供孳育之種牛、種馬。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "外國使館領事館及其所屬人員之財產，不得徵用。",
+     "items": []
+    },
+    {
+     "text": "外國人之財產，除條約另有規定外，依本法之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者，對於徵用標的，得視軍事上之需要，為左列之處分：",
+     "items": []
+    },
+    {
+     "text": "一、使用。",
+     "items": []
+    },
+    {
+     "text": "二、其他軍事上必要之處分。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用左列之物時，得併徵用其操業者：",
+     "items": []
+    },
+    {
+     "text": "一、輪船、鐵道、火車、電車、汽車、航空器、騾車、馬車。",
+     "items": []
+    },
+    {
+     "text": "二、造船廠及其他可供軍用之工廠。",
+     "items": []
+    },
+    {
+     "text": "三、醫院。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "年滿二十歲未逾四十五歲身體健全之男子，為軍事上必需之服務，得徵用",
+     "items": []
+    },
+    {
+     "text": "之。",
+     "items": []
+    },
+    {
+     "text": "前項規定於左列之人不適用之：",
+     "items": []
+    },
+    {
+     "text": "一、正在服兵役中。",
+     "items": []
+    },
+    {
+     "text": "二、公務員。",
+     "items": []
+    },
+    {
+     "text": "三、外國使館領事館所屬人員及依條約應免徵者。",
+     "items": []
+    },
+    {
+     "text": "四、學校之教職員及在學校肄業者。",
+     "items": []
+    },
+    {
+     "text": "五、獨自經營農、工、商業，而因徵用其所營事業無法維持者。",
+     "items": []
+    },
+    {
+     "text": "六、因被徵用而家屬之生活難以維持者。",
+     "items": []
+    },
+    {
+     "text": "七、職務上對於所在地之民眾有重大貢獻，而為該地民眾所不可缺少者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "人之徵用次序如左：",
+     "items": []
+    },
+    {
+     "text": "一、無職業者，應先於有職業者。",
+     "items": []
+    },
+    {
+     "text": "二、年少者，應先於年長者。",
+     "items": []
+    },
+    {
+     "text": "三、多壯丁之戶應先於少者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被徵用之人應按其職業、經驗、學識、技能及體質等，分配適當之工作。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被徵用之人關於給養、衛生、紀律、裁判事項，準用關於現役軍人之規定",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被徵用人之財產，除第十三條所規定者外，不得徵用。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 徵用程序"
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用由有徵用權者，簽發徵用書，交付於省行政長官，由省行政長官酌量",
+     "items": []
+    },
+    {
+     "text": "地方之供給力，令其所屬市、縣行政長官自行或委託區長、鄉長、鎮長實",
+     "items": []
+    },
+    {
+     "text": "施徵用。",
+     "items": []
+    },
+    {
+     "text": "直隸於行政院之市，徵用書應逕交付市行政長官，由市行政長官酌量地方",
+     "items": []
+    },
+    {
+     "text": "之供給力，自行或委託區長實施徵用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遇左列情形之一時，徵用書得逕交付市、縣行政長官、區長、鄉長、鎮長",
+     "items": []
+    },
+    {
+     "text": "：",
+     "items": []
+    },
+    {
+     "text": "一、徵用標的為土地、房屋、飲用水，應就地徵用者。",
+     "items": []
+    },
+    {
+     "text": "二、事機危急不能依前條之規定辦理者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "輪船、鐵道、火車、電車、汽車、航空器與其他類似之交通運輸及設備，",
+     "items": []
+    },
+    {
+     "text": "不歸省或直隸行政院之市管轄，或歸二以上之省直隸行政院之市管轄者，",
+     "items": []
+    },
+    {
+     "text": "徵用書應交付與中央主管行政機關，由該機關斟酌情形自行或委託所屬機",
+     "items": []
+    },
+    {
+     "text": "關實施徵用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遇必要時，徵用書得逕交同業公會，由該會負責人酌量同業之供給力實施",
+     "items": []
+    },
+    {
+     "text": "徵用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應徵人無正當理由，拒絕或怠於交付徵用之物或供給徵用之勞力時，得強",
+     "items": []
+    },
+    {
+     "text": "制徵用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者，收到或占有徵用物後，應立即填發受領證，逕行或轉由徵用",
+     "items": []
+    },
+    {
+     "text": "區域之行政長官交應徵人收執。",
+     "items": []
+    },
+    {
+     "text": "徵用區域之行政長官或受委託徵用者，應於應徵人交付徵用物時，發給臨",
+     "items": []
+    },
+    {
+     "text": "時受領證。物主或占有人於實施徵用時，不在徵用地者，其受領證及臨時",
+     "items": []
+    },
+    {
+     "text": "受領證，由受委託徵用者，或所在地之警察機關或自治團體暫行保管，並",
+     "items": []
+    },
+    {
+     "text": "應立即通知物主或占有人；無法通知者，應將徵用標的物名稱及被徵地牌",
+     "items": []
+    },
+    {
+     "text": "示或登報公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者，應按已徵用之勞力填發證明書，交由應徵人收執。",
+     "items": []
+    },
+    {
+     "text": "前項證明書應於徵用期終填發之，但徵用期在一月以上者，應按月填發之",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者，徵用區域之行政長官及受委託徵用者，應將徵用之人及物詳",
+     "items": []
+    },
+    {
+     "text": "細登記簿冊。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用區域之行政長官、受委託徵用者或應徵人，如認徵用為不當或不法，",
+     "items": []
+    },
+    {
+     "text": "得向有徵用權者，或接受徵用書者，或受委託徵用者，請求糾正，如不為",
+     "items": []
+    },
+    {
+     "text": "糾正時，得依左列規定聲明異議：",
+     "items": []
+    },
+    {
+     "text": "一、對於行政長官或受委託徵用者之處分，得向其直接上級機關聲明異議",
+     "items": []
+    },
+    {
+     "text": "，如不服其決定，得依次再向其上級機關聲明異議；對於區長、鄉長",
+     "items": []
+    },
+    {
+     "text": "、鎮長之處分，得逕向市、縣行政長官為之；對於同業公會之處分，",
+     "items": []
+    },
+    {
+     "text": "得向其所在地之市、縣行政長官為之。但對於行政院之決定，不得聲",
+     "items": []
+    },
+    {
+     "text": "明異議。",
+     "items": []
+    },
+    {
+     "text": "二、對於有徵用權者之處分，得向有徵用權者之直接上級機關聲明異議，",
+     "items": []
+    },
+    {
+     "text": "如不服其決定，得依次再向其上級機關聲明異議，至最高軍事機關為",
+     "items": []
+    },
+    {
+     "text": "止。",
+     "items": []
+    },
+    {
+     "text": "前項所列受理機關收到聲明異議後，至遲應於三十日內予以決定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條之聲明異議，無停止徵用之效力。但有徵用權者，徵用區域之行政長",
+     "items": []
+    },
+    {
+     "text": "官或受委託徵用者，認為必要時，得自動停止或暫緩實施徵用。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 賠償"
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應徵人因徵用所受之損害，除本法另有規定外，應賠償之。其損害之賠償",
+     "items": []
+    },
+    {
+     "text": "，以現實直接者為限。賠償金額應參照徵用物之買賣或使用價格或勞力之",
+     "items": []
+    },
+    {
+     "text": "代價定之。",
+     "items": []
+    },
+    {
+     "text": "前項價格或代價，依徵用時之法定標準定之；無法定標準者，依有徵用權",
+     "items": []
+    },
+    {
+     "text": "者，或徵用區域之行政長官或受委託徵用者，與應徵人之協議定之；不能",
+     "items": []
+    },
+    {
+     "text": "協議時，依徵用地於戰事發生前三年間之平均價格或代價定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰事發生後，由外國進口之物，以買入之價格及必要費用另加週息五釐，",
+     "items": []
+    },
+    {
+     "text": "為法定標準買賣價格。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非現存之物，其成本高於戰事發生前三年間之平均價格者，如不能協議價",
+     "items": []
+    },
+    {
+     "text": "格，應以成本及週息五釐，為法定標準買賣價格。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第十三條被徵用之操業者，應按其徵用時，由服務機關或僱用人所得之",
+     "items": []
+    },
+    {
+     "text": "報酬，給以勞力之代價。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被徵用人工作完畢後，應資遣回原徵用地。",
+     "items": []
+    },
+    {
+     "text": "僅供使用之徵用物，應於使用完畢後，發還原物主或占有人，除依第二十",
+     "items": []
+    },
+    {
+     "text": "九條給予使用代價外，並應就其因使用而生之損壞或減少之價值予以賠償",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "前項損壞或價值之減少，以非日常使用所生之當然結果者為限。",
+     "items": []
+    },
+    {
+     "text": "依第二項發還之物，如有損壞或減少價值情事，原物主或占有人未即當場",
+     "items": []
+    },
+    {
+     "text": "驗明者，應於發還後五日內，向有徵用權者徵用區域之行政長官或有受委",
+     "items": []
+    },
+    {
+     "text": "託徵用權者，提出書面聲明。但其損壞或減少價值之情形於五日內不能發",
+     "items": []
+    },
+    {
+     "text": "見者，應於發見後五日內提出聲明，其不提出聲明或其發見在發還後逾一",
+     "items": []
+    },
+    {
+     "text": "月者，不得請求賠償。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於左列各款之使用，除有損壞或減少價值之情事外，不得請求賠償：",
+     "items": []
+    },
+    {
+     "text": "一、無建築物之空地。",
+     "items": []
+    },
+    {
+     "text": "二、牧場。",
+     "items": []
+    },
+    {
+     "text": "三、森林地。",
+     "items": []
+    },
+    {
+     "text": "四、私有之街道、巷衖、橋樑及其他類似設備。",
+     "items": []
+    },
+    {
+     "text": "五、空餘之寺廟、祠堂及其他類似之公共建築物。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於應徵人因徵用所受之損害，應於填發徵用物受領證或徵用勞力證明書",
+     "items": []
+    },
+    {
+     "text": "後三個月內賠償之，損害之程度不能即時確定者，其賠償金應於損害確定",
+     "items": []
+    },
+    {
+     "text": "之日起三個月內發給之。但有徵用權者與應徵人另有約定者，依其約定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用物運至交付地之搬運費及保管費，由實施徵用者所屬之機關先行墊付",
+     "items": []
+    },
+    {
+     "text": "，於交付時由有徵用權者償還之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應徵人因徵用所受損害之程度，於填發第二十四條之受領證或第二十五條",
+     "items": []
+    },
+    {
+     "text": "之證明書時可以決定者，應由填發者於受領證或證明書內載明賠償金額；",
+     "items": []
+    },
+    {
+     "text": "其損害程度於發還徵用物時始可決定者，應由發還人於發還時出具證明",
+     "items": []
+    },
+    {
+     "text": "書載明賠償金額。",
+     "items": []
+    },
+    {
+     "text": "損害程度不能於前項時期決定者，應由有決定權者，於決定後填發通知書",
+     "items": []
+    },
+    {
+     "text": "載明賠償金額。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 22,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 27,
+     "end": 32,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第二項賠償金額之決定，由有徵用權者或其代表為之；如有徵用權者",
+     "items": []
+    },
+    {
+     "text": "或其代表不在徵用地或損害發生地或不為決定時，由該地行政長官為之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應徵人接到受領證、證明書或通知書後，對於所載之賠償金額，認為不足",
+     "items": []
+    },
+    {
+     "text": "時，得於五日內向徵用地之地方軍事徵用評定委員會聲明異議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "不依第三十七條之規定填發受領證證明書或通知書，或怠於決定賠償金額",
+     "items": []
+    },
+    {
+     "text": "時，應徵人得向地方軍事徵用評定委員會聲請補填或決定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "37-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "不服地方軍事徵用評定委員會所為之決定者，得於決定書送達後十日內，",
+     "items": []
+    },
+    {
+     "text": "向高等軍事徵用評定委員會再聲明異議。但賠償請求額在三百元以下或所",
+     "items": []
+    },
+    {
+     "text": "爭執之利益不滿百元者，不得再聲明異議。",
+     "items": []
+    },
+    {
+     "text": "對於高等軍事徵用評定委員會所為之決定，不得聲明異議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "地方軍事徵用評定委員會，由左列人員組織之：",
+     "items": []
+    },
+    {
+     "text": "一、市、縣地方法院或其同等司法機關之推事或審判官一人。",
+     "items": []
+    },
+    {
+     "text": "二、市、縣行政長官或其所指派之代表一人，在直隸於行政院之市，為社",
+     "items": []
+    },
+    {
+     "text": "會局長或其所指派之代表一人。",
+     "items": []
+    },
+    {
+     "text": "三、所在地較高級軍事機關之代表一人，如係同級，其公推之代表一人。",
+     "items": []
+    },
+    {
+     "text": "四、市縣立法機關之代表一人；無立法機關者，由市、縣行政長官指定當",
+     "items": []
+    },
+    {
+     "text": "地有資望之公民一人代之；如徵用逕由同業公會實施者，由該同業公",
+     "items": []
+    },
+    {
+     "text": "會之代表一人代之。",
+     "items": []
+    },
+    {
+     "text": "五、當地商會代表一人。",
+     "items": []
+    },
+    {
+     "text": "地方軍事徵用評定委員會，以推事或審判官為主席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "高等軍事徵用評等委員會，由左列人員組織之：",
+     "items": []
+    },
+    {
+     "text": "一、高等法院或高等分院之推事一人。",
+     "items": []
+    },
+    {
+     "text": "二、省或直隸於行政院之市行政長官或其所指派之代表一人。",
+     "items": []
+    },
+    {
+     "text": "三、所在地較高級軍事機關之代表一人，如係同級，其公推之代表一人。",
+     "items": []
+    },
+    {
+     "text": "四、省或直隸於行政院之市立法機關之代表一人；無立法機關者、由省、",
+     "items": []
+    },
+    {
+     "text": "市行政長官指定當地有資望之公民一人代之。",
+     "items": []
+    },
+    {
+     "text": "五、省或直隸於行政院之市商會代表一人。",
+     "items": []
+    },
+    {
+     "text": "已參與地方軍事徵用評定委員會者，關於同一事件不得參與高等軍事徵用",
+     "items": []
+    },
+    {
+     "text": "評定委員會。",
+     "items": []
+    },
+    {
+     "text": "高等軍事徵用評定委員會以推事為主席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第三十九條、第四十條之聲明異議，在地方軍事徵用評定委員會未組織前",
+     "items": []
+    },
+    {
+     "text": "，得向徵用地行政長官聲明保留其聲明異議之權利。",
+     "items": []
+    },
+    {
+     "text": "第四十一條之再聲明異議，在高等軍事徵用評定委員會未組織前，得向省",
+     "items": []
+    },
+    {
+     "text": "或直隸於行政院之市行政長官聲明保留其再聲明異議之權利。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "39-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "40-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "41-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "因徵用而受損害者，應於第三十五條所定賠償金發給期開始後，或於賠償",
+     "items": []
+    },
+    {
+     "text": "金額經決定確定後，即將受領證、證明書或通知書，或地方或高等軍事徵",
+     "items": []
+    },
+    {
+     "text": "用評定委員會之決定書，提示於市、縣政府，彙經上級機關向最高軍事機",
+     "items": []
+    },
+    {
+     "text": "關具領。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "35-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "徵用物之發還，由有徵用權者或其代表，會同徵用區行政長官或受委託徵",
+     "items": []
+    },
+    {
+     "text": "用者行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 陸海空軍機動演習之徵用"
+  },
+  {
+   "type": "article",
+   "key": "47-0",
+   "label": "第47條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "陸、海、空軍為實施機動演習，得徵用不動產。",
+     "items": []
+    },
+    {
+     "text": "前項不動產具備左列各款情形時始得徵用之：",
+     "items": []
+    },
+    {
+     "text": "一、確為演習所必需者。",
+     "items": []
+    },
+    {
+     "text": "二、其徵用不妨害應徵人及家屬之職業或使其生活發生困難者。",
+     "items": []
+    },
+    {
+     "text": "三、不能以其他方法取得者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "48-0",
+   "label": "第48條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第九條、第十條及第十一條所列之不動產，不得徵用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "49-0",
+   "label": "第49條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四條、第六條及第二十三條之規定，於本章之徵用準用之。但第六條之",
+     "items": []
+    },
+    {
+     "text": "但書不在此限。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 28,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "50-0",
+   "label": "第50條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本章之徵用，由有徵用權者，簽發徵用書，交付與演習地之市、縣行政長",
+     "items": []
+    },
+    {
+     "text": "官，由市、縣行政長官酌量地方情形，自行或委託區長、鄉長、鎮長實施",
+     "items": []
+    },
+    {
+     "text": "徵用。",
+     "items": []
+    },
+    {
+     "text": "接受徵用書者或受委託徵用者，應於實施徵用前以書面通知應徵人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "51-0",
+   "label": "第51條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "被徵用之不動產應於演習完畢後，立即由有徵用權者，會同接受徵用書者",
+     "items": []
+    },
+    {
+     "text": "，或受委託徵用者，交還原物主或占有人。",
+     "items": []
+    },
+    {
+     "text": "交還被徵用之不動產時，應給與使用之代價，如被徵用之不動產一部或全",
+     "items": []
+    },
+    {
+     "text": "部損壞或毀滅，並應予以賠償。",
+     "items": []
+    },
+    {
+     "text": "前項代價與賠償之數額，依所在地當時通行之標準定之。",
+     "items": []
+    },
+    {
+     "text": "凡因演習而受第二項以外之損害者，亦得依第三項所定之標準請求賠償。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "52-0",
+   "label": "第52條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條第二項及第四項之有賠償請求權者，應於徵用之不動產交還或損害可",
+     "items": []
+    },
+    {
+     "text": "發見之日起五日內，逕行或經由第五十條第二項之人員向有徵用權者，提",
+     "items": []
+    },
+    {
+     "text": "出書面聲明。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "53-0",
+   "label": "第53條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者，對於第五十一條第二項及第四項之使用代價及賠償金額，應",
+     "items": []
+    },
+    {
+     "text": "於決定後以書面通知不動產之原物主占有人或請求賠償者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "54-0",
+   "label": "第54條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "不動產之原物主或占有人，認徵用為不當或不法或徵用代價為過低或有損",
+     "items": []
+    },
+    {
+     "text": "害請求權者，不服有徵用權者之決定時，得於收到徵用之書面通知或徵用",
+     "items": []
+    },
+    {
+     "text": "代價或損害賠償之書面決定後十日內，向所在地之第一審法院起訴。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "55-0",
+   "label": "第55條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "前條起訴無停止徵用之效力。但法院於判決前以裁定停止徵用者，不在此",
+     "items": []
+    },
+    {
+     "text": "限。",
+     "items": []
+    },
+    {
+     "text": "第二十八條但書之規定，於前項情形準用之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "28-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "56-0",
+   "label": "第56條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五十一條之使用代價及賠償金，由徵用地行政長官彙經上級機關向最高",
+     "items": []
+    },
+    {
+     "text": "軍事機關具領分發。",
+     "items": []
+    },
+    {
+     "text": "最高軍事機關接到具領使用代價或賠償金之聲請後，至遲應於一個月內發",
+     "items": []
+    },
+    {
+     "text": "給之。",
+     "items": []
+    },
+    {
+     "text": "徵用地行政長官領到使用代價及賠償金後，至遲應於十日內分發之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 處罰"
+  },
+  {
+   "type": "article",
+   "key": "57-0",
+   "label": "第57條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "應徵人無正當理由而拒絕或怠於應徵者，處一個月以下之拘役或一百元以",
+     "items": []
+    },
+    {
+     "text": "下之罰金；其教唆他人拒絕或怠於應徵者亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "58-0",
+   "label": "第58條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "接受徵用書者或受委託徵用者，無正當理由而拒絕或怠於實施徵用時，處",
+     "items": []
+    },
+    {
+     "text": "一年以下之有期徒刑、拘役或一千元以下之罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "59-0",
+   "label": "第59條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第四條之有徵用權者或接受徵用書者或受委託徵用者實施徵用時，濫用職",
+     "items": []
+    },
+    {
+     "text": "權拒絕或怠於履行第二十四條、第二十五條、第三十七條、第四十五條或",
+     "items": []
+    },
+    {
+     "text": "第四十六條之義務者，處五年以下之有期徒刑、拘役或一百元以上、三千",
+     "items": []
+    },
+    {
+     "text": "元以下之罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 13,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 25,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "37-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "45-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "46-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "60-0",
+   "label": "第60條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五十條第一項之接受徵用書者或受委託徵用者，無正當理由而拒絕或怠",
+     "items": []
+    },
+    {
+     "text": "於實施徵用或濫用職權或拒絕或怠於履行第五十條第二項及第五十六條第",
+     "items": []
+    },
+    {
+     "text": "一項或第三項之義務者，處拘役或五百元以下之罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 25,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "56-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "61-0",
+   "label": "第61條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "第五十條第一項之有徵用權者，濫用職權或拒絕或怠於履行第五十一條第",
+     "items": []
+    },
+    {
+     "text": "一項及第五十三條之義務時，處一年以下有期徒刑拘役或一千元以下之罰",
+     "items": []
+    },
+    {
+     "text": "金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "50-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 31,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "51-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "53-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "62-0",
+   "label": "第62條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依第五十七條，第五十八條及第六十條應處罰者，及第五十九條應處罰之",
+     "items": []
+    },
+    {
+     "text": "第十九條人員，依刑事訴訟法由普通法院審判之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 6,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "57-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 17,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "60-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 28,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 4,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "63-0",
+   "label": "第63條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有徵用權者應依第五十九條及第六十一條處罰時，由軍事法庭審判之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 18,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0070004",
+       "key": "61-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 七 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "64-0",
+   "label": "第64條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行細則由行政院會同最高軍事機關定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "65-0",
+   "label": "第65條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

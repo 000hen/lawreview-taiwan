@@ -1,0 +1,122 @@
+{
+ "pcode": "D0000173",
+ "name": "客家委員會客家文化發展中心組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "客家委員會為發展客家文化及辦理客家文化園區業務，特設客家文化發展中心（以下簡稱本中心）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心掌理下列事項：",
+     "items": [
+      {
+       "text": "一、所轄各客家文化園區（以下簡稱各園區）之興建、營運、管理及發展企劃。",
+       "subitems": []
+      },
+      {
+       "text": "二、客家文化學術研發與專業人才培育及訓練之執行。",
+       "subitems": []
+      },
+      {
+       "text": "三、各園區區域資源整合發展之推動。",
+       "subitems": []
+      },
+      {
+       "text": "四、各園區長期經營發展之研擬、研考及績效評核。",
+       "subitems": []
+      },
+      {
+       "text": "五、客家語言及文化發展之執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、客家文物之典藏、保存及維護。",
+       "subitems": []
+      },
+      {
+       "text": "七、其他有關客家文化發展事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心置主任一人，職務列簡任第十二職等至第十三職等，必要時得比照專科以上學校校長或教授之資格聘任；副主任一人，職務列簡任第十一職等，必要時得比照副教授之資格聘任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心為應業務需要，多元化進用客家文化專業人才，得依聘用人員聘用條例之規定，聘用客家文化人才培育、客家語言及文化發展、客家文物典藏、客家文化推廣等相關專業人員，其聘用員額不得超過三十人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本中心各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

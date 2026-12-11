@@ -1,10 +1,7 @@
 __pycache__/
 data/law.zip
 data/html/
-data/structure/
 data/fetch.log
-lean/*.lean
-report/
 site/node_modules/
 site/dist/
 site/.astro/

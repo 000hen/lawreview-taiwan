@@ -1,0 +1,288 @@
+{
+ "pcode": "H0000006",
+ "name": "教育部醫學教育委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教育部設醫學教育委員會，其任務如左：",
+     "items": []
+    },
+    {
+     "text": "一、關於醫學、藥學、護士、助產及衛生教育等各項教育計畫之擬訂事項",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "二、關於醫學、藥學、護士、助產等學校及各級學校衛生科之課程設備標",
+     "items": []
+    },
+    {
+     "text": "準之審擬事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於醫學、藥學、護士、助產等學校及衛生人員訓練機構立案備案之",
+     "items": []
+    },
+    {
+     "text": "審查事項。",
+     "items": []
+    },
+    {
+     "text": "四、建議與醫學教育有關之一切興革事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會置委員二十七人至三十七人，由教育部部長就左列人員，",
+     "items": []
+    },
+    {
+     "text": "分別聘請或指派充任之：",
+     "items": []
+    },
+    {
+     "text": "一、衛生署及軍政部軍醫署代表各一人。",
+     "items": []
+    },
+    {
+     "text": "二、國立大學醫學院或獨立醫學院院長、國立醫藥專科學校校長。",
+     "items": []
+    },
+    {
+     "text": "三、第一條所列各專家九人至十五人，其中七人為專任。",
+     "items": []
+    },
+    {
+     "text": "四、教育部高等教育司司長、中等教育司司長及參事一人。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "H0000006",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會委員，任期一年。但得連任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會置常務委員三人至五人，處理會務，由教育部部長就委員",
+     "items": []
+    },
+    {
+     "text": "中指定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會置秘書一人，薦派，或由教育部部長指定委員兼充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會設左列各組：",
+     "items": []
+    },
+    {
+     "text": "一、醫學教育組。",
+     "items": []
+    },
+    {
+     "text": "二、藥學教育組。",
+     "items": []
+    },
+    {
+     "text": "三、護士教育組。",
+     "items": []
+    },
+    {
+     "text": "四、助產教育組。",
+     "items": []
+    },
+    {
+     "text": "五、衛生教育組。",
+     "items": []
+    },
+    {
+     "text": "每組各置主任一人，薦派，或由教育部部長指定委員兼充之，辦理各該組",
+     "items": []
+    },
+    {
+     "text": "事務。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會置編緝三人至五人，薦派；幹事一人或二人，委派；並得",
+     "items": []
+    },
+    {
+     "text": "酌用雇員一人至三人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會會議，每年舉行一次，必要時得召集臨時會議，開會時由",
+     "items": []
+    },
+    {
+     "text": "教育部部長主席，部長因事不能出席時，由常務委員互推一人為主席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會議決事項，送請教育部採擇施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會得經教育部部長之核准，聘中外醫學專家三人至五人為顧",
+     "items": []
+    },
+    {
+     "text": "問，開會時得請其列席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "醫學教育委員會非專任之委員及顧問，均為無給職，開會時得酌送旅費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

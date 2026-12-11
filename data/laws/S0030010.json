@@ -1,0 +1,69 @@
+{
+ "pcode": "S0030010",
+ "name": "立法委員監察委員歲費公費支給暫行條例",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "立法委員監察委員之歲費，定為九千六百元，按月按現行公務人員薪俸折支標準，折合金圓支給。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "立法委員監察委員之公費，定為每月八百元，按現行公務人員薪俸折支標準，折合金圓支給。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "立法院院長，監察院院長，除照支委員歲費外，月支公費二千元，按現行公務人員薪俸折支標準，折合金圓支給。",
+     "items": []
+    },
+    {
+     "text": "立法院副院長、監察院副院長，除照支委員歲費外，月支公費一千元，按現行公務人員薪俸折支標準，折合金圓支給。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

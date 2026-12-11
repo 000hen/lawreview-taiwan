@@ -1,0 +1,162 @@
+{
+ "pcode": "A0010013",
+ "name": "國策顧問委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依總統府組織法第二十五條之規定制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 15,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "A0010012",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "target_missing"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國策顧問委員會由總統就具有左列資格之一者特聘國策顧問三十一人至四",
+     "items": []
+    },
+    {
+     "text": "十七人組織之，並就委員中指定一人為主任委員：",
+     "items": []
+    },
+    {
+     "text": "一  翊贊中樞，有勳勞於國家者。",
+     "items": []
+    },
+    {
+     "text": "二  信望素孚，富有政治經驗或學術研究者。",
+     "items": []
+    },
+    {
+     "text": "三  對於建國事業，有偉大貢獻者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國策顧問委員會開會時，由主任委員召集之，並為會議時之主席。",
+     "items": []
+    },
+    {
+     "text": "總統府資政得出席於本會議。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國策顧問委員會除總統交議者外，對於建國有關事項，得隨時向總統提供",
+     "items": []
+    },
+    {
+     "text": "意見。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國策顧問委員會於必要時，得請有關機關提供參考資料或於會議時派員列",
+     "items": []
+    },
+    {
+     "text": "席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "國策顧問委員會置主任秘書、秘書各一人，均簡任或簡派；助理秘書四人",
+     "items": []
+    },
+    {
+     "text": "至六人，薦任；書記官六人至十人，委任，分別掌理文書、庶務等事項。",
+     "items": []
+    },
+    {
+     "text": "前項人員得由總統府人員兼充之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

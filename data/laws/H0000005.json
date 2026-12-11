@@ -1,0 +1,173 @@
+{
+ "pcode": "H0000005",
+ "name": "教育部訓育委員會組織條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "教育部設訓育委員會，其任務如左：",
+     "items": []
+    },
+    {
+     "text": "一、關於三民主義教導之研究事項。",
+     "items": []
+    },
+    {
+     "text": "二、關於訓育計畫之訂定、督導及考核事項。",
+     "items": []
+    },
+    {
+     "text": "三、關於訓導人員之培養及指導事項。",
+     "items": []
+    },
+    {
+     "text": "四、關於軍事教育、童子軍教育之督導及考核事項。",
+     "items": []
+    },
+    {
+     "text": "五、關於學生自治團體之指導事項。",
+     "items": []
+    },
+    {
+     "text": "六、關於訓育學術之研究事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會置委員七人至十三人，以一人為常務委員，由教育部部長就國",
+     "items": []
+    },
+    {
+     "text": "立師範學院院長、師範學校校長、教育專家及教育部參事、司長中分別聘",
+     "items": []
+    },
+    {
+     "text": "請或指派充任之。",
+     "items": []
+    },
+    {
+     "text": "前項聘請之教育專家以三人為專任委員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會置秘書一人，由教育部部長指派部中職員兼任之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會設左列三組：",
+     "items": []
+    },
+    {
+     "text": "第一組：辦理訓育工作之指導及訓導人員之培養指導事項。",
+     "items": []
+    },
+    {
+     "text": "第二組：辦理軍事教育、童子軍教育之督導及有關學生之服役事項。",
+     "items": []
+    },
+    {
+     "text": "第三組：辦理學生自治團體之指導及學生身心發展狀況之調查事項。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會置組主任三人，薦派；幹事六人至九人，委派；並得酌用雇員",
+     "items": []
+    },
+    {
+     "text": "一人至三人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會會議，每半年舉行一次，由常務委員召集，開會時並任主席。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "訓育委員會委員除專任者外，均為無給職。但開會時得酌送旅費。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

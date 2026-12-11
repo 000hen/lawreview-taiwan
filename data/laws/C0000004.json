@@ -1,0 +1,766 @@
+{
+ "pcode": "C0000004",
+ "name": "妨害國家總動員懲罰暫行條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡違反或妨害國家總動員之法令或業務者，依本條例懲罰之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例公布前已經頒行之經濟管制法令有處罰較重之規定者，依其規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯本條例之罪者，軍人由軍事機關審理，非軍人由司法機關審理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於管制動員物資及業務，其他法令已規定審判機關及程序者，仍依其規",
+     "items": []
+    },
+    {
+     "text": "定，但情節重大有特殊必要者，得由國家總動員會議決定，改由有軍法審",
+     "items": []
+    },
+    {
+     "text": "判權之機關審判。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，處七年以下有期徒刑，得併科七千元以下罰金：",
+     "items": []
+    },
+    {
+     "text": "一、違反或妨害依國家總動員法第五條、第十七條、第十八條規定所發之",
+     "items": []
+    },
+    {
+     "text": "命令者。",
+     "items": []
+    },
+    {
+     "text": "二、違反或妨害依國家總動員法第七條第一項規定所發管理節制或禁止之",
+     "items": []
+    },
+    {
+     "text": "命令者。",
+     "items": []
+    },
+    {
+     "text": "三、違反或妨害依國家總動員法第八條規定所發管制之命令者。",
+     "items": []
+    },
+    {
+     "text": "四、違反或妨害依國家總動員法第十四條規定所發禁止之命令者。",
+     "items": []
+    },
+    {
+     "text": "五、違反或妨害依國家總動員法第十九條規定所發限制或禁止之命令者。",
+     "items": []
+    },
+    {
+     "text": "犯前項第五款之罪，其進出口之貨物不問屬於犯人與否均沒收之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 20,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 7,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 8,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，處三年以下有期徒刑，得併科三千元以下罰金：",
+     "items": []
+    },
+    {
+     "text": "一、違反或妨害國家總動員法第六條、第二十條、第二十四條或第二十六",
+     "items": []
+    },
+    {
+     "text": "條後半段規定所發之命令者。",
+     "items": []
+    },
+    {
+     "text": "二、違反依國家總動員法第七條第二項規定所發管理節制或禁止之命令者",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "三、違反或妨害依國家總動員法第二十七條第一項規定所發之命令者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 21,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 22,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯前二條之罪有妨害軍事或治安或因而擾亂金融，其情節重大者，處死刑",
+     "items": []
+    },
+    {
+     "text": "或無期徒刑，並得沒收其財產。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，處一年以下有期徒刑、拘役或一千元以下罰金：",
+     "items": []
+    },
+    {
+     "text": "一、拒絕或妨害依國家總動員法第十三條規定之檢查者。",
+     "items": []
+    },
+    {
+     "text": "二、違反國家總動員法第二十一條第一項規定所發之命令而拒絕使用者。",
+     "items": []
+    },
+    {
+     "text": "三、違反或妨害依國家總動員法第九條、第十一條、第十二條或第二十三",
+     "items": []
+    },
+    {
+     "text": "條規定所發之命令者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 17,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 22,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 27,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一者，處六月以下有期徒刑、拘役或五百元以下罰金：",
+     "items": []
+    },
+    {
+     "text": "一、違反國家總動員法第十三條之規定而怠於報告或為虛偽之報告者。",
+     "items": []
+    },
+    {
+     "text": "二、違反依國家總動員法第十六條規定所發之命令者。",
+     "items": []
+    },
+    {
+     "text": "三、違反國家總動員法第二十一條第一項規定而不為報告或試驗者，或違",
+     "items": []
+    },
+    {
+     "text": "反同條第二項規定不為熟練技術員工之供給者。",
+     "items": []
+    },
+    {
+     "text": "四、違反或妨害依國家總動員法第二十五條或第二十六條前半段規定，所",
+     "items": []
+    },
+    {
+     "text": "發之命令者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "13-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 15,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 18,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 19,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 25,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違反依國家總動員法第二十二條規定所發之命令者，其處罰依出版法之規",
+     "items": []
+    },
+    {
+     "text": "定，必要時並得加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 14,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "A0030024",
+       "key": "22-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "洩漏或盜用有關國家總動員業務之秘密者，處三年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "公務員從事國家總動員業務，犯前項之罪者，處六月以上五年以下有期徒",
+     "items": []
+    },
+    {
+     "text": "刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "受政府委託執行國家總動員業務之人，犯本條例之罪者，視同公務員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公務員假借職權，利用國家總動員之機會發布命令，致人受損害者，處三",
+     "items": []
+    },
+    {
+     "text": "年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯前項之罪，其情節重大者，處死刑或無期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公務員包庇他人犯本條例之罪者，依各該條例規定處斷，加重其刑至二分",
+     "items": []
+    },
+    {
+     "text": "之一。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

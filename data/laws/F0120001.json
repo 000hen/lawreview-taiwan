@@ -1,0 +1,3373 @@
+{
+ "pcode": "F0120001",
+ "name": "陸海空軍刑法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 編 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人犯本法之罪者，依本法處罰。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非現役軍人於戰時有下列情形之一者，亦適用本法之規定處罰：",
+     "items": [
+      {
+       "text": "一、犯第十六條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "二、犯第十七條第一項、第十八條第一項第一款、第二款之罪。",
+       "subitems": []
+      },
+      {
+       "text": "三、犯第五十三條第一項、第五十八條第一項、第五十九條第一項、第六十三條第一項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "四、犯第六十七條第一項、第二項、第六十八條第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、犯第七十二條之罪，致生軍事上之不利益。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項第十七條第一項、第十八條第一項第一款、第二款、第五十三條第一項、第五十八條第一項、第五十九條第一項及第六十七條第一項、第二項之未遂犯，亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 3,
+     "end": 7,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 11,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 3,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "53-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 12,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 21,
+     "end": 29,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 30,
+     "end": 38,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "63-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 3,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 16,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "68-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 3,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "72-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 9,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "17-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 20,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 33,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "53-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 34,
+     "end": 42,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 43,
+     "end": 51,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 52,
+     "end": 60,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "2-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人犯本法之罪後，喪失現役軍人身分者，仍適用本法處罰。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人在中華民國領域外犯本法之罪者，仍適用本法；非現役軍人於戰時在中華民國領域外犯第二條之罪者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 42,
+     "end": 45,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人在中華民國軍隊占領地域內犯中華民國刑法或其他法律之罪者，以在中華民國領域內犯罪論。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱現役軍人，謂依兵役法或其他法律服現役之軍官、士官、士兵。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依法成立之武裝團隊，戰時納入作戰序列者，視同現役軍人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱長官，謂有命令權或職務在上之軍官、士官。",
+     "items": []
+    },
+    {
+     "text": "本法所稱上官，謂前項以外，而官階在上之軍官、士官。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "8-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱部隊，謂國防部及所屬軍隊、機關、學校。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法所稱敵人，謂與中華民國交戰或武力對峙之國家或團體。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法關於戰時之規定，適用於總統依憲法宣戰之期間及地域。其因戰爭或叛亂發生而宣告戒嚴之期間及地域者，亦同。但宣戰或戒嚴未經立法院同意或追認者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "戰時犯本法之罪，縱經媾和、全部或局部有停火之事實或協定，仍依戰時之規定處罰。但按其情節顯然過重者，得減輕或免除其刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰時為維護國防或軍事上之重大利益，當事機急迫而出於不得已之行為，不罰。但其行為過當者，得減輕或免除其刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "刑法總則之規定，與本法不相牴觸者，適用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 編 分則"
+  },
+  {
+   "type": "heading",
+   "text": "第 一 章 違反效忠國家職責罪"
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖破壞國體、竊據國土，或以非法之方法變更國憲、顛覆政府，而以強暴或脅迫著手實行者，處十年以上有期徒刑；首謀者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備犯前項之罪者，處一年以上七年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "14-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以暴動或勾結外力犯前條第一項之罪者，處無期徒刑或七年以上有期徒刑；首謀者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯前項之罪者，處三年以上十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "15-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖犯第十四條第一項之罪，而以文字、圖畫、演說或他法煽惑現役軍人暴動者，處七年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 10,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有下列行為之一者，處死刑或無期徒刑：",
+     "items": [
+      {
+       "text": "一、將部隊或第五十八條第一項或第五十九條第一項之軍用設施、物品交付敵人者。",
+       "subitems": []
+      },
+      {
+       "text": "二、為敵人從事間諜活動，或幫助敵人之間諜從事活動者。",
+       "subitems": []
+      },
+      {
+       "text": "三、擅打旗號或發送、傳輸電信授意於敵人者。",
+       "subitems": []
+      },
+      {
+       "text": "四、使敵人侵入軍用港口、機場、要塞或其他軍用設施、建築物，或為敵人作嚮導或指示地理者。",
+       "subitems": []
+      },
+      {
+       "text": "五、強暴、脅迫或恐嚇長官或上官投降敵人者。",
+       "subitems": []
+      },
+      {
+       "text": "六、為敵人奪取或縱放捕獲之艦艇、航空器或俘虜者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項之罪者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯前三項之罪，情節輕微者，得減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 6,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 15,
+     "end": 23,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "17-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖利敵，而有下列行為之一者，處死刑、無期徒刑或十年以上有期徒刑：",
+     "items": [
+      {
+       "text": "一、毀壞第五十八條第一項或第五十九條第一項之軍用設施、物品，或致令不堪用者。",
+       "subitems": []
+      },
+      {
+       "text": "二、損壞或壅塞水陸通路、橋樑、燈塔、標記，或以他法妨害軍事交通者。",
+       "subitems": []
+      },
+      {
+       "text": "三、長官率部隊不就指定守地或擅離配置地者。",
+       "subitems": []
+      },
+      {
+       "text": "四、解散部隊或誘使潰走、混亂，或妨害其聯絡、集合者。",
+       "subitems": []
+      },
+      {
+       "text": "五、使部隊缺乏兵器、彈藥、糧食、被服或其他重要軍用物品者。",
+       "subitems": []
+      },
+      {
+       "text": "六、犯第六十六條第一項或第四項之罪者。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項之罪者，處六月以上五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯前三項之罪，情節輕微者，得減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 4,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 13,
+     "end": 21,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "59-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 3,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "66-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "18-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以前二條以外之方法供敵人軍事上之利益，或以軍事上之不利益害中華民國或其同盟國者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項之罪者，處六月以上五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯前三項之罪，情節輕微者，得減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "19-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "洩漏或交付關於中華民國軍事上應秘密之文書、圖畫、消息、電磁紀錄或物品者，處三年以上十年以下有期徒刑。戰時犯之者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "洩漏或交付前項之軍事機密於敵人者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "因過失犯第一項前段之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。戰時犯之者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項或第二項之罪者，處五年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "洩漏或交付職務上所持有或知悉之前條第一項軍事機密者，加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "刺探或收集第二十條第一項之軍事機密者，處一年以上七年以下有期徒刑。戰時犯之者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "為敵人刺探或收集第二十條第一項之軍事機密者，處五年以上十二年以下有期徒刑。戰時犯之者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項或第二項之罪者，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 12,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 15,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖刺探或收集第二十條第一項之軍事機密，未受允准而侵入軍事要塞、堡壘、港口、航空站、軍營、軍用艦船、航空器、械彈廠庫或其他軍事處所、建築物，或留滯其內者，處三年以上十年以下有期徒刑。戰時犯之者，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項之罪者，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 14,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "20-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "23-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投敵者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "不盡其應盡之責而降敵者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備或陰謀犯第一項之罪者，處六月以上五年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯本章之罪自首而受裁判者，減輕或免除其刑；在偵查或審判中自白者，減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 違反職役職責罪"
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "指揮官無故開啟戰端者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "敵前違抗作戰命令者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "27-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰時有救護、醫療職務之人，無故遺棄傷病軍人或俘虜者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因而致人於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處三年以上十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有維修軍用艦艇、航空器、戰車、砲車、裝甲車、武器、彈藥或其他重要軍用設施、物品職務之人，未盡維修義務，或明知機件損壞匿不報告，致乘駕或使用人員陷於危險者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因而致前項人員於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處三年以上十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "29-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有補給或食勤職務之人，供給部隊有害身體或健康之飲食品或其他物品者，處七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因而致人於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "第一項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "委棄軍事上應秘密之文書、圖畫、電磁紀錄或其他物品者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "棄置前項物品於敵者，處七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前二項之罪，致生軍事上之不利益者，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時犯第一項或第二項之罪者，處無期徒刑或七年以上有期徒刑；致生軍事上之不利益者，處死刑、無期徒刑或十年以上有期徒刑；犯第三項之罪者，處一年以上七年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "31-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有補給或運輸武器、彈藥、糧秣、被服或其他重要軍用物品職務之人，無故使之缺乏或遲誤，致生軍事上之不利益者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時犯第一項之罪者，處無期徒刑或七年以上有期徒刑；犯第二項之罪者，處三年以上十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "32-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有看守或管理俘虜職務之人，縱放俘虜或便利其脫逃者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項之罪者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "第一項以外之人，縱放俘虜或便利其脫逃者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "第一項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "33-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛兵、哨兵或其他擔任警戒職務之人，因睡眠、酒醉或其他相類之情形，而廢弛職務，足以生軍事上之不利益者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪者，處一年以上七年以下有期徒刑；致生軍事上之不利益者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時因過失犯第一項之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "34-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "衛兵、哨兵或其他擔任警戒、傳令職務之人，不到或擅離勤務所在地者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金；致生軍事上之不利益者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項前段之罪，致生軍事上之不利益者，處六月以下有期徒刑、拘役或新臺幣五萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時犯第一項前段之罪者，處五年以下有期徒刑；致生軍事上之不利益者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時因過失犯第一項前段之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "35-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "無故不依規定使衛兵、哨兵或其他擔任警戒、傳令職務之人交接者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金；致生軍事上之不利益者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "使違反其他勤務規定者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖免除職役，偽為疾病、毀傷身體或為其他詐偽之行為者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "37-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以詐術或其他不正方法，而免除全部或一部之重要軍事勤務者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "38-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖長期脫免職役而離去或不就職役者，處五年以下有期徒刑。但於六日內自動歸隊者，減輕其刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項前段之罪者，處無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "39-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "無故離去或不就職役逾六日者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時無故離去或不就職役者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "無故離去或不就職役逾三十日，或戰時逾六日者，依前條之規定處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 25,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "39-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "41-0",
+   "label": "第41條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "無故離去或不就職役而攜帶軍用武器、彈藥或其他直接供作戰之軍用物品者，處七年以上有期徒刑。戰時犯之者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯前項前段之罪，於七十二小時內自首，並繳交所攜帶之物品者，減輕或免除其刑；其於偵查或審判中自白，並繳交所攜帶之物品者，減輕其刑。",
+     "items": []
+    },
+    {
+     "text": "第一項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "41-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 違反長官職責罪"
+  },
+  {
+   "type": "article",
+   "key": "42-0",
+   "label": "第42條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "長官擅離部屬、配置地或擅自遷移部隊駐地者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪者，處無期徒刑或七年以上有期徒刑；致生軍事上之不利益者，處死刑或無期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "42-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "43-0",
+   "label": "第43條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰時長官無故遺棄傷病部屬者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因而致人於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處三年以上十年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "44-0",
+   "label": "第44條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "長官凌虐部屬者，處三年以上十年以下有期徒刑。致人於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處五年以上十二年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "上官或資深士兵藉勢或藉端凌虐軍人者，處五年以下有期徒刑。致人於死者，處無期徒刑或七年以上有期徒刑；致重傷者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項所稱凌虐，指逾越教育、訓練、勤務、作戰或其他軍事之必要，使軍人受凌辱虐待之非人道待遇行為。",
+     "items": []
+    },
+    {
+     "text": "前項教育、訓練、勤務、作戰或其他軍事必要之實施範圍及應遵行事項，由國防部以準則定之。",
+     "items": []
+    },
+    {
+     "text": "長官明知軍人犯第一項、第二項之罪，而包庇、縱容或不為舉發者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "44-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "45-0",
+   "label": "第45條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "長官對於部屬明知依法不應懲罰而懲罰者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "對部屬施以法定種類、限度以外之懲罰者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "46-0",
+   "label": "第46條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "長官以強暴、脅迫、恐嚇、利誘或其他不正方法阻撓部屬請願、訴願、訴訟、陳情或申訴者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "有審查或轉呈之職責而犯前項之罪者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "46-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 違反部屬職責罪"
+  },
+  {
+   "type": "article",
+   "key": "47-0",
+   "label": "第47條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "違抗上級機關或長官職權範圍內所下達或發布與軍事有關之命令者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時因過失未執行第一項之命令，致生軍事上之不利益者，處五年以上十二年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "犯第一項之罪，而命令不須立即執行，行為人適時且自願履行者，減輕或免除其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "47-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "48-0",
+   "label": "第48條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "聚眾犯前條第一項之罪，首謀者，處三年以上十年以下有期徒刑；在場助勢之人，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪，首謀者，處死刑或無期徒刑；在場助勢之人，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "47-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "48-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "49-0",
+   "label": "第49條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於長官施強暴、脅迫或恐嚇者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "對上官犯第一項之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。戰時犯之者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前三項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "49-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "50-0",
+   "label": "第50條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "聚眾犯前條第一項之罪，首謀者，處七年以上有期徒刑；下手實施者，處五年以上有期徒刑；在場助勢之人，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪，首謀者，處死刑或無期徒刑；下手實施者，處死刑、無期徒刑或十年以上有期徒刑；在場助勢之人，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "49-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "50-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "51-0",
+   "label": "第51條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "犯前二條之罪，其情狀可憫恕者，減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "52-0",
+   "label": "第52條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公然侮辱長官者，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "公然侮辱上官者，處一年以下有期徒刑，拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "以文字、圖畫、演說或他法，犯前二項之罪者，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "前三項之罪，須告訴乃論。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 其他軍事犯罪"
+  },
+  {
+   "type": "article",
+   "key": "53-0",
+   "label": "第53條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "以強暴、脅迫、恐嚇或他法劫持軍用艦艇、航空器，或控制其航行者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備犯第一項之罪者，處六月以上五年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "53-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "54-0",
+   "label": "第54條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "駕駛動力交通工具而有下列情形之一者，處三年以下有期徒刑，得併科新臺幣四十萬元以下罰金：",
+     "items": [
+      {
+       "text": "一、吐氣所含酒精濃度達每公升零點二五毫克或血液中酒精濃度達百分之零點零五以上。",
+       "subitems": []
+      },
+      {
+       "text": "二、有前款以外之其他情事足認服用酒類或其他相類之物，致不能安全駕駛。",
+       "subitems": []
+      },
+      {
+       "text": "三、尿液或血液所含毒品、麻醉藥品或其他相類之物或其代謝物達行政院公告之品項及濃度值以上。",
+       "subitems": []
+      },
+      {
+       "text": "四、有前款以外之其他情事足認施用毒品、麻醉藥品或其他相類之物，致不能安全駕駛。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "因而致人於死者，處三年以上十年以下有期徒刑，得併科新臺幣二百二十萬元以下罰金；致重傷者，處一年以上七年以下有期徒刑，得併科新臺幣一百二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "曾犯本條或刑法第一百八十五條之三之罪，經有罪判決確定或經緩起訴處分確定，於十年內再犯第一項之罪因而致人於死者，處無期徒刑或五年以上有期徒刑，得併科新臺幣三百二十萬元以下罰金；致重傷者，處三年以上十年以下有期徒刑，得併科新臺幣二百二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "駕駛公務或軍用動力交通工具犯本條之罪者，得加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 16,
+     "kind": "external",
+     "targets": [
+      {
+       "pcode": "C0000001",
+       "key": "185-3",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 2,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "54-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "54-0",
+       "para": 1,
+       "item": 3
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "55-0",
+   "label": "第55條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰時無故攻擊醫院、醫療設施、醫療運輸工具或醫療救護人員者，處一年以上七年以下有期徒刑。攻擊談判代表或戰地新聞記者者，亦同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "56-0",
+   "label": "第56條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在戰地無故攫取傷病或死亡國軍、友軍或敵軍之財物者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "56-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "57-0",
+   "label": "第57條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "不依法令徵購、徵用物資、設施或民力者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "57-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "58-0",
+   "label": "第58條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "毀壞軍用機場、港口、坑道、碉堡、要塞、艦艇、航空器、車輛、武器、彈藥、雷達、通信、資訊設備、器材或其他直接供作戰之重要軍用設施、物品，或致令不堪用者，處無期徒刑或七年以上有期徒刑。情節輕微者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時犯第一項之罪者，處死刑或無期徒刑；犯第二項之罪者，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "第一項、第三項前段之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "預備犯第一項之罪者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。戰時犯之者，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "犯前四項之罪，情節輕微者，得減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "58-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "59-0",
+   "label": "第59條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "毀壞軍用工廠、倉庫、船塢、橋樑、水陸通路、油料、糧秣或製造武器、彈藥之原料或其他重要軍用設施、物品，或致令不堪用者，處三年以上十年以下有期徒刑。情節輕微者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項之罪者，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "戰時犯第一項之罪者，處無期徒刑或七年以上有期徒刑；犯第二項之罪者，加重其刑至二分之一。",
+     "items": []
+    },
+    {
+     "text": "第一項、第三項前段之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "犯前三項之罪，情節輕微者，得減輕其刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "59-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "60-0",
+   "label": "第60條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "毀壞前二條以外之軍用設施、物品，或致令不堪用者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "前項之罪，須告訴乃論。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "60-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "61-0",
+   "label": "第61條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "遺失武器、彈藥或其他直接供作戰之軍用物品，致生公眾或軍事之危險者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "62-0",
+   "label": "第62條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰時無故毀損具有歷史價值之古蹟、文物者，處五年以下有期徒刑。情節重大者，處一年以上七年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "63-0",
+   "label": "第63條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖損害軍事利益，非法輸出、干擾、變更、刪除軍事電磁紀錄，或以他法妨害其正確性者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項之罪者，處三年以上十年以下有期徒刑；致生軍事上之不利益者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "63-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "64-0",
+   "label": "第64條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "竊取或侵占軍用武器或彈藥者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "意圖供自己或他人犯罪之用，而犯前項之罪者，處無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "竊取或侵占第一項以外之軍用物品者，處一年以上七年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前三項之未遂犯，罰之。",
+     "items": []
+    },
+    {
+     "text": "犯第一項或第三項之罪，情節輕微者，處五年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "64-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "65-0",
+   "label": "第65條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "未經許可，製造、販賣或運輸軍用武器或彈藥者，處死刑、無期徒刑或十年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "意圖供自己或他人犯罪之用，而犯前項之罪者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "未經許可，製造、販賣或運輸軍用武器或彈藥之主要組成零件者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前三項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 15,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "65-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "66-0",
+   "label": "第66條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "為軍事上虛偽之命令、通報或報告者，處五年以下有期徒刑；致生軍事上之不利益者，處無期徒刑或七年以上有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前項前段之罪者，處死刑、無期徒刑或十年以上有期徒刑；致生軍事上之不利益者，處死刑或無期徒刑。",
+     "items": []
+    },
+    {
+     "text": "因過失犯前項前段之罪者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "對於軍事上之命令、通報或報告，傳達不實、不為傳達或報告者，依前三項之規定處罰。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "66-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "66-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "67-0",
+   "label": "第67條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於衛兵、哨兵或其他擔任警戒、傳令職務之人執行職務時，施強暴、脅迫或恐嚇者，處六月以上五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "聚眾犯前項之罪，首謀者，處三年以上十年以下有期徒刑；下手實施者，處一年以上七年以下有期徒刑；在場助勢之人，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "68-0",
+   "label": "第68條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於前條以外之軍人執行職務時，施強暴、脅迫或恐嚇者，處三年以下有期徒刑，拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "聚眾犯前項之罪，首謀者，處一年以上七年以下有期徒刑；下手實施者，處六月以上五年以下有期徒刑；在場助勢之人，處二年以下有期徒刑、拘役或新臺幣二十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "前二項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "67-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "68-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "69-0",
+   "label": "第69條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "結夥三人以上強佔公署、鐵道、公路、車站、埠頭、航空站、電台、電視台、電信站或其他相類之場所者，處三年以上十年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "前項之未遂犯，罰之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "69-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "70-0",
+   "label": "第70條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "對於衛兵、哨兵或其他擔任警戒、傳令職務之人執行職務時，當場侮辱，或對於其執行之職務公然侮辱者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "71-0",
+   "label": "第71條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "欺矇衛兵、哨兵或其他擔任警戒職務之人，而通過其警戒之處所，或不服其禁止而通過者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "72-0",
+   "label": "第72條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖散布於眾，捏造或傳述關於軍事上之謠言或不實訊息者，處三年以下有期徒刑、拘役或新臺幣三十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "以廣播電視、電子通訊、網際網路或其他傳播工具犯前項之罪者，得加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 25,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "72-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "73-0",
+   "label": "第73條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "意圖影響有任命、建議、審議、核可或同意權人，關於任命、陞遷、降免職役之決定，而匿名或冒名發送不利於他人之虛偽訊息者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "明知其為匿名或冒名之虛偽訊息，而提供有調查或人事權責之人參考者，處六月以下有期徒刑、拘役或新臺幣五萬元以下罰金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "74-0",
+   "label": "第74條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "公然冒用軍人服飾、徽章或官銜者，處一年以下有期徒刑、拘役或新臺幣十萬元以下罰金。",
+     "items": []
+    },
+    {
+     "text": "犯前項之罪而行使其職權者，處五年以下有期徒刑。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "74-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "75-0",
+   "label": "第75條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "在營區、艦艇或其他軍事處所、建築物賭博財物者，處六月以下有期徒刑、拘役或科或併科新臺幣五萬元以下罰金。但以供人暫時娛樂之物為賭者，不在此限。",
+     "items": []
+    },
+    {
+     "text": "長官包庇或聚眾賭博者，處五年以下有期徒刑。",
+     "items": []
+    },
+    {
+     "text": "當場賭博之器具與在賭檯或兌換籌碼處之財物，不問屬於犯罪行為人與否，沒收之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 編 附則"
+  },
+  {
+   "type": "article",
+   "key": "76-0",
+   "label": "第76條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人犯刑法下列之罪者，除本法另有規定外，依各該規定處罰：",
+     "items": [
+      {
+       "text": "一、外患罪章第一百零九條至第一百十二條之罪。",
+       "subitems": []
+      },
+      {
+       "text": "二、瀆職罪章。",
+       "subitems": []
+      },
+      {
+       "text": "三、故意犯公共危險罪章第一百七十三條至第一百七十七條、第一百八十五條之一、第一百八十五條之二、第一百八十五條之四、第一百九十條之一或第一百九十一條之一之罪。",
+       "subitems": []
+      },
+      {
+       "text": "四、偽造文書印文罪章關於公文書、公印文之罪。",
+       "subitems": []
+      },
+      {
+       "text": "五、殺人罪章。",
+       "subitems": []
+      },
+      {
+       "text": "六、傷害罪章第二百七十七條第二項、第二百七十八條第二項之罪。",
+       "subitems": []
+      },
+      {
+       "text": "七、妨害性自主罪章。",
+       "subitems": []
+      },
+      {
+       "text": "八、在營區、艦艇或其他軍事處所、建築物所犯之竊盜罪。",
+       "subitems": []
+      },
+      {
+       "text": "九、搶奪強盜及海盜罪章。",
+       "subitems": []
+      },
+      {
+       "text": "十、恐嚇及擄人勒贖罪章。",
+       "subitems": []
+      }
+     ]
+    },
+    {
+     "text": "前項各罪，特別法另有規定者，從其規定。",
+     "items": []
+    },
+    {
+     "text": "戰時犯前二項之罪者，得加重其刑至二分之一。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 1,
+     "subitem": 0,
+     "start": 6,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "109-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0120001",
+       "key": "112-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "a1183105a1ae182f1c26ccb02bd3a7ed4d241ee6",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 11,
+     "end": 26,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "173-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "F0120001",
+       "key": "177-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "a12cc8d33d4b99ece5062c1612b33f6cccab9642",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 27,
+     "end": 36,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "185-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "4c7ddd5611667a20fb4cbae83278ab66aa4f12ce",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 37,
+     "end": 46,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "185-2",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "c1d3b1e6cb19e4099ae959b25fbceb11eb5dd2f3",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 47,
+     "end": 56,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "185-4",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "8771eb164847eeaccba9f759b4bb965217760d55",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 57,
+     "end": 65,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "190-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "d3d924649cd9cbc9704abd28301025bfebdea02c",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 66,
+     "end": 75,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "191-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "4c8e358dc66be03176107f3ada6b5c0d6a12ddd8",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 6,
+     "end": 16,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "277-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "ea6489b7db59d036ef0b0405e2e304d63e87d339",
+     "status": "target_missing"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 17,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "278-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": "37d29eadf66f2c2d19a3da14fef00f92239b0a78",
+     "status": "target_missing"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120001",
+       "key": "76-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "77-0",
+   "label": "第77條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "現役軍人違反毒品危害防制條例之規定者，依其規定處理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "78-0",
+   "label": "第78條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於中華民國軍事上及國防部主管之國防上應秘密之文書、圖畫、消息、電磁紀錄或物品之種類、範圍及等級，由國防部以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "79-0",
+   "label": "第79條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法除中華民國九十年九月二十八日修正公布之條文自九十年十月二日施行者外，自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

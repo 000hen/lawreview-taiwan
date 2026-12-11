@@ -1,0 +1,983 @@
+{
+ "pcode": "F0040005",
+ "name": "陸海空軍士官服役條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例依兵役法第三條制定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 10,
+     "kind": "authority",
+     "targets": [
+      {
+       "pcode": "F0040001",
+       "key": "3-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官服役，依本條例之規定；本條例未規定者，適用其他法律之規定。",
+     "items": []
+    },
+    {
+     "text": "本條例所稱士官，包括常備士官、預備士官。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官，自任官之日起役，預備士官，自授給預備士官適任證書之日起",
+     "items": []
+    },
+    {
+     "text": "役，其服役區分如左：",
+     "items": []
+    },
+    {
+     "text": "一、現役，以在營任士官職務者服之，至依法停役、退伍或解除召集或除",
+     "items": []
+    },
+    {
+     "text": "役時為止。",
+     "items": []
+    },
+    {
+     "text": "二、預備役，區分第一預備役、第二預備役、第三預備役，以停役或退伍",
+     "items": []
+    },
+    {
+     "text": "或解除召集者服之，至除役時為止。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官服役限齡如左：",
+     "items": []
+    },
+    {
+     "text": "一、下士、中士、上士、准尉，五十歲。",
+     "items": []
+    },
+    {
+     "text": "二、士官長，五十八歲。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官役，以左列人員，依志願服之：",
+     "items": []
+    },
+    {
+     "text": "一、適齡男子及現役或後備之士兵，考取陸、海、空軍士官學校或國內外",
+     "items": []
+    },
+    {
+     "text": "同等學校，完成常備士官教育，期滿合格者。",
+     "items": []
+    },
+    {
+     "text": "二、服現役成績優良之士兵，經甄選合格者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官役，以左列人員，依志願完成預備士官教育及見習期滿合格者服",
+     "items": []
+    },
+    {
+     "text": "之：",
+     "items": []
+    },
+    {
+     "text": "一、高級中學或其同等學校畢業，或具有同等程度者。",
+     "items": []
+    },
+    {
+     "text": "二、曾服常備兵現役期滿，成績優良者。",
+     "items": []
+    },
+    {
+     "text": "三、曾服補充兵現役期滿，成績特優者。",
+     "items": []
+    },
+    {
+     "text": "四、專門技能人員，具有軍中所需專長者。",
+     "items": []
+    },
+    {
+     "text": "五、初級中學或其同等學校畢業學生，或優秀士兵，經考取候補士官學校",
+     "items": []
+    },
+    {
+     "text": "或訓練班者。",
+     "items": []
+    },
+    {
+     "text": "六、服現役成績優良之士兵，經甄選合格者。",
+     "items": []
+    },
+    {
+     "text": "前項第一款至第四款人員，在國防軍事上有必要時，得依法徵集、召集，",
+     "items": []
+    },
+    {
+     "text": "施以預備士官教育，服預備士官役；第六款人員，得逕服預備士官役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官成績優良者，於軍事需要時，得依志願，轉服常備士官役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 常備士官役"
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官服現役年限為十年，期滿後，得依志願或軍事需要，繼續服現役",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官服預備役之規定如左：",
+     "items": []
+    },
+    {
+     "text": "一、第一預備役，以服現役未滿十年停役或退伍者服之。",
+     "items": []
+    },
+    {
+     "text": "二、第二預備役，以服現役十年以上未逾二十年停役或退伍者，或服現役",
+     "items": []
+    },
+    {
+     "text": "與第一預備役，合計十年以上未逾二十年者服之。",
+     "items": []
+    },
+    {
+     "text": "三、第三預備役，以服現役逾二十年停役或退伍者，或服現役、第一預備",
+     "items": []
+    },
+    {
+     "text": "役、第二預備役，合計二十年以上未屆滿服役限齡者服之。",
+     "items": []
+    },
+    {
+     "text": "前項各款預備役人員之管理、教育、訓練等辦法，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官預備役人員，受臨時召集或動員召集時，按其專長、年齡、體格",
+     "items": []
+    },
+    {
+     "text": "，依第一預備役、第二預備役、第三預備役之次序行之。其臨時召集服現",
+     "items": []
+    },
+    {
+     "text": "役時間，在戰時或非常事變時，與動員召集同，在平時應補足現役年限，",
+     "items": []
+    },
+    {
+     "text": "其應受教育、勤務、點閱等召集，依兵役法及其施行法之規定。",
+     "items": []
+    },
+    {
+     "text": "前項人員，得視軍事需要，依志願，以一年至三年為一期，再服現役，期",
+     "items": []
+    },
+    {
+     "text": "滿，仍依志願定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官在現役期間，具有左列情形之一者，予以停役：",
+     "items": []
+    },
+    {
+     "text": "一、失蹤逾三個月者。",
+     "items": []
+    },
+    {
+     "text": "二、被俘者。",
+     "items": []
+    },
+    {
+     "text": "三、因案在羈押中，逾三個月者。",
+     "items": []
+    },
+    {
+     "text": "四、判處徒刑，在執行中者。",
+     "items": []
+    },
+    {
+     "text": "五、因其他事故，必須予以停役者。",
+     "items": []
+    },
+    {
+     "text": "前項停役原因消滅時，得按其情節，予以回役或免予回役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官在現役期間，具有左列情形之一者，予以退伍：",
+     "items": []
+    },
+    {
+     "text": "一、服滿現役年限志願申請經核准者。",
+     "items": []
+    },
+    {
+     "text": "二、因病傷或體質衰弱，經檢定不適服現役者。",
+     "items": []
+    },
+    {
+     "text": "三、員額過剩者。",
+     "items": []
+    },
+    {
+     "text": "四、停役原因消滅，免予回役者，或依第十一條第一項第三款至第五款規",
+     "items": []
+    },
+    {
+     "text": "定，自停役之日起，逾三年而未回役者。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 17,
+     "end": 27,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官預備役人員，依志願或應召再服現役期滿，或具有第十一條、第",
+     "items": []
+    },
+    {
+     "text": "十二條各款情形之一者，予以解除召集。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 26,
+     "end": 30,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官在服役期間，具有左列情形之一者，予以除役：",
+     "items": []
+    },
+    {
+     "text": "一、屆滿服役限齡者。",
+     "items": []
+    },
+    {
+     "text": "二、病傷殘廢，經檢定不堪服役者。",
+     "items": []
+    },
+    {
+     "text": "三、失蹤或被俘停役，屆滿三年，尚未歸還者。",
+     "items": []
+    },
+    {
+     "text": "前項第三款除役人員歸還時，未屆滿服役限齡者，視其情節及軍事需要，",
+     "items": []
+    },
+    {
+     "text": "得予回復現役，或轉服預備役，或依法轉服士兵役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官在營服役期滿時，非有左列情形之一者，不予延役：",
+     "items": []
+    },
+    {
+     "text": "一、戰時或非常事變時。",
+     "items": []
+    },
+    {
+     "text": "二、航海中或國外服勤時。",
+     "items": []
+    },
+    {
+     "text": "三、重要演習、校閱或正服特別勤務時。",
+     "items": []
+    },
+    {
+     "text": "四、因天災或其他不可避免之事故時。",
+     "items": []
+    },
+    {
+     "text": "前項第一款延役者，以至戰爭終了後六個月為限。",
+     "items": []
+    },
+    {
+     "text": "第一項各款延役期滿或原因消滅時，予以退伍或解除召集或除役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "常備士官在服役期間，依規定免官者，予以開除。",
+     "items": []
+    },
+    {
+     "text": "前項開除人員，其免官原因消滅時，經依規定復官者，恢復其士官役；其",
+     "items": []
+    },
+    {
+     "text": "因故不能復官而合於士兵役齡者，依法轉服士兵役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 預備士官役"
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官自起役之日服預備役，其規定如左：",
+     "items": []
+    },
+    {
+     "text": "一、服預備役期間，依兵役法及其施行法之規定，召服現役。",
+     "items": []
+    },
+    {
+     "text": "二、服現役或預備役、或合計未滿十年者，服第一預備役；十年以上未逾",
+     "items": []
+    },
+    {
+     "text": "二十年者，服第二預備役；逾二十年者，服第三預備役。",
+     "items": []
+    },
+    {
+     "text": "預備士官自起役之日即志願服現役者，以三年為期，期滿予以退伍。但期",
+     "items": []
+    },
+    {
+     "text": "滿後，得依志願，以一年至三年為一期，繼續服現役。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官在現役期間之停役、回役，除在臨時召集服現役期限內，因病六",
+     "items": []
+    },
+    {
+     "text": "個月未愈予以停役，病愈即予回役外，其餘依第十一條之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 20,
+     "end": 24,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "11-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官之退伍、解除召集、除役、延役、開除等，與常備士官之有關規",
+     "items": []
+    },
+    {
+     "text": "定同。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "預備士官依第七條之規定，轉服常備士官役後，其服役，悉依常備士官之",
+     "items": []
+    },
+    {
+     "text": "規定。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 退伍除役之給與"
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官退伍時之給與如左：",
+     "items": []
+    },
+    {
+     "text": "一、服現役未逾三年者，不發退伍金。",
+     "items": []
+    },
+    {
+     "text": "二、服現役逾三年以上未逾二十年者，按服現役實職年資，給與退伍金。",
+     "items": []
+    },
+    {
+     "text": "三、服現役逾二十年或服現役滿十五年，而年滿六十歲者，按服現役實職",
+     "items": []
+    },
+    {
+     "text": "年資，給與退休俸終身，或依志願，按第二款規定，給與退伍金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官在現役期間，依第十四條第一項第一款、第二款除役者，或依第三款",
+     "items": []
+    },
+    {
+     "text": "除役後歸還人員，經核准轉服預備役者，其給與，適用第二十一條之規定",
+     "items": []
+    },
+    {
+     "text": "。但第二款除役人員，凡合於就養者，得依其志願，給與贍養金終身。",
+     "items": []
+    },
+    {
+     "text": "就養規定，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 19,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 29,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "F0040005",
+       "key": "21-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "凡已領退伍金或退休俸之預備役士官，應召或依志願再服現役，而行解除",
+     "items": []
+    },
+    {
+     "text": "召集時，其退伍金或退休俸給與如左：",
+     "items": []
+    },
+    {
+     "text": "一、退伍金，按再服現役之實職年資給與之。",
+     "items": []
+    },
+    {
+     "text": "二、退休俸，依其已領之退休俸，按再服現役之實職年資，增加其給與比",
+     "items": []
+    },
+    {
+     "text": "率。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官在現役期間，對國防軍事建設，或作戰著有功績者，得酌增加其退伍",
+     "items": []
+    },
+    {
+     "text": "金、退休俸、或贍養金金額。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官在現役期間，受徒刑以上處分，因而退伍、除役、或開除者，不發退",
+     "items": []
+    },
+    {
+     "text": "伍金、退休俸或贍養金。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官在領退休俸或贍養金期間，具有左列情形之一者，予以停發：",
+     "items": []
+    },
+    {
+     "text": "一、喪失國籍者。",
+     "items": []
+    },
+    {
+     "text": "二、因叛亂罪判處徒刑者。",
+     "items": []
+    },
+    {
+     "text": "三、判處死刑或無期徒刑者。",
+     "items": []
+    },
+    {
+     "text": "四、違反妨害兵役治罪條例判處徒刑，在執行中者。",
+     "items": []
+    },
+    {
+     "text": "五、死亡者。",
+     "items": []
+    },
+    {
+     "text": "前項第五款死亡人員，如已領退休俸或贍養金之總金額，未超過其應領之",
+     "items": []
+    },
+    {
+     "text": "退伍金總金額時，將差額發給其遺族。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "退伍金、退休俸、贍養金給與規定，如附表。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "女子志願服士官役者，除依左列規定外，適用本條例其他各條之規定：",
+     "items": []
+    },
+    {
+     "text": "一、 (刪除) 。",
+     "items": []
+    },
+    {
+     "text": "二、常備士官，服現役年限為三年。",
+     "items": []
+    },
+    {
+     "text": "三、預備役，依志願服之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "士官經保送國外留學，得延長其服現役年限，其時間最多不得超過四年。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "非軍事機關、學校軍事性之職務，由士官擔任者，其年資照算。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "服士官役者，應宣誓效忠中華民國，遵守軍中法令，並對公務有終身保守",
+     "items": []
+    },
+    {
+     "text": "機密之責任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行細則，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

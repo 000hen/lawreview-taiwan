@@ -1,0 +1,140 @@
+{
+ "pcode": "M0000058",
+ "name": "農業部農業試驗所組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "農業部為辦理農業試驗研究業務，特設農業試驗所（以下簡稱本所）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所掌理下列事項：",
+     "items": [
+      {
+       "text": "一、農作物與食（藥）用菌類生理、遺傳、育種、栽培、營養管理、採收後處理之試驗研究及農場經營管理。",
+       "subitems": []
+      },
+      {
+       "text": "二、遺傳資源管理與運用、農作物分子遺傳、生物技術及農產品加值之試驗研究。",
+       "subitems": []
+      },
+      {
+       "text": "三、農作物有害生物診斷鑑定、偵查、監測、生理生態與整合性管理之相關試驗研究及運用。",
+       "subitems": []
+      },
+      {
+       "text": "四、農業環境資源調查、監測、管理、有機農業與農業生態、永續農業耕作系統及原住民農業之試驗研究。",
+       "subitems": []
+      },
+      {
+       "text": "五、農業機械與工程、農業設施及農業氣象之試驗研究。",
+       "subitems": []
+      },
+      {
+       "text": "六、農業經營人才培育、農企業育成輔導、技術服務與國際合作之研究、規劃及執行。",
+       "subitems": []
+      },
+      {
+       "text": "七、所屬機構之督導、協調及推動。",
+       "subitems": []
+      },
+      {
+       "text": "八、其他有關農業試驗研究事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置所長一人，職務列簡任第十三職等；副所長一人，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所置主任秘書，兼任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所研究員、副研究員及助理研究員職務，必要時得比照教育人員任用條例相關規定聘任之；其退休、撫卹比照教師相關規定辦理，並報請農業部核定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本所各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "pcode": "S0020018",
+ "name": "戰地公務人員管理條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地公務人員之管理，依本條例之規定，本條例未規定者，適用其他法律",
+     "items": []
+    },
+    {
+     "text": "之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地公務人員之選派，如適用法定資格有困難時，得由戰地最高行政長官",
+     "items": []
+    },
+    {
+     "text": "斟酌該管地區實際情形，並按職務上必要之學識經驗才能體力等標準，就",
+     "items": []
+    },
+    {
+     "text": "左列各款人員選派之：",
+     "items": []
+    },
+    {
+     "text": "一、隨軍前進之戰地工作人員。",
+     "items": []
+    },
+    {
+     "text": "二、原在敵後之我方工作人員或游擊人員。",
+     "items": []
+    },
+    {
+     "text": "三、各機關儲備登記人員。",
+     "items": []
+    },
+    {
+     "text": "四、陷留匪區之我方忠貞人員。",
+     "items": []
+    },
+    {
+     "text": "五、反正立功人員。",
+     "items": []
+    },
+    {
+     "text": "六、中等以上學校畢業生及其他志願或適於戰地工作人員。",
+     "items": []
+    },
+    {
+     "text": "凡經考銓合格人員，願赴戰地服務者，得儘先優予選派。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選地公務人員選派後，應即報由上級機關核轉銓敘部備查，並隨時報送動",
+     "items": []
+    },
+    {
+     "text": "態登記。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地公務人員之俸給，得由該管行政長官斟酌實際情形，參照法定俸給，",
+     "items": []
+    },
+    {
+     "text": "擬定標準支給之，並報由上級機關核轉銓敘部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地公務人員選派後之考核，除特殊功過隨時獎懲外，得由該管行政長官",
+     "items": []
+    },
+    {
+     "text": "參照法定辦法及程序辦理，並報由上級機關核轉銓敘部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地公務人員因公殉職或傷殘者，由戰地最高行政長官斟酌實際情形，從",
+     "items": []
+    },
+    {
+     "text": "優擬定標準撫卹救助之，並報由上級機關核轉銓敘部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "戰地各級人事管理業務，應設專管機構辦理，其主管人員除設於戰地最高",
+     "items": []
+    },
+    {
+     "text": "行政機關內者，由銓敘部依法任免考核及指揮監督外，其餘各機關人事人",
+     "items": []
+    },
+    {
+     "text": "員之選派，得由該管行政長官，照本條例之規定辦理。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本條例選派人員，於該管地區恢復常態時，除具有法定資格者照選派等",
+     "items": []
+    },
+    {
+     "text": "級予以晉敘外，其餘未具法定資格者，得就其原任職務及服務成績，由考",
+     "items": []
+    },
+    {
+     "text": "試院從優銓定其任用資格。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例未規定事項，得由該管行政長官參照人事法令擬定，報由上級機關",
+     "items": []
+    },
+    {
+     "text": "核轉銓敘部備查。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例適用地區，由行政院會同考試院以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

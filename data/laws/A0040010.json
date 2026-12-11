@@ -1,0 +1,342 @@
+{
+ "pcode": "A0040010",
+ "name": "縣長任用法",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長非年在三十歲以上，具有左列各款資格之一者，不得任用：",
+     "items": []
+    },
+    {
+     "text": "一、依法受縣長考試及格者。",
+     "items": []
+    },
+    {
+     "text": "二、高等考試行政人員考試及格，並曾任薦任官一年以上者。",
+     "items": []
+    },
+    {
+     "text": "三、在依法舉行縣長考試以前各省考取之縣長，經考試院覆核及格，並曾",
+     "items": []
+    },
+    {
+     "text": "任薦任官一年以上者。",
+     "items": []
+    },
+    {
+     "text": "四、在教育部認可之國內外大學、獨立學院或專門學校研究法律、政治、",
+     "items": []
+    },
+    {
+     "text": "經濟、社會各學科，得有畢業證書，並曾任薦任官二年以上，經甄別",
+     "items": []
+    },
+    {
+     "text": "審查合格，成績列甲等，得有證書者。",
+     "items": []
+    },
+    {
+     "text": "五、曾任簡任官一年以上，經甄別審查合格，成績列甲等，得有證書者。",
+     "items": []
+    },
+    {
+     "text": "六、曾任薦任官三年以上，經甄別審查合格，成績列甲等，得有證書者。",
+     "items": []
+    },
+    {
+     "text": "七、現任縣長曾經內政部呈薦，復經銓敘部甄別審查合格，成績列甲等，",
+     "items": []
+    },
+    {
+     "text": "得有證書者。",
+     "items": []
+    },
+    {
+     "text": "八、曾任最高級委任官五年以上，經甄別審查合格，成績列甲等，得有證",
+     "items": []
+    },
+    {
+     "text": "書者。",
+     "items": []
+    },
+    {
+     "text": "前項各款人員任用之順序，應先就具有第一款資格之人員任用之，第一款",
+     "items": []
+    },
+    {
+     "text": "人員不敷任用時，始得任用具有第二款資格之人員，餘依次遞推。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列各款情事之一者，不得任用為縣長：",
+     "items": []
+    },
+    {
+     "text": "一、褫奪公權者。",
+     "items": []
+    },
+    {
+     "text": "二、虧空公款者。",
+     "items": []
+    },
+    {
+     "text": "三、曾因贓私處罰有案者。",
+     "items": []
+    },
+    {
+     "text": "四、吸食鴉片或其代用品者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長之任用，分試署及實授。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長試署期間一年。",
+     "items": []
+    },
+    {
+     "text": "縣長實授期間，以三年為一任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長之試署及實授，均由省政府咨內政部轉咨銓敘部，經審查合格後，由",
+     "items": []
+    },
+    {
+     "text": "內政部呈行政院轉呈國民政府任命之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "試署期滿，考覈成績優良者，予以實授，其成績不良者免職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "具有第一條第一項第一款至第七款資格之一，曾任縣長二年以上，著有成",
+     "items": []
+    },
+    {
+     "text": "績，經獎敘有案者，得不經試署，即予實授。",
+     "items": []
+    }
+   ],
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 11,
+     "kind": "internal",
+     "targets": [
+      {
+       "pcode": "A0040010",
+       "key": "1-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法試署縣長，在試署期間內，如省政府認為應予免職或停職時，應先",
+     "items": []
+    },
+    {
+     "text": "開具事實專案咨經內政部核定行之。但情節重大者，得由省政府先予停職",
+     "items": []
+    },
+    {
+     "text": "，再行報部。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法實授縣長者，在任期內除自請辭職或遇縣治合併外，非依公務員懲",
+     "items": []
+    },
+    {
+     "text": "戒法經付懲戒或付刑事審判依法應停職或免職者，不得停職或免職。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "依本法實授縣長者，在任期內不得調任。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實授縣長任期屆滿成績優良者，應予連任或升任等級較高之縣。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "實授縣長滿六年，已支薦任最高級俸，而成績特別優異者，得以簡任職待",
+     "items": []
+    },
+    {
+     "text": "遇。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長因故離職或出缺時，省政府得派員代理，其代理期間不得逾三個月。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣長在中央規定之訓政年限內確能依法完成縣自治者，優予敘獎。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法自公布日施行。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

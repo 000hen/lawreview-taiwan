@@ -1,0 +1,130 @@
+{
+ "pcode": "H0000196",
+ "name": "運動部全民運動署組織法",
+ "repealed": false,
+ "source_date": "2026-11-27",
+ "has_html": true,
+ "body": [
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "運動部（以下簡稱本部）為辦理全民運動之全齡化與社區化發展，促進競技運動全民化、各層級賽事推廣、運動教育及技能發展，形塑運動文化，特設全民運動署（以下簡稱本署）。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署掌理下列事項：",
+     "items": [
+      {
+       "text": "一、全民運動政策之規劃、推動與執行及相關法規之研擬。",
+       "subitems": []
+      },
+      {
+       "text": "二、國民規律運動、運動教育與體適能檢測之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "三、兒童、少年、青年、壯年與高齡者全齡運動之規劃、推動及執行。",
+       "subitems": []
+      },
+      {
+       "text": "四、海洋、水域與山林運動之規劃、推動、執行及協調。",
+       "subitems": []
+      },
+      {
+       "text": "五、新興、極限與傳統民俗運動之規劃、推動、輔導、獎勵及執行。",
+       "subitems": []
+      },
+      {
+       "text": "六、社區運動俱樂部與社團、各層級賽事推廣之規劃、推動、輔導及獎勵。",
+       "subitems": []
+      },
+      {
+       "text": "七、全國性運動團體推動全民運動之輔導、獎勵、管理及監督。",
+       "subitems": []
+      },
+      {
+       "text": "八、多元運動專業人員之培育、輔導、監督及管理。",
+       "subitems": []
+      },
+      {
+       "text": "九、其他有關全民運動事項。",
+       "subitems": []
+      }
+     ]
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置署長一人，職務列簡任第十三職等，必要時得比照大學校長之資格聘任，其退休、撫卹比照教師相關規定辦理，並由本部核定之；副署長一人，職務列簡任第十二職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署置主任秘書，職務列簡任第十一職等。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本署各職稱之官等職等及員額，另以編制表定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本法施行日期，由行政院定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}

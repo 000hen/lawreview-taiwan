@@ -1,6 +1,6 @@
-# tw-law-lean
+# lawreview-taiwan
 
-檢查台灣法律中的條文交叉引用是否指向存在的條文，並把結果產生成 Lean 4 檔案，用 `native_decide` 證明所有引用都存在。設計參考 [jp-law-lean](https://github.com/eightman999/jp-law-lean)。
+台灣法規懸空引用的公開審查清單，設計參考 [jp-law-lean](https://github.com/eightman999/jp-law-lean)。
 
 檢查範圍：
 
@@ -11,7 +11,7 @@
 
 ## 執行
 
-需要 Python 3.10 以上（只用標準函式庫）。Lean 驗證需要 [elan](https://github.com/leanprover/elan)，版本由 `lean-toolchain` 指定。
+需要 Python 3.10 以上（只用標準函式庫）。
 
 下載連結取自 data.gov.tw 資料集 18289 頁面，以環境變數傳入：
 
@@ -21,31 +21,27 @@ $env:PYTHONPATH = "src"
 ```
 
 ```powershell
-python -m tw_law_lean.cli fetch-html
+python -m lawreview.cli fetch-html
 ```
 
 ```powershell
-python -m tw_law_lean.cli check
+python -m lawreview.cli check
 ```
 
 ```powershell
-python -m tw_law_lean.cli diff data/snapshots/2026-10 data/snapshots/2026-11
-```
-
-```powershell
-python -m tw_law_lean.cli lean --verify
+python -m lawreview.cli diff data/snapshots/2026-10 data/snapshots/2026-11
 ```
 
 ```powershell
 python -m unittest discover -s tests
 ```
 
-- `fetch-html`：下載 ZIP 到 `data/law.zip`（已存在就不重抓），只對含相對引用的現行法規抓 `LawAll.aspx?pcode=` 頁面，每次間隔 1.5 秒，快取在 `data/html/`。非預期回應不重試，記錄在 `data/html/errors.tsv`。
-- `check`：寫入快照 `data/snapshots/<YYYY-MM>/`（月份取自資料的 `UpdateDate`）。有 `target_missing`、`target_deleted` 或 `not_in_force` 時 exit code 為 1。
-  - `issues.json`：`snapshot`、`source_date`、`issues[{id, pcode, law, article, kind, ref_text, reason}]`。`id` 是 `sha1(pcode|article|kind|ref_text)`，同樣的問題每月 id 相同。
-  - `laws/<pcode>.json`：該法規引用的其他法規（`outgoing`）與引用它的法規（`incoming`），依對方法規分組。
-- `diff`：比較兩份快照的 `issues.json`，輸出 `added`、`resolved` 兩個 id 清單與計數；`--out` 寫成檔案。
-- `lean`：先寫各法規的條文結構檔 `data/structure/<pcode>.json`，再為每部法規產生 `lean/<pcode>.lean`；`--verify` 平行執行 `lean` 檢查。
+- `fetch-html`：下載 ZIP 到 `data/law.zip`（已存在就不重抓），對所有現行法規抓 `LawAll.aspx?pcode=` 頁面，每次間隔 1.5 秒，快取在 `data/html/`。非預期回應不重試，記錄在 `data/html/errors.tsv`。
+- `check`：依序讀取上一次的 `data/laws/`、算出新結果、寫入 `changes.json`、覆寫 `data/laws/`、寫入 `issues.json`。快照在 `data/snapshots/<YYYY-MM>/`（月份取自資料的 `UpdateDate`）。有 `target_missing`、`target_deleted` 或 `not_in_force` 時 exit code 為 1。
+  - `data/laws/<pcode>.json`：每部法規（含已廢止）一個檔案。`body` 依原順序排列編章節標題（`heading`）與條文（`article`）；條文分成項（`paragraphs`）、款（`items`）、目（`subitems`），`refs` 記錄每筆引用所在的項、款、目（從 1 起算，0 代表沒有這一層）、在該段文字中的字元位置 `start`、`end`、目標 `targets`、`status` 與對應的 issue id。範圍引用只有一筆 ref，`targets` 放兩端。沒有 HTML 時 `has_html` 為 `false`，每行內文視為一項。
+  - `issues.json`：`snapshot`、`source_date`、`stats`、`issues[{id, pcode, law, article, kind, ref_text, reason, target}]`。`id` 是 `sha1(pcode|article|kind|ref_text)`，同樣的問題每月 id 相同；`target` 是 `<pcode>:<條>-<之幾>`，沒有目標時為 `null`。`stats` 有法規數、現行法規數、缺 HTML 的法規，以及各 `kind` 檢查的引用數與各狀態的數量。
+  - `changes.json`：與上一次 `data/laws/` 相比，新增、廢止或有條文變動的法規，以條為單位列出 `added`、`deleted`、`modified` 與新舊全文（比較前先去掉空白）。第一次執行時為 `"laws": []`、`"baseline": true`；同一個月份重跑時不覆寫。
+- `diff`：比較兩份快照的 `issues.json`，輸出 `added`、`resolved`、`moved`（引用文字改了但法規、條、種類、目標相同，視為同一個問題換了 id）、`skipped`（因該法規本月沒有 HTML 而消失的相對引用，不算解決）、`by_amendment`（來源條或目標條出現在新快照 `changes.json` 中的問題）與計數；`--out` 寫成檔案。
 
 `kind`：`internal`（本法）、`relative`（相對引用）、`external`（跨法）、`authority`（授權依據）。
 
@@ -60,13 +56,15 @@ python -m unittest discover -s tests
 
 出現在修正、施行日期、行為時語境中的引用指舊版本條文，不列為問題。
 
-人工抽查結果記在 `data/triage.json`（`{"<id>": {"status": "confirmed" | "false_positive" | "reported", "note": "..."}}`），只影響網站顯示。
+人工審查結果記在 `data/triage.json`（`{"<id>": {"status": "confirmed" | "false_positive" | "reported", "note": "..."}}`），只影響網站顯示。新 id 沒有紀錄、但在 `diff.json` 的 `moved` 中對應到有紀錄的舊 id 時，網站沿用舊 id 的紀錄。
+
+審查流程：網站上每筆問題都有「回報」按鈕，會開一個預先填好的 GitHub issue（範本在 `.github/ISSUE_TEMPLATE/review.md`）。維護者看過之後更新 `data/triage.json`，push 後自動重新部署。
 
 抽查結果與已知限制見 [RESULT.md](RESULT.md)。
 
 ## 網站
 
-`site/` 是 Astro 靜態網站，建置時讀 `data/` 下的 JSON，沒有後端：首頁（本月差異）、`/issues/`（篩選）、`/law/<pcode>/`、`/about/`。
+`site/` 是 Astro 靜態網站，建置時讀 `data/` 下的 JSON，沒有後端：首頁（總覽）、`/issues/`（篩選）、`/laws/`、`/law/<pcode>/`（逐條閱讀）、`/changes/<YYYY-MM>/`（條文修正對照）、`/about/`。回報按鈕中的條文頁網址以建置時的環境變數 `SITE_URL` 為前綴。
 
 ```powershell
 npm --prefix site ci
@@ -78,7 +76,7 @@ npm --prefix site run build
 
 ## CI
 
-`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、驗證 Lean、上傳 artifact，並把 `data/snapshots/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
+`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、上傳 artifact，並把 `data/snapshots/` 與 `data/laws/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
 
 ## 部署
 
@@ -88,12 +86,12 @@ Workers & Pages → 建立 → 匯入存放庫，選這個 repo：
 
 | 設定 | 值 |
 | --- | --- |
-| 專案名稱 | `tw-law-lean`（與 `wrangler.jsonc` 的 `name` 相同） |
+| 專案名稱 | `lawreview-taiwan`（與 `wrangler.jsonc` 的 `name` 相同） |
 | 組建命令 | `npm run build` |
 | 部署命令 | `npx wrangler deploy` |
 | 進階設定 → 根目錄（路徑） | `site` |
 
-建立後可在專案的設定 → 組建中設定組建監看路徑：`site/*`、`data/snapshots/*`、`data/triage.json`。Node 版本由 `site/.node-version` 指定。push 到 `main`（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發部署。
+建立後可在專案的設定 → 組建中設定組建監看路徑：`site/*`、`data/snapshots/*`、`data/laws/*`、`data/triage.json`。另在組建的環境變數設定 `SITE_URL`（網站網址，例如 `https://lawreview-taiwan.<帳號>.workers.dev`）。Node 版本由 `site/.node-version` 指定。push 到 `main`（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發部署。
 
 ## 資料來源
 

@@ -1,0 +1,837 @@
+{
+ "pcode": "D0020046",
+ "name": "縣參議員選舉條例",
+ "repealed": true,
+ "source_date": "2026-11-27",
+ "has_html": false,
+ "body": [
+  {
+   "type": "heading",
+   "text": "第 一 章 總則"
+  },
+  {
+   "type": "article",
+   "key": "1-0",
+   "label": "第1條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣公民年滿二十五歲，經縣參議員候選人試驗或檢覈及格者，得被選為縣",
+     "items": []
+    },
+    {
+     "text": "參議員。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "2-0",
+   "label": "第2條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "左列各款人員停止其被選舉權。",
+     "items": []
+    },
+    {
+     "text": "一、現任本縣區域內之公務員。",
+     "items": []
+    },
+    {
+     "text": "二、現役軍人或警察。",
+     "items": []
+    },
+    {
+     "text": "三、現在學校之肄業生。",
+     "items": []
+    },
+    {
+     "text": "前項第一款之限制，於各級學校校長，不適用之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "3-0",
+   "label": "第3條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣參議員之選舉，以民政廳廳長為選舉監督。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "4-0",
+   "label": "第4條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "於區域選舉職業選舉均有選舉權者，應參加區域選舉。",
+     "items": []
+    },
+    {
+     "text": "於區域選舉職業選舉均有被選舉權者，或於職業選舉有二個以上選舉權或",
+     "items": []
+    },
+    {
+     "text": "被選舉權者，應由本人於縣政府開始編製選舉人名簿之日以前，擇定其願",
+     "items": []
+    },
+    {
+     "text": "參加之一方，通知縣政府，逾期由縣政府指定之。",
+     "items": []
+    },
+    {
+     "text": "前項名簿開始編製之日期，應於十日前公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "5-0",
+   "label": "第5條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣參議員選舉事候，由縣政府辦理之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "6-0",
+   "label": "第6條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣參議員之選舉，全縣各鄉鎮及各職燉團體，應於星期日或例假日同時舉",
+     "items": []
+    },
+    {
+     "text": "行。",
+     "items": []
+    },
+    {
+     "text": "前項舉行日期，由縣政府決定，於十五日前公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 二 章 區域選舉及職業選舉"
+  },
+  {
+   "type": "article",
+   "key": "7-0",
+   "label": "第7條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "區域選舉，由每一鄉鎮民代表會選出縣參議員一人，但鄉鎮數超過一百之",
+     "items": []
+    },
+    {
+     "text": "縣，得由數鄉鎮合選參議員一人，未滿七鄉鎮之縣，仍應選出縣參議員七",
+     "items": []
+    },
+    {
+     "text": "人。其名額分配辦法，由省政府斟酌當地人口交通等情形定之，並報內政",
+     "items": []
+    },
+    {
+     "text": "部備案。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "8-0",
+   "label": "第8條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "鄉鎮民代表會選舉縣參議參議員，以鄉鎮公所為投票所，用集會之方式行",
+     "items": []
+    },
+    {
+     "text": "之，以得出席代表總額過半數之投票者為當選，選舉結果無人當選時，應",
+     "items": []
+    },
+    {
+     "text": "舉行再選，以得票較多者為當選。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "9-0",
+   "label": "第9條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "關於縣參議員選舉投票冊票之事務，由鄉鎮公所職員任之，並由出席之代",
+     "items": []
+    },
+    {
+     "text": "表互推三人至五人為監察員，在場監視。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "10-0",
+   "label": "第10條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業團體應出縣參議員之名額，不得超過總額十分之三，以每一職業團體",
+     "items": []
+    },
+    {
+     "text": "為一單位，各自語職業團體合為一單位，按會員多寡比照分配其應出之名",
+     "items": []
+    },
+    {
+     "text": "額，但至少每一單位應分配一名，名額不足分配時，由各單位分別選出初",
+     "items": []
+    },
+    {
+     "text": "選人，會同複選之，各單位初選人名額，比照其會員人數定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "11-0",
+   "label": "第11條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "參加職業選舉，以在選舉前依法成立之各職業團體之會員而實際從事該項",
+     "items": []
+    },
+    {
+     "text": "職業三年以上者為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "12-0",
+   "label": "第12條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業選舉，應由縣政府編定各團體選舉人名簿，呈經選舉監督核定，於選",
+     "items": []
+    },
+    {
+     "text": "舉十五日前公告之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "13-0",
+   "label": "第13條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業團體之選舉，依左列之規定。",
+     "items": []
+    },
+    {
+     "text": "一、農會之選舉採復選制，每一鄉農會選出三人為初選人，會同複選之。",
+     "items": []
+    },
+    {
+     "text": "但一縣僅有一鄉農會時，由會員直接選舉之。",
+     "items": []
+    },
+    {
+     "text": "二、漁會之選舉採直接選舉制，由會員直接選舉之。",
+     "items": []
+    },
+    {
+     "text": "三、工會之選舉採複選制，每一工會選出三人為初選人，會同複選之，會",
+     "items": []
+    },
+    {
+     "text": "同複選之。但一縣僅有一工會時，由會員直接選舉之。",
+     "items": []
+    },
+    {
+     "text": "四、商會之選舉採複選制，由每一公會會員選出三人，並由非公會會員合",
+     "items": []
+    },
+    {
+     "text": "選三人為初選人，會同複選之。一縣有二個以上上商會時，由各該商",
+     "items": []
+    },
+    {
+     "text": "會之初選人會同複選之。",
+     "items": []
+    },
+    {
+     "text": "五、教育會之選舉採直接選舉制，由會員直接選舉之。",
+     "items": []
+    },
+    {
+     "text": "六、自由職業團體之選舉採複選制，每一團體選出三人為初選人，會同複",
+     "items": []
+    },
+    {
+     "text": "選之。但一縣僅有一自由職業團體時，由會員直接選舉之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "14-0",
+   "label": "第14條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業團體之初選人，以得票較多者為當選。",
+     "items": []
+    },
+    {
+     "text": "職業團體造舉縣參議員，由初選人複選者，以得有初選人過半數之投票者",
+     "items": []
+    },
+    {
+     "text": "為當選，選舉結果無人當選時，應舉行再選，以得票較多者為當選。由選",
+     "items": []
+    },
+    {
+     "text": "舉人直接選舉者，以得票較多者為當選。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "15-0",
+   "label": "第15條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "職業選舉，應由縣政府就各該團體會所設投票所，並於各該團體代表中指",
+     "items": []
+    },
+    {
+     "text": "定一人為投票所事務主任，其他職員為事務員，分任關於投票開票之事務",
+     "items": []
+    },
+    {
+     "text": "。",
+     "items": []
+    },
+    {
+     "text": "每一投票所，設監察員三人至五人，在場監視，由初選人推選之。直接選",
+     "items": []
+    },
+    {
+     "text": "舉者，由縣政府就該團體選舉人中指派之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 三 章 選舉人投票"
+  },
+  {
+   "type": "article",
+   "key": "16-0",
+   "label": "第16條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "全縣區域選舉，職業選舉應出之縣參議員名額，由縣政府於谷舉二十日以",
+     "items": []
+    },
+    {
+     "text": "前公告，並製選舉票，分發各鄉鎮及各團體其領。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "17-0",
+   "label": "第17條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票時，除投票人及投票所職員外，他人不得擅入投票場所。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "18-0",
+   "label": "第18條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "票匭應當場啟示，再將內層封固。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "19-0",
+   "label": "第19條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "票匭外層，應於投票完畢後嚴加封鎖。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "20-0",
+   "label": "第20條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票人領取選舉票，應在選舉人名簿本人姓名下簽字或蓋章。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "21-0",
+   "label": "第21條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票用無記名單記法行之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "22-0",
+   "label": "第22條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票人於投票場所內，除關於投票方法得與事務人員問簽外，不得與他人",
+     "items": []
+    },
+    {
+     "text": "接談。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 四 章 開票及檢票"
+  },
+  {
+   "type": "article",
+   "key": "23-0",
+   "label": "第23條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "投票完畢，應即日開票，監察員應監視之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "24-0",
+   "label": "第24條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "檢查票數，應與到場投票人名簿核對有無錯誤。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "25-0",
+   "label": "第25條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉結果，應由各鄉鎮民代表會及各職業團體投票所，連同選舉票，報送",
+     "items": []
+    },
+    {
+     "text": "縣政府查核。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "26-0",
+   "label": "第26條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣政府查核選舉結果時，選舉監督或其代表應蒞場監視。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "27-0",
+   "label": "第27條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉票有左列情形之一者，無效。",
+     "items": []
+    },
+    {
+     "text": "一、寫不依式者。",
+     "items": []
+    },
+    {
+     "text": "二、夾寫他事者。",
+     "items": []
+    },
+    {
+     "text": "三、字跡模糊不能認識者。",
+     "items": []
+    },
+    {
+     "text": "四、不用製發之選舉票紙書寫者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 五 章 當選及應選"
+  },
+  {
+   "type": "article",
+   "key": "28-0",
+   "label": "第28條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "區城選舉之當選人，以本鄉鎮內之公民為限，其由數鄉鎮合選參議員一人",
+     "items": []
+    },
+    {
+     "text": "時，以參加選舉各鄉鎮內之公民為限。",
+     "items": []
+    },
+    {
+     "text": "職業選舉之當選人，以各該團體之會類為限，會同複選時，以參加複選各",
+     "items": []
+    },
+    {
+     "text": "團體之會員為限。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "29-0",
+   "label": "第29條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "候補當選人，以得票次多數者定之，其名額與當選人同，票數相同時，以",
+     "items": []
+    },
+    {
+     "text": "抽籤定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "30-0",
+   "label": "第30條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人及候補當選人姓名，應由縣政府分別揭示於各該鄉鎮公所及各團體",
+     "items": []
+    },
+    {
+     "text": "事務所，並通知各該當選人。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "31-0",
+   "label": "第31條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "當選人願否應選，應於接到縣政府通知後七日內簽復，逾期不簽復者，視",
+     "items": []
+    },
+    {
+     "text": "為願應選，當選人願應選者，由選舉監督發給當選證書。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 六 章 選舉無效當選無效及訴訟"
+  },
+  {
+   "type": "article",
+   "key": "32-0",
+   "label": "第32條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一時，選舉無效。",
+     "items": []
+    },
+    {
+     "text": "一、選舉舞弊涉及選舉人名簿之人數達三分一以上，經法院判決確定者。",
+     "items": []
+    },
+    {
+     "text": "二、辦理選舉違法，經法院判決確定者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "33-0",
+   "label": "第33條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "有左列情事之一時，當選無效。",
+     "items": []
+    },
+    {
+     "text": "一、死亡。",
+     "items": []
+    },
+    {
+     "text": "二、被選舉人資格不符，經法院判決確定者。",
+     "items": []
+    },
+    {
+     "text": "三、當選票數不實，經法院判決確定者。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "34-0",
+   "label": "第34條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉無效經法院判決後，應於十日內重行選舉。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "35-0",
+   "label": "第35條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉人確認為選舉舞弊或當選資格不符，或落選人認為應當選者，得提起",
+     "items": []
+    },
+    {
+     "text": "訴訟。但應於選舉結果揭示後七日內為之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "36-0",
+   "label": "第36條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "選舉訴訟，應先於他種訴訟審判，並以一審終結。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "heading",
+   "text": "第 七 章 附則"
+  },
+  {
+   "type": "article",
+   "key": "37-0",
+   "label": "第37條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例之解釋權，屬於選舉監督。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "38-0",
+   "label": "第38條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "縣政府應於選舉完畢後十日內，將當選人候補當選人姓名及選舉經過情形",
+     "items": []
+    },
+    {
+     "text": "，呈報選舉監督，並將有效無效之選舉票保存之，保存期間為六個月。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "39-0",
+   "label": "第39條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "省轄市市參議員之選舉，準用本條例之規定。",
+     "items": []
+    }
+   ],
+   "refs": []
+  },
+  {
+   "type": "article",
+   "key": "40-0",
+   "label": "第40條",
+   "deleted": false,
+   "pending": false,
+   "paragraphs": [
+    {
+     "text": "本條例施行日期，以命令定之。",
+     "items": []
+    }
+   ],
+   "refs": []
+  }
+ ]
+}
