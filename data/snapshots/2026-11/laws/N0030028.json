@@ -1,0 +1,21 @@
+{
+ "pcode": "N0030028",
+ "name": "最低工資法（112.12.27制定）",
+ "repealed": false,
+ "articles": 19,
+ "outgoing": [
+  {
+   "pcode": "N0030001",
+   "name": "勞動基準法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "勞動基準法第二條",
+     "target": "第2條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

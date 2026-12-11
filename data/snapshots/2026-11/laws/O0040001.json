@@ -1,0 +1,21 @@
+{
+ "pcode": "O0040001",
+ "name": "水污染防治法",
+ "repealed": false,
+ "articles": 86,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "O0050001",
+   "name": "廢棄物清理法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "水污染防治法第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ]
+}

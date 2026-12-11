@@ -1,0 +1,124 @@
+{
+ "pcode": "H0080002",
+ "name": "補習及進修教育法",
+ "repealed": false,
+ "articles": 28,
+ "outgoing": [
+  {
+   "pcode": "D0050001",
+   "name": "兒童及少年福利與權益保障法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "兒童及少年福利與權益保障法第九十七條",
+     "target": "第97條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050074",
+   "name": "性騷擾防治法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "性騷擾防治法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020040",
+   "name": "教師法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "教師法第十四條第一項第八款",
+     "target": "第14條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "教師法第十四條第二項",
+     "target": "第14條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0050217",
+   "name": "兒童托育服務法",
+   "refs": [
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第一款",
+     "target": "第9條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第三款",
+     "target": "第9條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第十二項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070031",
+   "name": "幼兒教育及照顧法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第一款",
+     "target": "第9條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第三款",
+     "target": "第9條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第十二項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070071",
+   "name": "教保服務人員條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第一款",
+     "target": "第9條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第六項第三款",
+     "target": "第9條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "補習及進修教育法第九條第十二項",
+     "target": "第9條"
+    }
+   ]
+  }
+ ]
+}

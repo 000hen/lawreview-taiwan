@@ -1,0 +1,33 @@
+{
+ "pcode": "M0090035",
+ "name": "農民退休儲金條例",
+ "repealed": false,
+ "articles": 35,
+ "outgoing": [
+  {
+   "pcode": "D0050084",
+   "name": "農民健康保險條例",
+   "refs": [
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "農民健康保險條例第五條之一",
+     "target": "第5條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "F0040020",
+   "name": "陸海空軍軍官士官服役條例",
+   "refs": [
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第二十三條第一項第二款",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,58 @@
+{
+ "pcode": "I0020003",
+ "name": "鄉鎮市調解條例",
+ "repealed": false,
+ "articles": 37,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百零三條第一項",
+     "target": "第403條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零二條",
+     "target": "第502條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010004",
+   "name": "強制執行法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "強制執行法第十八條第二項",
+     "target": "第18條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0170001",
+   "name": "消費者保護法",
+   "refs": [
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "鄉鎮市調解條例第二十五條至第二十九條",
+     "target": "第25條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "鄉鎮市調解條例第二十五條至第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ]
+}

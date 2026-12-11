@@ -1,0 +1,33 @@
+{
+ "pcode": "D0000128",
+ "name": "行政院原住民族委員會文化園區管理局組織條例",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "D0000123",
+   "name": "行政院原住民族委員會組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院原住民族委員會組織條例第七條之二",
+     "target": "第7條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

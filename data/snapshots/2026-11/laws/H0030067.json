@@ -1,0 +1,87 @@
+{
+ "pcode": "H0030067",
+ "name": "私立高級中等以上學校退場條例",
+ "repealed": false,
+ "articles": 25,
+ "outgoing": [
+  {
+   "pcode": "G0340096",
+   "name": "土地稅法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "土地稅法第二十八條之一",
+     "target": "第28條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020001",
+   "name": "私立學校法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "私立學校法第十五條第一項",
+     "target": "第15條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "私立學校法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "私立學校法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "私立學校法第四十三條第二項",
+     "target": "第43條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "私立學校法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "私立學校法第七十三條",
+     "target": "第73條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "私立學校法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "私立學校法第七十四條",
+     "target": "第74條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020040",
+   "name": "教師法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "教師法第二十七條第一項",
+     "target": "第27條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

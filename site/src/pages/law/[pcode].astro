@@ -1,0 +1,64 @@
+---
+import IssueTable from "../../components/IssueTable.astro";
+import Layout from "../../layouts/Layout.astro";
+import { KINDS, latest, lawCodes, lawPage, lawUrl, refLabel } from "../../lib/data";
+
+export function getStaticPaths() {
+  return lawCodes.map((pcode) => ({ params: { pcode } }));
+}
+
+const law = lawPage(Astro.params.pcode!);
+const issues = latest.issues.filter((i) => i.pcode === law.pcode);
+const sections = [
+  { title: "引用其他法規", groups: law.outgoing, from: law.name },
+  { title: "被其他法規引用", groups: law.incoming, from: null },
+];
+---
+
+<Layout title={law.name}>
+  <p class="muted">
+    {law.pcode}・{law.articles} 條{law.repealed && "・已廢止"}・<a href={lawUrl(law.pcode)}>全國法規資料庫原文</a>
+  </p>
+
+  <h2>問題 {issues.length}</h2>
+  {issues.length > 0 && <IssueTable issues={issues} showLaw={false} />}
+
+  {
+    sections.map((s) => (
+      <>
+        <h2>
+          {s.title} {s.groups.length}
+        </h2>
+        {s.groups.map((g) => (
+          <details>
+            <summary>
+              <a href={`/law/${g.pcode}/`}>{g.name}</a> <span class="muted">{g.refs.length}</span>
+            </summary>
+            <table>
+              <tbody>
+                {g.refs.map((r) => (
+                  <tr>
+                    <td>{s.from ? r.article : `${g.name} ${r.article}`}</td>
+                    <td>{refLabel(r.ref_text)}</td>
+                    <td class="muted">{KINDS[r.kind]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </details>
+        ))}
+      </>
+    ))
+  }
+</Layout>
+
+<style>
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 0.3rem 0;
+  }
+  details table {
+    margin: 0.3rem 0 0.6rem 1rem;
+    width: calc(100% - 1rem);
+  }
+</style>

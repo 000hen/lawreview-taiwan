@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000077",
+ "name": "交通部高雄港務局各地辦事處組織通則",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "K0000074",
+   "name": "交通部高雄港務局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部高雄港務局組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

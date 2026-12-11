@@ -1,0 +1,63 @@
+{
+ "pcode": "I0000003",
+ "name": "法務部調查局組織法",
+ "repealed": false,
+ "articles": 16,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十條",
+     "target": "第230條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十一條",
+     "target": "第231條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0000001",
+   "name": "法務部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "法務部組織法第五條",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,243 @@
+{
+ "pcode": "J0030147",
+ "name": "無人載具科技創新實驗條例",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "K0040001",
+   "name": "公路法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "公路法第六十三條第一項",
+     "target": "第63條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "公路法第七十七條第一項",
+     "target": "第77條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "公路法第七十七條之三",
+     "target": "第77條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "K0040012",
+   "name": "道路交通管理處罰條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第十六條第一項",
+     "target": "第16條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第十九條",
+     "target": "第19條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第二十一條之一",
+     "target": "第21條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第三十一條之一第一項",
+     "target": "第31條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第三十二條之一",
+     "target": "第32條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第六十九條之一",
+     "target": "第69條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第七十二條",
+     "target": "第72條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "道路交通管理處罰條例第七十三條第一項第六款",
+     "target": "第73條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060001",
+   "name": "電信法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "電信法第六十五條第一項第八款",
+     "target": "第65條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0070004",
+   "name": "船舶法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十一條第二項",
+     "target": "第91條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十二條",
+     "target": "第92條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十三條",
+     "target": "第93條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十五條",
+     "target": "第95條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十七條",
+     "target": "第97條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船舶法第九十八條",
+     "target": "第98條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0070042",
+   "name": "船員法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船員法第八十四條第一項第一款",
+     "target": "第84條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "船員法第七十條之一第一項",
+     "target": "第70條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "K0090001",
+   "name": "民用航空法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百零八條",
+     "target": "第108條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百十條第一項",
+     "target": "第110條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百十八條之一至第一百十八條之三",
+     "target": "第118條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百十八條之一至第一百十八條之三",
+     "target": "第118條之3"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百十九條之一",
+     "target": "第119條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民用航空法第一百十條第一項",
+     "target": "第110條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

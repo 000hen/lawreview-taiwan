@@ -1,0 +1,45 @@
+{
+ "pcode": "H0060031",
+ "name": "國立高級中等學校校務基金設置條例",
+ "repealed": false,
+ "articles": 16,
+ "outgoing": [
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條第二項",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

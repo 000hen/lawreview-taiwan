@@ -1,0 +1,406 @@
+{
+ "pcode": "C0000007",
+ "name": "貪污治罪條例",
+ "repealed": false,
+ "articles": 22,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條第一項",
+     "target": "第121條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十二條第一項",
+     "target": "第122條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十三條至第一百二十五條",
+     "target": "第123條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十三條至第一百二十五條",
+     "target": "第125條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十七條第一項",
+     "target": "第127條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十八條至第一百三十條",
+     "target": "第128條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十八條至第一百三十條",
+     "target": "第130條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條第一項",
+     "target": "第131條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十二條第一項",
+     "target": "第132條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十三條",
+     "target": "第133條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條第二項",
+     "target": "第231條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一第三項",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十條",
+     "target": "第270條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一第五項",
+     "target": "第296條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000006",
+   "name": "懲治走私條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "懲治走私條例第十條第一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000008",
+   "name": "毒品危害防制條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000013",
+   "name": "組織犯罪防制條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080177",
+   "name": "人口販運防制法",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030001",
+   "name": "藥事法",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "藥事法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010006",
+   "name": "中華民國六十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010007",
+   "name": "中華民國六十四年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010017",
+   "name": "中華民國七十七年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第七條",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010018",
+   "name": "中華民國八十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第六條",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0110024",
+   "name": "國防產業發展條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條第一項第五款",
+     "target": "第4條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第五條第一項第三款",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020021",
+   "name": "醫療法",
+   "refs": [
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第六條之一",
+     "target": "第4條"
+    },
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第六條之一",
+     "target": "第6條之1"
+    },
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十一條",
+     "target": "第11條"
+    }
+   ]
+  }
+ ]
+}

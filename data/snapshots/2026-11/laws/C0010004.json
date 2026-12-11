@@ -1,0 +1,58 @@
+{
+ "pcode": "C0010004",
+ "name": "海上捕獲法庭審判條例",
+ "repealed": false,
+ "articles": 41,
+ "outgoing": [
+  {
+   "pcode": "A0010053",
+   "name": "法院組織法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "法院組織法第七十九條至第八十三條",
+     "target": "第79條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "法院組織法第七十九條至第八十三條",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120006",
+   "name": "海上捕獲條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "海上捕獲條例第三十四條",
+     "target": "第34條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "F0120006",
+   "name": "海上捕獲條例",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "海上捕獲法庭審判條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "海上捕獲法庭審判條例第十二條",
+     "target": "第12條"
+    }
+   ]
+  }
+ ]
+}

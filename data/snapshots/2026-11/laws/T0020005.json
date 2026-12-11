@@ -1,0 +1,27 @@
+{
+ "pcode": "T0020005",
+ "name": "決算法",
+ "repealed": false,
+ "articles": 33,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0010091",
+   "name": "行政院功能業務與組織調整條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "決算法第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "決算法第十一條",
+     "target": "第11條"
+    }
+   ]
+  }
+ ]
+}

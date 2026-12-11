@@ -1,0 +1,21 @@
+{
+ "pcode": "Q0000001",
+ "name": "行政院大陸委員會組織條例",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

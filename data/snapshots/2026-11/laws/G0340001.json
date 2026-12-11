@@ -1,0 +1,220 @@
+{
+ "pcode": "G0340001",
+ "name": "稅捐稽徵法",
+ "repealed": false,
+ "articles": 74,
+ "outgoing": [
+  {
+   "pcode": "A0030023",
+   "name": "行政執行法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條之一第一項",
+     "target": "第17條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "行政程序法第一百三十一條第三項至第一百三十四條",
+     "target": "第131條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "行政程序法第一百三十一條第三項至第一百三十四條",
+     "target": "第134條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十五條",
+     "target": "第242條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十五條",
+     "target": "第245條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020024",
+   "name": "信託法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "信託法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "信託法第七條",
+     "target": "第7條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030286",
+   "name": "政黨及其附隨組織不當取得財產處理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030335",
+   "name": "威權統治時期國家不法行為被害者權利回復條例",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第107條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340072",
+   "name": "遺產及贈與稅法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十二條第一款",
+     "target": "第22條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第十一條之一",
+     "target": "第11條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第42條之1",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第四十八條之一",
+     "target": "第48條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340091",
+   "name": "印花稅法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第四十一條第一項",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第四十三條第一項",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第149條之1",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十四條第三項",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第70條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第四十八條第二項",
+     "target": "第48條"
+    },
+    {
+     "article": "第70條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "pcode": "G0390002",
+ "name": "保險法",
+ "repealed": false,
+ "articles": 266,
+ "outgoing": [
+  {
+   "pcode": "A0030023",
+   "name": "行政執行法",
+   "refs": [
+    {
+     "article": "第149條之1",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第16條之1",
+     "kind": "external",
+     "ref_text": "民法第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第168條之4",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340001",
+   "name": "稅捐稽徵法",
+   "refs": [
+    {
+     "article": "第149條之1",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十四條第三項",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第149條之11",
+     "kind": "external",
+     "ref_text": "所得稅法第七十五條第一項",
+     "target": "第75條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340072",
+   "name": "遺產及贈與稅法",
+   "refs": [
+    {
+     "article": "第107條",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第107條之1",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第136條",
+     "kind": "external",
+     "ref_text": "證券交易法第十四條之二至第十四條之五",
+     "target": "第14條之2"
+    },
+    {
+     "article": "第136條",
+     "kind": "external",
+     "ref_text": "證券交易法第十四條之二至第十四條之五",
+     "target": "第14條之5"
+    },
+    {
+     "article": "第146條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020024",
+   "name": "信託法",
+   "refs": [
+    {
+     "article": "第138條之2",
+     "kind": "external",
+     "ref_text": "信託法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0050021",
+   "name": "個人資料保護法",
+   "refs": [
+    {
+     "article": "第177條之1",
+     "kind": "external",
+     "ref_text": "個人資料保護法第九條第一項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第139條之2",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第139條之2",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第139條之2",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第139條之2",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第146條之7",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第146條之7",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第146條之7",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第146條之7",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第148條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第148條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第148條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第148條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第149條之4",
+     "kind": "external",
+     "ref_text": "公司法第三百三十五條",
+     "target": "第335條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "公司法第一百八十五條至第一百八十七條",
+     "target": "第185條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "公司法第一百八十五條至第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "公司法第三百十六條第四項",
+     "target": "第316條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0150002",
+   "name": "公平交易法",
+   "refs": [
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "公平交易法第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0120014",
+   "name": "災害防救法",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之二",
+     "target": "第146條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380254",
+   "name": "金融科技發展與創新實驗條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條",
+     "target": "第167條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條之一",
+     "target": "第167條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "K0050011",
+   "name": "簡易人壽保險法",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第一款",
+     "target": "第146條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一至第一百四十六條之四",
+     "target": "第146條之1"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一至第一百四十六條之四",
+     "target": "第146條之4"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之七",
+     "target": "第146條之7"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之八",
+     "target": "第146條之8"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十七條",
+     "target": "第137條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十七條之一",
+     "target": "第137條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十八條之一",
+     "target": "第138條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十九條",
+     "target": "第139條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十一條",
+     "target": "第141條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十五條",
+     "target": "第145條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第四款",
+     "target": "第146條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之五",
+     "target": "第146條之5"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之六",
+     "target": "第146條之6"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十七條",
+     "target": "第147條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條第二項",
+     "target": "第149條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條之一至第一百六十二條",
+     "target": "第149條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條之一至第一百六十二條",
+     "target": "第162條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十六條",
+     "target": "第166條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條",
+     "target": "第167條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十八條至第一百七十四條",
+     "target": "第168條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十八條至第一百七十四條",
+     "target": "第174條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百七十七條",
+     "target": "第177條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十三條之四第一項",
+     "target": "第143條之4"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十八條第一項",
+     "target": "第138條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第一款",
+     "target": "第146條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一",
+     "target": "第146條之1"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之二",
+     "target": "第146條之2"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之三第一項",
+     "target": "第146條之3"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之四",
+     "target": "第146條之4"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之七",
+     "target": "第146條之7"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十三條第二項",
+     "target": "第163條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之三第三項",
+     "target": "第146條之3"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之八第一項",
+     "target": "第146條之8"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條",
+     "target": "第148條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條第四項",
+     "target": "第148條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條之二第一項",
+     "target": "第148條之2"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條之二第二項",
+     "target": "第148條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "K0070001",
+   "name": "航業法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十二條第一款",
+     "target": "第132條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十五條",
+     "target": "第135條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百零五條",
+     "target": "第105條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百零七條",
+     "target": "第107條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050001",
+   "name": "漁業法",
+   "refs": [
+    {
+     "article": "第41條之2",
+     "kind": "external",
+     "ref_text": "保險法第一百三十五條",
+     "target": "第135條"
+    },
+    {
+     "article": "第41條之2",
+     "kind": "external",
+     "ref_text": "保險法第一百零五條",
+     "target": "第105條"
+    },
+    {
+     "article": "第41條之2",
+     "kind": "external",
+     "ref_text": "保險法第一百零七條",
+     "target": "第107條"
+    }
+   ]
+  }
+ ]
+}

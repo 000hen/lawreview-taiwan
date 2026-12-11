@@ -1,0 +1,69 @@
+{
+ "pcode": "K0000001",
+ "name": "交通部組織法",
+ "repealed": false,
+ "articles": 7,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "K0000019",
+   "name": "交通部民用航空局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000025",
+   "name": "交通部中央氣象局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000033",
+   "name": "交通部運輸研究所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000058",
+   "name": "交通部公路總局組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000106",
+   "name": "交通部臺灣鐵路管理局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第二十六條之一",
+     "target": "第26條之1"
+    }
+   ]
+  }
+ ]
+}

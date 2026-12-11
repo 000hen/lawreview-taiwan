@@ -1,0 +1,33 @@
+{
+ "pcode": "A0030134",
+ "name": "檔案法",
+ "repealed": false,
+ "articles": 30,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "I0040001",
+   "name": "監獄行刑法",
+   "refs": [
+    {
+     "article": "第117條",
+     "kind": "external",
+     "ref_text": "檔案法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0060003",
+   "name": "國家機密保護法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "檔案法第二十二條",
+     "target": "第22條"
+    }
+   ]
+  }
+ ]
+}

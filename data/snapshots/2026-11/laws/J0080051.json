@@ -1,0 +1,58 @@
+{
+ "pcode": "J0080051",
+ "name": "有限合夥法",
+ "repealed": false,
+ "articles": 44,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "公司法第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第三百八十一條",
+     "target": "第381條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第三百八十二條",
+     "target": "第382條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第23條之1",
+     "kind": "external",
+     "ref_text": "有限合夥法第二十八條第二項",
+     "target": "第28條"
+    },
+    {
+     "article": "第23條之1",
+     "kind": "external",
+     "ref_text": "有限合夥法第二十八條第二項",
+     "target": "第28條"
+    },
+    {
+     "article": "第67條之2",
+     "kind": "external",
+     "ref_text": "有限合夥法第二十八條第二項",
+     "target": "第28條"
+    }
+   ]
+  }
+ ]
+}

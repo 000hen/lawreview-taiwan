@@ -1,0 +1,27 @@
+{
+ "pcode": "J0080009",
+ "name": "商業會計法",
+ "repealed": false,
+ "articles": 87,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "商業會計法第七十一條",
+     "target": "第71條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "商業會計法第七十二條",
+     "target": "第72條"
+    }
+   ]
+  }
+ ]
+}

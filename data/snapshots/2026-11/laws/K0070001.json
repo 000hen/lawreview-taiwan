@@ -1,0 +1,39 @@
+{
+ "pcode": "K0070001",
+ "name": "航業法",
+ "repealed": false,
+ "articles": 65,
+ "outgoing": [
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十二條第一款",
+     "target": "第132條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十五條",
+     "target": "第135條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百零五條",
+     "target": "第105條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "保險法第一百零七條",
+     "target": "第107條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

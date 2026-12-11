@@ -1,0 +1,46 @@
+{
+ "pcode": "J0000087",
+ "name": "經濟部能源局組織條例",
+ "repealed": false,
+ "articles": 14,
+ "outgoing": [
+  {
+   "pcode": "J0000001",
+   "name": "經濟部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0000093",
+   "name": "經濟部能源署組織法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "經濟部能源局組織條例第十一條",
+     "target": "第11條"
+    }
+   ]
+  }
+ ]
+}

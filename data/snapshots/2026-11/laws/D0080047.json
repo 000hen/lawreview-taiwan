@@ -1,0 +1,706 @@
+{
+ "pcode": "D0080047",
+ "name": "槍砲彈藥刀械管制條例",
+ "repealed": false,
+ "articles": 34,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二第一項",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條",
+     "target": "第186條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第一項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一第二項",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第三項",
+     "target": "第271條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條",
+     "target": "第272條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十三條",
+     "target": "第273條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十四條",
+     "target": "第274條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十五條",
+     "target": "第275條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第一項",
+     "target": "第277條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十九條",
+     "target": "第279條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百八十一條",
+     "target": "第281條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百八十二條",
+     "target": "第282條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條",
+     "target": "第298條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條第一項",
+     "target": "第302條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零三條",
+     "target": "第303條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第一項",
+     "target": "第325條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第五項",
+     "target": "第328條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第四項",
+     "target": "第347條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000006",
+   "name": "懲治走私條例",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "懲治走私條例第二條",
+     "target": "第2條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "懲治走私條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "懲治走私條例第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000008",
+   "name": "毒品危害防制條例",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條第五項",
+     "target": "第4條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第五條第四項",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第七條第二項",
+     "target": "第7條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000013",
+   "name": "組織犯罪防制條例",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0040001",
+   "name": "森林法",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "森林法第五十一條第二項",
+     "target": "第51條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "森林法第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "森林法第五十三條第二項",
+     "target": "第53條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "森林法第五十四條",
+     "target": "第54條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0120001",
+   "name": "野生動物保育法",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "野生動物保育法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "野生動物保育法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "野生動物保育法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "野生動物保育法第四十一條",
+     "target": "第41條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第四項",
+     "target": "第8條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十一條第四項",
+     "target": "第11條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條第二項",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第九條之一",
+     "target": "第9條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條之一",
+     "target": "第13條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010017",
+   "name": "中華民國七十七年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條第三項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010018",
+   "name": "中華民國八十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020053",
+   "name": "總統副總統選舉罷免法（新 84.08.09 制定）",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050217",
+   "name": "兒童托育服務法",
+   "refs": [
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060125",
+   "name": "租賃住宅市場發展及管理條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080186",
+   "name": "去氧核醣核酸採樣條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0030047",
+   "name": "資恐防制法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第一項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0040012",
+   "name": "道路交通管理處罰條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ]
+}

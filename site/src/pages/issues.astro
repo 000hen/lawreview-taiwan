@@ -1,0 +1,86 @@
+---
+import IssueTable from "../components/IssueTable.astro";
+import Layout from "../layouts/Layout.astro";
+import { KINDS, REASONS, STATUSES, latest } from "../lib/data";
+
+const filters = [
+  { name: "reason", label: "原因", options: REASONS },
+  { name: "kind", label: "種類", options: KINDS },
+  { name: "status", label: "狀態", options: STATUSES },
+];
+---
+
+<Layout title="問題清單">
+  <form id="filters">
+    {
+      filters.map((f) => (
+        <label>
+          {f.label}
+          <select name={f.name}>
+            <option value="">全部</option>
+            {Object.entries(f.options).map(([value, label]) => (
+              <option value={value}>{label}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }
+    <label>法規 <input name="law" type="search" /></label>
+    <output id="count">{latest.issues.length} 筆</output>
+  </form>
+  <IssueTable issues={latest.issues} />
+</Layout>
+
+<script>
+  const form = document.getElementById("filters") as HTMLFormElement;
+  const count = document.getElementById("count")!;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>("tbody tr")];
+
+  function apply() {
+    const data = new FormData(form);
+    const law = String(data.get("law") ?? "").trim();
+    let shown = 0;
+    for (const row of rows) {
+      const match =
+        ["reason", "kind", "status"].every((key) => !data.get(key) || row.dataset[key] === data.get(key)) &&
+        (!law || row.dataset.law!.includes(law));
+      row.hidden = !match;
+      shown += Number(match);
+    }
+    count.textContent = `${shown} 筆`;
+    const params = new URLSearchParams([...data].filter(([, v]) => v) as [string, string][]);
+    history.replaceState(null, "", params.size ? `?${params}` : location.pathname);
+  }
+
+  for (const [key, value] of new URLSearchParams(location.search)) {
+    const field = form.elements.namedItem(key) as HTMLInputElement | HTMLSelectElement | null;
+    if (field) field.value = value;
+  }
+  form.addEventListener("input", apply);
+  form.addEventListener("submit", (e) => e.preventDefault());
+  apply();
+</script>
+
+<style>
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  label {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+  }
+  select,
+  input {
+    font: inherit;
+    padding: 0.2rem 0.4rem;
+  }
+  output {
+    margin-left: auto;
+    color: var(--muted);
+  }
+</style>

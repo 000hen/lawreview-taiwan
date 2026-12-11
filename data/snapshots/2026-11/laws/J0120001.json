@@ -1,0 +1,214 @@
+{
+ "pcode": "J0120001",
+ "name": "國營事業管理法",
+ "repealed": false,
+ "articles": 40,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公司法第二百四十七條",
+     "target": "第247條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公司法第二百四十九條第二款",
+     "target": "第249條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公司法第二百五十條第二款",
+     "target": "第250條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0080001",
+   "name": "商港法",
+   "refs": [
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十八條至第二十二條",
+     "target": "第18條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十八條至第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第二十四條至第二十九條",
+     "target": "第24條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第二十四條至第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十四條至第四十條",
+     "target": "第34條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十四條至第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十一條至第六十四條",
+     "target": "第61條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十一條至第六十四條",
+     "target": "第64條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十五條第一款",
+     "target": "第65條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十六條第一項第二款",
+     "target": "第66條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十七條第一款",
+     "target": "第67條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第七十一條",
+     "target": "第71條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020038",
+   "name": "公務員服務法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "公務員服務法第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "H0170001",
+   "name": "文化資產保存法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國營事業管理法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0070012",
+   "name": "公益揭弊者保護法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國營事業管理法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "pcode": "P0040012",
+ "name": "國家電影及視聽文化中心設置條例",
+ "repealed": false,
+ "articles": 33,
+ "outgoing": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "政府採購法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "政府採購法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020030",
+   "name": "財團法人法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "財團法人法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0070008",
+   "name": "公職人員利益衝突迴避法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公職人員利益衝突迴避法第十四條第一項",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

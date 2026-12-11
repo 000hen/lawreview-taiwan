@@ -1,0 +1,1251 @@
+{
+ "pcode": "T0020001",
+ "name": "預算法",
+ "repealed": false,
+ "articles": 101,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0010091",
+   "name": "行政院功能業務與組織調整條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010100",
+   "name": "少年及家事法院組織法",
+   "refs": [
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010102",
+   "name": "行政法人法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010123",
+   "name": "國家資通安全研究院設置條例",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030293",
+   "name": "前瞻基礎建設特別條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030358",
+   "name": "丹娜絲颱風及七二八豪雨災後復原重建特別條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030359",
+   "name": "花蓮馬太鞍溪堰塞湖災後重建特別條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0000283",
+   "name": "國家海洋科技營運中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020096",
+   "name": "行政區劃程序法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060009",
+   "name": "平均地權條例",
+   "refs": [
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070008",
+   "name": "都市更新條例",
+   "refs": [
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070062",
+   "name": "促進民間參與公共建設法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070249",
+   "name": "都市危險及老舊建築物加速重建條例",
+   "refs": [
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070266",
+   "name": "國家住宅及都市更新中心設置條例",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0120014",
+   "name": "災害防救法",
+   "refs": [
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0140020",
+   "name": "財團法人客家公共傳播基金會設置條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "E0000012",
+   "name": "國際合作發展基金會設置條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0000083",
+   "name": "國家中山科學研究院設置條例",
+   "refs": [
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第八十八條",
+     "target": "第88條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0020007",
+   "name": "保衛國家安全及強化不對稱戰力計畫採購特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0090027",
+   "name": "新式戰機採購特別條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0090035",
+   "name": "海空戰力提升計畫採購特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0320026",
+   "name": "臺灣金融控股股份有限公司條例",
+   "refs": [
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "預算法第八十六條第一項",
+     "target": "第86條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0320034",
+   "name": "財政紀律法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340072",
+   "name": "遺產及贈與稅法",
+   "refs": [
+    {
+     "article": "第58條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340096",
+   "name": "土地稅法",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340102",
+   "name": "房屋稅條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360022",
+   "name": "中央政府建設公債及借款條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "預算法第七十五條",
+     "target": "第75條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第25條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第27條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380117",
+   "name": "行政院金融重建基金設置及管理條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第25條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第八十八條",
+     "target": "第88條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000138",
+   "name": "國家運動訓練中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000143",
+   "name": "國家災害防救科技中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000144",
+   "name": "國家表演藝術中心設置條例",
+   "refs": [
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000185",
+   "name": "國家運動科學中心設置條例",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000197",
+   "name": "國家運動產業發展中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030025",
+   "name": "國立大學校院校務基金設置條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0060031",
+   "name": "國立高級中等學校校務基金設置條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0060043",
+   "name": "高級中等教育法",
+   "refs": [
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "預算法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0080027",
+   "name": "特殊教育法",
+   "refs": [
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "預算法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0080100",
+   "name": "教育部所屬機構作業基金設置條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150032",
+   "name": "學校法人及其所屬私立學校教職員退休撫卹離職資遣條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0160083",
+   "name": "國家太空中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170142",
+   "name": "文化內容策進院設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0000024",
+   "name": "法務部矯正署組織法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0000032",
+   "name": "法務部廉政署組織法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000100",
+   "name": "國家原子能科技研究院設置條例",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0050001",
+   "name": "科技產業園區設置管理條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080065",
+   "name": "因應國際情勢強化經濟社會及民生國安韌性特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0120044",
+   "name": "公營事業移轉民營條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條第一項",
+     "target": "第86條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條第一項",
+     "target": "第86條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000138",
+   "name": "國營國際機場園區股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "預算法第八十五條第一項第三款",
+     "target": "第85條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060001",
+   "name": "電信法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "預算法第九十四條",
+     "target": "第94條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060111",
+   "name": "電信管理法",
+   "refs": [
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "預算法第九十四條",
+     "target": "第94條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "預算法第九十四條",
+     "target": "第94條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000026",
+   "name": "衛生福利部中央健康保險署組織法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000100",
+   "name": "國家醫療科技評估中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000101",
+   "name": "國家中醫研究院設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0040012",
+   "name": "國家電影及視聽文化中心設置條例",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050025",
+   "name": "公共電視法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050030",
+   "name": "無線電視事業公股處理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "G0400163",
+ "name": "虛擬資產服務法",
+ "repealed": false,
+ "articles": 56,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

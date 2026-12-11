@@ -1,0 +1,130 @@
+---
+import { latest } from "../lib/data";
+
+const { title } = Astro.props;
+const nav = [
+  ["/", "本月差異"],
+  ["/issues/", "問題清單"],
+  ["/about/", "關於"],
+];
+---
+
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · 法規引用檢查</title>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">法規引用檢查</a>
+      <nav>
+        {nav.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{label}</a>)}
+      </nav>
+    </header>
+    <main>
+      <h1>{title}</h1>
+      <slot />
+    </main>
+    <footer>
+      資料日期 {latest.source_date}・來源：<a href="https://law.moj.gov.tw/">全國法規資料庫（法務部）</a>・非法律意見
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg: #fafaf8;
+    --fg: #1d2125;
+    --muted: #5f6870;
+    --line: #dcdfe2;
+    --accent: #1f5f8b;
+    --missing: #b3261e;
+    --deleted: #8a5a00;
+    --pending: #5b4b9a;
+    --unparsed: #5f6870;
+    color-scheme: light;
+    font-family: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+  }
+  body {
+    margin: 0 auto;
+    max-width: 72rem;
+    padding: 0 1.25rem;
+    line-height: 1.6;
+  }
+  header {
+    display: flex;
+    gap: 2rem;
+    align-items: baseline;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  header nav {
+    display: flex;
+    gap: 1.25rem;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .brand {
+    color: var(--fg);
+    font-weight: 700;
+  }
+  nav a[aria-current="page"] {
+    color: var(--fg);
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 1.5rem;
+    margin: 1.5rem 0 1rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2rem 0 0.5rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  th,
+  td {
+    text-align: left;
+    padding: 0.4rem 0.6rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .reason-target_missing { color: var(--missing); }
+  .reason-target_deleted { color: var(--deleted); }
+  .reason-not_in_force { color: var(--pending); }
+  .reason-unparsed { color: var(--unparsed); }
+  .status {
+    font-size: 0.8rem;
+    padding: 0.05rem 0.45rem;
+    border: 1px solid var(--line);
+    border-radius: 0.25rem;
+    white-space: nowrap;
+  }
+  .status-false_positive { color: var(--muted); text-decoration: line-through; }
+  .status-confirmed { border-color: var(--missing); color: var(--missing); }
+  .status-reported { border-color: var(--accent); color: var(--accent); }
+  .muted { color: var(--muted); }
+  footer {
+    margin: 3rem 0 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>

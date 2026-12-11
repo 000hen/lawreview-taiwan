@@ -1,0 +1,27 @@
+{
+ "pcode": "D0060089",
+ "name": "地籍清理條例",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "土地法第三十四條之二",
+     "target": "第34條之2"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

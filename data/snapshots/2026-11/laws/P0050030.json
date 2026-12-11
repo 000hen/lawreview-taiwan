@@ -1,0 +1,117 @@
+{
+ "pcode": "P0050030",
+ "name": "無線電視事業公股處理條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第四百十三條",
+     "target": "第413條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百六十七條第一項",
+     "target": "第167條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百六十七條第二項",
+     "target": "第167條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百八十七條第二項",
+     "target": "第187條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百八十八條第二項",
+     "target": "第188條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050001",
+   "name": "廣播電視法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "廣播電視法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "廣播電視法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "廣播電視法第五條",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050025",
+   "name": "公共電視法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公共電視法第十四條第三款",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

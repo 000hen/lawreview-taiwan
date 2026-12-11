@@ -1,0 +1,21 @@
+{
+ "pcode": "E0000012",
+ "name": "國際合作發展基金會設置條例",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,52 @@
+{
+ "pcode": "J0070001",
+ "name": "商標法",
+ "repealed": false,
+ "articles": 113,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "商標法第九十五條",
+     "target": "第95條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "商標法第九十六條",
+     "target": "第96條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070004",
+   "name": "商標審查官資格條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "商標法第三十九條",
+     "target": "第39條"
+    }
+   ]
+  }
+ ]
+}

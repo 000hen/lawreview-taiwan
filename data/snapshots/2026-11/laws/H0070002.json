@@ -1,0 +1,21 @@
+{
+ "pcode": "H0070002",
+ "name": "強迫入學條例",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "H0070001",
+   "name": "國民教育法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "國民教育法第二條第二項",
+     "target": "第2條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

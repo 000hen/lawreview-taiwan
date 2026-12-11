@@ -1,0 +1,57 @@
+{
+ "pcode": "S0020049",
+ "name": "司法人員人事條例",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030243",
+   "name": "法官法",
+   "refs": [
+    {
+     "article": "第100條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第四十條第一項",
+     "target": "第40條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010010",
+   "name": "公證法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第二十三條第一項",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0000034",
+   "name": "法務部行政執行署組織法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第十九條",
+     "target": "第19條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第二十六條第一項",
+     "target": "第26條"
+    }
+   ]
+  }
+ ]
+}

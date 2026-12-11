@@ -1,0 +1,33 @@
+{
+ "pcode": "D0130006",
+ "name": "原住民族工作權保障法",
+ "repealed": false,
+ "articles": 26,
+ "outgoing": [
+  {
+   "pcode": "D0050112",
+   "name": "合作社法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "合作社法第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0020007",
+   "name": "勞資爭議處理法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "勞資爭議處理法第三十條",
+     "target": "第30條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

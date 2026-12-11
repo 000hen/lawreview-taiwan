@@ -1,0 +1,82 @@
+{
+ "pcode": "N0050021",
+ "name": "就業保險法",
+ "repealed": false,
+ "articles": 47,
+ "outgoing": [
+  {
+   "pcode": "N0030001",
+   "name": "勞動基準法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "勞動基準法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0050001",
+   "name": "勞工保險條例",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第二條第一款",
+     "target": "第2條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第十三條第二項",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030295",
+   "name": "外國專業人才延攬及僱用法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "就業保險法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "就業保險法第十九條之一第二項",
+     "target": "第19條之1"
+    }
+   ]
+  }
+ ]
+}

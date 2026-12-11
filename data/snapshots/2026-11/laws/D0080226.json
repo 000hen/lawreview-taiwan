@@ -1,0 +1,136 @@
+{
+ "pcode": "D0080226",
+ "name": "詐欺犯罪危害防制條例",
+ "repealed": false,
+ "articles": 58,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四第一項第二款",
+     "target": "第339條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百八十四條之一第一項",
+     "target": "第284條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "銀行法第四十七條之三",
+     "target": "第47條之3"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "銀行法第四十七條之三",
+     "target": "第47條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第五條第四項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060111",
+   "name": "電信管理法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "電信管理法第三條第一項第一款",
+     "target": "第3條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "詐欺犯罪危害防制條例第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "詐欺犯罪危害防制條例第四十四條",
+     "target": "第44條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "詐欺犯罪危害防制條例第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "詐欺犯罪危害防制條例第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "詐欺犯罪危害防制條例第四十四條",
+     "target": "第44條"
+    }
+   ]
+  }
+ ]
+}

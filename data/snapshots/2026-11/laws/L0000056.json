@@ -1,0 +1,21 @@
+{
+ "pcode": "L0000056",
+ "name": "衛生福利部疾病管制署組織法",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "L0000024",
+   "name": "行政院衛生署疾病管制局組織條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "行政院衛生署疾病管制局組織條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

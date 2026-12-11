@@ -1,0 +1,27 @@
+{
+ "pcode": "I0000024",
+ "name": "法務部矯正署組織法",
+ "repealed": false,
+ "articles": 9,
+ "outgoing": [
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

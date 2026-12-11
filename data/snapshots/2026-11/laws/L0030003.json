@@ -1,0 +1,27 @@
+{
+ "pcode": "L0030003",
+ "name": "罕見疾病防治及藥物法",
+ "repealed": false,
+ "articles": 40,
+ "outgoing": [
+  {
+   "pcode": "L0030001",
+   "name": "藥事法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條",
+     "target": "第82條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條",
+     "target": "第83條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,142 @@
+{
+ "pcode": "G0380117",
+ "name": "行政院金融重建基金設置及管理條例",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "加值型及非加值型營業稅法第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "銀行法第七十二條之一",
+     "target": "第72條之1"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條第一項",
+     "target": "第62條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "銀行法第六十四條",
+     "target": "第64條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "存款保險條例第十五條第一項",
+     "target": "第15條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "存款保險條例第十七條第二項",
+     "target": "第17條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "存款保險條例第十五條之一",
+     "target": "第15條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380098",
+   "name": "金融機構合併法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第25條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條至第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第八十八條",
+     "target": "第88條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "行政院金融重建基金設置及管理條例第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0070013",
+   "name": "農業金融法",
+   "refs": [
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "行政院金融重建基金設置及管理條例第十條",
+     "target": "第10條"
+    }
+   ]
+  }
+ ]
+}

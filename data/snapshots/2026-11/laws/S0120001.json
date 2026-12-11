@@ -1,0 +1,52 @@
+{
+ "pcode": "S0120001",
+ "name": "公務人員保障法",
+ "repealed": false,
+ "articles": 111,
+ "outgoing": [
+  {
+   "pcode": "A0030154",
+   "name": "行政訴訟法",
+   "refs": [
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第六十七條至第六十九條",
+     "target": "第67條"
+    },
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第六十七條至第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第七十一條至第八十三條",
+     "target": "第71條"
+    },
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第七十一條至第八十三條",
+     "target": "第83條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0120001",
+   "name": "消防法",
+   "refs": [
+    {
+     "article": "第25條之3",
+     "kind": "external",
+     "ref_text": "公務人員保障法第十九條",
+     "target": "第19條"
+    }
+   ]
+  }
+ ]
+}

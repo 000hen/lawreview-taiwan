@@ -1,0 +1,46 @@
+{
+ "pcode": "F0120018",
+ "name": "戒嚴時期不當叛亂暨匪諜審判案件補償條例",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條第一款",
+     "target": "第1138條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030335",
+   "name": "威權統治時期國家不法行為被害者權利回復條例",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償條例第六條第二款",
+     "target": "第6條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償條例第六條第四款",
+     "target": "第6條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償條例第六條第四款",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

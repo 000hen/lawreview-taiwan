@@ -1,0 +1,532 @@
+{
+ "pcode": "A0000002",
+ "name": "中華民國憲法增修條文",
+ "repealed": false,
+ "articles": 12,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第一百七十四條",
+     "target": "第174條"
+    },
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第二十五條至第三十四條",
+     "target": "第25條"
+    },
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第二十五條至第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第一百三十五條",
+     "target": "第135條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法第四十七條",
+     "target": "第47條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "憲法第五十五條",
+     "target": "第55條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "憲法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第六十四條",
+     "target": "第64條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第六十五條",
+     "target": "第65條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第九十條",
+     "target": "第90條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第一百條",
+     "target": "第100條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "憲法第七十九條",
+     "target": "第79條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "憲法第八十一條",
+     "target": "第81條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "憲法第七十八條",
+     "target": "第78條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "憲法第八十三條",
+     "target": "第83條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "憲法第八十四條",
+     "target": "第84條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "憲法第八十五條",
+     "target": "第85條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十條",
+     "target": "第90條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十四條",
+     "target": "第94條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十一條至第九十三條",
+     "target": "第91條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十一條至第九十三條",
+     "target": "第93條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十八條",
+     "target": "第98條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十五條",
+     "target": "第95條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第九十七條第二項",
+     "target": "第97條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第一百零一條",
+     "target": "第101條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第一百零二條",
+     "target": "第102條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法第一百零八條第一項第一款",
+     "target": "第108條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法第一百零九條",
+     "target": "第109條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法第一百十二條至第一百十五條",
+     "target": "第112條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法第一百十二條至第一百十五條",
+     "target": "第115條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法第一百二十二條",
+     "target": "第122條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "憲法第一百六十四條",
+     "target": "第164條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "憲法第一百七十四條",
+     "target": "第174條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010001",
+   "name": "國民大會組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法增修條文第一條第四項",
+     "target": "第1條"
+    },
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法增修條文第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010021",
+   "name": "國家安全會議組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法增修條文第二條第四項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010022",
+   "name": "國家安全局組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法增修條文第二條",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010044",
+   "name": "立法院組織法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十二條",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010063",
+   "name": "考試院組織法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0020002",
+   "name": "國民大會同意權行使法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十四條第二項",
+     "target": "第14條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十五條第二項",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0020058",
+   "name": "立法院職權行使法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第二條第三項",
+     "target": "第2條"
+    },
+    {
+     "article": "第15條之1",
+     "kind": "external",
+     "ref_text": "中華民國憲法增修條文第四條第三項",
+     "target": "第4條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第一款",
+     "target": "第3條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第一款",
+     "target": "第3條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第六條第二項",
+     "target": "第6條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第七條第二項",
+     "target": "第7條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第三款",
+     "target": "第3條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第七項",
+     "target": "第4條"
+    },
+    {
+     "article": "第44條之1",
+     "kind": "external",
+     "ref_text": "憲法增修條文第二條第九項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030159",
+   "name": "憲法訴訟法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "中華民國憲法增修條文第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第七項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法增修條文第九條第一項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020053",
+   "name": "總統副總統選舉罷免法（新 84.08.09 制定）",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法增修條文第二條第一項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020056",
+   "name": "國民大會職權行使法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法增修條文第一條",
+     "target": "第1條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020078",
+   "name": "政黨法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第五條第五項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130037",
+   "name": "原住民族語言發展法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十條第十一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130053",
+   "name": "平埔原住民族群身分法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020037",
+   "name": "原住民族教育法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第二條第四項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020018",
+   "name": "教育經費編列與管理法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十條第十項",
+     "target": "第10條"
+    }
+   ]
+  }
+ ]
+}

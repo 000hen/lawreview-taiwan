@@ -1,0 +1,142 @@
+{
+ "pcode": "D0050046",
+ "name": "身心障礙者權益保障法",
+ "repealed": false,
+ "articles": 121,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三十五條第一項",
+     "target": "第35條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第69條之1",
+     "kind": "external",
+     "ref_text": "加值型及非加值型營業稅法第十三條第一項",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030295",
+   "name": "外國專業人才延攬及僱用法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五十條",
+     "target": "第50條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五十條",
+     "target": "第50條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第五條",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070059",
+   "name": "高級中等以下教育階段非學校型態實驗教育實施條例",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第七十五條",
+     "target": "第75條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150049",
+   "name": "公立學校教職員退休資遣撫卹條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150056",
+   "name": "公立學校教職員個人專戶制退休資遣撫卹條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080034",
+   "name": "公務人員退休資遣撫卹法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080045",
+   "name": "公務人員個人專戶制退休資遣撫卹法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  }
+ ]
+}

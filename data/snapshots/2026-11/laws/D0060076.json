@@ -1,0 +1,21 @@
+{
+ "pcode": "D0060076",
+ "name": "不動產估價師法",
+ "repealed": false,
+ "articles": 49,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0380169",
+   "name": "不動產證券化條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "不動產估價師法第四十一條",
+     "target": "第41條"
+    }
+   ]
+  }
+ ]
+}

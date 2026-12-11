@@ -1,0 +1,33 @@
+{
+ "pcode": "D0130022",
+ "name": "財團法人原住民族文化事業基金會設置條例",
+ "repealed": false,
+ "articles": 25,
+ "outgoing": [
+  {
+   "pcode": "P0050001",
+   "name": "廣播電視法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "廣播電視法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050025",
+   "name": "公共電視法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "公共電視法第七條第二項",
+     "target": "第7條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

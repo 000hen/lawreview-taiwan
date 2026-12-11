@@ -1,0 +1,21 @@
+{
+ "pcode": "F0120009",
+ "name": "軍事審判法施行法",
+ "repealed": false,
+ "articles": 6,
+ "outgoing": [
+  {
+   "pcode": "F0070002",
+   "name": "戒嚴法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "戒嚴法第十條",
+     "target": "第10條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

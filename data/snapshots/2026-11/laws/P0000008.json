@@ -1,0 +1,51 @@
+{
+ "pcode": "P0000008",
+ "name": "國家通訊傳播委員會組織法",
+ "repealed": false,
+ "articles": 16,
+ "outgoing": [
+  {
+   "pcode": "P0010005",
+   "name": "通訊傳播基本法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "通訊傳播基本法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020009",
+   "name": "交通事業人員任用條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0030001",
+   "name": "公務人員俸給法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公務人員俸給法第十一條",
+     "target": "第11條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

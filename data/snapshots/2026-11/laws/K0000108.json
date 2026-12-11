@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000108",
+ "name": "交通部臺灣鐵路管理局各機廠組織通則",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "K0000106",
+   "name": "交通部臺灣鐵路管理局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部臺灣鐵路管理局組織條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,21 @@
+{
+ "pcode": "D0070222",
+ "name": "海岸管理法",
+ "repealed": false,
+ "articles": 46,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "海岸管理法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  }
+ ]
+}

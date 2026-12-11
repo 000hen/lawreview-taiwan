@@ -1,0 +1,33 @@
+{
+ "pcode": "A0010026",
+ "name": "國史館臺灣文獻館組織條例",
+ "repealed": false,
+ "articles": 11,
+ "outgoing": [
+  {
+   "pcode": "A0010017",
+   "name": "國史館組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "國史館組織條例第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

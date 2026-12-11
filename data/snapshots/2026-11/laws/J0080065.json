@@ -1,0 +1,69 @@
+{
+ "pcode": "J0080065",
+ "name": "因應國際情勢強化經濟社會及民生國安韌性特別條例",
+ "repealed": false,
+ "articles": 9,
+ "outgoing": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "政府採購法第十九條",
+     "target": "第19條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "政府採購法第二十二條第一項",
+     "target": "第22條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360033",
+   "name": "公共債務法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

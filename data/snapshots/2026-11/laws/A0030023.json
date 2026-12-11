@@ -1,0 +1,63 @@
+{
+ "pcode": "A0030023",
+ "name": "行政執行法",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0340001",
+   "name": "稅捐稽徵法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條之一第一項",
+     "target": "第17條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第62條之2",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "行政執行法第二十七條",
+     "target": "第27條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第149條之1",
+     "kind": "external",
+     "ref_text": "行政執行法第十七條",
+     "target": "第17條"
+    }
+   ]
+  }
+ ]
+}

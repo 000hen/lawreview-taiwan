@@ -1,0 +1,135 @@
+{
+ "pcode": "D0130003",
+ "name": "原住民族基本法",
+ "repealed": false,
+ "articles": 36,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "D0070230",
+   "name": "國土計畫法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130021",
+   "name": "原住民族傳統智慧創作保護條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130037",
+   "name": "原住民族語言發展法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第九條第三項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0020001",
+   "name": "礦業法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第83條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0020025",
+   "name": "土石採取法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第十九條第一項第三款",
+     "target": "第19條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0110001",
+   "name": "水利法",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第十九條第一項第四款",
+     "target": "第19條"
+    },
+    {
+     "article": "第83條之4",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第15條之5",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  }
+ ]
+}

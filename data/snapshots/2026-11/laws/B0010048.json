@@ -1,0 +1,190 @@
+{
+ "pcode": "B0010048",
+ "name": "家事事件法",
+ "repealed": false,
+ "articles": 200,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "民法第一千零六十七條第二項",
+     "target": "第1067條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條",
+     "target": "第1076條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條之一第一項",
+     "target": "第1076條之1"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條之二第三項",
+     "target": "第1076條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百零三條",
+     "target": "第303條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百六十八條",
+     "target": "第468條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百六十九條第一款",
+     "target": "第469條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百七十五條",
+     "target": "第475條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百七十六條",
+     "target": "第476條"
+    },
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百七十七條",
+     "target": "第377條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百四十八條",
+     "target": "第248條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百六十二條至第二百六十四條",
+     "target": "第262條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百六十二條至第二百六十四條",
+     "target": "第264條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百九十六條第二項",
+     "target": "第196條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百六十八條之二第二項",
+     "target": "第268條之2"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百七十六條",
+     "target": "第276條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十四條之一",
+     "target": "第444條之1"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十七條",
+     "target": "第447條"
+    },
+    {
+     "article": "第96條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百九十六條第一項第四款",
+     "target": "第496條"
+    },
+    {
+     "article": "第101條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百八十條第三項",
+     "target": "第380條"
+    },
+    {
+     "article": "第187條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之二十三第四項",
+     "target": "第77條之23"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010004",
+   "name": "強制執行法",
+   "refs": [
+    {
+     "article": "第193條",
+     "kind": "external",
+     "ref_text": "強制執行法第一百二十二條",
+     "target": "第122條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0120014",
+   "name": "災害防救法",
+   "refs": [
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "家事事件法第一百三十條第三項",
+     "target": "第130條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "家事事件法第一百五十六條第二項",
+     "target": "第156條"
+    }
+   ]
+  }
+ ]
+}

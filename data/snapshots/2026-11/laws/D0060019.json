@@ -1,0 +1,34 @@
+{
+ "pcode": "D0060019",
+ "name": "農地重劃條例",
+ "repealed": false,
+ "articles": 43,
+ "outgoing": [
+  {
+   "pcode": "D0060009",
+   "name": "平均地權條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十八條",
+     "target": "第58條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "M0020001",
+   "name": "農業發展條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "農地重劃條例第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ]
+}

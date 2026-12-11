@@ -1,0 +1,51 @@
+{
+ "pcode": "D0130001",
+ "name": "原住民身分法",
+ "repealed": false,
+ "articles": 12,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十九條第一項",
+     "target": "第1059條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十八條第一項",
+     "target": "第1078條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0030006",
+   "name": "戶籍法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "戶籍法第六十五條",
+     "target": "第65條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0030011",
+   "name": "姓名條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "姓名條例第一條第二項",
+     "target": "第1條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

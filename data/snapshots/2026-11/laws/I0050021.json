@@ -1,0 +1,63 @@
+{
+ "pcode": "I0050021",
+ "name": "個人資料保護法",
+ "repealed": false,
+ "articles": 66,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030320",
+   "name": "國民法官法",
+   "refs": [
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "個人資料保護法第二條第一款",
+     "target": "第2條"
+    },
+    {
+     "article": "第85條",
+     "kind": "external",
+     "ref_text": "個人資料保護法第二條第一款",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第177條之1",
+     "kind": "external",
+     "ref_text": "個人資料保護法第九條第一項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030106",
+   "name": "醫療器材管理法",
+   "refs": [
+    {
+     "article": "第81條",
+     "kind": "external",
+     "ref_text": "個人資料保護法第六條第一項第六款",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0060042",
+   "name": "全民健康保險資料管理條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "個人資料保護法第十七條",
+     "target": "第17條"
+    }
+   ]
+  }
+ ]
+}

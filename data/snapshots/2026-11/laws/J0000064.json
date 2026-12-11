@@ -1,0 +1,33 @@
+{
+ "pcode": "J0000064",
+ "name": "經濟部水利署各區水資源局組織通則",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [
+  {
+   "pcode": "J0000062",
+   "name": "經濟部水利署組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部水利署組織條例第十三條第一項",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

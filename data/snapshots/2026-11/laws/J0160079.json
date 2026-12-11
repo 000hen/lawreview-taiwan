@@ -1,0 +1,105 @@
+{
+ "pcode": "J0160079",
+ "name": "低放射性廢棄物最終處置設施場址設置條例",
+ "repealed": false,
+ "articles": 21,
+ "outgoing": [
+  {
+   "pcode": "D0020050",
+   "name": "公民投票法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公民投票法第二條",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "土地法第二百十九條第一項第一款",
+     "target": "第219條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060058",
+   "name": "土地徵收條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第九條第一項第一款",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "都市計畫法第二十七條",
+     "target": "第27條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070030",
+   "name": "區域計畫法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "區域計畫法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "O0090001",
+   "name": "環境影響評估法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "環境影響評估法第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "環境影響評估法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

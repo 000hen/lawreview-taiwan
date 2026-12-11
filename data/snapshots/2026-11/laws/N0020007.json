@@ -1,0 +1,148 @@
+{
+ "pcode": "N0020007",
+ "name": "勞資爭議處理法",
+ "repealed": false,
+ "articles": 67,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百二十九條",
+     "target": "第529條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0020001",
+   "name": "工會法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第一項第一款",
+     "target": "第35條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第一項",
+     "target": "第35條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條",
+     "target": "第35條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0020006",
+   "name": "團體協約法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "團體協約法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "團體協約法第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "B0010064",
+   "name": "勞動事件法",
+   "refs": [
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "勞資爭議處理法第五十條第四項",
+     "target": "第50條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130006",
+   "name": "原住民族工作權保障法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "勞資爭議處理法第三十條",
+     "target": "第30條"
+    }
+   ]
+  }
+ ]
+}

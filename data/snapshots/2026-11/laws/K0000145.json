@@ -1,0 +1,51 @@
+{
+ "pcode": "K0000145",
+ "name": "國營港務股份有限公司設置條例",
+ "repealed": false,
+ "articles": 22,
+ "outgoing": [
+  {
+   "pcode": "S0070001",
+   "name": "公教人員保險法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080001",
+   "name": "公務人員退休法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第十六條第二項",
+     "target": "第16條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

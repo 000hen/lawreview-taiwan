@@ -1,0 +1,826 @@
+{
+ "pcode": "M0070013",
+ "name": "農業金融法",
+ "repealed": false,
+ "articles": 63,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第37條之2",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第37條之2",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "銀行法第七十一條",
+     "target": "第71條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第五條至第八條之一",
+     "target": "第5條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第五條至第八條之一",
+     "target": "第8條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第十一條至第十六條",
+     "target": "第11條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第十一條至第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第二十五條之一",
+     "target": "第25條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第三十條至第四十三條",
+     "target": "第30條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第三十條至第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條第一項",
+     "target": "第44條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條之一",
+     "target": "第44條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條之二",
+     "target": "第44條之2"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十五條之一",
+     "target": "第45條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十五條之二",
+     "target": "第45條之2"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十七條之一",
+     "target": "第47條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第五十五條至第五十七條",
+     "target": "第55條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第五十五條至第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條之一至第六十二條之九",
+     "target": "第61條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條之一至第六十二條之九",
+     "target": "第62條之9"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第六十三條之一至第六十九條",
+     "target": "第63條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第六十三條之一至第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第七十二條之一",
+     "target": "第72條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第七十二條之二",
+     "target": "第72條之2"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第七十四條至第七十六條",
+     "target": "第74條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第七十四條至第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第五條至第八條之一",
+     "target": "第5條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第五條至第八條之一",
+     "target": "第8條之1"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第十二條至第十五條",
+     "target": "第12條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第十二條至第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條至第四十三條",
+     "target": "第32條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條至第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第四十五條之二",
+     "target": "第45條之2"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第五十五條至第五十七條",
+     "target": "第55條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第五十五條至第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條之一至第六十二條之四",
+     "target": "第61條之1"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條之一至第六十二條之四",
+     "target": "第62條之4"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條之九",
+     "target": "第62條之9"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第37條之2",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "銀行法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "銀行法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之二",
+     "target": "第33條之2"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條第一項",
+     "target": "第33條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條第二項",
+     "target": "第33條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條第一項",
+     "target": "第62條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "銀行法第三十五條之一",
+     "target": "第35條之1"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條之二第一項",
+     "target": "第44條之2"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "銀行法第六十四條第一項",
+     "target": "第64條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "銀行法第三十五條之一",
+     "target": "第35條之1"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第二十五條第一項",
+     "target": "第25條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第二十八條第一項",
+     "target": "第28條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之三",
+     "target": "第33條之3"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條之一",
+     "target": "第44條之1"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第四十四條之二第一項",
+     "target": "第44條之2"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第四十五條之一",
+     "target": "第45條之1"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之三",
+     "target": "第33條之3"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "銀行法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第七十四條之一",
+     "target": "第74條之1"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第三十七條第二項",
+     "target": "第37條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "存款保險條例第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380098",
+   "name": "金融機構合併法",
+   "refs": [
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十四條第二項",
+     "target": "第14條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "金融機構合併法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380117",
+   "name": "行政院金融重建基金設置及管理條例",
+   "refs": [
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "行政院金融重建基金設置及管理條例第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十八條",
+     "target": "第198條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公司法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十七條第三項",
+     "target": "第197條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "公司法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十八條",
+     "target": "第198條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "公司法第一百六十七條第一項",
+     "target": "第167條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "公司法第一百八十五條第一項",
+     "target": "第185條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "公司法第一百八十六條至第一百八十八條",
+     "target": "第186條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "公司法第一百八十六條至第一百八十八條",
+     "target": "第188條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050026",
+   "name": "漁會法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "漁會法第三十九條",
+     "target": "第39條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "漁會法第三十九條",
+     "target": "第39條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "漁會法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "漁會法第四十九條",
+     "target": "第49條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "漁會法第三十九條",
+     "target": "第39條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "漁會法第三十九條",
+     "target": "第39條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0090001",
+   "name": "農會法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "農會法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "農會法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "農會法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "農會法第四十六條",
+     "target": "第46條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "農會法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "農會法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "農業金融法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050026",
+   "name": "漁會法",
+   "refs": [
+    {
+     "article": "第14條之6",
+     "kind": "external",
+     "ref_text": "農業金融法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0090001",
+   "name": "農會法",
+   "refs": [
+    {
+     "article": "第11條之6",
+     "kind": "external",
+     "ref_text": "農業金融法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  }
+ ]
+}

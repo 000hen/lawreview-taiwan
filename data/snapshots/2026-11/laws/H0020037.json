@@ -1,0 +1,21 @@
+{
+ "pcode": "H0020037",
+ "name": "原住民族教育法",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十條",
+     "target": "第10條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

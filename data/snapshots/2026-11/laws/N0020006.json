@@ -1,0 +1,45 @@
+{
+ "pcode": "N0020006",
+ "name": "團體協約法",
+ "repealed": false,
+ "articles": 34,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "N0020007",
+   "name": "勞資爭議處理法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "團體協約法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "團體協約法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "團體協約法第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "H0060042",
+ "name": "高級中等學校建教合作實施及建教生權益保障法",
+ "repealed": false,
+ "articles": 39,
+ "outgoing": [
+  {
+   "pcode": "N0030001",
+   "name": "勞動基準法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第十款",
+     "target": "第46條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

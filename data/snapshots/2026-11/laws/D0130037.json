@@ -1,0 +1,46 @@
+{
+ "pcode": "D0130037",
+ "name": "原住民族語言發展法",
+ "repealed": false,
+ "articles": 30,
+ "outgoing": [
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十條第十一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130003",
+   "name": "原住民族基本法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第九條第三項",
+     "target": "第9條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0130039",
+   "name": "財團法人原住民族語言研究發展基金會設置條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "原住民族語言發展法第二十七條",
+     "target": "第27條"
+    }
+   ]
+  }
+ ]
+}

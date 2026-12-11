@@ -1,0 +1,21 @@
+{
+ "pcode": "M0000012",
+ "name": "行政院農業委員會農業金融局組織條例",
+ "repealed": false,
+ "articles": 12,
+ "outgoing": [
+  {
+   "pcode": "M0000001",
+   "name": "行政院農業委員會組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院農業委員會組織條例第四條之一",
+     "target": "第4條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

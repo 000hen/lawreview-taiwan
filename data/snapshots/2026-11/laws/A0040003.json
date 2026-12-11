@@ -1,0 +1,208 @@
+{
+ "pcode": "A0040003",
+ "name": "地方制度法",
+ "repealed": false,
+ "articles": 107,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法第一百十八條",
+     "target": "第118條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法增修條文第九條第一項",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030155",
+   "name": "公務員懲戒法",
+   "refs": [
+    {
+     "article": "第78條",
+     "kind": "external",
+     "ref_text": "公務員懲戒法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百十七條第一項",
+     "target": "第117條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百十七條第二項",
+     "target": "第117條"
+    },
+    {
+     "article": "第87條之1",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第三十七條第一項",
+     "target": "第37條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0020039",
+   "name": "地方民意代表費用支給及村里長事務補助費補助條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "地方制度法第五十二條第三項",
+     "target": "第52條"
+    },
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "地方制度法第六十一條第三項",
+     "target": "第61條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "地方制度法第七十條第二項",
+     "target": "第70條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020096",
+   "name": "行政區劃程序法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "地方制度法第四十條之一",
+     "target": "第40條之1"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "地方制度法第八十七條之三第二項",
+     "target": "第87條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050078",
+   "name": "社會救助法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "地方制度法第六十九條第三項",
+     "target": "第69條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070110",
+   "name": "營造業法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "地方制度法第七條之一",
+     "target": "第7條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "地方制度法第七條之一",
+     "target": "第7條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0120014",
+   "name": "災害防救法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第十八條第十一款第二目",
+     "target": "第18條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第十九條第十一款第二目",
+     "target": "第19條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第二十條第七款第一目",
+     "target": "第20條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第八十三條之三第七款第一目",
+     "target": "第83條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360033",
+   "name": "公共債務法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0030043",
+   "name": "工廠管理輔導法",
+   "refs": [
+    {
+     "article": "第28條之3",
+     "kind": "external",
+     "ref_text": "地方制度法第七十六條第二項",
+     "target": "第76條"
+    }
+   ]
+  },
+  {
+   "pcode": "O0050001",
+   "name": "廢棄物清理法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "地方制度法第二十四條之一",
+     "target": "第24條之1"
+    }
+   ]
+  }
+ ]
+}

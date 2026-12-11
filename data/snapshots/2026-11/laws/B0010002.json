@@ -1,0 +1,244 @@
+{
+ "pcode": "B0010002",
+ "name": "民事訴訟法施行法",
+ "repealed": false,
+ "articles": 22,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百六十六條",
+     "target": "第466條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十二條第二項",
+     "target": "第442條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十四條第一項",
+     "target": "第444條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百六十二條",
+     "target": "第162條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百條第三項",
+     "target": "第500條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百五十二條第三項",
+     "target": "第552條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百二十一條第二項",
+     "target": "第521條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百條",
+     "target": "第500條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百五十四條",
+     "target": "第254條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百五十四條第九項",
+     "target": "第254條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百五十四條第七項",
+     "target": "第254條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百三十三條第二項",
+     "target": "第133條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百四十九條第五項",
+     "target": "第149條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百四十九條之一",
+     "target": "第249條之1"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十四條第三項",
+     "target": "第444條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十九條之一",
+     "target": "第449條之1"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百十四條第一項",
+     "target": "第114條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第一百十四條之一",
+     "target": "第114條之1"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百四十七條",
+     "target": "第447條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百六十九條之一",
+     "target": "第469條之1"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百七十條",
+     "target": "第470條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之二第二項",
+     "target": "第77條之2"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之十九",
+     "target": "第77條之19"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之二十二第二項",
+     "target": "第77條之22"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第九十一條第一項",
+     "target": "第91條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第九十條第二項",
+     "target": "第90條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之一第五項",
+     "target": "第77條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四十五條之一",
+     "target": "第45條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五十條",
+     "target": "第50條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之十九",
+     "target": "第77條之19"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百七十一條",
+     "target": "第571條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百七十一條之一",
+     "target": "第571條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百九十六條至第六百二十四條之八",
+     "target": "第596條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百九十六條至第六百二十四條之八",
+     "target": "第624條之8"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "民事訴訟法施行法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

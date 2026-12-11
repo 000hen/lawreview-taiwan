@@ -1,0 +1,33 @@
+{
+ "pcode": "M0000007",
+ "name": "行政院農業委員會動植物防疫檢疫局所屬各分局組織通則",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [
+  {
+   "pcode": "M0000006",
+   "name": "行政院農業委員會動植物防疫檢疫局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院農業委員會動植物防疫檢疫局組織條例第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

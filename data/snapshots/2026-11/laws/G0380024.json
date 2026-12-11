@@ -1,0 +1,34 @@
+{
+ "pcode": "G0380024",
+ "name": "動產擔保交易法",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [
+  {
+   "pcode": "B0000003",
+   "name": "民法債編施行法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法債編施行法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0080041",
+   "name": "企業併購法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "動產擔保交易法第七條",
+     "target": "第7條"
+    }
+   ]
+  }
+ ]
+}

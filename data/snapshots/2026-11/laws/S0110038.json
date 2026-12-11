@@ -1,0 +1,21 @@
+{
+ "pcode": "S0110038",
+ "name": "中央政府機關總員額法",
+ "repealed": false,
+ "articles": 11,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第六條",
+     "target": "第6條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

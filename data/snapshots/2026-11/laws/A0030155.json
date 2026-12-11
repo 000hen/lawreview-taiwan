@@ -1,0 +1,64 @@
+{
+ "pcode": "A0030155",
+ "name": "公務員懲戒法",
+ "repealed": false,
+ "articles": 103,
+ "outgoing": [
+  {
+   "pcode": "A0030154",
+   "name": "行政訴訟法",
+   "refs": [
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第二百六十六條",
+     "target": "第266條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第二百六十九條",
+     "target": "第269條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "行政訴訟法第二百七十二條",
+     "target": "第272條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第78條",
+     "kind": "external",
+     "ref_text": "公務員懲戒法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0030013",
+   "name": "陸海空軍懲罰法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公務員懲戒法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  }
+ ]
+}

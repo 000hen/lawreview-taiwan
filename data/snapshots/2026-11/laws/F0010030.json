@@ -1,0 +1,21 @@
+{
+ "pcode": "F0010030",
+ "name": "國防法",
+ "repealed": false,
+ "articles": 35,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法第一百三十七條",
+     "target": "第137條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

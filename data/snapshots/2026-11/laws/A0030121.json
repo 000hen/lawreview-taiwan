@@ -1,0 +1,202 @@
+{
+ "pcode": "A0030121",
+ "name": "離島建設條例",
+ "repealed": false,
+ "articles": 27,
+ "outgoing": [
+  {
+   "pcode": "B0000004",
+   "name": "民法物權編施行法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "民法物權編施行法第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "土地法第五十九條",
+     "target": "第59條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "土地法第五十九條第二項",
+     "target": "第59條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060009",
+   "name": "平均地權條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十五條之二",
+     "target": "第55條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060058",
+   "name": "土地徵收條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "土地徵收條例第三十條",
+     "target": "第30條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "都市計畫法第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "都市計畫法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "都市計畫法第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "都市計畫法第五十三條",
+     "target": "第53條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0070011",
+   "name": "金門馬祖東沙南沙地區安全及輔導條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "金門馬祖東沙南沙地區安全及輔導條例第十四條之一",
+     "target": "第14條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "H0070073",
+   "name": "偏遠地區學校教育發展條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "離島建設條例第十二條之一第一項",
+     "target": "第12條之1"
+    }
+   ]
+  }
+ ]
+}

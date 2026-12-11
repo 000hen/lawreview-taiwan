@@ -1,0 +1,21 @@
+{
+ "pcode": "A0030116",
+ "name": "千禧年資訊年序爭議處理法",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第二百一十六條",
+     "target": "第216條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

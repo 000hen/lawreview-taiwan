@@ -1,0 +1,100 @@
+{
+ "pcode": "G0380237",
+ "name": "電子支付機構管理條例",
+ "repealed": false,
+ "articles": 60,
+ "outgoing": [
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "銀行法第四十七條之三第一項",
+     "target": "第47條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十二條",
+     "target": "第72條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十三條",
+     "target": "第73條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十六條第二項",
+     "target": "第46條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十七條",
+     "target": "第47條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380226",
+   "name": "金融消費者保護法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第三條第一款",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380254",
+   "name": "金融科技發展與創新實驗條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十六條",
+     "target": "第46條"
+    }
+   ]
+  }
+ ]
+}

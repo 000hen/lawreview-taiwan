@@ -1,0 +1,21 @@
+{
+ "pcode": "M0030070",
+ "name": "農產品市場交易法",
+ "repealed": false,
+ "articles": 43,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公司法第一百二十八條",
+     "target": "第128條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

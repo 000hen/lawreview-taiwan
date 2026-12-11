@@ -1,0 +1,154 @@
+{
+ "pcode": "S0080034",
+ "name": "公務人員退休資遣撫卹法",
+ "repealed": false,
+ "articles": 95,
+ "outgoing": [
+  {
+   "pcode": "D0050046",
+   "name": "身心障礙者權益保障法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "身心障礙者權益保障法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020066",
+   "name": "安寧緩和醫療條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "安寧緩和醫療條例第三條第二款",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0050001",
+   "name": "勞工保險條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第五十四條之一",
+     "target": "第54條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080001",
+   "name": "公務人員退休法",
+   "refs": [
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第三十條第二項",
+     "target": "第30條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第三十條第二項",
+     "target": "第30條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第三十條第二項",
+     "target": "第30條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第三十條第二項",
+     "target": "第30條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "公務人員退休法第十八條",
+     "target": "第18條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "公務人員退休資遣撫卹法第七十七條",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030297",
+   "name": "資通安全管理法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公務人員退休資遣撫卹法第七十七條第一項第二款第三目",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000100",
+   "name": "國家原子能科技研究院設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公務人員退休資遣撫卹法第七十七條第一項",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000198",
+   "name": "國營臺灣鐵路股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公務人員退休資遣撫卹法第十九條第六項",
+     "target": "第19條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000101",
+   "name": "國家中醫研究院設置條例",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公務人員退休資遣撫卹法第七十七條第一項",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080006",
+   "name": "公務人員退休撫卹基金管理條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "公務人員退休資遣撫卹法第十條第二項",
+     "target": "第10條"
+    }
+   ]
+  }
+ ]
+}

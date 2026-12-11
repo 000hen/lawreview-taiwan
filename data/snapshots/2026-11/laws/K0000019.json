@@ -1,0 +1,70 @@
+{
+ "pcode": "K0000019",
+ "name": "交通部民用航空局組織條例",
+ "repealed": false,
+ "articles": 15,
+ "outgoing": [
+  {
+   "pcode": "K0000001",
+   "name": "交通部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0090001",
+   "name": "民用航空法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "民用航空法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0000046",
+   "name": "交通部民用航空局飛航服務總臺組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部民用航空局組織條例第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000057",
+   "name": "交通部民用航空局民航人員訓練所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部民用航空局組織條例第十條",
+     "target": "第10條"
+    }
+   ]
+  }
+ ]
+}

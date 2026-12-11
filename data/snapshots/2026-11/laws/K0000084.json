@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000084",
+ "name": "國家風景區管理處組織通則",
+ "repealed": false,
+ "articles": 15,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

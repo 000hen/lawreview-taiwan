@@ -1,0 +1,292 @@
+{
+ "pcode": "D0050023",
+ "name": "兒童及少年性剝削防制條例",
+ "repealed": false,
+ "articles": 59,
+ "outgoing": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第十五條第二項",
+     "target": "第15條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080079",
+   "name": "性侵害犯罪防治法",
+   "refs": [
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第三十三條至第三十五條",
+     "target": "第33條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第三十三條至第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第五十條",
+     "target": "第50條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條第一項",
+     "target": "第32條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十六條第一項",
+     "target": "第36條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十八條第一項",
+     "target": "第38條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十五條",
+     "target": "第32條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十六條第一項",
+     "target": "第36條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十七條第一項",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060125",
+   "name": "租賃住宅市場發展及管理條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第32條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080067",
+   "name": "社會秩序維護法",
+   "refs": [
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第32條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十三條第一項",
+     "target": "第33條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十四條第一項",
+     "target": "第34條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十六條第三項",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0050005",
+   "name": "犯罪被害人權益保障法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十四條第一項",
+     "target": "第34條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十六條第三項",
+     "target": "第36條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0040012",
+   "name": "道路交通管理處罰條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十三條至第三十七條",
+     "target": "第33條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十三條至第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條第一項",
+     "target": "第32條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十六條第一項",
+     "target": "第36條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十八條第一項",
+     "target": "第38條"
+    }
+   ]
+  }
+ ]
+}

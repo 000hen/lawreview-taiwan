@@ -1,0 +1,21 @@
+{
+ "pcode": "S0020033",
+ "name": "專門職業及技術人員轉任公務人員條例",
+ "repealed": false,
+ "articles": 15,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "公務人員任用法第三十四條",
+     "target": "第34條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

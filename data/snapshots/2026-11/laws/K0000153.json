@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000153",
+ "name": "交通部高速公路局組織法",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第三十六條之一第一項第一款第二目",
+     "target": "第36條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

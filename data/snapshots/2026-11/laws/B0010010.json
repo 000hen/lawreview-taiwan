@@ -1,0 +1,46 @@
+{
+ "pcode": "B0010010",
+ "name": "公證法",
+ "repealed": false,
+ "articles": 152,
+ "outgoing": [
+  {
+   "pcode": "I0020004",
+   "name": "國家賠償法",
+   "refs": [
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "國家賠償法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020049",
+   "name": "司法人員人事條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第二十三條第一項",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "B0010042",
+   "name": "消費者債務清理條例",
+   "refs": [
+    {
+     "article": "第152條",
+     "kind": "external",
+     "ref_text": "公證法第十三條第一項",
+     "target": "第13條"
+    }
+   ]
+  }
+ ]
+}

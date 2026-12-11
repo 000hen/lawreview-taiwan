@@ -1,0 +1,195 @@
+{
+ "pcode": "J0050001",
+ "name": "科技產業園區設置管理條例",
+ "repealed": false,
+ "articles": 42,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民法第四百四十條",
+     "target": "第440條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "土地法第九十七條",
+     "target": "第97條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "土地法第一百零三條第四款",
+     "target": "第103條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "所得稅法第九十八條之一",
+     "target": "第98條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十九條",
+     "target": "第39條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第一款",
+     "target": "第46條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條",
+     "target": "第86條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

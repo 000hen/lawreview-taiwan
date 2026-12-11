@@ -1,0 +1,21 @@
+{
+ "pcode": "C0010031",
+ "name": "刑事案件確定後去氧核醣核酸鑑定條例",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百二十條第一項第六款",
+     "target": "第420條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

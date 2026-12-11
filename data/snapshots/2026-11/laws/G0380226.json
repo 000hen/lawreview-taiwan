@@ -1,0 +1,100 @@
+{
+ "pcode": "G0380226",
+ "name": "金融消費者保護法",
+ "repealed": false,
+ "articles": 41,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百條至第五百零二條",
+     "target": "第500條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百條至第五百零二條",
+     "target": "第502條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零六條",
+     "target": "第506條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010004",
+   "name": "強制執行法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "強制執行法第十八條第二項",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0300035",
+   "name": "金融監督管理委員會組織法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "金融監督管理委員會組織法第二條第三項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380237",
+   "name": "電子支付機構管理條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第三條第一款",
+     "target": "第3條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380254",
+   "name": "金融科技發展與創新實驗條例",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第二十九條第二項",
+     "target": "第29條"
+    }
+   ]
+  }
+ ]
+}

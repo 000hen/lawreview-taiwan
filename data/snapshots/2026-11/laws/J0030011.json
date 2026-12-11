@@ -1,0 +1,118 @@
+{
+ "pcode": "J0030011",
+ "name": "電業法",
+ "repealed": false,
+ "articles": 100,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "行政程序法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0040001",
+   "name": "森林法",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "森林法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050010",
+   "name": "漁港法",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "漁港法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "電業法第七十一條",
+     "target": "第71條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "電業法第四十九條第一項",
+     "target": "第49條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "電業法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "電業法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "電業法第四十九條第一項",
+     "target": "第49條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "電業法第三十八條至第四十四條",
+     "target": "第38條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "電業法第三十八條至第四十四條",
+     "target": "第44條"
+    }
+   ]
+  }
+ ]
+}

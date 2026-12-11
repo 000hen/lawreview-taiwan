@@ -1,0 +1,27 @@
+{
+ "pcode": "A0000007",
+ "name": "戒嚴時期人民受損權利回復條例",
+ "repealed": false,
+ "articles": 9,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030335",
+   "name": "威權統治時期國家不法行為被害者權利回復條例",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "戒嚴時期人民受損權利回復條例第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "戒嚴時期人民受損權利回復條例第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

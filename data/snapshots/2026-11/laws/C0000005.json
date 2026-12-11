@@ -1,0 +1,153 @@
+{
+ "pcode": "C0000005",
+ "name": "懲治盜匪條例",
+ "repealed": true,
+ "articles": 9,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "C0010007",
+   "name": "中華民國六十四年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第二項",
+     "target": "第2條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條至第六條",
+     "target": "第3條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條至第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010017",
+   "name": "中華民國七十七年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第二項",
+     "target": "第2條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條至第六條",
+     "target": "第3條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條至第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010018",
+   "name": "中華民國八十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第四條第一項",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第五條第二項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第四條第一項",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第六條",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

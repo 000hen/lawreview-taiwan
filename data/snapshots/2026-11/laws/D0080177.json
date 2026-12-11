@@ -1,0 +1,208 @@
+{
+ "pcode": "D0080177",
+ "name": "人口販運防制法",
+ "repealed": false,
+ "articles": 47,
+ "outgoing": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "政府採購法第五十條第二項",
+     "target": "第50條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第十五條第二項",
+     "target": "第15條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第294條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第294條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十一條至第三十四條",
+     "target": "第31條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十一條至第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十條第一項",
+     "target": "第30條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十一條第二項",
+     "target": "第31條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第二條第二款",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "pcode": "B0010071",
+ "name": "商業事件審理法",
+ "repealed": false,
+ "articles": 81,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百二十條之一第一項",
+     "target": "第420條之1"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之十三",
+     "target": "第77條之13"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百五十五條",
+     "target": "第255條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百五十九條",
+     "target": "第259條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百十二條第二項",
+     "target": "第312條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百十六條至第三百二十二條",
+     "target": "第316條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百十六條至第三百二十二條",
+     "target": "第322條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百條第一項",
+     "target": "第500條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零一條",
+     "target": "第501條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零二條",
+     "target": "第502條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零六條",
+     "target": "第506條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四十一條至第四十四條",
+     "target": "第41條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四十一條至第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四十四條之二",
+     "target": "第44條之2"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百零一條第二項",
+     "target": "第401條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百八十二條",
+     "target": "第482條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百八十三條",
+     "target": "第483條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百八十七條",
+     "target": "第487條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百八十八條第一項",
+     "target": "第488條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百九十條",
+     "target": "第490條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百九十一條",
+     "target": "第491條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百九十五條",
+     "target": "第495條"
+    },
+    {
+     "article": "第75條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百九十六條第一項第十款",
+     "target": "第496條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010008",
+   "name": "非訟事件法",
+   "refs": [
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "非訟事件法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "非訟事件法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第五百零三條第一項",
+     "target": "第503條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第五百零四條第一項",
+     "target": "第504條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030215",
+   "name": "智慧財產案件審理法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "商業事件審理法第二條第二項",
+     "target": "第2條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "商業事件審理法第四十七條至第五十二條",
+     "target": "第47條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "商業事件審理法第四十七條至第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "商業事件審理法第七十五條",
+     "target": "第75條"
+    }
+   ]
+  }
+ ]
+}

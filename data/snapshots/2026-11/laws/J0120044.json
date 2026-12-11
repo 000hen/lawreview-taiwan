@@ -1,0 +1,118 @@
+{
+ "pcode": "J0120044",
+ "name": "公營事業移轉民營條例",
+ "repealed": false,
+ "articles": 19,
+ "outgoing": [
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百六十三條第二項",
+     "target": "第163條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0050001",
+   "name": "勞工保險條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第二十九條",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條第一項",
+     "target": "第86條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第八十六條第一項",
+     "target": "第86條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "預算法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "N0030020",
+   "name": "勞工退休金條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公營事業移轉民營條例第九條",
+     "target": "第9條"
+    }
+   ]
+  }
+ ]
+}

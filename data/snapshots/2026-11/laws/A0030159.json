@@ -1,0 +1,27 @@
+{
+ "pcode": "A0030159",
+ "name": "憲法訴訟法",
+ "repealed": false,
+ "articles": 95,
+ "outgoing": [
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "中華民國憲法增修條文第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第七項",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

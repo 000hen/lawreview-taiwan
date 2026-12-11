@@ -1,0 +1,52 @@
+{
+ "pcode": "H0030025",
+ "name": "國立大學校院校務基金設置條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "預算法第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "H0030066",
+   "name": "國家重點領域產學合作及人才培育創新條例",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "國立大學校院校務基金設置條例第五條至第十一條",
+     "target": "第5條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "國立大學校院校務基金設置條例第五條至第十一條",
+     "target": "第11條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "pcode": "C0000002",
+ "name": "中華民國刑法施行法",
+ "repealed": false,
+ "articles": 27,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第一項",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第二項",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第3條之3",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之3",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第六十六條第一項",
+     "target": "第66條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第六十三條第二項",
+     "target": "第63條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一第五項",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第八十五條第三項",
+     "target": "第85條"
+    },
+    {
+     "article": "第8條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十條第一項第一款",
+     "target": "第80條"
+    },
+    {
+     "article": "第8條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十條第三項",
+     "target": "第80條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十九條",
+     "target": "第239條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條",
+     "target": "第221條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百三十六條",
+     "target": "第236條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

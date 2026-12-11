@@ -1,0 +1,76 @@
+{
+ "pcode": "H0170001",
+ "name": "文化資產保存法",
+ "repealed": false,
+ "articles": 113,
+ "outgoing": [
+  {
+   "pcode": "D0060058",
+   "name": "土地徵收條例",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第十一條第四項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第101條",
+     "kind": "external",
+     "ref_text": "所得稅法第十七條第一項第二款第二目",
+     "target": "第17條"
+    },
+    {
+     "article": "第101條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十六條第一款",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0120001",
+   "name": "國營事業管理法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國營事業管理法第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0000198",
+   "name": "國營臺灣鐵路股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "文化資產保存法第四十一條",
+     "target": "第41條"
+    }
+   ]
+  }
+ ]
+}

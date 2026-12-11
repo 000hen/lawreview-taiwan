@@ -1,0 +1,21 @@
+{
+ "pcode": "G0340091",
+ "name": "印花稅法",
+ "repealed": false,
+ "articles": 31,
+ "outgoing": [
+  {
+   "pcode": "G0340001",
+   "name": "稅捐稽徵法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十條",
+     "target": "第20條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

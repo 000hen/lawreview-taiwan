@@ -1,0 +1,21 @@
+{
+ "pcode": "D0060081",
+ "name": "地政士法",
+ "repealed": false,
+ "articles": 61,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "土地法第三十四條之一",
+     "target": "第34條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,57 @@
+{
+ "pcode": "A0030293",
+ "name": "前瞻基礎建設特別條例",
+ "repealed": false,
+ "articles": 15,
+ "outgoing": [
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "都市計畫法第二十七條第二項",
+     "target": "第27條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "都市計畫法第二十七條之二",
+     "target": "第27條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360033",
+   "name": "公共債務法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

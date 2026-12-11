@@ -1,0 +1,262 @@
+{
+ "pcode": "K0080001",
+ "name": "商港法",
+ "repealed": false,
+ "articles": 81,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第十六條至第二十一條",
+     "target": "第16條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第十六條至第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第二十三條至第二十六條",
+     "target": "第23條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第二十三條至第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第三十條第三項",
+     "target": "第30條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第三十一條至第三十三條",
+     "target": "第31條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第三十一條至第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第三十七條至第四十八條",
+     "target": "第37條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第三十七條至第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "商港法第五十條",
+     "target": "第50條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0120001",
+   "name": "國營事業管理法",
+   "refs": [
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十八條至第二十二條",
+     "target": "第18條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第十八條至第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第二十四條至第二十九條",
+     "target": "第24條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第二十四條至第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十四條至第四十條",
+     "target": "第34條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第三十四條至第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "商港法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十一條至第六十四條",
+     "target": "第61條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十一條至第六十四條",
+     "target": "第64條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十五條第一款",
+     "target": "第65條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十六條第一項第二款",
+     "target": "第66條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十七條第一款",
+     "target": "第67條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "商港法第七十一條",
+     "target": "第71條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "商港法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  }
+ ]
+}

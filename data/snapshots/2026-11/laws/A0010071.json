@@ -1,0 +1,70 @@
+{
+ "pcode": "A0010071",
+ "name": "監察院組織法",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法第一百零六條",
+     "target": "第106條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010072",
+   "name": "監察院各委員會組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "監察院組織法第三條第一項",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010119",
+   "name": "監察院國家人權委員會組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "監察院組織法第三條第二項",
+     "target": "第3條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "監察院組織法第三條之一第一項第七款",
+     "target": "第3條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "U0000001",
+   "name": "審計部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "監察院組織法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "監察院組織法第五條",
+     "target": "第5條"
+    }
+   ]
+  }
+ ]
+}

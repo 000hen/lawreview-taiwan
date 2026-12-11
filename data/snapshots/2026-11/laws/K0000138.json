@@ -1,0 +1,81 @@
+{
+ "pcode": "K0000138",
+ "name": "國營國際機場園區股份有限公司設置條例",
+ "repealed": false,
+ "articles": 19,
+ "outgoing": [
+  {
+   "pcode": "K0090067",
+   "name": "國際機場園區發展條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "國際機場園區發展條例第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020009",
+   "name": "交通事業人員任用條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0070001",
+   "name": "公教人員保險法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "預算法第八十五條第一項第三款",
+     "target": "第85條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

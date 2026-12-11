@@ -1,0 +1,33 @@
+{
+ "pcode": "J0110040",
+ "name": "溫泉法",
+ "repealed": false,
+ "articles": 32,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第九條",
+     "target": "第9條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "pcode": "L0020227",
+ "name": "醫療事故預防及爭議處理法",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百零二條",
+     "target": "第502條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010004",
+   "name": "強制執行法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "強制執行法第十八條第二項",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百六十一條第二項",
+     "target": "第161條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十二條第一款",
+     "target": "第252條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百零二條至第三百零四條",
+     "target": "第302條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百零二條至第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百二十六條第一項",
+     "target": "第326條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百二十九條第二項",
+     "target": "第329條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百三十五條",
+     "target": "第335條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020021",
+   "name": "醫療法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "醫療法第十條第一項",
+     "target": "第10條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "醫療法第九十九條第一項第三款",
+     "target": "第99條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

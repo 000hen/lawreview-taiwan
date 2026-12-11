@@ -1,0 +1,33 @@
+{
+ "pcode": "J0160001",
+ "name": "原子能法",
+ "repealed": false,
+ "articles": 34,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0000040",
+   "name": "行政院原子能委員會組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "原子能法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0160003",
+   "name": "核子損害賠償法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "原子能法第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ]
+}

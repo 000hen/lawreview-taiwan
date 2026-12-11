@@ -1,0 +1,21 @@
+{
+ "pcode": "P0040002",
+ "name": "電影法",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "加值型及非加值型營業稅法第七條之一",
+     "target": "第7條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "D0080088",
+ "name": "警察刑事紀錄證明核發條例",
+ "repealed": false,
+ "articles": 11,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第二項",
+     "target": "第41條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010011",
+   "name": "少年事件處理法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "少年事件處理法第八十三條之一第一項",
+     "target": "第83條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

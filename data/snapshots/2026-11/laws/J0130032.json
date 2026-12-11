@@ -1,0 +1,202 @@
+{
+ "pcode": "J0130032",
+ "name": "再生能源發展條例",
+ "repealed": false,
+ "articles": 30,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070222",
+   "name": "海岸管理法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "海岸管理法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130003",
+   "name": "原住民族基本法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第15條之5",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0350001",
+   "name": "關稅法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "關稅法第五十五條",
+     "target": "第55條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0030011",
+   "name": "電業法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "電業法第七十一條",
+     "target": "第71條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "電業法第四十九條第一項",
+     "target": "第49條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "電業法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "電業法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "電業法第四十九條第一項",
+     "target": "第49條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "電業法第三十八條至第四十四條",
+     "target": "第38條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "電業法第三十八條至第四十四條",
+     "target": "第44條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0110040",
+   "name": "溫泉法",
+   "refs": [
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第15條之4",
+     "kind": "external",
+     "ref_text": "溫泉法第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0040001",
+   "name": "森林法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "森林法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050010",
+   "name": "漁港法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "漁港法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0030011",
+   "name": "電業法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "再生能源發展條例第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

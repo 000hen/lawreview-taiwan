@@ -1,0 +1,45 @@
+{
+ "pcode": "A0020002",
+ "name": "國民大會同意權行使法",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法第三十四條",
+     "target": "第34條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十四條第二項",
+     "target": "第14條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第十五條第二項",
+     "target": "第15條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,100 @@
+{
+ "pcode": "I0020001",
+ "name": "仲裁法",
+ "repealed": false,
+ "articles": 56,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第一百三十三條",
+     "target": "第133條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "民法第一百三十三條",
+     "target": "第133條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第三十二條",
+     "target": "第32條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第169條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第169條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十條",
+     "target": "第40條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400038",
+   "name": "證券投資人及期貨交易人保護法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "仲裁法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400100",
+   "name": "期貨交易法",
+   "refs": [
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十六條",
+     "target": "第46條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "J0150017",
+ "name": "多層次傳銷管理法",
+ "repealed": false,
+ "articles": 41,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公司法第二十條第二項",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0150002",
+   "name": "公平交易法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "公平交易法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

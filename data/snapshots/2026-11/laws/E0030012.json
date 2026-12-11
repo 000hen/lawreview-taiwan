@@ -1,0 +1,39 @@
+{
+ "pcode": "E0030012",
+ "name": "外交部及駐外館處文件證明條例",
+ "repealed": false,
+ "articles": 30,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十條至第二百十二條",
+     "target": "第210條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十條至第二百十二條",
+     "target": "第212條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十四條至第二百十八條",
+     "target": "第214條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十四條至第二百十八條",
+     "target": "第218條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

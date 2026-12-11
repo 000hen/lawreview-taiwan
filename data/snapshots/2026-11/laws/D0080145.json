@@ -1,0 +1,21 @@
+{
+ "pcode": "D0080145",
+ "name": "警察職權行使法",
+ "repealed": false,
+ "articles": 32,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "S0020005",
+   "name": "警察人員人事條例",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "警察職權行使法第十五條第一項",
+     "target": "第15條"
+    }
+   ]
+  }
+ ]
+}

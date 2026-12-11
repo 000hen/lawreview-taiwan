@@ -1,0 +1,33 @@
+{
+ "pcode": "D0090009",
+ "name": "海岸巡防法",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十條",
+     "target": "第230條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十一條",
+     "target": "第231條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

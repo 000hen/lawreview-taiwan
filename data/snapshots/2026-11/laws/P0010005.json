@@ -1,0 +1,21 @@
+{
+ "pcode": "P0010005",
+ "name": "通訊傳播基本法",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "P0000008",
+   "name": "國家通訊傳播委員會組織法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "通訊傳播基本法第四條",
+     "target": "第4條"
+    }
+   ]
+  }
+ ]
+}

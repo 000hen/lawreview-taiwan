@@ -1,0 +1,40 @@
+{
+ "pcode": "U0000001",
+ "name": "審計部組織法",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "A0010071",
+   "name": "監察院組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "監察院組織法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "監察院組織法第五條",
+     "target": "第5條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "U0000002",
+   "name": "審計處室組織通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "審計部組織法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ]
+}

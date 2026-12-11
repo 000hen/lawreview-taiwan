@@ -1,0 +1,21 @@
+{
+ "pcode": "D0050002",
+ "name": "兒童福利法",
+ "repealed": true,
+ "articles": 54,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "C0010023",
+   "name": "戒治處分執行條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "兒童福利法第十七條第一項",
+     "target": "第17條"
+    }
+   ]
+  }
+ ]
+}

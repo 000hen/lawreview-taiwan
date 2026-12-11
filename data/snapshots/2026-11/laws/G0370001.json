@@ -1,0 +1,1341 @@
+{
+ "pcode": "G0370001",
+ "name": "國有財產法",
+ "repealed": false,
+ "articles": 79,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0010102",
+   "name": "行政法人法",
+   "refs": [
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010123",
+   "name": "國家資通安全研究院設置條例",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030121",
+   "name": "離島建設條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0000283",
+   "name": "國家海洋科技營運中心設置條例",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070008",
+   "name": "都市更新條例",
+   "refs": [
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條至第三十五條",
+     "target": "第33條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條至第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十三條",
+     "target": "第53條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070062",
+   "name": "促進民間參與公共建設法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070195",
+   "name": "住宅法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070249",
+   "name": "都市危險及老舊建築物加速重建條例",
+   "refs": [
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070266",
+   "name": "國家住宅及都市更新中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0140020",
+   "name": "財團法人客家公共傳播基金會設置條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0000083",
+   "name": "國家中山科學研究院設置條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0300040",
+   "name": "國家金融安定基金設置及管理條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0320026",
+   "name": "臺灣金融控股股份有限公司條例",
+   "refs": [
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000138",
+   "name": "國家運動訓練中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000143",
+   "name": "國家災害防救科技中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000144",
+   "name": "國家表演藝術中心設置條例",
+   "refs": [
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000185",
+   "name": "國家運動科學中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000197",
+   "name": "國家運動產業發展中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030025",
+   "name": "國立大學校院校務基金設置條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030066",
+   "name": "國家重點領域產學合作及人才培育創新條例",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0060031",
+   "name": "國立高級中等學校校務基金設置條例",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條第二項",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0060043",
+   "name": "高級中等教育法",
+   "refs": [
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070001",
+   "name": "國民教育法",
+   "refs": [
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0080027",
+   "name": "特殊教育法",
+   "refs": [
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0080100",
+   "name": "教育部所屬機構作業基金設置條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0120056",
+   "name": "運動產業發展條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0160028",
+   "name": "科學技術基本法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十四條",
+     "target": "第64條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0160083",
+   "name": "國家太空中心設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170001",
+   "name": "文化資產保存法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170006",
+   "name": "文化藝術獎助及促進條例",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170075",
+   "name": "文化創意產業發展法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170142",
+   "name": "文化內容策進院設置條例",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000100",
+   "name": "國家原子能科技研究院設置條例",
+   "refs": [
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第六十四條",
+     "target": "第64條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0050001",
+   "name": "科技產業園區設置管理條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0120044",
+   "name": "公營事業移轉民營條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0160079",
+   "name": "低放射性廢棄物最終處置設施場址設置條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000198",
+   "name": "國營臺灣鐵路股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0020019",
+   "name": "獎勵民間參與交通建設條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0030001",
+   "name": "鐵路法",
+   "refs": [
+    {
+     "article": "第21條之1",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0040033",
+   "name": "停車場法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0080001",
+   "name": "商港法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0090067",
+   "name": "國際機場園區發展條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0110001",
+   "name": "發展觀光條例",
+   "refs": [
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0120001",
+   "name": "大眾捷運法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000097",
+   "name": "中醫藥發展法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000100",
+   "name": "國家醫療科技評估中心設置條例",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0000101",
+   "name": "國家中醫研究院設置條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0050001",
+   "name": "傳染病防治法",
+   "refs": [
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十條",
+     "target": "第40條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0030093",
+   "name": "有機農業促進法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十三條",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0100016",
+   "name": "農田水利法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0110006",
+   "name": "山坡地保育利用條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0040012",
+   "name": "國家電影及視聽文化中心設置條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050030",
+   "name": "無線電視事業公股處理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    }
+   ]
+  }
+ ]
+}

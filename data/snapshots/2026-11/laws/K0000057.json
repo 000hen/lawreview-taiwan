@@ -1,0 +1,33 @@
+{
+ "pcode": "K0000057",
+ "name": "交通部民用航空局民航人員訓練所組織條例",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "K0000019",
+   "name": "交通部民用航空局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部民用航空局組織條例第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

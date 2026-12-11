@@ -1,0 +1,93 @@
+{
+ "pcode": "J0040002",
+ "name": "外國人投資條例",
+ "repealed": false,
+ "articles": 20,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "土地法第十七條第七款",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0020001",
+   "name": "礦業法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第四十三條第二款",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十六條第四項",
+     "target": "第156條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條",
+     "target": "第267條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0070004",
+   "name": "船舶法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "船舶法第二條第三款",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0090001",
+   "name": "民用航空法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民用航空法第十條第一項第三款",
+     "target": "第10條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民用航空法第四十五條第一項",
+     "target": "第45條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "B0010042",
+ "name": "消費者債務清理條例",
+ "repealed": false,
+ "articles": 167,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百八十四條第二項",
+     "target": "第484條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010010",
+   "name": "公證法",
+   "refs": [
+    {
+     "article": "第152條",
+     "kind": "external",
+     "ref_text": "公證法第十三條第一項",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

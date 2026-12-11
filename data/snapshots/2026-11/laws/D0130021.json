@@ -1,0 +1,33 @@
+{
+ "pcode": "D0130021",
+ "name": "原住民族傳統智慧創作保護條例",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130003",
+   "name": "原住民族基本法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

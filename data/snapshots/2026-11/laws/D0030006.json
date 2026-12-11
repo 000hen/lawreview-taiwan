@@ -1,0 +1,76 @@
+{
+ "pcode": "D0030006",
+ "name": "戶籍法",
+ "repealed": false,
+ "articles": 90,
+ "outgoing": [
+  {
+   "pcode": "D0030001",
+   "name": "國籍法",
+   "refs": [
+    {
+     "article": "第65條之1",
+     "kind": "external",
+     "ref_text": "國籍法第二條",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020024",
+   "name": "人體器官移植條例",
+   "refs": [
+    {
+     "article": "第65條之1",
+     "kind": "external",
+     "ref_text": "人體器官移植條例第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0070024",
+   "name": "人工生殖法",
+   "refs": [
+    {
+     "article": "第65條之1",
+     "kind": "external",
+     "ref_text": "人工生殖法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第65條之1",
+     "kind": "external",
+     "ref_text": "人工生殖法第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "戶籍法第五十條第一項",
+     "target": "第50條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130001",
+   "name": "原住民身分法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "戶籍法第六十五條",
+     "target": "第65條"
+    }
+   ]
+  }
+ ]
+}

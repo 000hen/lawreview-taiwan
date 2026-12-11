@@ -1,0 +1,51 @@
+{
+ "pcode": "D0130053",
+ "name": "平埔原住民族群身分法",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第一項第二款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十九條第一項",
+     "target": "第1059條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十八條第一項",
+     "target": "第1078條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0030011",
+   "name": "姓名條例",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "姓名條例第一條第二項",
+     "target": "第1條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

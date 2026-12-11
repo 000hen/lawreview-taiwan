@@ -1,0 +1,124 @@
+{
+ "pcode": "G0340072",
+ "name": "遺產及贈與稅法",
+ "repealed": false,
+ "articles": 73,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百四十條",
+     "target": "第1140條"
+    },
+    {
+     "article": "第17條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零三十條之一",
+     "target": "第1030條之1"
+    },
+    {
+     "article": "第17條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零三十條之一",
+     "target": "第1030條之1"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民法第八百二十八條第三項",
+     "target": "第828條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340001",
+   "name": "稅捐稽徵法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十二條第一款",
+     "target": "第22條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "稅捐稽徵法第十一條之一",
+     "target": "第11條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第58條之1",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第107條",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第107條之1",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0050011",
+   "name": "簡易人壽保險法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    }
+   ]
+  }
+ ]
+}

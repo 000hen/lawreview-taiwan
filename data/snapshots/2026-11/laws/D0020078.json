@@ -1,0 +1,129 @@
+{
+ "pcode": "D0020078",
+ "name": "政黨法",
+ "repealed": false,
+ "articles": 46,
+ "outgoing": [
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第五條第五項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十三條",
+     "target": "第93條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十四條",
+     "target": "第94條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十七條第一項",
+     "target": "第97條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十八條第一項第一款",
+     "target": "第98條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十九條第一項",
+     "target": "第99條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百條第一項",
+     "target": "第100條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零一條第一項",
+     "target": "第101條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項第一款",
+     "target": "第102條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零三條",
+     "target": "第103條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十七條第一項",
+     "target": "第97條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十九條第一項",
+     "target": "第99條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百條第一項",
+     "target": "第100條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項第一款",
+     "target": "第102條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第四十三條第六項",
+     "target": "第43條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

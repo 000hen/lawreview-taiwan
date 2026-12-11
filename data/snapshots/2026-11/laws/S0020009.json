@@ -1,0 +1,81 @@
+{
+ "pcode": "S0020009",
+ "name": "交通事業人員任用條例",
+ "repealed": false,
+ "articles": 14,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0010091",
+   "name": "行政院功能業務與組織調整條例",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000138",
+   "name": "國營國際機場園區股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000199",
+   "name": "數位發展部組織法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0000008",
+   "name": "國家通訊傳播委員會組織法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "交通事業人員任用條例第八條第二項",
+     "target": "第8條"
+    }
+   ]
+  }
+ ]
+}

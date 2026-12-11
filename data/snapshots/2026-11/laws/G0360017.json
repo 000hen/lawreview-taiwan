@@ -1,0 +1,33 @@
+{
+ "pcode": "G0360017",
+ "name": "中央政府興建臺灣區高速公路第一期工程建設公債發行條例",
+ "repealed": false,
+ "articles": 12,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

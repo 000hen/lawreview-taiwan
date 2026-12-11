@@ -1,0 +1,45 @@
+{
+ "pcode": "F0020007",
+ "name": "保衛國家安全及強化不對稱戰力計畫採購特別條例",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "G0360033",
+   "name": "公共債務法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

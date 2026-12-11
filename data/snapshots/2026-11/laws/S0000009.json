@@ -1,0 +1,21 @@
+{
+ "pcode": "S0000009",
+ "name": "國家文官學院組織法",
+ "repealed": false,
+ "articles": 8,
+ "outgoing": [
+  {
+   "pcode": "S0000013",
+   "name": "公務人員保障暨培訓委員會組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "公務人員保障暨培訓委員會組織法第九條",
+     "target": "第9條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

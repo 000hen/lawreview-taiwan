@@ -1,0 +1,70 @@
+{
+ "pcode": "K0000106",
+ "name": "交通部臺灣鐵路管理局組織條例",
+ "repealed": false,
+ "articles": 19,
+ "outgoing": [
+  {
+   "pcode": "K0000001",
+   "name": "交通部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第二十六條之一",
+     "target": "第26條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0000107",
+   "name": "交通部臺灣鐵路管理局所屬分支機構組織通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部臺灣鐵路管理局組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000108",
+   "name": "交通部臺灣鐵路管理局各機廠組織通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部臺灣鐵路管理局組織條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000109",
+   "name": "交通部臺灣鐵路管理局貨運服務總所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部臺灣鐵路管理局組織條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000110",
+   "name": "交通部臺灣鐵路管理局餐旅服務總所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部臺灣鐵路管理局組織條例第十六條",
+     "target": "第16條"
+    }
+   ]
+  }
+ ]
+}

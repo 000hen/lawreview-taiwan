@@ -1,0 +1,33 @@
+{
+ "pcode": "I0050001",
+ "name": "更生保護法",
+ "repealed": false,
+ "articles": 21,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十三條",
+     "target": "第253條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120008",
+   "name": "軍事審判法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "軍事審判法第一百四十七條",
+     "target": "第147條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

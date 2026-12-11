@@ -1,0 +1,256 @@
+{
+ "pcode": "G0380146",
+ "name": "票券金融管理法",
+ "repealed": false,
+ "articles": 81,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第71條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條至第三十三條之二",
+     "target": "第32條"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條至第三十三條之二",
+     "target": "第33條之2"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之四",
+     "target": "第33條之4"
+    },
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之五",
+     "target": "第33條之5"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條之一",
+     "target": "第61條之1"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條至第六十二條之九",
+     "target": "第62條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條至第六十二條之九",
+     "target": "第62條之9"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第六十五條至第六十九條",
+     "target": "第65條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "銀行法第六十五條至第六十九條",
+     "target": "第69條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "銀行法第六十二條第一項",
+     "target": "第62條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之二",
+     "target": "第33條之2"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條之四",
+     "target": "第33條之4"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條第一項",
+     "target": "第33條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "銀行法第三十三條第二項",
+     "target": "第33條"
+    },
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380028",
+   "name": "票據法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "票據法第一百二十三條",
+     "target": "第123條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第58條之4",
+     "kind": "external",
+     "ref_text": "洗錢防制法第三條第一項",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之四",
+     "target": "第28條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "公司法第二百四十七條",
+     "target": "第247條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "票券金融管理法第十一條第三項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380254",
+   "name": "金融科技發展與創新實驗條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "票券金融管理法第六十一條",
+     "target": "第61條"
+    }
+   ]
+  }
+ ]
+}

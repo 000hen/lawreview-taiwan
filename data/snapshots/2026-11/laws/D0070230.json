@@ -1,0 +1,58 @@
+{
+ "pcode": "D0070230",
+ "name": "國土計畫法",
+ "repealed": false,
+ "articles": 47,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130003",
+   "name": "原住民族基本法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0030043",
+   "name": "工廠管理輔導法",
+   "refs": [
+    {
+     "article": "第28條之8",
+     "kind": "external",
+     "ref_text": "國土計畫法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第28條之10",
+     "kind": "external",
+     "ref_text": "國土計畫法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  }
+ ]
+}

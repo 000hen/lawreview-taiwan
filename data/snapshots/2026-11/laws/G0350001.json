@@ -1,0 +1,112 @@
+{
+ "pcode": "G0350001",
+ "name": "關稅法",
+ "repealed": false,
+ "articles": 112,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十四條",
+     "target": "第242條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十四條",
+     "target": "第244條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0020051",
+   "name": "自由貿易港區設置管理條例",
+   "refs": [
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "關稅法第一百零一條",
+     "target": "第101條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "關稅法第四十九條",
+     "target": "第49條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0350029",
+   "name": "海關緝私條例",
+   "refs": [
+    {
+     "article": "第45條之4",
+     "kind": "external",
+     "ref_text": "關稅法第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第49條之1",
+     "kind": "external",
+     "ref_text": "關稅法第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第49條之1",
+     "kind": "external",
+     "ref_text": "關稅法第四十八條",
+     "target": "第48條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0130032",
+   "name": "再生能源發展條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "關稅法第五十五條",
+     "target": "第55條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0020019",
+   "name": "獎勵民間參與交通建設條例",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "關稅法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第95條之1",
+     "kind": "external",
+     "ref_text": "關稅法第七十七條",
+     "target": "第77條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "pcode": "J0040016",
+ "name": "促進產業升級條例",
+ "repealed": true,
+ "articles": 84,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0340115",
+   "name": "所得基本稅額條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第九條之二",
+     "target": "第9條之2"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第七十條之一",
+     "target": "第70條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第八條之一",
+     "target": "第8條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "M0020001",
+   "name": "農業發展條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第二十七條",
+     "target": "第27條"
+    }
+   ]
+  }
+ ]
+}

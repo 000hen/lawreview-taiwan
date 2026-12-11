@@ -1,0 +1,166 @@
+{
+ "pcode": "D0120014",
+ "name": "災害防救法",
+ "repealed": false,
+ "articles": 66,
+ "outgoing": [
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第十八條第十一款第二目",
+     "target": "第18條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第十九條第十一款第二目",
+     "target": "第19條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第二十條第七款第一目",
+     "target": "第20條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第八十三條之三第七款第一目",
+     "target": "第83條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010048",
+   "name": "家事事件法",
+   "refs": [
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "家事事件法第一百三十條第三項",
+     "target": "第130條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "家事事件法第一百五十六條第二項",
+     "target": "第156條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "所得稅法第十一條第四項",
+     "target": "第11條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十六條第二款",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "銀行法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "銀行法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "銀行法第三十八條",
+     "target": "第38條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之二",
+     "target": "第146條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第57條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030358",
+   "name": "丹娜絲颱風及七二八豪雨災後復原重建特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "災害防救法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030359",
+   "name": "花蓮馬太鞍溪堰塞湖災後重建特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "災害防救法第四十條",
+     "target": "第40條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "災害防救法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4876 @@
+{
+ "pcode": "C0000001",
+ "name": "中華民國刑法",
+ "repealed": false,
+ "articles": 422,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百二十一條之一第一項",
+     "target": "第121條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080177",
+   "name": "人口販運防制法",
+   "refs": [
+    {
+     "article": "第294條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第294條之1",
+     "kind": "external",
+     "ref_text": "人口販運防制法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120001",
+   "name": "陸海空軍刑法",
+   "refs": [
+    {
+     "article": "第185條之3",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第185條之3",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第五十四條",
+     "target": "第54條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010090",
+   "name": "智慧財產及商業法院組織法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十三條",
+     "target": "第253條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十四條",
+     "target": "第254條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百十七條",
+     "target": "第317條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百十八條",
+     "target": "第318條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第32條之1",
+     "kind": "external",
+     "ref_text": "刑法第八十條",
+     "target": "第80條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百條第二項",
+     "target": "第100條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零一條第二項",
+     "target": "第101條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零六條第三項",
+     "target": "第106條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零九條第一項",
+     "target": "第109條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條第一項",
+     "target": "第121條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十二條第三項",
+     "target": "第122條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條第一項",
+     "target": "第131條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條第一項",
+     "target": "第143條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條",
+     "target": "第145條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十六條第一項",
+     "target": "第256條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十七條第一項",
+     "target": "第257條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一第三項",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百條",
+     "target": "第300條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030317",
+   "name": "反滲透法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十九條至第一百五十三條",
+     "target": "第149條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十九條至第一百五十三條",
+     "target": "第153條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000002",
+   "name": "中華民國刑法施行法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第一項",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第二項",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第3條之3",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第3條之3",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第六十六條第一項",
+     "target": "第66條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第六十三條第二項",
+     "target": "第63條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十六條",
+     "target": "第76條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一第五項",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之一",
+     "target": "第78條之1"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十八條之二",
+     "target": "第78條之2"
+    },
+    {
+     "article": "第7條之3",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第八十五條第三項",
+     "target": "第85條"
+    },
+    {
+     "article": "第8條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十條第一項第一款",
+     "target": "第80條"
+    },
+    {
+     "article": "第8條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十條第三項",
+     "target": "第80條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十九條",
+     "target": "第239條"
+    },
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條",
+     "target": "第221條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第9條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百三十六條",
+     "target": "第236條"
+    },
+    {
+     "article": "第9條之3",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第9條之4",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十五條之一",
+     "target": "第75條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條第一項",
+     "target": "第121條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十二條第一項",
+     "target": "第122條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十三條至第一百二十五條",
+     "target": "第123條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十三條至第一百二十五條",
+     "target": "第125條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十七條第一項",
+     "target": "第127條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十八條至第一百三十條",
+     "target": "第128條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十八條至第一百三十條",
+     "target": "第130條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條第一項",
+     "target": "第131條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十二條第一項",
+     "target": "第132條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十三條",
+     "target": "第133條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條第二項",
+     "target": "第231條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一第三項",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十條",
+     "target": "第270條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一第五項",
+     "target": "第296條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十四條第一項",
+     "target": "第174條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十五條第一項",
+     "target": "第175條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之三",
+     "target": "第185條之3"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條",
+     "target": "第221條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十二條",
+     "target": "第222條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條之一",
+     "target": "第224條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條",
+     "target": "第225條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條",
+     "target": "第272條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條之一",
+     "target": "第272條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第一項",
+     "target": "第277條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條第一項",
+     "target": "第278條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百八十六條",
+     "target": "第286條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之二",
+     "target": "第319條之2"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之三",
+     "target": "第319條之3"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之四",
+     "target": "第319條之4"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十九條",
+     "target": "第299條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條",
+     "target": "第325條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第一項",
+     "target": "第328條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十三條",
+     "target": "第333條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第一項",
+     "target": "第347條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條之一",
+     "target": "第348條之1"
+    },
+    {
+     "article": "第121條之1",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第234條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十條",
+     "target": "第230條"
+    },
+    {
+     "article": "第234條",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條第二項",
+     "target": "第240條"
+    },
+    {
+     "article": "第234條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條",
+     "target": "第298條"
+    },
+    {
+     "article": "第234條",
+     "kind": "external",
+     "ref_text": "刑法第三百十二條",
+     "target": "第312條"
+    },
+    {
+     "article": "第243條",
+     "kind": "external",
+     "ref_text": "刑法第一百十六條",
+     "target": "第116條"
+    },
+    {
+     "article": "第243條",
+     "kind": "external",
+     "ref_text": "刑法第一百十八條",
+     "target": "第118條"
+    },
+    {
+     "article": "第253條",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第253條之1",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第253條之1",
+     "kind": "external",
+     "ref_text": "刑法第八十三條第三項",
+     "target": "第83條"
+    },
+    {
+     "article": "第259條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條第二項",
+     "target": "第38條"
+    },
+    {
+     "article": "第259條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第一項",
+     "target": "第38條之1"
+    },
+    {
+     "article": "第272條",
+     "kind": "external",
+     "ref_text": "刑法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第一項",
+     "target": "第277條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百八十三條",
+     "target": "第283條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十九條第一項",
+     "target": "第349條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百四十一條",
+     "target": "第341條"
+    },
+    {
+     "article": "第299條",
+     "kind": "external",
+     "ref_text": "刑法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第301條",
+     "kind": "external",
+     "ref_text": "刑法第十八條第一項",
+     "target": "第18條"
+    },
+    {
+     "article": "第301條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第310條",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第310條",
+     "kind": "external",
+     "ref_text": "刑法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第一項",
+     "target": "第277條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十五條",
+     "target": "第335條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十六條第二項",
+     "target": "第336條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十一條",
+     "target": "第341條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條",
+     "target": "第342條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十九條第一項",
+     "target": "第349條"
+    },
+    {
+     "article": "第425條",
+     "kind": "external",
+     "ref_text": "刑法第八十條第一項",
+     "target": "第80條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百三十二條",
+     "target": "第232條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百三十三條",
+     "target": "第233條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條",
+     "target": "第240條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百四十一條",
+     "target": "第241條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百四十二條",
+     "target": "第242條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百四十三條",
+     "target": "第243條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條",
+     "target": "第272條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百七十三條",
+     "target": "第273條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百七十五條第一項",
+     "target": "第275條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條第一項",
+     "target": "第278條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百八十條",
+     "target": "第280條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百八十六條第一項",
+     "target": "第286條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十一條",
+     "target": "第291條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條",
+     "target": "第298條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第二百九十九條",
+     "target": "第299條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百條",
+     "target": "第300條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第一項",
+     "target": "第328條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百二十九條",
+     "target": "第329條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條第一項",
+     "target": "第332條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百三十三條第一項",
+     "target": "第333條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條第一項",
+     "target": "第334條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第一項",
+     "target": "第347條"
+    },
+    {
+     "article": "第455條之38",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條第一項",
+     "target": "第348條"
+    },
+    {
+     "article": "第477條",
+     "kind": "external",
+     "ref_text": "刑法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第477條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第477條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條第五款",
+     "target": "第51條"
+    },
+    {
+     "article": "第479條",
+     "kind": "external",
+     "ref_text": "刑法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第479條",
+     "kind": "external",
+     "ref_text": "刑法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第479條",
+     "kind": "external",
+     "ref_text": "刑法第四十二條之一",
+     "target": "第42條之1"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第八十七條第三項",
+     "target": "第87條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第一項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第八十六條第三項",
+     "target": "第86條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第八十七條第三項",
+     "target": "第87條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第八十八條第二項",
+     "target": "第88條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第八十九條第二項",
+     "target": "第89條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第九十八條第一項",
+     "target": "第98條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第十八條第一項",
+     "target": "第18條"
+    },
+    {
+     "article": "第481條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第481條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十七條第三項",
+     "target": "第87條"
+    },
+    {
+     "article": "第481條之2",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第一項第一款",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第481條之2",
+     "kind": "external",
+     "ref_text": "刑法第九十九條",
+     "target": "第99條"
+    },
+    {
+     "article": "第481條之6",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第481條之6",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第482條",
+     "kind": "external",
+     "ref_text": "刑法第四十三條",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010002",
+   "name": "刑事訴訟法施行法",
+   "refs": [
+    {
+     "article": "第7條之14",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第7條之14",
+     "kind": "external",
+     "ref_text": "刑法第四百八十四條",
+     "target": "第484條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010006",
+   "name": "中華民國六十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010007",
+   "name": "中華民國六十四年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010009",
+   "name": "刑事補償法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第十八條第一項",
+     "target": "第18條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010011",
+   "name": "少年事件處理法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "刑法第三十七條之二",
+     "target": "第37條之2"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "刑法第五十九條",
+     "target": "第59條"
+    },
+    {
+     "article": "第79條",
+     "kind": "external",
+     "ref_text": "刑法第七十四條",
+     "target": "第74條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010017",
+   "name": "中華民國七十七年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010018",
+   "name": "中華民國八十年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條第一項",
+     "target": "第135條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第一項",
+     "target": "第136條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條第三項",
+     "target": "第135條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第一項",
+     "target": "第136條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十三條",
+     "target": "第221條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條第一項",
+     "target": "第225條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條第一項",
+     "target": "第227條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條第一項",
+     "target": "第229條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條第一項",
+     "target": "第346條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條",
+     "target": "第135條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第一項",
+     "target": "第136條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十五條第一項",
+     "target": "第175條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一第一項",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之三",
+     "target": "第185條之3"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第二項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條第二項",
+     "target": "第190條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條之一第三項",
+     "target": "第190條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一第三項",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十六條第一項",
+     "target": "第196條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百零一條",
+     "target": "第201條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條",
+     "target": "第221條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十二條",
+     "target": "第222條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條之一",
+     "target": "第224條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條第一項",
+     "target": "第225條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條第一項",
+     "target": "第227條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條第一項",
+     "target": "第228條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條第一項",
+     "target": "第229條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百四十二條",
+     "target": "第242條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條",
+     "target": "第272條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條第一項",
+     "target": "第278條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百八十條",
+     "target": "第280條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條第一項",
+     "target": "第278條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十九條",
+     "target": "第299條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條第二項",
+     "target": "第302條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百零三條",
+     "target": "第303條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條第二項",
+     "target": "第302條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條",
+     "target": "第325條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第一項",
+     "target": "第328條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十九條",
+     "target": "第329條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條至第三百三十四條",
+     "target": "第332條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條至第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十六條第一項",
+     "target": "第336條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條第一項",
+     "target": "第342條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第一項",
+     "target": "第347條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十二條",
+     "target": "第322條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十七條",
+     "target": "第327條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十一條",
+     "target": "第331條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十條",
+     "target": "第340條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十五條",
+     "target": "第345條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條",
+     "target": "第143條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條",
+     "target": "第146條"
+    },
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條第一項",
+     "target": "第143條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第145條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第147條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條",
+     "target": "第277條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第346條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    },
+    {
+     "article": "第124條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020050",
+   "name": "公民投票法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020053",
+   "name": "總統副總統選舉罷免法（新 84.08.09 制定）",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條",
+     "target": "第143條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第97條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條第一項",
+     "target": "第143條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第145條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第147條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條",
+     "target": "第277條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第346條"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第104條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    },
+    {
+     "article": "第108條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020078",
+   "name": "政黨法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050001",
+   "name": "兒童及少年福利與權益保障法",
+   "refs": [
+    {
+     "article": "第26條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第81條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第81條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050125",
+   "name": "社會工作師法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之四",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之四",
+     "target": "第319條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060125",
+   "name": "租賃住宅市場發展及管理條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十三條",
+     "target": "第173條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十四條",
+     "target": "第174條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十八條",
+     "target": "第178條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十九條",
+     "target": "第179條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百七十一條至第二百七十六條",
+     "target": "第271條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百七十一條至第二百七十六條",
+     "target": "第276條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百四十八條",
+     "target": "第348條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二第一項",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條",
+     "target": "第186條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第一項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一第二項",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第三項",
+     "target": "第271條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條",
+     "target": "第272條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十三條",
+     "target": "第273條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十四條",
+     "target": "第274條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十五條",
+     "target": "第275條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第一項",
+     "target": "第277條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百七十九條",
+     "target": "第279條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百八十一條",
+     "target": "第281條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百八十二條",
+     "target": "第282條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條",
+     "target": "第298條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條第一項",
+     "target": "第302條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零三條",
+     "target": "第303條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第一項",
+     "target": "第325條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第五項",
+     "target": "第328條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第四項",
+     "target": "第347條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080067",
+   "name": "社會秩序維護法",
+   "refs": [
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十三條",
+     "target": "第233條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條",
+     "target": "第240條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百四十一條",
+     "target": "第241條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百八十五條",
+     "target": "第285條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080079",
+   "name": "性侵害犯罪防治法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第221條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條",
+     "target": "第228條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條第二項第二款",
+     "target": "第332條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條第二項第二款",
+     "target": "第334條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條第二項第一款",
+     "target": "第348條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之二第一項",
+     "target": "第319條之2"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之四",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之四",
+     "target": "第319條之4"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之三",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一至第三百十九條之三",
+     "target": "第319條之3"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條",
+     "target": "第221條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十二條",
+     "target": "第222條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條之一",
+     "target": "第224條之1"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條第一項",
+     "target": "第225條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條第二項第二款",
+     "target": "第332條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條第二項第二款",
+     "target": "第334條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條第二項第一款",
+     "target": "第348條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條第二項",
+     "target": "第225條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條",
+     "target": "第228條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之二第一項",
+     "target": "第319條之2"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一第二項",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080081",
+   "name": "保全業法",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條至第一百八十條",
+     "target": "第173條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條至第一百八十條",
+     "target": "第180條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條",
+     "target": "第190條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第271條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第275條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080088",
+   "name": "警察刑事紀錄證明核發條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第二項",
+     "target": "第41條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080186",
+   "name": "去氧核醣核酸採樣條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十四條第一項",
+     "target": "第174條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十五條第一項",
+     "target": "第175條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第221條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條",
+     "target": "第228條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第二項",
+     "target": "第325條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條至第三百三十四條之一",
+     "target": "第326條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條至第三百三十四條之一",
+     "target": "第334條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十三條第一項",
+     "target": "第183條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十四條第一項",
+     "target": "第184條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條",
+     "target": "第186條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第一項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條之一",
+     "target": "第187條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十八條",
+     "target": "第188條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十九條第一項",
+     "target": "第189條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條第一項",
+     "target": "第190條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第一項",
+     "target": "第325條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080226",
+   "name": "詐欺犯罪危害防制條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四第一項第二款",
+     "target": "第339條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "E0030012",
+   "name": "外交部及駐外館處文件證明條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十條至第二百十二條",
+     "target": "第210條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十條至第二百十二條",
+     "target": "第212條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十四條至第二百十八條",
+     "target": "第214條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "刑法第二百十四條至第二百十八條",
+     "target": "第218條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0110024",
+   "name": "國防產業發展條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第一百零九條第一項",
+     "target": "第109條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第一百十一條第一項",
+     "target": "第111條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十二條第一項",
+     "target": "第132條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120001",
+   "name": "陸海空軍刑法",
+   "refs": [
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之三",
+     "target": "第185條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120008",
+   "name": "軍事審判法",
+   "refs": [
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十四條第一項",
+     "target": "第174條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十五條第一項",
+     "target": "第175條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十四條",
+     "target": "第224條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條",
+     "target": "第325條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十九條",
+     "target": "第329條"
+    },
+    {
+     "article": "第103條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第134條",
+     "kind": "external",
+     "ref_text": "刑法第一百十六條",
+     "target": "第116條"
+    },
+    {
+     "article": "第134條",
+     "kind": "external",
+     "ref_text": "刑法第一百十八條",
+     "target": "第118條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十條",
+     "target": "第320條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十六條第二項",
+     "target": "第336條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十一條",
+     "target": "第341條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條",
+     "target": "第342條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第165條",
+     "kind": "external",
+     "ref_text": "刑法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第176條",
+     "kind": "external",
+     "ref_text": "刑法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第176條",
+     "kind": "external",
+     "ref_text": "刑法第五十八條",
+     "target": "第58條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0150001",
+   "name": "國軍退除役官兵輔導條例",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第271條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第275條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條第一項",
+     "target": "第332條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條第一項",
+     "target": "第334條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條第一項",
+     "target": "第348條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0310027",
+   "name": "信託業法",
+   "refs": [
+    {
+     "article": "第58條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0320003",
+   "name": "國庫法",
+   "refs": [
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "刑法第二百零一條",
+     "target": "第201條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第136條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380028",
+   "name": "票據法",
+   "refs": [
+    {
+     "article": "第142條",
+     "kind": "external",
+     "ref_text": "刑法第五十六條",
+     "target": "第56條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380058",
+   "name": "信用合作社法",
+   "refs": [
+    {
+     "article": "第48條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第67條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條",
+     "target": "第121條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十三條",
+     "target": "第123條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百零一條之一第二項",
+     "target": "第201條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十三條第一項",
+     "target": "第233條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十五條第一項",
+     "target": "第235條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百六十六條第一項",
+     "target": "第266條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百六十八條",
+     "target": "第268條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一第二項",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之三第四項",
+     "target": "第319條之3"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之四第三項",
+     "target": "第319條之4"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之二",
+     "target": "第339條之2"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條",
+     "target": "第342條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十四條第一項",
+     "target": "第344條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十九條",
+     "target": "第349條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百五十八條至第三百六十二條",
+     "target": "第358條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百五十八條至第三百六十二條",
+     "target": "第362條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380146",
+   "name": "票券金融管理法",
+   "refs": [
+    {
+     "article": "第71條之1",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第168條之4",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十六條",
+     "target": "第336條"
+    },
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條",
+     "target": "第342條"
+    },
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400163",
+   "name": "虛擬資產服務法",
+   "refs": [
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020013",
+   "name": "二二八事件處理及賠償條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "刑法第一百六十五條",
+     "target": "第165條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0030002",
+   "name": "保安處分執行法",
+   "refs": [
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第46條",
+     "kind": "external",
+     "ref_text": "刑法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第46條之2",
+     "kind": "external",
+     "ref_text": "刑法第八十七條第四項",
+     "target": "第87條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0030044",
+   "name": "跨國移交受刑人法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條第一項",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0030047",
+   "name": "資恐防制法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十八條第一項",
+     "target": "第178條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十三條第一項",
+     "target": "第183條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十四條第一項",
+     "target": "第184條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條",
+     "target": "第185條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一第一項",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第一項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條之一",
+     "target": "第187條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條之二第一項",
+     "target": "第187條之2"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條之三",
+     "target": "第187條之3"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十八條",
+     "target": "第188條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條第一項",
+     "target": "第190條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條之一第一項",
+     "target": "第190條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十二條第二項",
+     "target": "第192條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第一項",
+     "target": "第347條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條之一",
+     "target": "第348條之1"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百五十八條至第三百六十條",
+     "target": "第358條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第三百五十八條至第三百六十條",
+     "target": "第360條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040001",
+   "name": "監獄行刑法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑法第四十二條第六項",
+     "target": "第42條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條第二項第三款",
+     "target": "第77條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040003",
+   "name": "行刑累進處遇條例",
+   "refs": [
+    {
+     "article": "第19條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條第四項",
+     "target": "第135條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第二項",
+     "target": "第136條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第一百六十一條",
+     "target": "第161條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一第一項",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百零三條",
+     "target": "第303條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條第一項",
+     "target": "第328條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十條第一項",
+     "target": "第330條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十三條第一項",
+     "target": "第333條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四第一項",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十七條第一項",
+     "target": "第347條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條之一",
+     "target": "第348條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0050005",
+   "name": "犯罪被害人權益保障法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第十八條第一項",
+     "target": "第18條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二十四條第一項",
+     "target": "第24條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十六條之一",
+     "target": "第221條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條",
+     "target": "第228條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條第二項第二款",
+     "target": "第332條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條第二項第二款",
+     "target": "第334條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條第二項第一款",
+     "target": "第348條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第十條第四項",
+     "target": "第10條"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0070012",
+   "name": "公益揭弊者保護法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "J0020001",
+   "name": "礦業法",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070030",
+   "name": "光碟管理條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十五條",
+     "target": "第235條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080024",
+   "name": "電子遊戲場業管理條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條至第二百四十三條",
+     "target": "第240條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條至第二百四十三條",
+     "target": "第243條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第二百六十八條",
+     "target": "第268條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0040012",
+   "name": "道路交通管理處罰條例",
+   "refs": [
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之三第一項",
+     "target": "第185條之3"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十四條",
+     "target": "第184條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條",
+     "target": "第185條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之三",
+     "target": "第185條之3"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十九條",
+     "target": "第221條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一至第二百三十五條",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一至第二百三十五條",
+     "target": "第235條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第三百十五條之一",
+     "target": "第315條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "K0050001",
+   "name": "郵政法",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百零二條",
+     "target": "第202條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百零四條",
+     "target": "第204條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十三條",
+     "target": "第133條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百條第二項",
+     "target": "第100條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百零一條第二項",
+     "target": "第101條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百零六條第三項",
+     "target": "第106條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百零九條第一項",
+     "target": "第109條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條",
+     "target": "第121條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十二條第三項",
+     "target": "第122條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條",
+     "target": "第131條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條",
+     "target": "第143條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條",
+     "target": "第145條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百零一條之一",
+     "target": "第201條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十六條第一項",
+     "target": "第256條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十七條第一項",
+     "target": "第257條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百條",
+     "target": "第300條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條第一項",
+     "target": "第302條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一第一項",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之一第二項",
+     "target": "第319條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之二",
+     "target": "第319條之2"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之三",
+     "target": "第319條之3"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百十九條之四",
+     "target": "第319條之4"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十二條",
+     "target": "第222條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條",
+     "target": "第325條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條",
+     "target": "第326條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十八條",
+     "target": "第328條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020021",
+   "name": "醫療法",
+   "refs": [
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條至第一百二十三條",
+     "target": "第121條"
+    },
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條至第一百二十三條",
+     "target": "第123條"
+    },
+    {
+     "article": "第45條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條",
+     "target": "第131條"
+    },
+    {
+     "article": "第79條",
+     "kind": "external",
+     "ref_text": "刑法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第79條",
+     "kind": "external",
+     "ref_text": "刑法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0040001",
+   "name": "食品安全衛生管理法",
+   "refs": [
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "刑法第五十八條",
+     "target": "第58條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第80條",
+     "kind": "external",
+     "ref_text": "刑法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑法第五條",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020005",
+   "name": "警察人員人事條例",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百六十八條",
+     "target": "第268條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百六十七條",
+     "target": "第267條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百五十條",
+     "target": "第350條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第六項",
+     "target": "第41條"
+    }
+   ]
+  }
+ ]
+}

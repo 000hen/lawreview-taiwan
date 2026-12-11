@@ -1,0 +1,147 @@
+{
+ "pcode": "S0070001",
+ "name": "公教人員保險法",
+ "repealed": false,
+ "articles": 52,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0010044",
+   "name": "立法院組織法",
+   "refs": [
+    {
+     "article": "第33條之2",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010091",
+   "name": "行政院功能業務與組織調整條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010102",
+   "name": "行政法人法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0000144",
+   "name": "國家表演藝術中心設置條例",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000056",
+   "name": "中華郵政股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000138",
+   "name": "國營國際機場園區股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000145",
+   "name": "國營港務股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    }
+   ]
+  }
+ ]
+}

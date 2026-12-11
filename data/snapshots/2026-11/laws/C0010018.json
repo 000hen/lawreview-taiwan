@@ -1,0 +1,351 @@
+{
+ "pcode": "C0010018",
+ "name": "中華民國八十年罪犯減刑條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "A0030024",
+   "name": "國家總動員法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "國家總動員法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030028",
+   "name": "國家安全法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國家安全法第九條第三款",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條第一項",
+     "target": "第135條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第一項",
+     "target": "第136條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十五條第三項",
+     "target": "第135條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十六條第一項",
+     "target": "第136條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條",
+     "target": "第173條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十三條",
+     "target": "第221條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十五條第一項",
+     "target": "第225條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十七條第一項",
+     "target": "第227條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條第一項",
+     "target": "第229條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條第一項",
+     "target": "第346條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000003",
+   "name": "妨害國幣懲治條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "妨害國幣懲治條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "妨害國幣懲治條例第一條第三項",
+     "target": "第1條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "妨害國幣懲治條例第二條",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000004",
+   "name": "妨害國家總動員懲罰暫行條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "妨害國家總動員懲罰暫行條例第五條第一項第一款",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000005",
+   "name": "懲治盜匪條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第四條第一項",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治盜匪條例第五條第二項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000006",
+   "name": "懲治走私條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治走私條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "懲治走私條例第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120001",
+   "name": "陸海空軍刑法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第八十四條",
+     "target": "第84條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "銀行法第一百二十五條",
+     "target": "第125條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,448 @@
+{
+ "pcode": "C0000008",
+ "name": "毒品危害防制條例",
+ "repealed": false,
+ "articles": 49,
+ "outgoing": [
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第23條之1",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第九十三條之一",
+     "target": "第93條之1"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十三條之一第一項",
+     "target": "第253條之1"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十三條之二第一項第四款",
+     "target": "第253條之2"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十三條之二第一項第六款",
+     "target": "第253條之2"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十三條之二第一項第六款",
+     "target": "第253條之2"
+    },
+    {
+     "article": "第32條之1",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百二十九條",
+     "target": "第229條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010011",
+   "name": "少年事件處理法",
+   "refs": [
+    {
+     "article": "第23條之2",
+     "kind": "external",
+     "ref_text": "少年事件處理法第四十五條第二項",
+     "target": "第45條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第101條之1",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條第一項",
+     "target": "第4條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條第一項",
+     "target": "第10條"
+    },
+    {
+     "article": "第284條之1",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十一條第四項",
+     "target": "第11條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條第一項",
+     "target": "第10條"
+    },
+    {
+     "article": "第376條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十一條第四項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010022",
+   "name": "觀察勒戒處分執行條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "毒品危害防制條例第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十條第二項",
+     "target": "第20條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第二十九條",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010023",
+   "name": "戒治處分執行條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "毒品危害防制條例第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第三十條",
+     "target": "第30條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第六條",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第六條",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第4條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020053",
+   "name": "總統副總統選舉罷免法（新 84.08.09 制定）",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第4條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條第五項",
+     "target": "第4條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第五條第四項",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第七條第二項",
+     "target": "第7條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080186",
+   "name": "去氧核醣核酸採樣條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條",
+     "target": "第4條"
+    }
+   ]
+  }
+ ]
+}

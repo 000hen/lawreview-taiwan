@@ -1,0 +1,45 @@
+{
+ "pcode": "M0070072",
+ "name": "農業保險法",
+ "repealed": false,
+ "articles": 30,
+ "outgoing": [
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "所得稅法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0020001",
+   "name": "農業發展條例",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十八條第二項",
+     "target": "第58條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十八條第二項",
+     "target": "第58條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

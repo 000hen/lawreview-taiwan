@@ -1,0 +1,478 @@
+{
+ "pcode": "Q0010001",
+ "name": "臺灣地區與大陸地區人民關係條例",
+ "repealed": false,
+ "articles": 139,
+ "outgoing": [
+  {
+   "pcode": "A0030028",
+   "name": "國家安全法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "國家安全法第三條第三項",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十九條第五項",
+     "target": "第1079條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第80條",
+     "kind": "external",
+     "ref_text": "刑法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020050",
+   "name": "公民投票法",
+   "refs": [
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第九條至第十六條",
+     "target": "第9條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第九條至第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第十七條第一項",
+     "target": "第17條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第十九條",
+     "target": "第19條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第二十六條至第二十九條",
+     "target": "第26條"
+    },
+    {
+     "article": "第5條之3",
+     "kind": "external",
+     "ref_text": "公民投票法第二十六條至第二十九條",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "土地法第十七條第一項",
+     "target": "第17條"
+    },
+    {
+     "article": "第69條",
+     "kind": "external",
+     "ref_text": "土地法第十七條第一項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080132",
+   "name": "入出國及移民法",
+   "refs": [
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條第二項",
+     "target": "第38條"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之1"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之3"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之六",
+     "target": "第38條之6"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之七第二項",
+     "target": "第38條之7"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之八第一項",
+     "target": "第38條之8"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之九",
+     "target": "第38條之9"
+    }
+   ]
+  },
+  {
+   "pcode": "G0350001",
+   "name": "關稅法",
+   "refs": [
+    {
+     "article": "第95條之1",
+     "kind": "external",
+     "ref_text": "關稅法第七十七條",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0350029",
+   "name": "海關緝私條例",
+   "refs": [
+    {
+     "article": "第95條之1",
+     "kind": "external",
+     "ref_text": "海關緝私條例第三十六條至第三十九條",
+     "target": "第36條"
+    },
+    {
+     "article": "第95條之1",
+     "kind": "external",
+     "ref_text": "海關緝私條例第三十六條至第三十九條",
+     "target": "第39條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380026",
+   "name": "管理外匯條例",
+   "refs": [
+    {
+     "article": "第36條之1",
+     "kind": "external",
+     "ref_text": "管理外匯條例第六條之一",
+     "target": "第6條之1"
+    },
+    {
+     "article": "第36條之1",
+     "kind": "external",
+     "ref_text": "管理外匯條例第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第36條之1",
+     "kind": "external",
+     "ref_text": "管理外匯條例第二十二條",
+     "target": "第22條"
+    },
+    {
+     "article": "第36條之1",
+     "kind": "external",
+     "ref_text": "管理外匯條例第二十四條",
+     "target": "第24條"
+    },
+    {
+     "article": "第36條之1",
+     "kind": "external",
+     "ref_text": "管理外匯條例第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第十五條至第十八條",
+     "target": "第15條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第十五條至第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十一條第一項",
+     "target": "第21條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十二條第一項",
+     "target": "第22條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十三條至第二十六條之二",
+     "target": "第23條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十三條至第二十六條之二",
+     "target": "第26條之2"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十八條之一",
+     "target": "第28條之1"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百七十二條第一項",
+     "target": "第372條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百七十八條至第三百八十二條",
+     "target": "第378條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百七十八條至第三百八十二條",
+     "target": "第382條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百八十八條",
+     "target": "第388條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百九十一條",
+     "target": "第391條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百九十二條",
+     "target": "第392條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百九十三條",
+     "target": "第393條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第三百九十七條",
+     "target": "第397條"
+    },
+    {
+     "article": "第40條之1",
+     "kind": "external",
+     "ref_text": "公司法第四百三十八條",
+     "target": "第438條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第九條第三項",
+     "target": "第9條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第九條之一",
+     "target": "第9條之1"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十二條",
+     "target": "第72條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080132",
+   "name": "入出國及移民法",
+   "refs": [
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第十條第一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080227",
+   "name": "新住民基本法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第十七條第四項",
+     "target": "第17條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第十六條第二項",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380237",
+   "name": "電子支付機構管理條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十二條",
+     "target": "第72條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十三條",
+     "target": "第73條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150056",
+   "name": "公立學校教職員個人專戶制退休資遣撫卹條例",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第二十六條之一第一項",
+     "target": "第26條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0030044",
+   "name": "跨國移交受刑人法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十五條",
+     "target": "第75條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0020025",
+   "name": "土石採取法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第二十九條第二項",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第41條之1",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十三條",
+     "target": "第73條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0080045",
+   "name": "公務人員個人專戶制退休資遣撫卹法",
+   "refs": [
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第二十六條之一第一項",
+     "target": "第26條之1"
+    }
+   ]
+  }
+ ]
+}

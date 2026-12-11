@@ -1,0 +1,268 @@
+{
+ "pcode": "L0030001",
+ "name": "藥事法",
+ "repealed": false,
+ "articles": 149,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第48條之13",
+     "kind": "external",
+     "ref_text": "民事訴訟法第二百四十九條第一項",
+     "target": "第249條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030010",
+   "name": "管制藥品管理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "管制藥品管理條例第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030066",
+   "name": "藥師法",
+   "refs": [
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "藥師法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "藥師法第十六條至第二十條",
+     "target": "第16條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "藥師法第十六條至第二十條",
+     "target": "第20條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條第一項",
+     "target": "第82條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條第一項",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "藥事法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條第一項",
+     "target": "第82條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條第一項",
+     "target": "第83條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條第二項",
+     "target": "第82條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條第二項",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070007",
+   "name": "專利法",
+   "refs": [
+    {
+     "article": "第60條之1",
+     "kind": "external",
+     "ref_text": "藥事法第四十八條之九第四款",
+     "target": "第48條之9"
+    },
+    {
+     "article": "第60條之1",
+     "kind": "external",
+     "ref_text": "藥事法第四十八條之十三第一項",
+     "target": "第48條之13"
+    },
+    {
+     "article": "第91條",
+     "kind": "external",
+     "ref_text": "藥事法第四十條之二第二項",
+     "target": "第40條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條第一項",
+     "target": "第82條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條第一項",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030003",
+   "name": "罕見疾病防治及藥物法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條",
+     "target": "第82條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030010",
+   "name": "管制藥品管理條例",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "藥事法第一百零二條",
+     "target": "第102條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "藥事法第三十九條",
+     "target": "第39條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030023",
+   "name": "藥害救濟法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第二十七條之三第一項",
+     "target": "第27條之3"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第四十八條之二第一項第二款",
+     "target": "第48條之2"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "藥事法第二十七條之三第一項",
+     "target": "第27條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030142",
+   "name": "再生醫療製劑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "藥事法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "藥事法第十五條第一款",
+     "target": "第15條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "藥事法第十六條第一項",
+     "target": "第16條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "藥事法第五十三條之一",
+     "target": "第53條之1"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "藥事法第五十七條",
+     "target": "第57條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0050001",
+   "name": "傳染病防治法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "藥事法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  }
+ ]
+}

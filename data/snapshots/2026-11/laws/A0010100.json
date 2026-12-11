@@ -1,0 +1,52 @@
+{
+ "pcode": "A0010100",
+ "name": "少年及家事法院組織法",
+ "repealed": false,
+ "articles": 54,
+ "outgoing": [
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010053",
+   "name": "法院組織法",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "少年及家事法院組織法第十一條第二項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010090",
+   "name": "智慧財產及商業法院組織法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "少年及家事法院組織法第十一條第二項",
+     "target": "第11條"
+    }
+   ]
+  }
+ ]
+}

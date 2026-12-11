@@ -1,0 +1,46 @@
+{
+ "pcode": "D0050078",
+ "name": "社會救助法",
+ "repealed": false,
+ "articles": 59,
+ "outgoing": [
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "地方制度法第六十九條第三項",
+     "target": "第69條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0050075",
+   "name": "特殊境遇家庭扶助條例",
+   "refs": [
+    {
+     "article": "第4條之1",
+     "kind": "external",
+     "ref_text": "社會救助法第五條之一",
+     "target": "第5條之1"
+    },
+    {
+     "article": "第4條之1",
+     "kind": "external",
+     "ref_text": "社會救助法第五條之三",
+     "target": "第5條之3"
+    },
+    {
+     "article": "第4條之1",
+     "kind": "external",
+     "ref_text": "社會救助法第五條之二",
+     "target": "第5條之2"
+    }
+   ]
+  }
+ ]
+}

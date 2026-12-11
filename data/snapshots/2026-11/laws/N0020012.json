@@ -1,0 +1,64 @@
+{
+ "pcode": "N0020012",
+ "name": "大量解僱勞工保護法",
+ "repealed": false,
+ "articles": 21,
+ "outgoing": [
+  {
+   "pcode": "N0030001",
+   "name": "勞動基準法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十四條第一項第五款",
+     "target": "第14條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "勞動基準法第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條",
+     "target": "第46條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條",
+     "target": "第46條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第62條之4",
+     "kind": "external",
+     "ref_text": "大量解僱勞工保護法第五條第二項",
+     "target": "第5條"
+    }
+   ]
+  }
+ ]
+}

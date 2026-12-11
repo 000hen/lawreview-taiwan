@@ -1,0 +1,94 @@
+{
+ "pcode": "L0040001",
+ "name": "食品安全衛生管理法",
+ "repealed": false,
+ "articles": 70,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十二條",
+     "target": "第32條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "刑法第五十八條",
+     "target": "第58條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0170001",
+   "name": "消費者保護法",
+   "refs": [
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "消費者保護法第四十七條至第五十五條",
+     "target": "第47條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "消費者保護法第四十七條至第五十五條",
+     "target": "第55條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "消費者保護法第五十條",
+     "target": "第50條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "消費者保護法第四十九條第一項",
+     "target": "第49條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "消費者保護法第四十九條第二項",
+     "target": "第49條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "食品安全衛生管理法第四十九條第一項",
+     "target": "第49條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020050",
+   "name": "學校衛生法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "食品安全衛生管理法第八條第一項",
+     "target": "第8條"
+    }
+   ]
+  }
+ ]
+}

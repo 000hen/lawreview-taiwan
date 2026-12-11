@@ -1,0 +1,21 @@
+{
+ "pcode": "S0020007",
+ "name": "駐外外交領事人員任用條例",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "E0000017",
+   "name": "駐外機構組織通則",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "駐外機構組織通則第五條第四項",
+     "target": "第5條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

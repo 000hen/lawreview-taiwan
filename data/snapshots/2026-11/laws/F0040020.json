@@ -1,0 +1,130 @@
+{
+ "pcode": "F0040020",
+ "name": "陸海空軍軍官士官服役條例",
+ "repealed": false,
+ "articles": 61,
+ "outgoing": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十條第一項",
+     "target": "第30條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十條之一第一項",
+     "target": "第30條之1"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030028",
+   "name": "國家安全法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家安全法第五條之一",
+     "target": "第5條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "F0040001",
+   "name": "兵役法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "兵役法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0060003",
+   "name": "國家機密保護法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十二條第一項",
+     "target": "第32條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十三條第一項",
+     "target": "第33條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十四條第一項",
+     "target": "第34條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第三十四條",
+     "target": "第34條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050084",
+   "name": "農民健康保險條例",
+   "refs": [
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第二十三條第一項第二款",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0030013",
+   "name": "陸海空軍懲罰法",
+   "refs": [
+    {
+     "article": "第72條",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第五十一條第三項",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0090035",
+   "name": "農民退休儲金條例",
+   "refs": [
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第二十三條第一項第二款",
+     "target": "第23條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "pcode": "H0170075",
+ "name": "文化創意產業發展法",
+ "repealed": false,
+ "articles": 34,
+ "outgoing": [
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十六條第二款",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

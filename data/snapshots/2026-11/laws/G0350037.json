@@ -1,0 +1,33 @@
+{
+ "pcode": "G0350037",
+ "name": "關務人員人事條例",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第十七條第二項第一款",
+     "target": "第17條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第十七條第三項第一款",
+     "target": "第17條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第十七條第二項第一款",
+     "target": "第17條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

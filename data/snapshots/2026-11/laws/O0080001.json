@@ -1,0 +1,21 @@
+{
+ "pcode": "O0080001",
+ "name": "公害糾紛處理法",
+ "repealed": false,
+ "articles": 51,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第五百二十九條",
+     "target": "第529條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

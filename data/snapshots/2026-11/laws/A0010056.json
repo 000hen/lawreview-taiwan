@@ -1,0 +1,51 @@
+{
+ "pcode": "A0010056",
+ "name": "懲戒法院組織法",
+ "repealed": false,
+ "articles": 29,
+ "outgoing": [
+  {
+   "pcode": "A0030243",
+   "name": "法官法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "法官法第四十七條第一項第二款",
+     "target": "第47條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "法官法第四十七條第一項",
+     "target": "第47條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "法官法第八十九條第八項",
+     "target": "第89條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "法官法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "法官法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "法官法第四十八條第一項",
+     "target": "第48條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,171 @@
+{
+ "pcode": "B0000002",
+ "name": "民法總則施行法",
+ "repealed": false,
+ "articles": 22,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "民法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "民法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第十四條至第十五條之二",
+     "target": "第14條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第十四條至第十五條之二",
+     "target": "第15條之2"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第四十七條",
+     "target": "第47條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十六條",
+     "target": "第46條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第五十九條",
+     "target": "第59條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第七十四條第二項",
+     "target": "第74條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第九十條",
+     "target": "第90條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第九十三條",
+     "target": "第93條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

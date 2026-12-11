@@ -1,0 +1,87 @@
+{
+ "pcode": "H0070073",
+ "name": "偏遠地區學校教育發展條例",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第一百五十九條",
+     "target": "第159條"
+    },
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "憲法第一百六十三條",
+     "target": "第163條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030121",
+   "name": "離島建設條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "離島建設條例第十二條之一第一項",
+     "target": "第12條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070109",
+   "name": "建築法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "建築法第七十三條",
+     "target": "第73條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "建築法第九十六條",
+     "target": "第96條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020045",
+   "name": "教育基本法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "教育基本法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070001",
+   "name": "國民教育法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國民教育法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國民教育法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

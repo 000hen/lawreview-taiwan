@@ -1,0 +1,51 @@
+{
+ "pcode": "F0040007",
+ "name": "志願士兵服役條例",
+ "repealed": false,
+ "articles": 20,
+ "outgoing": [
+  {
+   "pcode": "F0030038",
+   "name": "軍人待遇條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "軍人待遇條例第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0040001",
+   "name": "兵役法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "兵役法第四十七條第二項",
+     "target": "第47條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "兵役法第十六條第一項第一款",
+     "target": "第16條"
+    },
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "兵役法第二十五條第三項",
+     "target": "第25條"
+    },
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "兵役法第二十條第一項第三款",
+     "target": "第20條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,33 @@
+{
+ "pcode": "K0000025",
+ "name": "交通部中央氣象局組織條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "K0000001",
+   "name": "交通部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部組織法第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

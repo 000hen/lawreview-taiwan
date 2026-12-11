@@ -1,0 +1,57 @@
+{
+ "pcode": "I0020026",
+ "name": "政府資訊公開法",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0340142",
+   "name": "納稅者權利保護法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "政府資訊公開法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040001",
+   "name": "監獄行刑法",
+   "refs": [
+    {
+     "article": "第117條",
+     "kind": "external",
+     "ref_text": "政府資訊公開法第十八條第一項",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000101",
+   "name": "核能安全委員會組織法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "政府資訊公開法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0000146",
+   "name": "國家運輸安全調查委員會組織法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "政府資訊公開法第七條",
+     "target": "第7條"
+    }
+   ]
+  }
+ ]
+}

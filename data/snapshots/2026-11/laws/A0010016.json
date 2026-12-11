@@ -1,0 +1,21 @@
+{
+ "pcode": "A0010016",
+ "name": "中央研究院組織法",
+ "repealed": false,
+ "articles": 32,
+ "outgoing": [
+  {
+   "pcode": "A0010012",
+   "name": "中華民國總統府組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國總統府組織法第十七條",
+     "target": "第17條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

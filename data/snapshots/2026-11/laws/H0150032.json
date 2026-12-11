@@ -1,0 +1,33 @@
+{
+ "pcode": "H0150032",
+ "name": "學校法人及其所屬私立學校教職員退休撫卹離職資遣條例",
+ "repealed": false,
+ "articles": 42,
+ "outgoing": [
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

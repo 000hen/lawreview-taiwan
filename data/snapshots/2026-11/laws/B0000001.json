@@ -1,0 +1,2547 @@
+{
+ "pcode": "B0000001",
+ "name": "民法",
+ "repealed": false,
+ "articles": 1439,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民法第五百十三條",
+     "target": "第513條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民法第八百十六條",
+     "target": "第816條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030116",
+   "name": "千禧年資訊年序爭議處理法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第二百一十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030312",
+   "name": "政治檔案條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030335",
+   "name": "威權統治時期國家不法行為被害者權利回復條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000002",
+   "name": "民法總則施行法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "民法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第3條之1",
+     "kind": "external",
+     "ref_text": "民法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第十四條至第十五條之二",
+     "target": "第14條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第十四條至第十五條之二",
+     "target": "第15條之2"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第四十七條",
+     "target": "第47條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十六條",
+     "target": "第46條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第五十九條",
+     "target": "第59條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第六十一條",
+     "target": "第61條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第七十四條第二項",
+     "target": "第74條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第九十條",
+     "target": "第90條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第九十三條",
+     "target": "第93條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000003",
+   "name": "民法債編施行法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第一百六十四條",
+     "target": "第164條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一百六十五條第二項",
+     "target": "第165條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第一百六十五條之一至第一百六十五條之四",
+     "target": "第165條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第一百六十五條之一至第一百六十五條之四",
+     "target": "第165條之4"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第一百八十七條第三項",
+     "target": "第187條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "民法第一百九十五條",
+     "target": "第195條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第二百零四條",
+     "target": "第204條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "民法第二百零五條",
+     "target": "第205條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第二百十三條第三項",
+     "target": "第213條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條之一",
+     "target": "第216條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第二百十七條第一項",
+     "target": "第217條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第二百十八條",
+     "target": "第218條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第二百十七條第三項",
+     "target": "第217條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第二百二十七條之二",
+     "target": "第227條之2"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第二百四十七條之一",
+     "target": "第247條之1"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第二百五十條至第二百五十三條",
+     "target": "第250條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第二百五十條至第二百五十三條",
+     "target": "第253條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第三百零八條",
+     "target": "第308條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第三百十八條",
+     "target": "第318條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第三百十八條第二項",
+     "target": "第318條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第三百八十條",
+     "target": "第380條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第三百八十條",
+     "target": "第380條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第四百二十二條之一",
+     "target": "第422條之1"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條",
+     "target": "第449條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條",
+     "target": "第449條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "民法第四百六十五條之一",
+     "target": "第465條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "民法第四百七十五條之一",
+     "target": "第475條之1"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "民法第四百九十五條第二項",
+     "target": "第495條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民法第六百十八條之一",
+     "target": "第618條之1"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "民法第六百二十九條之一",
+     "target": "第629條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "民法第七百二十二條",
+     "target": "第722條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "民法第七百三十九條之一",
+     "target": "第739條之1"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "民法第七百四十二條之一",
+     "target": "第742條之1"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "民法第七百五十六條之二第二項",
+     "target": "第756條之2"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第一百六十六條之一",
+     "target": "第166條之1"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第六百八十七條",
+     "target": "第687條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第七百零八條",
+     "target": "第708條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第二百零五條",
+     "target": "第205條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000004",
+   "name": "民法物權編施行法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百六十八條",
+     "target": "第768條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第七百六十九條",
+     "target": "第769條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第七百七十條",
+     "target": "第770條"
+    },
+    {
+     "article": "第8條之1",
+     "kind": "external",
+     "ref_text": "民法第七百八十二條",
+     "target": "第782條"
+    },
+    {
+     "article": "第8條之2",
+     "kind": "external",
+     "ref_text": "民法第七百八十八條第二項",
+     "target": "第788條"
+    },
+    {
+     "article": "第8條之3",
+     "kind": "external",
+     "ref_text": "民法第七百九十六條",
+     "target": "第796條"
+    },
+    {
+     "article": "第8條之3",
+     "kind": "external",
+     "ref_text": "民法第七百九十六條之一",
+     "target": "第796條之1"
+    },
+    {
+     "article": "第8條之4",
+     "kind": "external",
+     "ref_text": "民法第七百九十六條之二",
+     "target": "第796條之2"
+    },
+    {
+     "article": "第8條之5",
+     "kind": "external",
+     "ref_text": "民法第七百九十九條第四項",
+     "target": "第799條"
+    },
+    {
+     "article": "第8條之5",
+     "kind": "external",
+     "ref_text": "民法第七百九十九條第五項",
+     "target": "第799條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第八百零一條",
+     "target": "第801條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第八百八十六條",
+     "target": "第886條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第八百零三條",
+     "target": "第803條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第八百零七條",
+     "target": "第807條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第八百零七條",
+     "target": "第807條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第八百零八條",
+     "target": "第808條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第八百十一條至第八百十四條",
+     "target": "第811條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第八百十一條至第八百十四條",
+     "target": "第814條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第八百二十三條第二項",
+     "target": "第823條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第八百二十三條第二項",
+     "target": "第823條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第八百二十三條第三項",
+     "target": "第823條"
+    },
+    {
+     "article": "第13條之1",
+     "kind": "external",
+     "ref_text": "民法第八百三十三條之一",
+     "target": "第833條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第八百七十五條之一至第八百七十五條之四",
+     "target": "第875條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第八百七十五條之一至第八百七十五條之四",
+     "target": "第875條之4"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第八百七十五條之四第二款",
+     "target": "第875條之4"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第八百七十九條",
+     "target": "第879條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民法第八百八十條",
+     "target": "第880條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第八百八十一條之一至第八百八十一條之十七",
+     "target": "第881條之1"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第八百八十一條之一至第八百八十一條之十七",
+     "target": "第881條之17"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第八百八十一條之一第二項",
+     "target": "第881條之1"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第八百八十一條之四第二項",
+     "target": "第881條之4"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第八百八十一條之七",
+     "target": "第881條之7"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第八百八十三條",
+     "target": "第883條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第八百九十二條第一項",
+     "target": "第892條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第八百九十三條第一項",
+     "target": "第893條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第九百零六條之一",
+     "target": "第906條之1"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第九百三十二條之一",
+     "target": "第932條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000005",
+   "name": "民法親屬編施行法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第九百七十三條",
+     "target": "第973條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第九百七十七條第二項",
+     "target": "第977條"
+    },
+    {
+     "article": "第4條之1",
+     "kind": "external",
+     "ref_text": "民法第九百八十二條",
+     "target": "第982條"
+    },
+    {
+     "article": "第4條之1",
+     "kind": "external",
+     "ref_text": "民法第九百八十八條",
+     "target": "第988條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第九百七十三條",
+     "target": "第973條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第九百八十條",
+     "target": "第980條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第九百八十一條",
+     "target": "第981條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第九百九十條",
+     "target": "第990條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千零四十九條",
+     "target": "第1049條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千零七十七條",
+     "target": "第1077條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千零九十一條",
+     "target": "第1091條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千一百二十七條",
+     "target": "第1127條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千一百二十八條",
+     "target": "第1128條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第九百九十條",
+     "target": "第990條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千零七十七條",
+     "target": "第1077條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千零九十一條",
+     "target": "第1091條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千一百二十七條",
+     "target": "第1127條"
+    },
+    {
+     "article": "第4條之2",
+     "kind": "external",
+     "ref_text": "民法第一千一百二十八條",
+     "target": "第1128條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第九百八十七條",
+     "target": "第987條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零零四條",
+     "target": "第1004條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零十條",
+     "target": "第1010條"
+    },
+    {
+     "article": "第6條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零十七條",
+     "target": "第1017條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十三條",
+     "target": "第1053條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十四條",
+     "target": "第1054條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十九條第一項",
+     "target": "第1059條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第一千零六十三條第二項",
+     "target": "第1063條"
+    },
+    {
+     "article": "第8條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零六十三條第二項",
+     "target": "第1063條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第一千零六十七條",
+     "target": "第1067條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第一千零八十條第五項",
+     "target": "第1080條"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零九十四條",
+     "target": "第1094條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十一條",
+     "target": "第1131條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十三條",
+     "target": "第1133條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000006",
+   "name": "民法繼承編施行法",
+   "refs": [
+    {
+     "article": "第1條之3",
+     "kind": "external",
+     "ref_text": "民法第一千一百四十八條",
+     "target": "第1148條"
+    },
+    {
+     "article": "第1條之3",
+     "kind": "external",
+     "ref_text": "民法第一千一百五十三條至第一千一百六十三條",
+     "target": "第1153條"
+    },
+    {
+     "article": "第1條之3",
+     "kind": "external",
+     "ref_text": "民法第一千一百五十三條至第一千一百六十三條",
+     "target": "第1163條"
+    },
+    {
+     "article": "第1條之3",
+     "kind": "external",
+     "ref_text": "民法第一千一百四十條",
+     "target": "第1140條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第一千一百六十五條第二項",
+     "target": "第1165條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第一千一百九十六條",
+     "target": "第1196條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第一千一百九十八條",
+     "target": "第1198條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第一千二百十條",
+     "target": "第1210條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "民法第一千二百二十三條",
+     "target": "第1223條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000008",
+   "name": "司法院釋字第七四八號解釋施行法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第九百八十八條第三款",
+     "target": "第988條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第九百八十八條之一",
+     "target": "第988條之1"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第九百九十六條至第九百九十八條",
+     "target": "第996條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第九百九十六條至第九百九十八條",
+     "target": "第998條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第九百九十九條",
+     "target": "第999條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "民法第九百九十九條之一",
+     "target": "第999條之1"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十五條至第一千零五十五條之二",
+     "target": "第1055條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十五條至第一千零五十五條之二",
+     "target": "第1055條之2"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十六條至第一千零五十八條",
+     "target": "第1056條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十六條至第一千零五十八條",
+     "target": "第1058條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十一條至第一千一百十一條之二",
+     "target": "第1111條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十一條至第一千一百十一條之二",
+     "target": "第1111條之2"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十六條之一",
+     "target": "第1116條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十七條第一項",
+     "target": "第1117條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十八條",
+     "target": "第1118條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十八條之一第一項",
+     "target": "第1118條之1"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十九條至第一千一百二十一條",
+     "target": "第1119條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十九條至第一千一百二十一條",
+     "target": "第1121條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第529條",
+     "kind": "external",
+     "ref_text": "民法第一千零十條",
+     "target": "第1010條"
+    },
+    {
+     "article": "第537條之1",
+     "kind": "external",
+     "ref_text": "民法第一百五十一條",
+     "target": "第151條"
+    },
+    {
+     "article": "第537條之2",
+     "kind": "external",
+     "ref_text": "民法第一百五十一條",
+     "target": "第151條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010004",
+   "name": "強制執行法",
+   "refs": [
+    {
+     "article": "第5條之2",
+     "kind": "external",
+     "ref_text": "民法第一百五十一條",
+     "target": "第151條"
+    },
+    {
+     "article": "第132條之2",
+     "kind": "external",
+     "ref_text": "民法第一百五十一條",
+     "target": "第151條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010008",
+   "name": "非訟事件法",
+   "refs": [
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第三十三條第二項",
+     "target": "第33條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第三十九條",
+     "target": "第39條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第五十一條第三項",
+     "target": "第51條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "民法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "民法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民法第三十三條第二項",
+     "target": "第33條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "民法第五十一條第三項",
+     "target": "第51條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "民法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "民法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第六十條第三項",
+     "target": "第60條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "民法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第三十三條第二項",
+     "target": "第33條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第三十八條",
+     "target": "第38條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第三十九條",
+     "target": "第39條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "民法第九十七條",
+     "target": "第97條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "民法第五百十八條第二項",
+     "target": "第518條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "民法第五百二十七條第二項",
+     "target": "第527條"
+    },
+    {
+     "article": "第70條",
+     "kind": "external",
+     "ref_text": "民法第八百二十六條第二項",
+     "target": "第826條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "民法第四十八條第二項",
+     "target": "第48條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "民法第六十一條第二項",
+     "target": "第61條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010012",
+   "name": "提存法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "民法第三百十四條",
+     "target": "第314條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第三百三十條",
+     "target": "第330條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "民法第三百三十三條",
+     "target": "第333條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民法第三百三十條",
+     "target": "第330條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0010048",
+   "name": "家事事件法",
+   "refs": [
+    {
+     "article": "第66條",
+     "kind": "external",
+     "ref_text": "民法第一千零六十七條第二項",
+     "target": "第1067條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條",
+     "target": "第1076條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條之一第一項",
+     "target": "第1076條之1"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十六條之二第三項",
+     "target": "第1076條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050071",
+   "name": "家庭暴力防治法",
+   "refs": [
+    {
+     "article": "第58條之2",
+     "kind": "external",
+     "ref_text": "民法第一千一百十八條之一第一項第一款",
+     "target": "第1118條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "民法第七百六十九條",
+     "target": "第769條"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "民法第七百七十條",
+     "target": "第770條"
+    },
+    {
+     "article": "第100條",
+     "kind": "external",
+     "ref_text": "民法第四百四十三條第一項",
+     "target": "第443條"
+    },
+    {
+     "article": "第114條",
+     "kind": "external",
+     "ref_text": "民法第四百三十二條",
+     "target": "第432條"
+    },
+    {
+     "article": "第114條",
+     "kind": "external",
+     "ref_text": "民法第四百六十二條第二項",
+     "target": "第462條"
+    },
+    {
+     "article": "第118條",
+     "kind": "external",
+     "ref_text": "民法第四百四十五條",
+     "target": "第445條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "民法第八百四十五條",
+     "target": "第845條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "民法第八百四十六條",
+     "target": "第846條"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "民法第四百六十二條",
+     "target": "第462條"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "民法第四百六十三條",
+     "target": "第463條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070008",
+   "name": "都市更新條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "民法第八十八條",
+     "target": "第88條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "民法第八十九條",
+     "target": "第89條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "民法第九十二條",
+     "target": "第92條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070062",
+   "name": "促進民間參與公共建設法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條",
+     "target": "第449條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070110",
+   "name": "營造業法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "民法第五百十三條",
+     "target": "第513條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "民法第八百十六條",
+     "target": "第816條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130001",
+   "name": "原住民身分法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十九條第一項",
+     "target": "第1059條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十八條第一項",
+     "target": "第1078條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130021",
+   "name": "原住民族傳統智慧創作保護條例",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130053",
+   "name": "平埔原住民族群身分法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第一千零五十九條第一項",
+     "target": "第1059條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十八條第一項",
+     "target": "第1078條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120006",
+   "name": "海上捕獲條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第二十九條",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120018",
+   "name": "戒嚴時期不當叛亂暨匪諜審判案件補償條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條第一款",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340001",
+   "name": "稅捐稽徵法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十五條",
+     "target": "第242條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十五條",
+     "target": "第245條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第一千一百十四條第四款",
+     "target": "第1114條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民法第一千一百二十三條第三項",
+     "target": "第1123條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340072",
+   "name": "遺產及贈與稅法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一千一百四十條",
+     "target": "第1140條"
+    },
+    {
+     "article": "第17條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零三十條之一",
+     "target": "第1030條之1"
+    },
+    {
+     "article": "第17條之1",
+     "kind": "external",
+     "ref_text": "民法第一千零三十條之一",
+     "target": "第1030條之1"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民法第八百二十八條第三項",
+     "target": "第828條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0350001",
+   "name": "關稅法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十四條",
+     "target": "第242條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第二百四十二條至第二百四十四條",
+     "target": "第244條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360010",
+   "name": "中華民國五十五年度愛國公債發行條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360011",
+   "name": "中華民國五十六年度愛國公債發行條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360012",
+   "name": "中華民國五十七年度愛國公債發行條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360013",
+   "name": "中華民國六十一年度公債發行條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360014",
+   "name": "中華民國六十二年度公債發行條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360017",
+   "name": "中央政府興建臺灣區高速公路第一期工程建設公債發行條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0360028",
+   "name": "中央政府興建臺灣北部區域第二高速公路建設公債發行條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第62條之2",
+     "kind": "external",
+     "ref_text": "民法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第62條之4",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第62條之4",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380098",
+   "name": "金融機構合併法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380122",
+   "name": "金融資產證券化條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    },
+    {
+     "article": "第83條",
+     "kind": "external",
+     "ref_text": "民法第二百四十四條第二項",
+     "target": "第244條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380146",
+   "name": "票券金融管理法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380169",
+   "name": "不動產證券化條例",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條第一項",
+     "target": "第449條"
+    },
+    {
+     "article": "第34條之1",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條第一項",
+     "target": "第449條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380187",
+   "name": "公益彩券發行條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第16條之1",
+     "kind": "external",
+     "ref_text": "民法第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400067",
+   "name": "會計師法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第六百八十一條",
+     "target": "第681條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百七十三條",
+     "target": "第673條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百七十四條第二項",
+     "target": "第674條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十三條",
+     "target": "第683條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十七條第一款",
+     "target": "第687條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十八條",
+     "target": "第688條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0120050",
+   "name": "運動彩券發行條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150046",
+   "name": "教師待遇條例",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "民法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0160004",
+   "name": "科學園區設置管理條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第四百四十條第三項",
+     "target": "第440條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020001",
+   "name": "仲裁法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第一百三十三條",
+     "target": "第133條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "民法第一百三十三條",
+     "target": "第133條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020013",
+   "name": "二二八事件處理及賠償條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020024",
+   "name": "信託法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第二百九十四條至第二百九十九條",
+     "target": "第294條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "民法第二百九十四條至第二百九十九條",
+     "target": "第299條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "民法第二百十七條",
+     "target": "第217條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "民法第四百四十條第二項",
+     "target": "第440條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "民法第八百三十六條第一項",
+     "target": "第836條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0050001",
+   "name": "科技產業園區設置管理條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民法第四百四十條",
+     "target": "第440條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070001",
+   "name": "商標法",
+   "refs": [
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070007",
+   "name": "專利法",
+   "refs": [
+    {
+     "article": "第97條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070017",
+   "name": "著作權法",
+   "refs": [
+    {
+     "article": "第88條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070019",
+   "name": "著作權集體管理團體條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "民法第五十七條",
+     "target": "第57條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0070027",
+   "name": "積體電路電路布局保護法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第161條之2",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    },
+    {
+     "article": "第192條",
+     "kind": "external",
+     "ref_text": "民法第十五條之二",
+     "target": "第15條之2"
+    },
+    {
+     "article": "第192條",
+     "kind": "external",
+     "ref_text": "民法第八十五條",
+     "target": "第85條"
+    },
+    {
+     "article": "第257條之2",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080028",
+   "name": "營業秘密法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080041",
+   "name": "企業併購法",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0170001",
+   "name": "消費者保護法",
+   "refs": [
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "民法第二百五十九條",
+     "target": "第259條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "民法第一百九十四條",
+     "target": "第194條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "民法第一百九十五條第一項",
+     "target": "第195條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0070002",
+   "name": "海商法",
+   "refs": [
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "民法第六百二十七條至第六百三十條",
+     "target": "第627條"
+    },
+    {
+     "article": "第60條",
+     "kind": "external",
+     "ref_text": "民法第六百二十七條至第六百三十條",
+     "target": "第630條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0120001",
+   "name": "大眾捷運法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "民法第四百四十九條第一項",
+     "target": "第449條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0070024",
+   "name": "人工生殖法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第一千零六十七條",
+     "target": "第1067條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "民法第九百八十三條",
+     "target": "第983條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十三條之一",
+     "target": "第1073條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "M0000036",
+   "name": "農業科技園區設置管理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第四百四十條第三項",
+     "target": "第440條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0020001",
+   "name": "農業發展條例",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第四百二十二條",
+     "target": "第422條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第四百五十一條",
+     "target": "第451條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0030024",
+   "name": "植物品種及種苗法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第一千一百八十五條",
+     "target": "第1185條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0070013",
+   "name": "農業金融法",
+   "refs": [
+    {
+     "article": "第37條之2",
+     "kind": "external",
+     "ref_text": "民法第二百九十七條",
+     "target": "第297條"
+    },
+    {
+     "article": "第37條之2",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050025",
+   "name": "公共電視法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第三十七條至第四十三條",
+     "target": "第37條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "民法第三十七條至第四十三條",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050030",
+   "name": "無線電視事業公股處理條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第四百十三條",
+     "target": "第413條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "民法第一千零七十九條第五項",
+     "target": "第1079條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0030001",
+   "name": "會計法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一百二十一條至第一百二十三條",
+     "target": "第121條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "民法第一百二十一條至第一百二十三條",
+     "target": "第123條"
+    }
+   ]
+  }
+ ]
+}

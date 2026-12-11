@@ -1,0 +1,46 @@
+{
+ "pcode": "K0050001",
+ "name": "郵政法",
+ "repealed": false,
+ "articles": 53,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百零二條",
+     "target": "第202條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "刑法第二百零四條",
+     "target": "第204條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十三條",
+     "target": "第133條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0000056",
+   "name": "中華郵政股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "郵政法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

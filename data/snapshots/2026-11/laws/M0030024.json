@@ -1,0 +1,27 @@
+{
+ "pcode": "M0030024",
+ "name": "植物品種及種苗法",
+ "repealed": false,
+ "articles": 66,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "民法第一千一百八十五條",
+     "target": "第1185條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

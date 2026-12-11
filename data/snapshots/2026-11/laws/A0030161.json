@@ -1,0 +1,580 @@
+{
+ "pcode": "A0030161",
+ "name": "證人保護法",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百條第二項",
+     "target": "第100條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零一條第二項",
+     "target": "第101條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零六條第三項",
+     "target": "第106條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百零九條第一項",
+     "target": "第109條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十一條第一項",
+     "target": "第121條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百二十二條第三項",
+     "target": "第122條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百三十一條第一項",
+     "target": "第131條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條第一項",
+     "target": "第143條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條",
+     "target": "第145條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十六條第一項",
+     "target": "第256條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百五十七條第一項",
+     "target": "第257條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一第三項",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十八條第二項",
+     "target": "第298條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百條",
+     "target": "第300條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之三",
+     "target": "第339條之3"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條",
+     "target": "第346條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000006",
+   "name": "懲治走私條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "懲治走私條例第二條第一項",
+     "target": "第2條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "懲治走私條例第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000013",
+   "name": "組織犯罪防制條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第十一條第三項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十五條至第二百六十條",
+     "target": "第255條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百五十五條至第二百六十條",
+     "target": "第260條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020010",
+   "name": "公職人員選舉罷免法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十八條第一項",
+     "target": "第88條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十九條第一項",
+     "target": "第89條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十條之一第一項",
+     "target": "第90條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條第一項第一款",
+     "target": "第91條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050023",
+   "name": "兒童及少年性剝削防制條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條第一項",
+     "target": "第32條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第四項",
+     "target": "第8條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十一條第四項",
+     "target": "第11條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條第二項",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120001",
+   "name": "陸海空軍刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第四十二條第一項",
+     "target": "第42條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第四十三條第一項",
+     "target": "第43條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第四十四條第二項",
+     "target": "第44條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第四十六條",
+     "target": "第46條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "銀行法第一百二十五條",
+     "target": "第125條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十一條",
+     "target": "第171條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十三條第一項",
+     "target": "第173條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400100",
+   "name": "期貨交易法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "期貨交易法第一百十二條",
+     "target": "第112條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "期貨交易法第一百十三條第一項",
+     "target": "第113條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080028",
+   "name": "營業秘密法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二",
+     "target": "第13條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030001",
+   "name": "藥事法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "藥事法第八十二條第一項",
+     "target": "第82條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "藥事法第八十三條第一項",
+     "target": "第83條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0050026",
+   "name": "漁會法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "漁會法第五十條之一",
+     "target": "第50條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "漁會法第五十條之二",
+     "target": "第50條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "M0090001",
+   "name": "農會法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "農會法第四十七條之一",
+     "target": "第47條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "農會法第四十七條之二",
+     "target": "第47條之2"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0050023",
+   "name": "兒童及少年性剝削防制條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第十五條第二項",
+     "target": "第15條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080177",
+   "name": "人口販運防制法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第四條至第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第十五條第二項",
+     "target": "第15條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "證人保護法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0070012",
+   "name": "公益揭弊者保護法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "證人保護法第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "證人保護法第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "證人保護法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

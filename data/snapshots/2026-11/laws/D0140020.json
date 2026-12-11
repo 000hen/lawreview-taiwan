@@ -1,0 +1,81 @@
+{
+ "pcode": "D0140020",
+ "name": "財團法人客家公共傳播基金會設置條例",
+ "repealed": false,
+ "articles": 25,
+ "outgoing": [
+  {
+   "pcode": "D0140005",
+   "name": "客家基本法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "客家基本法第十七條第一項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050001",
+   "name": "廣播電視法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "廣播電視法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "廣播電視法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0050025",
+   "name": "公共電視法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "公共電視法第七條第二項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條第一項",
+     "target": "第25條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

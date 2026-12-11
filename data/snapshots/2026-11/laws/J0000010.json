@@ -1,0 +1,21 @@
+{
+ "pcode": "J0000010",
+ "name": "經濟部國際貿易局組織條例",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0000032",
+   "name": "經濟部國際貿易局所屬各辦事處組織通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部國際貿易局組織條例第五條之一",
+     "target": "第5條之1"
+    }
+   ]
+  }
+ ]
+}

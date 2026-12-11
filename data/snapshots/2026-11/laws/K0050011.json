@@ -1,0 +1,273 @@
+{
+ "pcode": "K0050011",
+ "name": "簡易人壽保險法",
+ "repealed": false,
+ "articles": 44,
+ "outgoing": [
+  {
+   "pcode": "G0340072",
+   "name": "遺產及贈與稅法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    },
+    {
+     "article": "第7條之1",
+     "kind": "external",
+     "ref_text": "遺產及贈與稅法第十七條",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第一款",
+     "target": "第146條"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一至第一百四十六條之四",
+     "target": "第146條之1"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一至第一百四十六條之四",
+     "target": "第146條之4"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之七",
+     "target": "第146條之7"
+    },
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之八",
+     "target": "第146條之8"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十七條",
+     "target": "第137條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十七條之一",
+     "target": "第137條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十八條之一",
+     "target": "第138條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十九條",
+     "target": "第139條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十一條",
+     "target": "第141條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十五條",
+     "target": "第145條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第四款",
+     "target": "第146條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之五",
+     "target": "第146條之5"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之六",
+     "target": "第146條之6"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十七條",
+     "target": "第147條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條第二項",
+     "target": "第149條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條之一至第一百六十二條",
+     "target": "第149條之1"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十九條之一至第一百六十二條",
+     "target": "第162條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十六條",
+     "target": "第166條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條",
+     "target": "第167條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十八條至第一百七十四條",
+     "target": "第168條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十八條至第一百七十四條",
+     "target": "第174條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百七十七條",
+     "target": "第177條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十三條之四第一項",
+     "target": "第143條之4"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百三十八條第一項",
+     "target": "第138條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條第一項第一款",
+     "target": "第146條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之一",
+     "target": "第146條之1"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之二",
+     "target": "第146條之2"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之三第一項",
+     "target": "第146條之3"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之四",
+     "target": "第146條之4"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之七",
+     "target": "第146條之7"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十三條第二項",
+     "target": "第163條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之三第三項",
+     "target": "第146條之3"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十六條之八第一項",
+     "target": "第146條之8"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條",
+     "target": "第148條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條第四項",
+     "target": "第148條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條之二第一項",
+     "target": "第148條之2"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "保險法第一百四十八條之二第二項",
+     "target": "第148條之2"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

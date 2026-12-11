@@ -1,0 +1,136 @@
+{
+ "pcode": "J0150002",
+ "name": "公平交易法",
+ "repealed": false,
+ "articles": 51,
+ "outgoing": [
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之二",
+     "target": "第28條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "公司法第一百六十七條第一項",
+     "target": "第167條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "公平交易法第十五條第一項",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第62條之4",
+     "kind": "external",
+     "ref_text": "公平交易法第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公平交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "公平交易法第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第149條之7",
+     "kind": "external",
+     "ref_text": "公平交易法第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0150017",
+   "name": "多層次傳銷管理法",
+   "refs": [
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "公平交易法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060111",
+   "name": "電信管理法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公平交易法第十一條第五項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0090001",
+   "name": "民用航空法",
+   "refs": [
+    {
+     "article": "第58條之1",
+     "kind": "external",
+     "ref_text": "公平交易法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0050001",
+   "name": "傳染病防治法",
+   "refs": [
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "公平交易法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ]
+}

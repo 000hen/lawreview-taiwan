@@ -1,0 +1,46 @@
+{
+ "pcode": "O0000001",
+ "name": "行政院環境保護署組織條例",
+ "repealed": false,
+ "articles": 27,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "O0000004",
+   "name": "行政院環境保護署環境檢驗所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院環境保護署組織條例第二十二條",
+     "target": "第22條"
+    }
+   ]
+  },
+  {
+   "pcode": "O0000005",
+   "name": "行政院環境保護署環境保護人員訓練所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院環境保護署組織條例第二十二條",
+     "target": "第22條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "pcode": "D0060058",
+ "name": "土地徵收條例",
+ "repealed": false,
+ "articles": 71,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第52條之1",
+     "kind": "external",
+     "ref_text": "行政程序法第一百二十八條",
+     "target": "第128條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "土地法第二百十九條",
+     "target": "第219條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "都市計畫法第五十二條",
+     "target": "第52條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030121",
+   "name": "離島建設條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "土地徵收條例第三十條",
+     "target": "第30條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170001",
+   "name": "文化資產保存法",
+   "refs": [
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第十一條第四項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0160079",
+   "name": "低放射性廢棄物最終處置設施場址設置條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第九條第一項第一款",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0100016",
+   "name": "農田水利法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第四十三條第一項",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0110006",
+   "name": "山坡地保育利用條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "土地徵收條例第四條第一項",
+     "target": "第4條"
+    }
+   ]
+  }
+ ]
+}

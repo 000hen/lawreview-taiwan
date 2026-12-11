@@ -1,0 +1,21 @@
+{
+ "pcode": "L0020098",
+ "name": "心理師法",
+ "repealed": false,
+ "articles": 64,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "H0070058",
+   "name": "學生輔導法",
+   "refs": [
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "心理師法第十九條",
+     "target": "第19條"
+    }
+   ]
+  }
+ ]
+}

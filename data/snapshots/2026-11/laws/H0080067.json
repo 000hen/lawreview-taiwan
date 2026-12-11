@@ -1,0 +1,112 @@
+{
+ "pcode": "H0080067",
+ "name": "性別平等教育法",
+ "repealed": false,
+ "articles": 48,
+ "outgoing": [
+  {
+   "pcode": "D0050074",
+   "name": "性騷擾防治法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "性騷擾防治法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "性騷擾防治法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "性騷擾防治法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "性騷擾防治法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0050217",
+   "name": "兒童托育服務法",
+   "refs": [
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十九條第一項第一款",
+     "target": "第29條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十九條第一項第二款",
+     "target": "第29條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第三十條第四項",
+     "target": "第30條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070031",
+   "name": "幼兒教育及照顧法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第一項第一款",
+     "target": "第27條之1"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第一項第二款",
+     "target": "第27條之1"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第七項",
+     "target": "第27條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070071",
+   "name": "教保服務人員條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第一項第一款",
+     "target": "第27條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第一項第二款",
+     "target": "第27條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "性別平等教育法第二十七條之一第七項",
+     "target": "第27條之1"
+    }
+   ]
+  }
+ ]
+}

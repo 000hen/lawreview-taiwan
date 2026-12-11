@@ -1,0 +1,21 @@
+{
+ "pcode": "P0050013",
+ "name": "衛星廣播電視法",
+ "repealed": false,
+ "articles": 69,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,340 @@
+{
+ "pcode": "I0040001",
+ "name": "監獄行刑法",
+ "repealed": false,
+ "articles": 156,
+ "outgoing": [
+  {
+   "pcode": "A0030134",
+   "name": "檔案法",
+   "refs": [
+    {
+     "article": "第117條",
+     "kind": "external",
+     "ref_text": "檔案法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑法第四十二條第六項",
+     "target": "第42條"
+    },
+    {
+     "article": "第115條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條第二項第三款",
+     "target": "第77條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "刑法第九十一條之一",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第九十三條之二第二項",
+     "target": "第93條之2"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第九十三條之五第一項",
+     "target": "第93條之5"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十一條",
+     "target": "第111條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十五條",
+     "target": "第115條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十六條",
+     "target": "第116條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十八條第一項",
+     "target": "第118條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十九條第二項",
+     "target": "第119條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百二十一條第四項",
+     "target": "第121條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十六條第一項第一款",
+     "target": "第416條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十七條",
+     "target": "第417條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十八條第一項",
+     "target": "第418條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第九十三條之二第二項",
+     "target": "第93條之2"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第九十三條之五第一項",
+     "target": "第93條之5"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十一條",
+     "target": "第111條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十五條",
+     "target": "第115條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十六條",
+     "target": "第116條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十八條第一項",
+     "target": "第118條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百十九條第二項",
+     "target": "第119條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第一百二十一條第四項",
+     "target": "第121條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十六條第一項第一款",
+     "target": "第416條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十七條",
+     "target": "第417條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百十八條第一項",
+     "target": "第418條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080079",
+   "name": "性侵害犯罪防治法",
+   "refs": [
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第二十二條之一",
+     "target": "第22條之1"
+    },
+    {
+     "article": "第140條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020026",
+   "name": "政府資訊公開法",
+   "refs": [
+    {
+     "article": "第117條",
+     "kind": "external",
+     "ref_text": "政府資訊公開法第十八條第一項",
+     "target": "第18條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "C0010011",
+   "name": "少年事件處理法",
+   "refs": [
+    {
+     "article": "第80條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第80條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第80條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第三十九條第二項",
+     "target": "第39條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010022",
+   "name": "觀察勒戒處分執行條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第二十六條之一",
+     "target": "第26條之1"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第四十二條至第四十四條",
+     "target": "第42條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第四十二條至第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第四十八條至第五十二條",
+     "target": "第48條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第四十八條至第五十二條",
+     "target": "第52條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第八十八條",
+     "target": "第88條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040003",
+   "name": "行刑累進處遇條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "監獄行刑法第一百四十九條",
+     "target": "第149條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040043",
+   "name": "少年矯正學校設置及教育實施通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第三條第四項",
+     "target": "第3條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第七十八條",
+     "target": "第78條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第七十九條",
+     "target": "第79條"
+    }
+   ]
+  }
+ ]
+}

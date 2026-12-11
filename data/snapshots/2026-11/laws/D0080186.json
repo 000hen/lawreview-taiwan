@@ -1,0 +1,267 @@
+{
+ "pcode": "D0080186",
+ "name": "去氧核醣核酸採樣條例",
+ "repealed": false,
+ "articles": 14,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十四條第一項",
+     "target": "第174條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十五條第一項",
+     "target": "第175條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第221條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十一條至第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十八條",
+     "target": "第228條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第二項",
+     "target": "第325條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條至第三百三十四條之一",
+     "target": "第326條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十六條至第三百三十四條之一",
+     "target": "第334條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十三條第一項",
+     "target": "第183條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十四條第一項",
+     "target": "第184條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條",
+     "target": "第186條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一第一項",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十七條之一",
+     "target": "第187條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十八條",
+     "target": "第188條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百八十九條第一項",
+     "target": "第189條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條第一項",
+     "target": "第190條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條",
+     "target": "第296條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十一條",
+     "target": "第321條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "刑法第三百二十五條第一項",
+     "target": "第325條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000008",
+   "name": "毒品危害防制條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第七十九條",
+     "target": "第79條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

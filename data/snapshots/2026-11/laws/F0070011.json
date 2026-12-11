@@ -1,0 +1,21 @@
+{
+ "pcode": "F0070011",
+ "name": "金門馬祖東沙南沙地區安全及輔導條例",
+ "repealed": true,
+ "articles": 18,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030121",
+   "name": "離島建設條例",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "金門馬祖東沙南沙地區安全及輔導條例第十四條之一",
+     "target": "第14條之1"
+    }
+   ]
+  }
+ ]
+}

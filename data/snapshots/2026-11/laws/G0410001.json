@@ -1,0 +1,39 @@
+{
+ "pcode": "G0410001",
+ "name": "中央銀行法",
+ "repealed": false,
+ "articles": 48,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "中央銀行法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "中央銀行法第十八條之一第一項",
+     "target": "第18條之1"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "中央銀行法第十八條之一第二項",
+     "target": "第18條之1"
+    }
+   ]
+  }
+ ]
+}

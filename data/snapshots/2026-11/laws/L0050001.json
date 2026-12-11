@@ -1,0 +1,94 @@
+{
+ "pcode": "L0050001",
+ "name": "傳染病防治法",
+ "repealed": false,
+ "articles": 81,
+ "outgoing": [
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十條",
+     "target": "第40條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0150002",
+   "name": "公平交易法",
+   "refs": [
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "公平交易法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020001",
+   "name": "醫師法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "醫師法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0020021",
+   "name": "醫療法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "醫療法第十條第一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030001",
+   "name": "藥事法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "藥事法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0030066",
+   "name": "藥師法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "藥師法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "D0080132",
+   "name": "入出國及移民法",
+   "refs": [
+    {
+     "article": "第38條之1",
+     "kind": "external",
+     "ref_text": "傳染病防治法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ]
+}

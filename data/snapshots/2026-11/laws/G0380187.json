@@ -1,0 +1,33 @@
+{
+ "pcode": "G0380187",
+ "name": "公益彩券發行條例",
+ "repealed": false,
+ "articles": 24,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十條第一項",
+     "target": "第720條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十五條",
+     "target": "第725條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "民法第七百二十七條",
+     "target": "第727條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,21 @@
+{
+ "pcode": "M0130001",
+ "name": "獸醫師法",
+ "repealed": false,
+ "articles": 57,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "L0030010",
+   "name": "管制藥品管理條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "獸醫師法第十六條第二項",
+     "target": "第16條"
+    }
+   ]
+  }
+ ]
+}

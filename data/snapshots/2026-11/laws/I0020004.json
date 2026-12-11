@@ -1,0 +1,34 @@
+{
+ "pcode": "I0020004",
+ "name": "國家賠償法",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "B0010010",
+   "name": "公證法",
+   "refs": [
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "國家賠償法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  }
+ ]
+}

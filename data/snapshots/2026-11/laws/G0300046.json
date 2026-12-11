@@ -1,0 +1,21 @@
+{
+ "pcode": "G0300046",
+ "name": "金融監督管理委員會檢查局組織法",
+ "repealed": false,
+ "articles": 7,
+ "outgoing": [
+  {
+   "pcode": "G0300035",
+   "name": "金融監督管理委員會組織法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "金融監督管理委員會組織法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

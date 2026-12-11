@@ -1,0 +1,93 @@
+{
+ "pcode": "D0080081",
+ "name": "保全業法",
+ "repealed": false,
+ "articles": 27,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條至第一百八十條",
+     "target": "第173條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百七十三條至第一百八十條",
+     "target": "第180條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之一",
+     "target": "第185條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十五條之二",
+     "target": "第185條之2"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百八十六條之一",
+     "target": "第186條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百九十條",
+     "target": "第190條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第一百九十一條之一",
+     "target": "第191條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第271條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條至第二百七十五條",
+     "target": "第275條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條第二項",
+     "target": "第277條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公司法第三十條第二款",
+     "target": "第30條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

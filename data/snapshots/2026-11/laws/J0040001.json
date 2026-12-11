@@ -1,0 +1,27 @@
+{
+ "pcode": "J0040001",
+ "name": "華僑回國投資條例",
+ "repealed": false,
+ "articles": 21,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十六條第四項",
+     "target": "第156條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條",
+     "target": "第267條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

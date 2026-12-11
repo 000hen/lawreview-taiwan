@@ -1,0 +1,39 @@
+{
+ "pcode": "D0080211",
+ "name": "跟蹤騷擾防制法",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "B0010001",
+   "name": "民事訴訟法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第七十七條之二十三第四項",
+     "target": "第77條之23"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "民事訴訟法第四百零二條第一項第一款",
+     "target": "第402條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "通訊保障及監察法第十一條之一第一項",
+     "target": "第11條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,69 @@
+{
+ "pcode": "F0030013",
+ "name": "陸海空軍懲罰法",
+ "repealed": false,
+ "articles": 79,
+ "outgoing": [
+  {
+   "pcode": "A0010053",
+   "name": "法院組織法",
+   "refs": [
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "法院組織法第六十條",
+     "target": "第60條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030155",
+   "name": "公務員懲戒法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公務員懲戒法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十條第一項",
+     "target": "第230條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0030049",
+   "name": "軍人權益事件處理法",
+   "refs": [
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "軍人權益事件處理法第十條第一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0040020",
+   "name": "陸海空軍軍官士官服役條例",
+   "refs": [
+    {
+     "article": "第72條",
+     "kind": "external",
+     "ref_text": "陸海空軍軍官士官服役條例第五十一條第三項",
+     "target": "第51條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

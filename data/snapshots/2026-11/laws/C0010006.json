@@ -1,0 +1,135 @@
+{
+ "pcode": "C0010006",
+ "name": "中華民國六十年罪犯減刑條例",
+ "repealed": false,
+ "articles": 11,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條第一項",
+     "target": "第271條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十二條第一項",
+     "target": "第272條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑法第二百二十三條",
+     "target": "第223條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "刑法第五十四條",
+     "target": "第54條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "刑法第五十一條",
+     "target": "第51條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000003",
+   "name": "妨害國幣懲治條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "妨害國幣懲治條例第一條至第三條",
+     "target": "第1條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "妨害國幣懲治條例第一條至第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000007",
+   "name": "貪污治罪條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第4條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第四條至第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第13條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "貪污治罪條例第十三條至第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000010",
+   "name": "懲治叛亂條例",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "懲治叛亂條例第二條至第七條",
+     "target": "第2條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "懲治叛亂條例第二條至第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0120001",
+   "name": "陸海空軍刑法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第六十三條至第六十七條",
+     "target": "第63條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "陸海空軍刑法第六十三條至第六十七條",
+     "target": "第67條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

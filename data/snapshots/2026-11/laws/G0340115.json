@@ -1,0 +1,322 @@
+{
+ "pcode": "G0340115",
+ "name": "所得基本稅額條例",
+ "repealed": false,
+ "articles": 20,
+ "outgoing": [
+  {
+   "pcode": "D0070062",
+   "name": "促進民間參與公共建設法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進民間參與公共建設法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條第一項第十三款",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條第一項第十四款",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條第一項第十九款",
+     "target": "第4條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十三條第一項",
+     "target": "第73條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十五條第二項",
+     "target": "第75條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "所得稅法第五條第四項",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條第一項",
+     "target": "第71條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條之一第一項",
+     "target": "第71條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十三條第二項",
+     "target": "第73條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十五條第一項",
+     "target": "第75條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條第三項",
+     "target": "第71條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條第一項",
+     "target": "第71條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十三條第二項",
+     "target": "第73條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十四條",
+     "target": "第74條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十五條第一項",
+     "target": "第75條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條之一",
+     "target": "第4條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條之二",
+     "target": "第4條之2"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十三條之一",
+     "target": "第73條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "所得稅法第四條之一",
+     "target": "第4條之1"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "所得稅法第六十六條之三",
+     "target": "第66條之3"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條第一項",
+     "target": "第71條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "所得稅法第七十一條之一第一項",
+     "target": "第71條之1"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "所得稅法第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "所得稅法第四十三條之三第一項",
+     "target": "第43條之3"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "所得稅法第四十三條之三第二項",
+     "target": "第43條之3"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "所得稅法第四十三條之三第三項",
+     "target": "第43條之3"
+    },
+    {
+     "article": "第12條之1",
+     "kind": "external",
+     "ref_text": "所得稅法第四十三條之四",
+     "target": "第43條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380037",
+   "name": "國際金融業務條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "國際金融業務條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040016",
+   "name": "促進產業升級條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第九條之二",
+     "target": "第9條之2"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第七十條之一",
+     "target": "第70條之1"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第八條之一",
+     "target": "第8條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080041",
+   "name": "企業併購法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "企業併購法第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0020019",
+   "name": "獎勵民間參與交通建設條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "獎勵民間參與交通建設條例第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "香港澳門關係條例第二十八條第一項",
+     "target": "第28條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030295",
+   "name": "外國專業人才延攬及僱用法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "所得基本稅額條例第十二條第一項第一款",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "所得基本稅額條例第十二條",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0170101",
+   "name": "博物館法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "所得基本稅額條例第十二條第一項第四款",
+     "target": "第12條"
+    }
+   ]
+  }
+ ]
+}

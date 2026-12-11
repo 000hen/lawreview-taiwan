@@ -1,0 +1,33 @@
+{
+ "pcode": "N0090055",
+ "name": "中高齡者及高齡者就業促進法",
+ "repealed": false,
+ "articles": 45,
+ "outgoing": [
+  {
+   "pcode": "N0030001",
+   "name": "勞動基準法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "勞動基準法第五十四條第一項第一款",
+     "target": "第54條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "勞動基準法第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "勞動基準法第五十四條第一項第一款",
+     "target": "第54條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

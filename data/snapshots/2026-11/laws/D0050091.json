@@ -1,0 +1,33 @@
+{
+ "pcode": "D0050091",
+ "name": "人民團體法",
+ "repealed": false,
+ "articles": 69,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "D0020049",
+   "name": "政治獻金法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "人民團體法第四十五條",
+     "target": "第45條"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "人民團體法第五十一條",
+     "target": "第51條"
+    },
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "人民團體法第六十二條",
+     "target": "第62條"
+    }
+   ]
+  }
+ ]
+}

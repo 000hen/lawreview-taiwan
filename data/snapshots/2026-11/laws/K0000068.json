@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000068",
+ "name": "交通部基隆港務局蘇澳港分局組織條例",
+ "repealed": false,
+ "articles": 16,
+ "outgoing": [
+  {
+   "pcode": "K0000063",
+   "name": "交通部基隆港務局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "交通部基隆港務局組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

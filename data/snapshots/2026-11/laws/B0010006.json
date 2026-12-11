@@ -1,0 +1,57 @@
+{
+ "pcode": "B0010006",
+ "name": "破產法",
+ "repealed": false,
+ "articles": 160,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "B0010007",
+   "name": "破產法施行法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "破產法第一百四十九條",
+     "target": "第149條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "破產法第一百五十四條",
+     "target": "第154條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "破產法第一百五十五條",
+     "target": "第155條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第343條",
+     "kind": "external",
+     "ref_text": "破產法第一百二十三條",
+     "target": "第123條"
+    },
+    {
+     "article": "第350條",
+     "kind": "external",
+     "ref_text": "破產法第一百三十六條",
+     "target": "第136條"
+    }
+   ]
+  }
+ ]
+}

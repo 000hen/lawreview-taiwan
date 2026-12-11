@@ -1,0 +1,21 @@
+{
+ "pcode": "U0010001",
+ "name": "審計法",
+ "repealed": false,
+ "articles": 82,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0140001",
+   "name": "中小企業發展條例",
+   "refs": [
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "審計法第七十七條第一款",
+     "target": "第77條"
+    }
+   ]
+  }
+ ]
+}

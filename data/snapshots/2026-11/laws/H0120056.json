@@ -1,0 +1,93 @@
+{
+ "pcode": "H0120056",
+ "name": "運動產業發展條例",
+ "repealed": false,
+ "articles": 39,
+ "outgoing": [
+  {
+   "pcode": "D0070062",
+   "name": "促進民間參與公共建設法",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "促進民間參與公共建設法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "所得稅法第三十六條第一款",
+     "target": "第36條"
+    },
+    {
+     "article": "第26條之1",
+     "kind": "external",
+     "ref_text": "所得稅法第十一條第四項",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "加值型及非加值型營業稅法第八條第一項第五款",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "國有財產法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030001",
+   "name": "大學法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "大學法第十七條第四項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0040001",
+   "name": "專科學校法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十四條第二項",
+     "target": "第24條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

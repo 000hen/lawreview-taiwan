@@ -1,0 +1,21 @@
+{
+ "pcode": "D0050112",
+ "name": "合作社法",
+ "repealed": false,
+ "articles": 94,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "D0130006",
+   "name": "原住民族工作權保障法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "合作社法第九條",
+     "target": "第9條"
+    }
+   ]
+  }
+ ]
+}

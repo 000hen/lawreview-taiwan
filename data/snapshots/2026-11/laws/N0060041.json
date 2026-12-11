@@ -1,0 +1,106 @@
+{
+ "pcode": "N0060041",
+ "name": "職業災害勞工保護法",
+ "repealed": false,
+ "articles": 41,
+ "outgoing": [
+  {
+   "pcode": "N0050001",
+   "name": "勞工保險條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第六十七條第二項",
+     "target": "第67條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第六十八條",
+     "target": "第68條"
+    },
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "勞工保險條例第七十二條第一項",
+     "target": "第72條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "N0030020",
+   "name": "勞工退休金條例",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第二十四條",
+     "target": "第24條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0050031",
+   "name": "勞工職業災害保險及保護法",
+   "refs": [
+    {
+     "article": "第101條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第106條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第106條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第106條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第106條",
+     "kind": "external",
+     "ref_text": "職業災害勞工保護法第二十條",
+     "target": "第20條"
+    }
+   ]
+  }
+ ]
+}

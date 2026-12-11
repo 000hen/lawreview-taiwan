@@ -1,0 +1,142 @@
+{
+ "pcode": "K0090067",
+ "name": "國際機場園區發展條例",
+ "repealed": false,
+ "articles": 47,
+ "outgoing": [
+  {
+   "pcode": "A0020051",
+   "name": "自由貿易港區設置管理條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "自由貿易港區設置管理條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "自由貿易港區設置管理條例第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "土地法第九十七條",
+     "target": "第97條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "土地法第九十九條",
+     "target": "第99條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "土地法第一百零一條",
+     "target": "第101條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "土地法第一百零五條",
+     "target": "第105條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "都市計畫法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "都市計畫法第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "都市計畫法第二十二條",
+     "target": "第22條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340080",
+   "name": "加值型及非加值型營業稅法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "加值型及非加值型營業稅法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0110001",
+   "name": "發展觀光條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "發展觀光條例第三十八條",
+     "target": "第38條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0000138",
+   "name": "國營國際機場園區股份有限公司設置條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "國際機場園區發展條例第四條",
+     "target": "第4條"
+    }
+   ]
+  }
+ ]
+}

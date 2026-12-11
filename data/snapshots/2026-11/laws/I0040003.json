@@ -1,0 +1,76 @@
+{
+ "pcode": "I0040003",
+ "name": "行刑累進處遇條例",
+ "repealed": false,
+ "articles": 81,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第19條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之1",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十七條",
+     "target": "第77條"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    },
+    {
+     "article": "第19條之2",
+     "kind": "external",
+     "ref_text": "刑法第七十九條之一",
+     "target": "第79條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0040001",
+   "name": "監獄行刑法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "監獄行刑法第二十條",
+     "target": "第20條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "I0040013",
+   "name": "外役監條例",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "行刑累進處遇條例第二十八條之一",
+     "target": "第28條之1"
+    }
+   ]
+  }
+ ]
+}

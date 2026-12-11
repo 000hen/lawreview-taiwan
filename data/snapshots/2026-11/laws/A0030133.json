@@ -1,0 +1,21 @@
+{
+ "pcode": "A0030133",
+ "name": "中央法規標準法",
+ "repealed": false,
+ "articles": 26,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第174條之1",
+     "kind": "external",
+     "ref_text": "中央法規標準法第七條",
+     "target": "第7條"
+    }
+   ]
+  }
+ ]
+}

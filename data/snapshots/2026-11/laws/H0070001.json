@@ -1,0 +1,154 @@
+{
+ "pcode": "H0070001",
+ "name": "國民教育法",
+ "repealed": false,
+ "articles": 62,
+ "outgoing": [
+  {
+   "pcode": "G0320015",
+   "name": "財政收支劃分法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "財政收支劃分法第十八條第一項",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條",
+     "target": "第7條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "F0080007",
+   "name": "軍事教育條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "國民教育法第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070002",
+   "name": "強迫入學條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "國民教育法第二條第二項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070062",
+   "name": "公立高級中等以下學校委託私人辦理實驗教育條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第五條第三項",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第八條之二",
+     "target": "第8條之2"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第九條第一項",
+     "target": "第9條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第十條第二項",
+     "target": "第10條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國民教育法第十八條",
+     "target": "第18條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0070073",
+   "name": "偏遠地區學校教育發展條例",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國民教育法第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "國民教育法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020018",
+   "name": "教育經費編列與管理法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國民教育法第十六條第一項",
+     "target": "第16條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "pcode": "J0080028",
+ "name": "營業秘密法",
+ "repealed": false,
+ "articles": 25,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第二百十六條",
+     "target": "第216條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第14條之3",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百零三條至第四百十九條",
+     "target": "第403條"
+    },
+    {
+     "article": "第14條之3",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第四百零三條至第四百十九條",
+     "target": "第419條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010090",
+   "name": "智慧財產及商業法院組織法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之一",
+     "target": "第13條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二",
+     "target": "第13條之2"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之三第三項",
+     "target": "第13條之3"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之四",
+     "target": "第13條之4"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之一",
+     "target": "第13條之1"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二",
+     "target": "第13條之2"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之三第三項",
+     "target": "第13條之3"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之四",
+     "target": "第13條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030028",
+   "name": "國家安全法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第二條",
+     "target": "第2條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十四條之一至第十四條之三",
+     "target": "第14條之1"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十四條之一至第十四條之三",
+     "target": "第14條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二",
+     "target": "第13條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030215",
+   "name": "智慧財產案件審理法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "營業秘密法第二條",
+     "target": "第2條"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之一",
+     "target": "第13條之1"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二",
+     "target": "第13條之2"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之三第三項",
+     "target": "第13條之3"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之四",
+     "target": "第13條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "F0110024",
+   "name": "國防產業發展條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之一第一項",
+     "target": "第13條之1"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二第一項",
+     "target": "第13條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之一第一項",
+     "target": "第13條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "營業秘密法第十三條之二第一項",
+     "target": "第13條之2"
+    }
+   ]
+  }
+ ]
+}

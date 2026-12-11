@@ -1,0 +1,21 @@
+{
+ "pcode": "J0160003",
+ "name": "核子損害賠償法",
+ "repealed": false,
+ "articles": 37,
+ "outgoing": [
+  {
+   "pcode": "J0160001",
+   "name": "原子能法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "原子能法第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

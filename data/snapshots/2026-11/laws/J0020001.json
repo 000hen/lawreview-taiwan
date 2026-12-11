@@ -1,0 +1,118 @@
+{
+ "pcode": "J0020001",
+ "name": "礦業法",
+ "repealed": false,
+ "articles": 87,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條",
+     "target": "第339條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "D0130003",
+   "name": "原住民族基本法",
+   "refs": [
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第83條",
+     "kind": "external",
+     "ref_text": "原住民族基本法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "O0090001",
+   "name": "環境影響評估法",
+   "refs": [
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "環境影響評估法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第76條",
+     "kind": "external",
+     "ref_text": "環境影響評估法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第83條",
+     "kind": "external",
+     "ref_text": "環境影響評估法第五條",
+     "target": "第5條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0020025",
+   "name": "土石採取法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "礦業法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040002",
+   "name": "外國人投資條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "礦業法第四十三條第二款",
+     "target": "第43條"
+    }
+   ]
+  }
+ ]
+}

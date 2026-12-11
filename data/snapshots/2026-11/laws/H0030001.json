@@ -1,0 +1,190 @@
+{
+ "pcode": "H0030001",
+ "name": "大學法",
+ "repealed": false,
+ "articles": 44,
+ "outgoing": [
+  {
+   "pcode": "D0030001",
+   "name": "國籍法",
+   "refs": [
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "國籍法第四條第一項第一款",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第37條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第三十七條",
+     "target": "第37條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "F0080007",
+   "name": "軍事教育條例",
+   "refs": [
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "大學法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020040",
+   "name": "教師法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "大學法第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "大學法第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "大學法第二十條第一項",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030066",
+   "name": "國家重點領域產學合作及人才培育創新條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "大學法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "大學法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十三條第二項",
+     "target": "第23條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十四條",
+     "target": "第24條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "大學法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "大學法第十四條第二項",
+     "target": "第14條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "大學法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "大學法第五條第二項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0040028",
+   "name": "技術及職業教育法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "大學法第二十四條第一項",
+     "target": "第24條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0120056",
+   "name": "運動產業發展條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "大學法第十七條第四項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第30條之1",
+     "kind": "external",
+     "ref_text": "大學法第二十九條",
+     "target": "第29條"
+    }
+   ]
+  }
+ ]
+}

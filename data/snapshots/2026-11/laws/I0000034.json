@@ -1,0 +1,33 @@
+{
+ "pcode": "I0000034",
+ "name": "法務部行政執行署組織法",
+ "repealed": false,
+ "articles": 9,
+ "outgoing": [
+  {
+   "pcode": "S0020049",
+   "name": "司法人員人事條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第十九條",
+     "target": "第19條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "司法人員人事條例第二十六條第一項",
+     "target": "第26條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

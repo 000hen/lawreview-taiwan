@@ -1,0 +1,136 @@
+{
+ "pcode": "H0040001",
+ "name": "專科學校法",
+ "repealed": false,
+ "articles": 50,
+ "outgoing": [
+  {
+   "pcode": "D0030001",
+   "name": "國籍法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國籍法第十條第一項第八款",
+     "target": "第10條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "國籍法第二十條",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020001",
+   "name": "私立學校法",
+   "refs": [
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "私立學校法第五十五條",
+     "target": "第55條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第27條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第二十六條第一項",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十二條至第六十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十二條至第六十二條",
+     "target": "第62條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "F0080007",
+   "name": "軍事教育條例",
+   "refs": [
+    {
+     "article": "第21條之2",
+     "kind": "external",
+     "ref_text": "專科學校法第三十一條",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020040",
+   "name": "教師法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十七條第一項",
+     "target": "第27條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十七條第一項",
+     "target": "第27條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十七條第一項",
+     "target": "第27條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十條第一項",
+     "target": "第20條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0040028",
+   "name": "技術及職業教育法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "專科學校法第三十一條第二項",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0120056",
+   "name": "運動產業發展條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "專科學校法第二十四條第二項",
+     "target": "第24條"
+    }
+   ]
+  }
+ ]
+}

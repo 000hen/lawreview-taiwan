@@ -1,0 +1,178 @@
+{
+ "pcode": "H0160028",
+ "name": "科學技術基本法",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十七條",
+     "target": "第57條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第五十八條",
+     "target": "第58條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十四條",
+     "target": "第64條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第三十四條",
+     "target": "第34條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020038",
+   "name": "公務員服務法",
+   "refs": [
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公務員服務法第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公務員服務法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "H0030066",
+   "name": "國家重點領域產學合作及人才培育創新條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "科學技術基本法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "科學技術基本法第十七條第四項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040051",
+   "name": "產業創新條例",
+   "refs": [
+    {
+     "article": "第12條之2",
+     "kind": "external",
+     "ref_text": "科學技術基本法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第12條之2",
+     "kind": "external",
+     "ref_text": "科學技術基本法第六條第三項",
+     "target": "第6條"
+    },
+    {
+     "article": "第12條之2",
+     "kind": "external",
+     "ref_text": "科學技術基本法第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

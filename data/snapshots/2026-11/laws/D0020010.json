@@ -1,0 +1,736 @@
+{
+ "pcode": "D0020010",
+ "name": "公職人員選舉罷免法",
+ "repealed": false,
+ "articles": 148,
+ "outgoing": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十條第一項",
+     "target": "第30條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十條之一",
+     "target": "第30條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第三十一條",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030028",
+   "name": "國家安全法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家安全法第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家安全法第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家安全法第十二條第一項",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030317",
+   "name": "反滲透法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "反滲透法第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "反滲透法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "反滲透法第五條第三項",
+     "target": "第5條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "反滲透法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "反滲透法第七條",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條",
+     "target": "第143條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十九條之四",
+     "target": "第339條之4"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十四條",
+     "target": "第144條"
+    },
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條",
+     "target": "第146條"
+    },
+    {
+     "article": "第111條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十三條第一項",
+     "target": "第143條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十二條",
+     "target": "第142條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第145條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十五條至第一百四十七條",
+     "target": "第147條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十一條",
+     "target": "第271條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十七條",
+     "target": "第277條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第二百七十八條",
+     "target": "第278條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條",
+     "target": "第302條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零二條之一",
+     "target": "第302條之1"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零四條",
+     "target": "第304條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百零五條",
+     "target": "第305條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第346條"
+    },
+    {
+     "article": "第112條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十六條至第三百四十八條",
+     "target": "第348條"
+    },
+    {
+     "article": "第120條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    },
+    {
+     "article": "第124條",
+     "kind": "external",
+     "ref_text": "刑法第一百四十六條第一項",
+     "target": "第146條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000008",
+   "name": "毒品危害防制條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第4條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第四條至第九條",
+     "target": "第9條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十二條第一項",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十四條第一項",
+     "target": "第14條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "毒品危害防制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000013",
+   "name": "組織犯罪防制條例",
+   "refs": [
+    {
+     "article": "第130條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第十四條第一項",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0030006",
+   "name": "戶籍法",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "戶籍法第五十條第一項",
+     "target": "第50條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條第一項",
+     "target": "第8條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "洗錢防制法第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0060003",
+   "name": "國家機密保護法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十二條第一項",
+     "target": "第32條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十三條第一項",
+     "target": "第33條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第三十四條第一項",
+     "target": "第34條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020038",
+   "name": "公務員服務法",
+   "refs": [
+    {
+     "article": "第77條",
+     "kind": "external",
+     "ref_text": "公務員服務法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十八條第一項",
+     "target": "第88條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十九條第一項",
+     "target": "第89條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十條之一第一項",
+     "target": "第90條之1"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條第一項第一款",
+     "target": "第91條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030286",
+   "name": "政黨及其附隨組織不當取得財產處理條例",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第四十三條第六項",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030317",
+   "name": "反滲透法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第四十五條",
+     "target": "第45條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百十七條第一項",
+     "target": "第117條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百十七條第二項",
+     "target": "第117條"
+    },
+    {
+     "article": "第87條之1",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第三十七條第一項",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010026",
+   "name": "中華民國九十六年罪犯減刑條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十七條",
+     "target": "第87條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十七條之一",
+     "target": "第87條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十七條之二第一項",
+     "target": "第87條之2"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第八十九條第一項",
+     "target": "第89條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十條之一第一項",
+     "target": "第90條之1"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十條之二第一項",
+     "target": "第90條之2"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條第一項",
+     "target": "第91條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
+     "target": "第91條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020050",
+   "name": "公民投票法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第十七條至第二十三條",
+     "target": "第17條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第十七條至第二十三條",
+     "target": "第23條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第五十七條至第六十二條",
+     "target": "第57條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第五十七條至第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第六十四條",
+     "target": "第64條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第六十六條",
+     "target": "第66條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020053",
+   "name": "總統副總統選舉罷免法（新 84.08.09 制定）",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十七條第一項",
+     "target": "第97條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十八條",
+     "target": "第98條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十九條第一項",
+     "target": "第99條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百條第一項",
+     "target": "第100條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零一條第一項",
+     "target": "第101條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項",
+     "target": "第102條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零三條",
+     "target": "第103條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020078",
+   "name": "政黨法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十三條",
+     "target": "第93條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十四條",
+     "target": "第94條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十七條第一項",
+     "target": "第97條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十八條第一項第一款",
+     "target": "第98條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十九條第一項",
+     "target": "第99條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百條第一項",
+     "target": "第100條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零一條第一項",
+     "target": "第101條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項第一款",
+     "target": "第102條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零三條",
+     "target": "第103條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十七條第一項",
+     "target": "第97條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第九十九條第一項",
+     "target": "第99條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百條第一項",
+     "target": "第100條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項第一款",
+     "target": "第102條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第四十三條第六項",
+     "target": "第43條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零三條之一第一項",
+     "target": "第103條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公職人員選舉罷免法第一百零二條第一項第一款",
+     "target": "第102條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "pcode": "G0380122",
+ "name": "金融資產證券化條例",
+ "repealed": false,
+ "articles": 119,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "民法第三百零一條",
+     "target": "第301條"
+    },
+    {
+     "article": "第83條",
+     "kind": "external",
+     "ref_text": "民法第二百四十四條第二項",
+     "target": "第244條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0310027",
+   "name": "信託業法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "信託業法第十九條第一項",
+     "target": "第19條"
+    },
+    {
+     "article": "第106條",
+     "kind": "external",
+     "ref_text": "信託業法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第107條",
+     "kind": "external",
+     "ref_text": "信託業法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第107條",
+     "kind": "external",
+     "ref_text": "信託業法第四十一條",
+     "target": "第41條"
+    },
+    {
+     "article": "第114條",
+     "kind": "external",
+     "ref_text": "信託業法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第114條",
+     "kind": "external",
+     "ref_text": "信託業法第四十一條",
+     "target": "第41條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "銀行法第四十八條第二項",
+     "target": "第48條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十五條之一",
+     "target": "第25條之1"
+    },
+    {
+     "article": "第92條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020024",
+   "name": "信託法",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "信託法第三十一條",
+     "target": "第31條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "信託法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第52條",
+     "kind": "external",
+     "ref_text": "信託法第三十五條",
+     "target": "第35條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "信託法第六條第三項",
+     "target": "第6條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "信託法第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "信託法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "信託法第三十六條第一項",
+     "target": "第36條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "信託法第五十二條",
+     "target": "第52條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "公司法第一百七十七條",
+     "target": "第177條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "公司法第一百八十七條",
+     "target": "第187條"
+    },
+    {
+     "article": "第44條",
+     "kind": "external",
+     "ref_text": "公司法第一百八十八條",
+     "target": "第188條"
+    },
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "公司法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第56條",
+     "kind": "external",
+     "ref_text": "公司法第一百二十九條",
+     "target": "第129條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百三十條",
+     "target": "第130條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百三十一條第一項",
+     "target": "第131條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百三十二條至第一百三十九條",
+     "target": "第132條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百三十二條至第一百三十九條",
+     "target": "第139條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百四十一條至第一百四十九條",
+     "target": "第141條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百四十一條至第一百四十九條",
+     "target": "第149條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十一條至第一百五十三條",
+     "target": "第151條"
+    },
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十一條至第一百五十三條",
+     "target": "第153條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十六條第一項",
+     "target": "第156條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十七條至第一百六十九條",
+     "target": "第157條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "公司法第一百五十七條至第一百六十九條",
+     "target": "第169條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "公司法第二百零六條第二項",
+     "target": "第206條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "公司法第一百八十三條",
+     "target": "第183條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十二條第一項",
+     "target": "第192條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十三條至第二百零一條",
+     "target": "第193條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十三條至第二百零一條",
+     "target": "第201條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第二百零三條至第二百十二條",
+     "target": "第203條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第二百零三條至第二百十二條",
+     "target": "第212條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第二百十四條",
+     "target": "第214條"
+    },
+    {
+     "article": "第67條",
+     "kind": "external",
+     "ref_text": "公司法第二百十五條",
+     "target": "第215條"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百十六條第一項",
+     "target": "第216條"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百十七條",
+     "target": "第217條"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百十七條之一",
+     "target": "第217條之1"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百十八條之二",
+     "target": "第218條之2"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第71條",
+     "kind": "external",
+     "ref_text": "公司法第二百十四條",
+     "target": "第214條"
+    },
+    {
+     "article": "第73條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第73條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第73條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第73條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    },
+    {
+     "article": "第87條",
+     "kind": "external",
+     "ref_text": "公司法第十三條",
+     "target": "第13條"
+    },
+    {
+     "article": "第87條",
+     "kind": "external",
+     "ref_text": "公司法第十五條",
+     "target": "第15條"
+    },
+    {
+     "article": "第89條",
+     "kind": "external",
+     "ref_text": "公司法第十六條",
+     "target": "第16條"
+    },
+    {
+     "article": "第92條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十二第一項",
+     "target": "第369條之12"
+    },
+    {
+     "article": "第98條",
+     "kind": "external",
+     "ref_text": "公司法第三百三十條",
+     "target": "第330條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第四十一條第二項",
+     "target": "第41條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380169",
+   "name": "不動產證券化條例",
+   "refs": [
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第四十二條",
+     "target": "第42條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十八條第二項",
+     "target": "第28條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十九條",
+     "target": "第29條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第三十一條至第三十三條",
+     "target": "第31條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第三十一條至第三十三條",
+     "target": "第33條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十七條第一項",
+     "target": "第27條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十三條第二項",
+     "target": "第23條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十六條第四項",
+     "target": "第26條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十八條第二項",
+     "target": "第28條"
+    },
+    {
+     "article": "第62條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第三十一條第二項",
+     "target": "第31條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第四十八條",
+     "target": "第48條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第四十二條第二項",
+     "target": "第42條"
+    },
+    {
+     "article": "第63條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十八條第三項",
+     "target": "第28條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第64條",
+     "kind": "external",
+     "ref_text": "金融資產證券化條例第二十條第二項",
+     "target": "第20條"
+    }
+   ]
+  }
+ ]
+}

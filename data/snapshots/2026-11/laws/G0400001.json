@@ -1,0 +1,796 @@
+{
+ "pcode": "G0400001",
+ "name": "證券交易法",
+ "repealed": false,
+ "articles": 229,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "民法第九百零八條",
+     "target": "第908條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三百三十六條",
+     "target": "第336條"
+    },
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三百四十二條",
+     "target": "第342條"
+    },
+    {
+     "article": "第171條",
+     "kind": "external",
+     "ref_text": "刑法第三十八條之一第二項",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020001",
+   "name": "仲裁法",
+   "refs": [
+    {
+     "article": "第169條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第169條",
+     "kind": "external",
+     "ref_text": "仲裁法第四十條",
+     "target": "第40條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第14條之2",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第14條之2",
+     "kind": "external",
+     "ref_text": "公司法第二十七條",
+     "target": "第27條"
+    },
+    {
+     "article": "第14條之2",
+     "kind": "external",
+     "ref_text": "公司法第一百九十七條第一項",
+     "target": "第197條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百條",
+     "target": "第200條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十六條第一項",
+     "target": "第216條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十八條第一項",
+     "target": "第218條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十八條之一",
+     "target": "第218條之1"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十八條之二第二項",
+     "target": "第218條之2"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百二十四條至第二百二十六條",
+     "target": "第224條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百二十四條至第二百二十六條",
+     "target": "第226條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百四十五條第二項",
+     "target": "第245條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十四條",
+     "target": "第214條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百十五條",
+     "target": "第215條"
+    },
+    {
+     "article": "第14條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百二十七條",
+     "target": "第227條"
+    },
+    {
+     "article": "第26條之1",
+     "kind": "external",
+     "ref_text": "公司法第二百零九條第一項",
+     "target": "第209條"
+    },
+    {
+     "article": "第26條之1",
+     "kind": "external",
+     "ref_text": "公司法第二百四十條第一項",
+     "target": "第240條"
+    },
+    {
+     "article": "第26條之1",
+     "kind": "external",
+     "ref_text": "公司法第二百四十一條第一項",
+     "target": "第241條"
+    },
+    {
+     "article": "第26條之3",
+     "kind": "external",
+     "ref_text": "公司法第二十七條第二項",
+     "target": "第27條"
+    },
+    {
+     "article": "第28條之1",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條第三項",
+     "target": "第267條"
+    },
+    {
+     "article": "第28條之1",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條第三項",
+     "target": "第267條"
+    },
+    {
+     "article": "第28條之2",
+     "kind": "external",
+     "ref_text": "公司法第一百六十七條第一項",
+     "target": "第167條"
+    },
+    {
+     "article": "第28條之2",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第28條之3",
+     "kind": "external",
+     "ref_text": "公司法第一百五十六條第七項",
+     "target": "第156條"
+    },
+    {
+     "article": "第28條之3",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條第一項",
+     "target": "第267條"
+    },
+    {
+     "article": "第28條之3",
+     "kind": "external",
+     "ref_text": "公司法第二百七十八條第一項",
+     "target": "第278條"
+    },
+    {
+     "article": "第28條之4",
+     "kind": "external",
+     "ref_text": "公司法第二百四十七條",
+     "target": "第247條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公司法第二百七十三條",
+     "target": "第273條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公司法第二百六十六條第三項",
+     "target": "第266條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "公司法第一百七十條第二項",
+     "target": "第170條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "公司法第一百六十五條第一項",
+     "target": "第165條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "公司法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "公司法第二百六十條",
+     "target": "第260條"
+    },
+    {
+     "article": "第43條",
+     "kind": "external",
+     "ref_text": "公司法第二百六十三條第三項",
+     "target": "第263條"
+    },
+    {
+     "article": "第43條之5",
+     "kind": "external",
+     "ref_text": "公司法第一百七十三條第一項",
+     "target": "第173條"
+    },
+    {
+     "article": "第43條之6",
+     "kind": "external",
+     "ref_text": "公司法第二百六十七條第一項",
+     "target": "第267條"
+    },
+    {
+     "article": "第43條之6",
+     "kind": "external",
+     "ref_text": "公司法第二百四十七條",
+     "target": "第247條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    },
+    {
+     "article": "第126條",
+     "kind": "external",
+     "ref_text": "公司法第一百九十二條第一項",
+     "target": "第192條"
+    },
+    {
+     "article": "第126條",
+     "kind": "external",
+     "ref_text": "公司法第二百十六條第一項",
+     "target": "第216條"
+    },
+    {
+     "article": "第157條之1",
+     "kind": "external",
+     "ref_text": "公司法第二十七條第一項",
+     "target": "第27條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0020051",
+   "name": "自由貿易港區設置管理條例",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十四條",
+     "target": "第44條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030161",
+   "name": "證人保護法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十一條",
+     "target": "第171條"
+    },
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十三條第一項",
+     "target": "第173條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0310027",
+   "name": "信託業法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第49條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380037",
+   "name": "國際金融業務條例",
+   "refs": [
+    {
+     "article": "第22條之3",
+     "kind": "external",
+     "ref_text": "證券交易法第十六條",
+     "target": "第16條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380039",
+   "name": "存款保險條例",
+   "refs": [
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條第二項",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380098",
+   "name": "金融機構合併法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條第三項",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380112",
+   "name": "金融控股公司法",
+   "refs": [
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十二條之一第一項",
+     "target": "第22條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十二條之一第一項",
+     "target": "第22條之1"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十二條之二",
+     "target": "第22條之2"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十六條第二項",
+     "target": "第26條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之二第一項第二款",
+     "target": "第28條之2"
+    },
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380122",
+   "name": "金融資產證券化條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十五條之一",
+     "target": "第25條之1"
+    },
+    {
+     "article": "第92條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十二條",
+     "target": "第172條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380146",
+   "name": "票券金融管理法",
+   "refs": [
+    {
+     "article": "第35條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十六條",
+     "target": "第36條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之四",
+     "target": "第28條之4"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380169",
+   "name": "不動產證券化條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條之七",
+     "target": "第43條之7"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條之八第一項",
+     "target": "第43條之8"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條",
+     "target": "第43條"
+    },
+    {
+     "article": "第59條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第61條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條之八第一項",
+     "target": "第43條之8"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380254",
+   "name": "金融科技發展與創新實驗條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十五條第一項",
+     "target": "第175條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第136條",
+     "kind": "external",
+     "ref_text": "證券交易法第十四條之二至第十四條之五",
+     "target": "第14條之2"
+    },
+    {
+     "article": "第136條",
+     "kind": "external",
+     "ref_text": "證券交易法第十四條之二至第十四條之五",
+     "target": "第14條之5"
+    },
+    {
+     "article": "第146條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400038",
+   "name": "證券投資人及期貨交易人保護法",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "證券交易法第二十條第一項",
+     "target": "第20條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "證券交易法第一百五十五條第一項",
+     "target": "第155條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "證券交易法第一百五十七條之一第一項",
+     "target": "第157條之1"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "證券交易法第三十二條第一項",
+     "target": "第32條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十一條第一項第二款",
+     "target": "第171條"
+    },
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "證券交易法第一百六十五條之一",
+     "target": "第165條之1"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百六十七條",
+     "target": "第167條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400100",
+   "name": "期貨交易法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "證券交易法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "證券交易法第六十六條第二款",
+     "target": "第66條"
+    },
+    {
+     "article": "第84條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十二條",
+     "target": "第32條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400121",
+   "name": "證券投資信託及顧問法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條之七",
+     "target": "第43條之7"
+    },
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "證券交易法第四十三條之八第一項",
+     "target": "第43條之8"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "證券交易法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "證券交易法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "證券交易法第五十六條",
+     "target": "第56條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "證券交易法第六十六條第二款",
+     "target": "第66條"
+    },
+    {
+     "article": "第68條",
+     "kind": "external",
+     "ref_text": "證券交易法第六十六條第三款",
+     "target": "第66條"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "證券交易法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "證券交易法第十八條之一",
+     "target": "第18條之1"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "證券交易法第十八條之二",
+     "target": "第18條之2"
+    },
+    {
+     "article": "第121條",
+     "kind": "external",
+     "ref_text": "證券交易法第十八條之三",
+     "target": "第18條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080041",
+   "name": "企業併購法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之一",
+     "target": "第28條之1"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十二條之二",
+     "target": "第22條之2"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0150002",
+   "name": "公平交易法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "證券交易法第二十八條之二",
+     "target": "第28條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "K0060044",
+   "name": "通訊保障及監察法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十三條第一項",
+     "target": "第173條"
+    }
+   ]
+  }
+ ]
+}

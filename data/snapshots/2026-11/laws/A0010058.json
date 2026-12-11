@@ -1,0 +1,21 @@
+{
+ "pcode": "A0010058",
+ "name": "法官學院組織法",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [
+  {
+   "pcode": "A0010051",
+   "name": "司法院組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "司法院組織法第二十二條之一",
+     "target": "第22條之1"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

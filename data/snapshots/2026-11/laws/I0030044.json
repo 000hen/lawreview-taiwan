@@ -1,0 +1,57 @@
+{
+ "pcode": "I0030044",
+ "name": "跨國移交受刑人法",
+ "repealed": false,
+ "articles": 25,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "刑法第七十七條第一項",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010011",
+   "name": "少年事件處理法",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "少年事件處理法第八十一條第一項",
+     "target": "第81條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第七十五條",
+     "target": "第75條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "香港澳門關係條例第四十四條",
+     "target": "第44條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

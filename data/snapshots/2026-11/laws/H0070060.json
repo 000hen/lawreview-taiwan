@@ -1,0 +1,75 @@
+{
+ "pcode": "H0070060",
+ "name": "學校型態實驗教育實施條例",
+ "repealed": false,
+ "articles": 28,
+ "outgoing": [
+  {
+   "pcode": "H0020001",
+   "name": "私立學校法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "私立學校法第三十六條第三項",
+     "target": "第36條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020045",
+   "name": "教育基本法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "教育基本法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第二項",
+     "target": "第46條"
+    },
+    {
+     "article": "第12條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十八條第一項",
+     "target": "第48條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

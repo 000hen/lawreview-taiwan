@@ -1,0 +1,21 @@
+{
+ "pcode": "D0080026",
+ "name": "警察勤務條例",
+ "repealed": false,
+ "articles": 29,
+ "outgoing": [
+  {
+   "pcode": "D0080001",
+   "name": "警察法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "警察法第三條",
+     "target": "第3條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

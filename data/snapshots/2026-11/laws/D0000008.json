@@ -1,0 +1,21 @@
+{
+ "pcode": "D0000008",
+ "name": "內政部營建署組織條例",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [
+  {
+   "pcode": "D0000001",
+   "name": "內政部組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "內政部組織法第六條",
+     "target": "第6條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

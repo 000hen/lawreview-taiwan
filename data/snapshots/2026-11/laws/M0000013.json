@@ -1,0 +1,46 @@
+{
+ "pcode": "M0000013",
+ "name": "行政院農業委員會農糧署組織條例",
+ "repealed": false,
+ "articles": 15,
+ "outgoing": [
+  {
+   "pcode": "M0000001",
+   "name": "行政院農業委員會組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院農業委員會組織條例第四條之一",
+     "target": "第4條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "M0000014",
+   "name": "行政院農業委員會農糧署各分署組織通則",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院農業委員會農糧署組織條例第十二條",
+     "target": "第12條"
+    }
+   ]
+  }
+ ]
+}

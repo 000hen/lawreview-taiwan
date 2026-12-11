@@ -1,0 +1,111 @@
+{
+ "pcode": "H0000144",
+ "name": "國家表演藝術中心設置條例",
+ "repealed": false,
+ "articles": 46,
+ "outgoing": [
+  {
+   "pcode": "A0030057",
+   "name": "政府採購法",
+   "refs": [
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "政府採購法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "政府採購法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第六十條",
+     "target": "第60條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0070001",
+   "name": "公教人員保險法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "公教人員保險法第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第二十五條",
+     "target": "第25條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "預算法第二十六條",
+     "target": "第26條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

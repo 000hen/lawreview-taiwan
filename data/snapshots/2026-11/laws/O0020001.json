@@ -1,0 +1,40 @@
+{
+ "pcode": "O0020001",
+ "name": "空氣污染防制法",
+ "repealed": false,
+ "articles": 100,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "O0050001",
+   "name": "廢棄物清理法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "空氣污染防制法第二十四條",
+     "target": "第24條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "pcode": "A0030312",
+ "name": "政治檔案條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "A0020041",
+   "name": "國家情報工作法",
+   "refs": [
+    {
+     "article": "第11條",
+     "kind": "external",
+     "ref_text": "國家情報工作法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    },
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0060003",
+   "name": "國家機密保護法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "國家機密保護法第十二條",
+     "target": "第12條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

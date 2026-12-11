@@ -1,0 +1,21 @@
+{
+ "pcode": "J0070030",
+ "name": "光碟管理條例",
+ "repealed": false,
+ "articles": 29,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第9條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十五條",
+     "target": "第235條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,177 @@
+{
+ "pcode": "G0380254",
+ "name": "金融科技發展與創新實驗條例",
+ "repealed": false,
+ "articles": 27,
+ "outgoing": [
+  {
+   "pcode": "G0310027",
+   "name": "信託業法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "信託業法第四十八條",
+     "target": "第48條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380001",
+   "name": "銀行法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "銀行法第一百二十五條",
+     "target": "第125條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380146",
+   "name": "票券金融管理法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "票券金融管理法第六十一條",
+     "target": "第61條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380207",
+   "name": "電子票證發行管理條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "電子票證發行管理條例第三十條第一項",
+     "target": "第30條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380226",
+   "name": "金融消費者保護法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第24條",
+     "kind": "external",
+     "ref_text": "金融消費者保護法第二十九條第二項",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380237",
+   "name": "電子支付機構管理條例",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十四條",
+     "target": "第44條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "電子支付機構管理條例第四十六條",
+     "target": "第46條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0390002",
+   "name": "保險法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條",
+     "target": "第167條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "保險法第一百六十七條之一",
+     "target": "第167條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400001",
+   "name": "證券交易法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券交易法第一百七十五條第一項",
+     "target": "第175條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400100",
+   "name": "期貨交易法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "期貨交易法第一百十二條第五項第三款",
+     "target": "第112條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0400121",
+   "name": "證券投資信託及顧問法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券投資信託及顧問法第一百零七條",
+     "target": "第107條"
+    },
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "證券投資信託及顧問法第一百十條",
+     "target": "第110條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

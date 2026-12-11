@@ -1,0 +1,172 @@
+{
+ "pcode": "M0020001",
+ "name": "農業發展條例",
+ "repealed": false,
+ "articles": 87,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第四百二十二條",
+     "target": "第422條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "民法第四百五十一條",
+     "target": "第451條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "民法第一千一百三十八條",
+     "target": "第1138條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "土地法第一百十條",
+     "target": "第110條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "土地法第一百十二條",
+     "target": "第112條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "土地法第一百零九條",
+     "target": "第109條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "土地法第一百十四條",
+     "target": "第114條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060009",
+   "name": "平均地權條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第七十七條",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060019",
+   "name": "農地重劃條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "農地重劃條例第二十九條",
+     "target": "第29條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0040016",
+   "name": "促進產業升級條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "促進產業升級條例第二十七條",
+     "target": "第27條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第4條之5",
+     "kind": "external",
+     "ref_text": "農業發展條例第三十七條",
+     "target": "第37條"
+    },
+    {
+     "article": "第4條之5",
+     "kind": "external",
+     "ref_text": "農業發展條例第三十八條之一",
+     "target": "第38條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "J0030043",
+   "name": "工廠管理輔導法",
+   "refs": [
+    {
+     "article": "第28條之10",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十四條第一項",
+     "target": "第54條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0090030",
+   "name": "因應貿易自由化調整支援條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十二條",
+     "target": "第52條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0070072",
+   "name": "農業保險法",
+   "refs": [
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十八條第二項",
+     "target": "第58條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "農業發展條例第五十八條第二項",
+     "target": "第58條"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "pcode": "A0020058",
+ "name": "立法院職權行使法",
+ "repealed": false,
+ "articles": 106,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "憲法第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "憲法第一百七十四條第二款",
+     "target": "第174條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法第一百零四條",
+     "target": "第104條"
+    },
+    {
+     "article": "第54條",
+     "kind": "external",
+     "ref_text": "憲法第六十七條第二項",
+     "target": "第67條"
+    },
+    {
+     "article": "第59條之1",
+     "kind": "external",
+     "ref_text": "憲法第六十七條第二項",
+     "target": "第67條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第二條第三項",
+     "target": "第2條"
+    },
+    {
+     "article": "第15條之1",
+     "kind": "external",
+     "ref_text": "中華民國憲法增修條文第四條第三項",
+     "target": "第4條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第一款",
+     "target": "第3條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第一款",
+     "target": "第3條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第六條第二項",
+     "target": "第6條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第七條第二項",
+     "target": "第7條"
+    },
+    {
+     "article": "第36條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第三條第二項第三款",
+     "target": "第3條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第四條第七項",
+     "target": "第4條"
+    },
+    {
+     "article": "第44條之1",
+     "kind": "external",
+     "ref_text": "憲法增修條文第二條第九項",
+     "target": "第2條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0010044",
+   "name": "立法院組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "立法院組織法第二條第二項",
+     "target": "第2條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "立法院組織法第十條第一項",
+     "target": "第10條"
+    },
+    {
+     "article": "第75條",
+     "kind": "external",
+     "ref_text": "立法院組織法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030019",
+   "name": "請願法",
+   "refs": [
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "請願法第三條",
+     "target": "第3條"
+    },
+    {
+     "article": "第65條",
+     "kind": "external",
+     "ref_text": "請願法第四條",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0010043",
+   "name": "立法院各委員會組織法",
+   "refs": [
+    {
+     "article": "第10條之2",
+     "kind": "external",
+     "ref_text": "立法院職權行使法第六十八條第二項",
+     "target": "第68條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0020050",
+   "name": "公民投票法",
+   "refs": [
+    {
+     "article": "第30條",
+     "kind": "external",
+     "ref_text": "立法院職權行使法第十三條",
+     "target": "第13條"
+    }
+   ]
+  }
+ ]
+}

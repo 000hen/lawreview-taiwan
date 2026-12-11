@@ -1,0 +1,70 @@
+{
+ "pcode": "J0000040",
+ "name": "行政院原子能委員會組織條例",
+ "repealed": false,
+ "articles": 20,
+ "outgoing": [
+  {
+   "pcode": "J0160001",
+   "name": "原子能法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "原子能法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "J0000045",
+   "name": "行政院原子能委員會核能研究所組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院原子能委員會組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000047",
+   "name": "行政院原子能委員會輻射偵測中心組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院原子能委員會組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000048",
+   "name": "行政院原子能委員會放射性物料管理局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "行政院原子能委員會組織條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  }
+ ]
+}

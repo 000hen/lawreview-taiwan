@@ -1,0 +1,63 @@
+{
+ "pcode": "N0020001",
+ "name": "工會法",
+ "repealed": false,
+ "articles": 49,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "N0020007",
+   "name": "勞資爭議處理法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第一項第一款",
+     "target": "第35條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第39條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第41條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第48條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第二項",
+     "target": "第35條"
+    },
+    {
+     "article": "第51條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條第一項",
+     "target": "第35條"
+    },
+    {
+     "article": "第53條",
+     "kind": "external",
+     "ref_text": "工會法第三十五條",
+     "target": "第35條"
+    }
+   ]
+  }
+ ]
+}

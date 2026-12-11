@@ -1,0 +1,123 @@
+{
+ "pcode": "S0020005",
+ "name": "警察人員人事條例",
+ "repealed": false,
+ "articles": 52,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百六十八條",
+     "target": "第268條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百六十七條",
+     "target": "第267條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "刑法第三百五十條",
+     "target": "第350條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "刑法第四十一條第六項",
+     "target": "第41條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080001",
+   "name": "警察法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "警察法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080145",
+   "name": "警察職權行使法",
+   "refs": [
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "警察職權行使法第十五條第一項",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "公務人員任用法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第10條之1",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十八條第一項",
+     "target": "第28條"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "公務人員任用法第十七條第二項",
+     "target": "第17條"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十條第二項",
+     "target": "第20條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十八條第一項第一款",
+     "target": "第28條"
+    },
+    {
+     "article": "第35條之2",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十八條第一項第八款",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0040001",
+   "name": "公務人員考績法",
+   "refs": [
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "公務人員考績法第十一條第一項",
+     "target": "第11條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "公務人員考績法第十二條",
+     "target": "第12條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

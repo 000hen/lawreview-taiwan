@@ -1,0 +1,82 @@
+{
+ "pcode": "K0110001",
+ "name": "發展觀光條例",
+ "repealed": false,
+ "articles": 77,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070001",
+   "name": "都市計畫法",
+   "refs": [
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "都市計畫法第二十七條",
+     "target": "第27條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070030",
+   "name": "區域計畫法",
+   "refs": [
+    {
+     "article": "第47條",
+     "kind": "external",
+     "ref_text": "區域計畫法第十五條之一",
+     "target": "第15條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公司法第三十條",
+     "target": "第30條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "K0090067",
+   "name": "國際機場園區發展條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "發展觀光條例第三十八條",
+     "target": "第38條"
+    }
+   ]
+  }
+ ]
+}

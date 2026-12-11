@@ -1,0 +1,93 @@
+{
+ "pcode": "D0080067",
+ "name": "社會秩序維護法",
+ "repealed": false,
+ "articles": 96,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條之一",
+     "target": "第231條之1"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十三條",
+     "target": "第233條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百四十條",
+     "target": "第240條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百四十一條",
+     "target": "第241條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百九十六條之一",
+     "target": "第296條之1"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百八十五條",
+     "target": "第285條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "刑法第二百三十一條",
+     "target": "第231條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050023",
+   "name": "兒童及少年性剝削防制條例",
+   "refs": [
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第32條"
+    },
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0050004",
+   "name": "人類免疫缺乏病毒傳染防治及感染者權益保障條例",
+   "refs": [
+    {
+     "article": "第91條之1",
+     "kind": "external",
+     "ref_text": "人類免疫缺乏病毒傳染防治及感染者權益保障條例第二十一條",
+     "target": "第21條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

@@ -1,0 +1,208 @@
+{
+ "pcode": "G0360033",
+ "name": "公共債務法",
+ "repealed": false,
+ "articles": 13,
+ "outgoing": [
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "地方制度法第四條第二項",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030293",
+   "name": "前瞻基礎建設特別條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030358",
+   "name": "丹娜絲颱風及七二八豪雨災後復原重建特別條例",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0030359",
+   "name": "花蓮馬太鞍溪堰塞湖災後重建特別條例",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0020007",
+   "name": "保衛國家安全及強化不對稱戰力計畫採購特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0090027",
+   "name": "新式戰機採購特別條例",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "F0090035",
+   "name": "海空戰力提升計畫採購特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0300040",
+   "name": "國家金融安定基金設置及管理條例",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公共債務法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公共債務法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0320034",
+   "name": "財政紀律法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公共債務法第四條第二項",
+     "target": "第4條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公共債務法第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公共債務法第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080065",
+   "name": "因應國際情勢強化經濟社會及民生國安韌性特別條例",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第七項",
+     "target": "第5條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公共債務法第五條第一項",
+     "target": "第5條"
+    }
+   ]
+  }
+ ]
+}

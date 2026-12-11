@@ -1,0 +1,267 @@
+{
+ "pcode": "H0030066",
+ "name": "國家重點領域產學合作及人才培育創新條例",
+ "repealed": false,
+ "articles": 53,
+ "outgoing": [
+  {
+   "pcode": "A0030055",
+   "name": "行政程序法",
+   "refs": [
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十二條",
+     "target": "第32條"
+    },
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "行政程序法第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0020040",
+   "name": "教師法",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "教師法第十條第三項",
+     "target": "第10條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "教師法第四十二條",
+     "target": "第42條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030001",
+   "name": "大學法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "大學法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "大學法第二十條",
+     "target": "第20條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第十二條",
+     "target": "第12條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十三條第二項",
+     "target": "第23條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十四條",
+     "target": "第24條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十六條",
+     "target": "第26條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "大學法第二十八條",
+     "target": "第28條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "大學法第十三條第二項",
+     "target": "第13條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "大學法第十四條第二項",
+     "target": "第14條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "大學法第十八條",
+     "target": "第18條"
+    },
+    {
+     "article": "第45條",
+     "kind": "external",
+     "ref_text": "大學法第五條第二項",
+     "target": "第5條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030010",
+   "name": "學位授予法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "學位授予法第三條第二項",
+     "target": "第3條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "學位授予法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "學位授予法第九條第一項",
+     "target": "第9條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "學位授予法第十條",
+     "target": "第10條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "學位授予法第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0030025",
+   "name": "國立大學校院校務基金設置條例",
+   "refs": [
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "國立大學校院校務基金設置條例第五條至第十一條",
+     "target": "第5條"
+    },
+    {
+     "article": "第42條",
+     "kind": "external",
+     "ref_text": "國立大學校院校務基金設置條例第五條至第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0150017",
+   "name": "教育人員任用條例",
+   "refs": [
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第二十六條第一項第三款",
+     "target": "第26條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第三十七條第一項",
+     "target": "第37條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第三十四條",
+     "target": "第34條"
+    },
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "教育人員任用條例第三十三條",
+     "target": "第33條"
+    }
+   ]
+  },
+  {
+   "pcode": "H0160028",
+   "name": "科學技術基本法",
+   "refs": [
+    {
+     "article": "第26條",
+     "kind": "external",
+     "ref_text": "科學技術基本法第六條第一項",
+     "target": "第6條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "科學技術基本法第十七條第四項",
+     "target": "第17條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十一條",
+     "target": "第21條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第二十一條",
+     "target": "第21條"
+    }
+   ]
+  },
+  {
+   "pcode": "S0020038",
+   "name": "公務員服務法",
+   "refs": [
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公務員服務法第十三條第一項",
+     "target": "第13條"
+    },
+    {
+     "article": "第33條",
+     "kind": "external",
+     "ref_text": "公務員服務法第十四條",
+     "target": "第14條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

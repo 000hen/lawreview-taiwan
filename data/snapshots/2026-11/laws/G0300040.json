@@ -1,0 +1,45 @@
+{
+ "pcode": "G0300040",
+ "name": "國家金融安定基金設置及管理條例",
+ "repealed": false,
+ "articles": 17,
+ "outgoing": [
+  {
+   "pcode": "G0360033",
+   "name": "公共債務法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "公共債務法第四條",
+     "target": "第4條"
+    },
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公共債務法第四條",
+     "target": "第4條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0370001",
+   "name": "國有財產法",
+   "refs": [
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國有財產法第七條第一項",
+     "target": "第7條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "國有財產法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

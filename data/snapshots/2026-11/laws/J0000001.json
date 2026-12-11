@@ -1,0 +1,93 @@
+{
+ "pcode": "J0000001",
+ "name": "經濟部組織法",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0000011",
+   "name": "經濟部工業局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第六條",
+     "target": "第6條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000019",
+   "name": "經濟部產業園區管理局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000036",
+   "name": "經濟部中小企業處組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第十二條",
+     "target": "第12條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000051",
+   "name": "經濟部標準檢驗局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000061",
+   "name": "經濟部智慧財產局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第八條",
+     "target": "第8條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000062",
+   "name": "經濟部水利署組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第十一條",
+     "target": "第11條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0000087",
+   "name": "經濟部能源局組織條例",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "經濟部組織法第十條",
+     "target": "第10條"
+    }
+   ]
+  }
+ ]
+}

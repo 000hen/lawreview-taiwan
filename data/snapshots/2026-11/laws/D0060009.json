@@ -1,0 +1,166 @@
+{
+ "pcode": "D0060009",
+ "name": "平均地權條例",
+ "repealed": false,
+ "articles": 113,
+ "outgoing": [
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第7條",
+     "kind": "external",
+     "ref_text": "土地法第二十五條",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060008",
+   "name": "耕地三七五減租條例",
+   "refs": [
+    {
+     "article": "第77條",
+     "kind": "external",
+     "ref_text": "耕地三七五減租條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020024",
+   "name": "信託法",
+   "refs": [
+    {
+     "article": "第37條之1",
+     "kind": "external",
+     "ref_text": "信託法第三十五條第一項",
+     "target": "第35條"
+    },
+    {
+     "article": "第38條之1",
+     "kind": "external",
+     "ref_text": "信託法第三十五條第一項",
+     "target": "第35條"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第40條",
+     "kind": "external",
+     "ref_text": "預算法第二十三條",
+     "target": "第23條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030121",
+   "name": "離島建設條例",
+   "refs": [
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十三條",
+     "target": "第53條"
+    },
+    {
+     "article": "第8條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十五條之二",
+     "target": "第55條之2"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060019",
+   "name": "農地重劃條例",
+   "refs": [
+    {
+     "article": "第10條",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十八條",
+     "target": "第58條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340003",
+   "name": "所得稅法",
+   "refs": [
+    {
+     "article": "第14條",
+     "kind": "external",
+     "ref_text": "平均地權條例第七十七條",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0340096",
+   "name": "土地稅法",
+   "refs": [
+    {
+     "article": "第5條之1",
+     "kind": "external",
+     "ref_text": "平均地權條例第四十七條",
+     "target": "第47條"
+    },
+    {
+     "article": "第39條之1",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十四條第三項",
+     "target": "第54條"
+    },
+    {
+     "article": "第39條之1",
+     "kind": "external",
+     "ref_text": "平均地權條例第五十四條第一項",
+     "target": "第54條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0020001",
+   "name": "農業發展條例",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第六十三條",
+     "target": "第63條"
+    },
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "平均地權條例第七十七條",
+     "target": "第77條"
+    }
+   ]
+  },
+  {
+   "pcode": "M0100016",
+   "name": "農田水利法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "平均地權條例第六十條第一項",
+     "target": "第60條"
+    }
+   ]
+  }
+ ]
+}

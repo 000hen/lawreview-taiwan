@@ -1,0 +1,57 @@
+{
+ "pcode": "D0020096",
+ "name": "行政區劃程序法",
+ "repealed": false,
+ "articles": 19,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "中華民國憲法第一百零八條第一項第二款",
+     "target": "第108條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0040003",
+   "name": "地方制度法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "地方制度法第四十條之一",
+     "target": "第40條之1"
+    },
+    {
+     "article": "第17條",
+     "kind": "external",
+     "ref_text": "地方制度法第八十七條之三第二項",
+     "target": "第87條之3"
+    }
+   ]
+  },
+  {
+   "pcode": "T0020001",
+   "name": "預算法",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "預算法第六十二條",
+     "target": "第62條"
+    },
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "預算法第六十三條",
+     "target": "第63條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

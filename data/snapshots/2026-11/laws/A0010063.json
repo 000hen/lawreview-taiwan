@@ -1,0 +1,46 @@
+{
+ "pcode": "A0010063",
+ "name": "考試院組織法",
+ "repealed": false,
+ "articles": 11,
+ "outgoing": [
+  {
+   "pcode": "A0000001",
+   "name": "中華民國憲法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "憲法第八十九條",
+     "target": "第89條"
+    }
+   ]
+  },
+  {
+   "pcode": "A0000002",
+   "name": "中華民國憲法增修條文",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "憲法增修條文第六條第一項",
+     "target": "第6條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "S0000013",
+   "name": "公務人員保障暨培訓委員會組織法",
+   "refs": [
+    {
+     "article": "第1條",
+     "kind": "authority",
+     "ref_text": "考試院組織法第六條",
+     "target": "第6條"
+    }
+   ]
+  }
+ ]
+}

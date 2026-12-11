@@ -1,0 +1,26 @@
+---
+import IssueTable from "../components/IssueTable.astro";
+import Layout from "../layouts/Layout.astro";
+import { diff, latest, previous } from "../lib/data";
+
+const added = diff ? latest.issues.filter((i) => diff.added.includes(i.id)) : [];
+const resolved = diff && previous ? previous.issues.filter((i) => diff.resolved.includes(i.id)) : [];
+---
+
+<Layout title={`${latest.snapshot} 差異`}>
+  {
+    diff ? (
+      <>
+        <p class="muted">與 {previous?.snapshot} 相比；現有問題共 {latest.issues.length} 筆。</p>
+        <h2>新增 {diff.counts.added}</h2>
+        {added.length > 0 && <IssueTable issues={added} />}
+        <h2>已解決 {diff.counts.resolved}</h2>
+        {resolved.length > 0 && <IssueTable issues={resolved} />}
+      </>
+    ) : (
+      <p>
+        這是第一份快照，沒有可比較的前一份。現有問題 <a href="/issues/">{latest.issues.length} 筆</a>。
+      </p>
+    )
+  }
+</Layout>

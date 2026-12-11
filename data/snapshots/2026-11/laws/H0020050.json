@@ -1,0 +1,21 @@
+{
+ "pcode": "H0020050",
+ "name": "學校衛生法",
+ "repealed": false,
+ "articles": 32,
+ "outgoing": [
+  {
+   "pcode": "L0040001",
+   "name": "食品安全衛生管理法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "食品安全衛生管理法第八條第一項",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

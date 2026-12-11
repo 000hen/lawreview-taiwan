@@ -1,0 +1,39 @@
+{
+ "pcode": "K0120010",
+ "name": "公營大眾捷運股份有限公司設置管理條例",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公司法第二條",
+     "target": "第2條"
+    },
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "公司法第一百二十八條",
+     "target": "第128條"
+    }
+   ]
+  },
+  {
+   "pcode": "K0120001",
+   "name": "大眾捷運法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "大眾捷運法第四條",
+     "target": "第4條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

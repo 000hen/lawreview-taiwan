@@ -1,0 +1,58 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { KINDS, REASONS, STATUSES, latest } from "../lib/data";
+
+const kindNotes: Record<string, string> = {
+  internal: "「第X條」「第X條至第Y條」「第X條之一」，未寫法名或寫「本法」",
+  relative: "前項、同項、前款、同款、前條、次條，換算成具體的條、項、款",
+  external: "「民法第X條」等，被引法規在資料集內才檢查",
+  authority: "「本法依○○法第X條規定制定之」",
+};
+const reasonNotes: Record<string, string> = {
+  target_missing: "目標條、項或款不存在",
+  target_deleted: "目標條的內文是「（刪除）」",
+  not_in_force: "目標條依生效內容尚未施行，引用它的條文已施行",
+  unparsed: "引用的法規名稱不在資料集內（簡稱、「同法」、法規命令等）",
+};
+---
+
+<Layout title="關於">
+  <h2>資料來源</h2>
+  <p>
+    全國法規資料庫（法務部）：<a href="https://data.gov.tw/dataset/18289">data.gov.tw 資料集 18289</a>
+    「中文法規_法律資料檔下載」，依<a href="https://data.gov.tw/license">政府資料開放授權條款第 1 版</a>使用；
+    項、款結構取自 <a href="https://law.moj.gov.tw/">law.moj.gov.tw</a> 的條文頁面。本次資料日期 {latest.source_date}。
+  </p>
+
+  <h2>方法</h2>
+  <p>每月下載現行法律，抽出條文中的引用，換算成目標條文後檢查是否存在、是否刪除、是否已施行。</p>
+  <table>
+    <tbody>
+      {Object.entries(KINDS).map(([key, label]) => (
+        <tr>
+          <th>{label}</th>
+          <td>{kindNotes[key]}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>原因</h2>
+  <table>
+    <tbody>
+      {Object.entries(REASONS).map(([key, label]) => (
+        <tr>
+          <th class={`reason-${key}`}>{label}</th>
+          <td>{reasonNotes[key]}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="muted">出現在修正、施行日期、行為時語境中的舊條號視為引用舊版本，不列為問題。</p>
+
+  <h2>狀態</h2>
+  <p>{Object.values(STATUSES).join("、")}：由人工抽查後記錄，未記錄者為「{STATUSES.unreviewed}」。</p>
+
+  <h2>聲明</h2>
+  <p>本站以程式自動比對，結果可能有誤，非法律意見。法規內容以全國法規資料庫為準。</p>
+</Layout>

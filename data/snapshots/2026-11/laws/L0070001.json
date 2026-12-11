@@ -1,0 +1,21 @@
+{
+ "pcode": "L0070001",
+ "name": "優生保健法",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "L0020001",
+   "name": "醫師法",
+   "refs": [
+    {
+     "article": "第13條",
+     "kind": "external",
+     "ref_text": "醫師法第二十八條",
+     "target": "第28條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

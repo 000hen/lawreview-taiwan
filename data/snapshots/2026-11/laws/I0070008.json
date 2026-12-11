@@ -1,0 +1,33 @@
+{
+ "pcode": "I0070008",
+ "name": "公職人員利益衝突迴避法",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "L0000101",
+   "name": "國家中醫研究院設置條例",
+   "refs": [
+    {
+     "article": "第15條",
+     "kind": "external",
+     "ref_text": "公職人員利益衝突迴避法第十四條第一項",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "P0040012",
+   "name": "國家電影及視聽文化中心設置條例",
+   "refs": [
+    {
+     "article": "第16條",
+     "kind": "external",
+     "ref_text": "公職人員利益衝突迴避法第十四條第一項",
+     "target": "第14條"
+    }
+   ]
+  }
+ ]
+}

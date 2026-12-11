@@ -1,0 +1,21 @@
+{
+ "pcode": "M0060027",
+ "name": "動物保護法",
+ "repealed": false,
+ "articles": 59,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "D0050217",
+   "name": "兒童托育服務法",
+   "refs": [
+    {
+     "article": "第50條",
+     "kind": "external",
+     "ref_text": "動物保護法第二十五條之一第一項",
+     "target": "第25條之1"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "pcode": "G0300035",
+ "name": "金融監督管理委員會組織法",
+ "repealed": false,
+ "articles": 18,
+ "outgoing": [
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之1"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之一至第三百六十九條之三",
+     "target": "第369條之3"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之九",
+     "target": "第369條之9"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "公司法第三百六十九條之十一",
+     "target": "第369條之11"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "G0300046",
+   "name": "金融監督管理委員會檢查局組織法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "金融監督管理委員會組織法第三十一條第一項",
+     "target": "第31條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380226",
+   "name": "金融消費者保護法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "金融監督管理委員會組織法第二條第三項",
+     "target": "第2條"
+    }
+   ]
+  }
+ ]
+}

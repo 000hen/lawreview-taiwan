@@ -1,0 +1,51 @@
+{
+ "pcode": "C0010013",
+ "name": "公設辯護人條例",
+ "repealed": false,
+ "articles": 23,
+ "outgoing": [
+  {
+   "pcode": "A0010053",
+   "name": "法院組織法",
+   "refs": [
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "法院組織法第一百十條",
+     "target": "第110條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "法院組織法第一百十二條",
+     "target": "第112條"
+    },
+    {
+     "article": "第21條",
+     "kind": "external",
+     "ref_text": "法院組織法第一百十三條",
+     "target": "第113條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三十一條第一項",
+     "target": "第31條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第三百八十九條第二項",
+     "target": "第389條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

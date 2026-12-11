@@ -1,0 +1,430 @@
+{
+ "pcode": "D0080132",
+ "name": "入出國及移民法",
+ "repealed": false,
+ "articles": 111,
+ "outgoing": [
+  {
+   "pcode": "A0030295",
+   "name": "外國專業人才延攬及僱用法",
+   "refs": [
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "外國專業人才延攬及僱用法第四條第四款第四目",
+     "target": "第4條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "外國專業人才延攬及僱用法第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "外國專業人才延攬及僱用法第十條",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0010001",
+   "name": "刑事訴訟法",
+   "refs": [
+    {
+     "article": "第89條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百二十九條",
+     "target": "第229條"
+    },
+    {
+     "article": "第89條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十條",
+     "target": "第230條"
+    },
+    {
+     "article": "第89條",
+     "kind": "external",
+     "ref_text": "刑事訴訟法第二百三十一條",
+     "target": "第231條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0030001",
+   "name": "國籍法",
+   "refs": [
+    {
+     "article": "第88條",
+     "kind": "external",
+     "ref_text": "國籍法第九條第四項第一款",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080042",
+   "name": "警械使用條例",
+   "refs": [
+    {
+     "article": "第72條",
+     "kind": "external",
+     "ref_text": "警械使用條例第十一條",
+     "target": "第11條"
+    },
+    {
+     "article": "第72條",
+     "kind": "external",
+     "ref_text": "警械使用條例第十四條",
+     "target": "第14條"
+    }
+   ]
+  },
+  {
+   "pcode": "I0020006",
+   "name": "律師法",
+   "refs": [
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "律師法第二十一條第二項",
+     "target": "第21條"
+    },
+    {
+     "article": "第55條",
+     "kind": "external",
+     "ref_text": "律師法第一百二十條",
+     "target": "第120條"
+    }
+   ]
+  },
+  {
+   "pcode": "L0050001",
+   "name": "傳染病防治法",
+   "refs": [
+    {
+     "article": "第38條之1",
+     "kind": "external",
+     "ref_text": "傳染病防治法第三條",
+     "target": "第3條"
+    }
+   ]
+  },
+  {
+   "pcode": "N0090001",
+   "name": "就業服務法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第一款",
+     "target": "第46條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十八條第一項第一款",
+     "target": "第48條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第一款",
+     "target": "第46條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十八條第一項第一款",
+     "target": "第48條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第一款",
+     "target": "第46條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十八條第一項第一款",
+     "target": "第48條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    },
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第一款",
+     "target": "第46條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十八條第一項第一款",
+     "target": "第48條"
+    },
+    {
+     "article": "第25條",
+     "kind": "external",
+     "ref_text": "就業服務法第四十六條第一項第八款",
+     "target": "第46條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "臺灣地區與大陸地區人民關係條例第十條第一項",
+     "target": "第10條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第74條",
+     "kind": "external",
+     "ref_text": "香港澳門關係條例第十一條第一項",
+     "target": "第11條"
+    }
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "pcode": "A0030295",
+   "name": "外國專業人才延攬及僱用法",
+   "refs": [
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十三條第一項第三款",
+     "target": "第23條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十六條第一款",
+     "target": "第26條"
+    },
+    {
+     "article": "第18條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十一條第四項第五款",
+     "target": "第31條"
+    },
+    {
+     "article": "第19條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十三條第一款",
+     "target": "第33條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十三條第一項第三款",
+     "target": "第23條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十六條第一款",
+     "target": "第26條"
+    },
+    {
+     "article": "第28條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十一條第四項第五款",
+     "target": "第31條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十三條第一項第三款",
+     "target": "第23條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十六條第一款",
+     "target": "第26條"
+    },
+    {
+     "article": "第29條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十一條第四項第五款",
+     "target": "第31條"
+    },
+    {
+     "article": "第31條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第九條第一項第一款",
+     "target": "第9條"
+    },
+    {
+     "article": "第32條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十五條第五項",
+     "target": "第25條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080227",
+   "name": "新住民基本法",
+   "refs": [
+    {
+     "article": "第2條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第二十三條第一項第一款",
+     "target": "第23條"
+    }
+   ]
+  },
+  {
+   "pcode": "G0380131",
+   "name": "洗錢防制法",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第七十三條",
+     "target": "第73條"
+    },
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "入出國及移民法第七十四條",
+     "target": "第74條"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010001",
+   "name": "臺灣地區與大陸地區人民關係條例",
+   "refs": [
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條第二項",
+     "target": "第38條"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之1"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之3"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之六",
+     "target": "第38條之6"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之七第二項",
+     "target": "第38條之7"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之八第一項",
+     "target": "第38條之8"
+    },
+    {
+     "article": "第18條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之九",
+     "target": "第38條之9"
+    }
+   ]
+  },
+  {
+   "pcode": "Q0010003",
+   "name": "香港澳門關係條例",
+   "refs": [
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條第二項",
+     "target": "第38條"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之1"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之一至第三十八條之三",
+     "target": "第38條之3"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之六",
+     "target": "第38條之6"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之七第二項",
+     "target": "第38條之7"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之八第一項",
+     "target": "第38條之8"
+    },
+    {
+     "article": "第14條之1",
+     "kind": "external",
+     "ref_text": "入出國及移民法第三十八條之九",
+     "target": "第38條之9"
+    }
+   ]
+  }
+ ]
+}

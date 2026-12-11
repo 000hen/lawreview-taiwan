@@ -1,0 +1,33 @@
+{
+ "pcode": "D0060008",
+ "name": "耕地三七五減租條例",
+ "repealed": false,
+ "articles": 31,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "D0060009",
+   "name": "平均地權條例",
+   "refs": [
+    {
+     "article": "第77條",
+     "kind": "external",
+     "ref_text": "耕地三七五減租條例第十三條",
+     "target": "第13條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0070008",
+   "name": "都市更新條例",
+   "refs": [
+    {
+     "article": "第58條",
+     "kind": "external",
+     "ref_text": "耕地三七五減租條例第十七條",
+     "target": "第17條"
+    }
+   ]
+  }
+ ]
+}

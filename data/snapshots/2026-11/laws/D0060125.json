@@ -1,0 +1,189 @@
+{
+ "pcode": "D0060125",
+ "name": "租賃住宅市場發展及管理條例",
+ "repealed": false,
+ "articles": 48,
+ "outgoing": [
+  {
+   "pcode": "C0000001",
+   "name": "中華民國刑法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十三條",
+     "target": "第173條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十四條",
+     "target": "第174條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十六條",
+     "target": "第176條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十八條",
+     "target": "第178條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第一百七十九條",
+     "target": "第179條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百二十六條之一",
+     "target": "第226條之1"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百七十一條至第二百七十六條",
+     "target": "第271條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第二百七十一條至第二百七十六條",
+     "target": "第276條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百三十二條",
+     "target": "第332條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百三十四條",
+     "target": "第334條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "中華民國刑法第三百四十八條",
+     "target": "第348條"
+    }
+   ]
+  },
+  {
+   "pcode": "C0000013",
+   "name": "組織犯罪防制條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第三條第一項",
+     "target": "第3條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第六條",
+     "target": "第6條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "組織犯罪防制條例第九條",
+     "target": "第9條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0050023",
+   "name": "兒童及少年性剝削防制條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第32條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "兒童及少年性剝削防制條例第三十二條至第三十七條",
+     "target": "第37條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060001",
+   "name": "土地法",
+   "refs": [
+    {
+     "article": "第6條",
+     "kind": "external",
+     "ref_text": "土地法第九十七條",
+     "target": "第97條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0060066",
+   "name": "不動產經紀業管理條例",
+   "refs": [
+    {
+     "article": "第34條",
+     "kind": "external",
+     "ref_text": "不動產經紀業管理條例第二十四條之一第五項",
+     "target": "第24條之1"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080047",
+   "name": "槍砲彈藥刀械管制條例",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第七條",
+     "target": "第7條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第八條",
+     "target": "第8條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十四條",
+     "target": "第14條"
+    },
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "槍砲彈藥刀械管制條例第十五條",
+     "target": "第15條"
+    }
+   ]
+  },
+  {
+   "pcode": "D0080079",
+   "name": "性侵害犯罪防治法",
+   "refs": [
+    {
+     "article": "第20條",
+     "kind": "external",
+     "ref_text": "性侵害犯罪防治法第二條",
+     "target": "第2條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

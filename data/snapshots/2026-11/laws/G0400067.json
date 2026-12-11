@@ -1,0 +1,87 @@
+{
+ "pcode": "G0400067",
+ "name": "會計師法",
+ "repealed": false,
+ "articles": 82,
+ "outgoing": [
+  {
+   "pcode": "B0000001",
+   "name": "民法",
+   "refs": [
+    {
+     "article": "第22條",
+     "kind": "external",
+     "ref_text": "民法第六百八十一條",
+     "target": "第681條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百七十三條",
+     "target": "第673條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百七十四條第二項",
+     "target": "第674條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十三條",
+     "target": "第683條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十七條第一款",
+     "target": "第687條"
+    },
+    {
+     "article": "第23條",
+     "kind": "external",
+     "ref_text": "民法第六百八十八條",
+     "target": "第688條"
+    }
+   ]
+  },
+  {
+   "pcode": "J0080001",
+   "name": "公司法",
+   "refs": [
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第七十三條至第七十五條",
+     "target": "第73條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第七十三條至第七十五條",
+     "target": "第75條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第七十九條至第九十七條",
+     "target": "第79條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第七十九條至第九十七條",
+     "target": "第97條"
+    },
+    {
+     "article": "第38條",
+     "kind": "external",
+     "ref_text": "公司法第九十九條",
+     "target": "第99條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

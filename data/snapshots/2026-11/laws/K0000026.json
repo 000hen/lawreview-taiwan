@@ -1,0 +1,21 @@
+{
+ "pcode": "K0000026",
+ "name": "交通部中央氣象局附屬氣象測報機構組織通則",
+ "repealed": false,
+ "articles": 10,
+ "outgoing": [
+  {
+   "pcode": "S0020001",
+   "name": "公務人員任用法",
+   "refs": [
+    {
+     "article": "第9條",
+     "kind": "external",
+     "ref_text": "公務人員任用法第八條",
+     "target": "第8條"
+    }
+   ]
+  }
+ ],
+ "incoming": []
+}

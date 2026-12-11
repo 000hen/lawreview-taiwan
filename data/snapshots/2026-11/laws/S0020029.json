@@ -1,0 +1,33 @@
+{
+ "pcode": "S0020029",
+ "name": "技術人員任用條例",
+ "repealed": true,
+ "articles": 12,
+ "outgoing": [],
+ "incoming": [
+  {
+   "pcode": "J0070009",
+   "name": "專利審查官資格條例",
+   "refs": [
+    {
+     "article": "第3條",
+     "kind": "external",
+     "ref_text": "技術人員任用條例第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第4條",
+     "kind": "external",
+     "ref_text": "技術人員任用條例第五條",
+     "target": "第5條"
+    },
+    {
+     "article": "第5條",
+     "kind": "external",
+     "ref_text": "技術人員任用條例第五條",
+     "target": "第5條"
+    }
+   ]
+  }
+ ]
+}
