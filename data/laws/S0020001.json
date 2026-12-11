@@ -725,8 +725,8 @@
       {
        "pcode": "S0020001",
        "key": "18-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -896,7 +896,7 @@
       {
        "pcode": "S0020001",
        "key": "9-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -914,8 +914,8 @@
       {
        "pcode": "S0020001",
        "key": "18-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -1097,7 +1097,7 @@
       {
        "pcode": "S0020001",
        "key": "13-0",
-       "para": 0,
+       "para": 5,
        "item": 0
       }
      ],
@@ -1115,7 +1115,7 @@
       {
        "pcode": "S0020001",
        "key": "18-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1480,7 +1480,7 @@
       {
        "pcode": "D0030001",
        "key": "20-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -1664,9 +1664,16 @@
      "start": 4,
      "end": 13,
      "kind": "external",
-     "targets": [],
-     "issue": "a94ef29659938861996b372987e306f86af40f90",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0020029",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -1675,9 +1682,16 @@
      "start": 4,
      "end": 13,
      "kind": "external",
-     "targets": [],
-     "issue": "8cb5691e6484fb2e64615acc8d84c5e8a34e3751",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0020029",
+       "key": "5-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -1686,9 +1700,16 @@
      "start": 4,
      "end": 10,
      "kind": "external",
-     "targets": [],
-     "issue": "3a003e8e47dd0639f8d1e52827bd4841d93567ed",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0020029",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

@@ -494,7 +494,7 @@
       {
        "pcode": "H0070060",
        "key": "3-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -531,8 +531,8 @@
       {
        "pcode": "H0070060",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 9
       }
      ],
      "issue": null,
@@ -549,7 +549,7 @@
       {
        "pcode": "H0070060",
        "key": "3-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -582,7 +582,7 @@
       {
        "pcode": "H0070060",
        "key": "7-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -700,7 +700,7 @@
       {
        "pcode": "N0090001",
        "key": "46-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -718,7 +718,7 @@
       {
        "pcode": "N0090001",
        "key": "48-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -732,9 +732,16 @@
      "start": 30,
      "end": 43,
      "kind": "external",
-     "targets": [],
-     "issue": "e4d57c9e1f628ab035e9f7e18d48465b4047ced5",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "N0090001",
+       "key": "46-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,
@@ -945,7 +952,7 @@
       {
        "pcode": "H0020001",
        "key": "36-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1246,7 +1253,7 @@
       {
        "pcode": "H0070060",
        "key": "7-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1282,7 +1289,7 @@
       {
        "pcode": "H0070060",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1318,8 +1325,8 @@
       {
        "pcode": "H0070060",
        "key": "14-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1354,7 +1361,7 @@
       {
        "pcode": "H0070060",
        "key": "20-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

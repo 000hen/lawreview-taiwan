@@ -338,7 +338,7 @@
       {
        "pcode": "A0030057",
        "key": "22-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -866,7 +866,7 @@
       {
        "pcode": "J0040051",
        "key": "12-1",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -884,7 +884,7 @@
       {
        "pcode": "G0340003",
        "key": "71-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1191,7 +1191,7 @@
       {
        "pcode": "H0160028",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1205,9 +1205,16 @@
      "start": 65,
      "end": 73,
      "kind": "external",
-     "targets": [],
-     "issue": "6da032e5832453a021c0af714d73138ab90c087c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0160028",
+       "key": "6-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 4,
@@ -1220,7 +1227,7 @@
       {
        "pcode": "H0160028",
        "key": "6-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1238,7 +1245,7 @@
       {
        "pcode": "H0160028",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1252,9 +1259,16 @@
      "start": 39,
      "end": 47,
      "kind": "external",
-     "targets": [],
-     "issue": "6da032e5832453a021c0af714d73138ab90c087c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0160028",
+       "key": "6-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,
@@ -1974,7 +1988,7 @@
       {
        "pcode": "J0080051",
        "key": "28-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1988,9 +2002,16 @@
      "start": 123,
      "end": 132,
      "kind": "external",
-     "targets": [],
-     "issue": "2bfdd6179791ddee0fa4eae7f8bb6181bd326895",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "15-0",
+       "para": 4,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 3,
@@ -2021,7 +2042,7 @@
       {
        "pcode": "G0340003",
        "key": "71-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2039,7 +2060,7 @@
       {
        "pcode": "G0340003",
        "key": "75-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2053,9 +2074,16 @@
      "start": 93,
      "end": 103,
      "kind": "external",
-     "targets": [],
-     "issue": "01c1597a6070b204060392a29ce14b7ae3cda7f5",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "39-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 5,
@@ -2064,9 +2092,16 @@
      "start": 110,
      "end": 118,
      "kind": "external",
-     "targets": [],
-     "issue": "26a2e91568cd00c61c5ca7e0de2feb6dc71ccb4d",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "42-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 5,
@@ -2101,7 +2136,7 @@
       {
        "pcode": "J0080051",
        "key": "28-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -3271,7 +3306,7 @@
       {
        "pcode": "D0060001",
        "key": "99-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3307,7 +3342,7 @@
       {
        "pcode": "B0000001",
        "key": "440-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -3361,7 +3396,7 @@
       {
        "pcode": "B0000001",
        "key": "836-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3441,7 +3476,7 @@
       {
        "pcode": "J0040051",
        "key": "41-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3766,7 +3801,7 @@
       {
        "pcode": "J0040051",
        "key": "47-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -4090,7 +4125,7 @@
       {
        "pcode": "J0040051",
        "key": "39-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -4351,7 +4386,7 @@
       {
        "pcode": "J0040051",
        "key": "58-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -4437,7 +4472,7 @@
       {
        "pcode": "J0040051",
        "key": "58-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -4652,12 +4687,12 @@
       {
        "pcode": "K0080001",
        "key": "30-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
-     "issue": null,
-     "status": "ok"
+     "issue": "02a1c84cde3d8d563094ab1eda05e1558ae36057",
+     "status": "target_missing"
     },
     {
      "para": 1,
@@ -4779,7 +4814,7 @@
       {
        "pcode": "J0040051",
        "key": "34-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -5062,7 +5097,7 @@
       {
        "pcode": "J0040051",
        "key": "57-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -5080,7 +5115,7 @@
       {
        "pcode": "J0040051",
        "key": "58-0",
-       "para": 0,
+       "para": 5,
        "item": 0
       }
      ],
@@ -5260,9 +5295,16 @@
      "start": 29,
      "end": 39,
      "kind": "external",
-     "targets": [],
-     "issue": "cda93d49380c2ec3029a055a6b4f0b543758245e",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "79-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -5275,7 +5317,7 @@
       {
        "pcode": "G0340003",
        "key": "79-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -5293,7 +5335,7 @@
       {
        "pcode": "J0080051",
        "key": "28-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -5311,7 +5353,7 @@
       {
        "pcode": "J0040051",
        "key": "23-1",
-       "para": 0,
+       "para": 6,
        "item": 0
       }
      ],
@@ -5329,7 +5371,7 @@
       {
        "pcode": "J0040051",
        "key": "23-1",
-       "para": 0,
+       "para": 7,
        "item": 0
       }
      ],
@@ -5347,7 +5389,7 @@
       {
        "pcode": "J0040051",
        "key": "23-1",
-       "para": 0,
+       "para": 7,
        "item": 0
       }
      ],
@@ -5365,7 +5407,7 @@
       {
        "pcode": "J0040051",
        "key": "23-1",
-       "para": 0,
+       "para": 7,
        "item": 0
       }
      ],
@@ -5383,7 +5425,7 @@
       {
        "pcode": "J0040051",
        "key": "23-1",
-       "para": 0,
+       "para": 7,
        "item": 0
       }
      ],
@@ -5438,7 +5480,7 @@
       {
        "pcode": "J0040051",
        "key": "22-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -5456,7 +5498,7 @@
       {
        "pcode": "J0040051",
        "key": "22-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -5474,7 +5516,7 @@
       {
        "pcode": "J0040051",
        "key": "22-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -5662,7 +5704,7 @@
       {
        "pcode": "G0340001",
        "key": "48-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],

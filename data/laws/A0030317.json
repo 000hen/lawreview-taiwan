@@ -104,12 +104,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 20,
+     "start": 21,
      "end": 36,
      "kind": "external",
-     "targets": [],
-     "issue": "3f90eabac8cae70c300dba1452920bf25bbbd178",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0020053",
+       "key": "43-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

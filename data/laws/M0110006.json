@@ -510,7 +510,7 @@
       {
        "pcode": "M0110006",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -924,7 +924,7 @@
        "pcode": "M0110006",
        "key": "9-0",
        "para": 0,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -941,7 +941,7 @@
       {
        "pcode": "M0110006",
        "key": "12-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1168,7 +1168,7 @@
       {
        "pcode": "M0110006",
        "key": "25-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1237,7 +1237,7 @@
       {
        "pcode": "M0110006",
        "key": "35-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1366,7 +1366,7 @@
       {
        "pcode": "D0060058",
        "key": "4-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1380,9 +1380,16 @@
      "start": 33,
      "end": 39,
      "kind": "external",
-     "targets": [],
-     "issue": "cc001017deaeb3725ebb6ba11d05242f361856c5",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0060058",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 5,

@@ -37,7 +37,7 @@
       {
        "pcode": "A0000002",
        "key": "1-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -344,7 +344,7 @@
       {
        "pcode": "D0020010",
        "key": "35-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1272,7 +1272,7 @@
        "pcode": "D0020055",
        "key": "18-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1290,7 +1290,7 @@
        "pcode": "D0020055",
        "key": "18-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1308,7 +1308,7 @@
        "pcode": "D0020055",
        "key": "18-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -1356,7 +1356,7 @@
       {
        "pcode": "D0020055",
        "key": "12-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1374,7 +1374,7 @@
       {
        "pcode": "D0020055",
        "key": "15-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1469,12 +1469,12 @@
       {
        "pcode": "D0020010",
        "key": "35-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
      "issue": null,
-     "status": "ok"
+     "status": "target_missing"
     },
     {
      "para": 1,

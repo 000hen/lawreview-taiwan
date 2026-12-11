@@ -72,7 +72,7 @@
       {
        "pcode": "A0010036",
        "key": "5-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -209,7 +209,7 @@
        "pcode": "A0030286",
        "key": "4-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -227,7 +227,7 @@
        "pcode": "A0030286",
        "key": "4-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -359,7 +359,7 @@
        "pcode": "C0010001",
        "key": "303-0",
        "para": 0,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -556,8 +556,8 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 3,
+       "item": 2
       }
      ],
      "issue": null,
@@ -574,7 +574,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -643,7 +643,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -661,7 +661,7 @@
       {
        "pcode": "A0030296",
        "key": "6-1",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -679,7 +679,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -771,7 +771,7 @@
       {
        "pcode": "A0030296",
        "key": "11-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -789,7 +789,7 @@
       {
        "pcode": "A0030296",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -826,7 +826,7 @@
       {
        "pcode": "A0030296",
        "key": "2-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -926,7 +926,7 @@
       {
        "pcode": "A0030296",
        "key": "2-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -944,7 +944,7 @@
       {
        "pcode": "A0030296",
        "key": "2-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -995,7 +995,7 @@
       {
        "pcode": "A0030296",
        "key": "2-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1125,8 +1125,8 @@
       {
        "pcode": "A0030296",
        "key": "2-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1220,7 +1220,7 @@
       {
        "pcode": "A0030296",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1308,7 +1308,7 @@
       {
        "pcode": "A0030296",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1415,9 +1415,16 @@
      "start": 39,
      "end": 48,
      "kind": "external",
-     "targets": [],
-     "issue": "4ceace716612848c15103dbcdae08eff084391e9",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "I0050021",
+       "key": "16-0",
+       "para": 0,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 5,
@@ -1426,9 +1433,16 @@
      "start": 49,
      "end": 59,
      "kind": "external",
-     "targets": [],
-     "issue": "70f6d2d6b5022faef463ad272578ad2a71669594",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "I0050021",
+       "key": "20-0",
+       "para": 1,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1578,7 +1592,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1596,7 +1610,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -1614,7 +1628,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -1632,8 +1646,8 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 3,
+       "item": 2
       }
      ],
      "issue": null,
@@ -1683,7 +1697,7 @@
       {
        "pcode": "A0030296",
        "key": "6-0",
-       "para": 0,
+       "para": 6,
        "item": 0
       }
      ],

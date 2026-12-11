@@ -249,7 +249,7 @@
       {
        "pcode": "J0040001",
        "key": "7-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -410,9 +410,16 @@
      "start": 19,
      "end": 29,
      "kind": "external",
-     "targets": [],
-     "issue": "b8bd95b1f5001e6c64d08310182a2aaf1137266f",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "98-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -421,9 +428,16 @@
      "start": 30,
      "end": 39,
      "kind": "external",
-     "targets": [],
-     "issue": "8c155d90f77651272d05c122c95112ccdcd00327",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "108-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -432,9 +446,16 @@
      "start": 40,
      "end": 50,
      "kind": "external",
-     "targets": [],
-     "issue": "05afe919f307088f412403437885465a975ae15e",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "128-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -443,9 +464,16 @@
      "start": 51,
      "end": 60,
      "kind": "external",
-     "targets": [],
-     "issue": "a301d7fa2d0d0eeb60446e150906dd27abb57a7b",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "208-0",
+       "para": 5,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -454,9 +482,16 @@
      "start": 61,
      "end": 70,
      "kind": "external",
-     "targets": [],
-     "issue": "5d0ae4f2d6fea5c98d41b9b636935347eb04d854",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0080001",
+       "key": "216-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,
@@ -469,7 +504,7 @@
       {
        "pcode": "J0080001",
        "key": "156-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],

@@ -315,7 +315,7 @@
       {
        "pcode": "S0020033",
        "key": "4-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -369,12 +369,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 91,
+     "start": 95,
      "end": 103,
      "kind": "external",
-     "targets": [],
-     "issue": "dd69843e059f84e09d84fcfd5f1bd51eae64bcab",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0020001",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

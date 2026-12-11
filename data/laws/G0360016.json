@@ -95,7 +95,7 @@
        "pcode": "D0060001",
        "key": "208-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -112,8 +112,8 @@
       {
        "pcode": "G0360016",
        "key": "212-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -336,9 +336,16 @@
      "start": 5,
      "end": 14,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "725-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     },
     {
      "para": 2,
@@ -347,9 +354,16 @@
      "start": 15,
      "end": 22,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "B0000001",
+       "key": "727-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },

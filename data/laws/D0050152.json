@@ -896,7 +896,7 @@
        "pcode": "D0050152",
        "key": "7-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1077,7 +1077,7 @@
        "pcode": "D0050152",
        "key": "7-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1094,8 +1094,8 @@
       {
        "pcode": "D0050152",
        "key": "30-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1333,8 +1333,8 @@
       {
        "pcode": "D0050152",
        "key": "31-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1384,7 +1384,7 @@
       {
        "pcode": "D0050152",
        "key": "31-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1844,7 +1844,7 @@
       {
        "pcode": "D0050152",
        "key": "39-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2042,7 +2042,7 @@
        "pcode": "D0050152",
        "key": "45-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -2140,7 +2140,7 @@
       {
        "pcode": "D0050152",
        "key": "15-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2244,8 +2244,8 @@
       {
        "pcode": "D0050152",
        "key": "31-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -2262,8 +2262,8 @@
       {
        "pcode": "D0050152",
        "key": "31-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,
@@ -2327,7 +2327,7 @@
       {
        "pcode": "D0050152",
        "key": "42-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2496,7 +2496,7 @@
        "pcode": "D0050152",
        "key": "7-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -2513,8 +2513,8 @@
       {
        "pcode": "D0050152",
        "key": "30-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 3
       }
      ],
      "issue": null,
@@ -2532,7 +2532,7 @@
        "pcode": "D0050152",
        "key": "6-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -2549,7 +2549,7 @@
       {
        "pcode": "D0050152",
        "key": "13-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

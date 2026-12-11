@@ -33,7 +33,7 @@
       {
        "pcode": "C0010011",
        "key": "26-2",
-       "para": 0,
+       "para": 5,
        "item": 0
       }
      ],
@@ -120,9 +120,16 @@
      "start": 23,
      "end": 30,
      "kind": "external",
-     "targets": [],
-     "issue": "23e47ab1ca4f6fad59f3c67f82a28bc0066a4208",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -843,7 +850,7 @@
        "pcode": "C0010011",
        "key": "3-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -856,9 +863,16 @@
      "start": 11,
      "end": 23,
      "kind": "external",
-     "targets": [],
-     "issue": "0fa20398773d0f195d1b1e6e148deb1bf51f9f1a",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "26-2",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

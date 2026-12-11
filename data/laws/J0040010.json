@@ -699,8 +699,8 @@
       {
        "pcode": "J0040010",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -717,8 +717,8 @@
       {
        "pcode": "J0040010",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -735,8 +735,8 @@
       {
        "pcode": "J0040010",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -1357,8 +1357,8 @@
       {
        "pcode": "G0340003",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 2
       }
      ],
      "issue": null,
@@ -2399,9 +2399,16 @@
      "start": 14,
      "end": 20,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "J0040002",
+       "key": "6-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     },
     {
      "para": 6,
@@ -3962,7 +3969,7 @@
       {
        "pcode": "J0040010",
        "key": "68-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -4513,7 +4520,7 @@
       {
        "pcode": "B0000001",
        "key": "720-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

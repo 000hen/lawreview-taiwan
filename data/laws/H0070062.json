@@ -101,7 +101,7 @@
       {
        "pcode": "H0150017",
        "key": "31-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -218,12 +218,12 @@
       {
        "pcode": "H0070001",
        "key": "4-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
-     "issue": null,
-     "status": "ok"
+     "issue": "b8f98345f2aeb45beebcef52fca17875d1d8a77d",
+     "status": "target_missing"
     },
     {
      "para": 1,
@@ -236,12 +236,12 @@
       {
        "pcode": "H0070001",
        "key": "5-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
-     "issue": null,
-     "status": "ok"
+     "issue": "89535e8db98e326ff1d3f98acf7e8a2d00cedbd7",
+     "status": "target_missing"
     },
     {
      "para": 1,
@@ -254,7 +254,7 @@
       {
        "pcode": "H0070001",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -272,7 +272,7 @@
       {
        "pcode": "H0070001",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -308,7 +308,7 @@
       {
        "pcode": "H0070001",
        "key": "9-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -326,7 +326,7 @@
       {
        "pcode": "H0070001",
        "key": "10-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -470,7 +470,7 @@
       {
        "pcode": "H0060043",
        "key": "20-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -488,7 +488,7 @@
       {
        "pcode": "H0060043",
        "key": "24-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -542,7 +542,7 @@
       {
        "pcode": "H0060043",
        "key": "39-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -560,7 +560,7 @@
       {
        "pcode": "H0060043",
        "key": "43-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -578,7 +578,7 @@
       {
        "pcode": "H0060043",
        "key": "45-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -650,7 +650,7 @@
       {
        "pcode": "H0060043",
        "key": "56-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -961,7 +961,7 @@
       {
        "pcode": "H0070062",
        "key": "5-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1319,7 +1319,7 @@
       {
        "pcode": "H0070062",
        "key": "16-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1337,7 +1337,7 @@
       {
        "pcode": "H0070062",
        "key": "16-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1421,7 +1421,7 @@
       {
        "pcode": "H0070062",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1498,7 +1498,7 @@
       {
        "pcode": "N0090001",
        "key": "46-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1516,7 +1516,7 @@
       {
        "pcode": "N0090001",
        "key": "48-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1530,9 +1530,16 @@
      "start": 30,
      "end": 43,
      "kind": "external",
-     "targets": [],
-     "issue": "9e3bde360634deb835ad9cc2194c506c028080c7",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "N0090001",
+       "key": "46-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,
@@ -1604,7 +1611,7 @@
       {
        "pcode": "H0070062",
        "key": "4-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1877,7 +1884,7 @@
       {
        "pcode": "H0070062",
        "key": "28-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2073,7 +2080,7 @@
       {
        "pcode": "H0070062",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2091,7 +2098,7 @@
       {
        "pcode": "H0070062",
        "key": "16-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2146,7 +2153,7 @@
       {
        "pcode": "H0070062",
        "key": "20-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

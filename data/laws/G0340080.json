@@ -78,8 +78,8 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 27
       }
      ],
      "issue": null,
@@ -256,8 +256,8 @@
       {
        "pcode": "G0340080",
        "key": "3-0",
-       "para": 0,
-       "item": 0
+       "para": 3,
+       "item": 1
       }
      ],
      "issue": null,
@@ -468,8 +468,8 @@
       {
        "pcode": "G0340080",
        "key": "19-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -648,9 +648,16 @@
      "start": 96,
      "end": 103,
      "kind": "external",
-     "targets": [],
-     "issue": "668ac675282c13ca1b4524270023c8a5ea10e2ee",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "M0030070",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,
@@ -747,8 +754,8 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 27
       }
      ],
      "issue": null,
@@ -794,7 +801,7 @@
        "pcode": "G0340080",
        "key": "7-0",
        "para": 0,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,
@@ -811,8 +818,8 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 27
       }
      ],
      "issue": null,
@@ -843,9 +850,16 @@
      "start": 27,
      "end": 34,
      "kind": "external",
-     "targets": [],
-     "issue": "b1b837e5f9973ed14ac397c35f920d6ffff9b847",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0350001",
+       "key": "55-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1451,7 +1465,7 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1469,7 +1483,7 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1897,7 +1911,7 @@
       {
        "pcode": "G0340080",
        "key": "15-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1915,7 +1929,7 @@
       {
        "pcode": "G0340080",
        "key": "16-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1979,7 +1993,7 @@
        "pcode": "G0340080",
        "key": "6-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -2029,8 +2043,8 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -2323,8 +2337,8 @@
       {
        "pcode": "G0340080",
        "key": "3-0",
-       "para": 0,
-       "item": 0
+       "para": 3,
+       "item": 1
       }
      ],
      "issue": null,
@@ -2459,7 +2473,7 @@
       {
        "pcode": "G0340080",
        "key": "11-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2477,7 +2491,7 @@
       {
        "pcode": "G0340080",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2514,7 +2528,7 @@
        "pcode": "G0340080",
        "key": "6-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -3212,7 +3226,7 @@
       {
        "pcode": "G0340080",
        "key": "32-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -3245,7 +3259,7 @@
       {
        "pcode": "G0340080",
        "key": "32-1",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3292,7 +3306,7 @@
       {
        "pcode": "G0340080",
        "key": "28-1",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3395,7 +3409,7 @@
       {
        "pcode": "G0340080",
        "key": "36-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

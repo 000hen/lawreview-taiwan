@@ -29,7 +29,7 @@
       {
        "pcode": "P0030001",
        "key": "23-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -193,7 +193,7 @@
       {
        "pcode": "P0030001",
        "key": "23-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -207,9 +207,16 @@
      "start": 15,
      "end": 25,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "P0030001",
+       "key": "36-0",
+       "para": 0,
+       "item": 2
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },
@@ -312,7 +319,7 @@
        "pcode": "P0030003",
        "key": "6-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

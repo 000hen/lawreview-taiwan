@@ -353,7 +353,7 @@
       {
        "pcode": "D0070032",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -540,8 +540,8 @@
       {
        "pcode": "D0070032",
        "key": "8-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 3
       }
      ],
      "issue": null,

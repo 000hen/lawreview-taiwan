@@ -673,7 +673,7 @@
        "pcode": "D0070105",
        "key": "13-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -706,7 +706,7 @@
        "pcode": "D0070105",
        "key": "13-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -723,8 +723,8 @@
       {
        "pcode": "D0070105",
        "key": "14-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -811,7 +811,7 @@
        "pcode": "D0070105",
        "key": "13-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -828,8 +828,8 @@
       {
        "pcode": "D0070105",
        "key": "14-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,

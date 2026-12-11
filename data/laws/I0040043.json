@@ -33,7 +33,7 @@
       {
        "pcode": "C0010011",
        "key": "52-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -51,12 +51,12 @@
       {
        "pcode": "I0040001",
        "key": "3-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
-     "issue": null,
-     "status": "ok"
+     "issue": "7362a7e54b6dcb3fbf109c68fd9e13948c535ff1",
+     "status": "target_missing"
     }
    ]
   },
@@ -1543,7 +1543,7 @@
       {
        "pcode": "I0040043",
        "key": "3-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1817,7 +1817,7 @@
       {
        "pcode": "I0040043",
        "key": "48-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2325,7 +2325,7 @@
       {
        "pcode": "I0040043",
        "key": "62-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2844,7 +2844,7 @@
       {
        "pcode": "I0040043",
        "key": "6-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],

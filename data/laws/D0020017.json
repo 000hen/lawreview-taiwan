@@ -264,9 +264,16 @@
      "start": 21,
      "end": 28,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "D0020016",
+       "key": "33-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },
@@ -585,9 +592,16 @@
      "start": 14,
      "end": 21,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "D0020016",
+       "key": "32-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },
@@ -637,9 +651,16 @@
      "start": 15,
      "end": 22,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "D0020016",
+       "key": "25-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },
