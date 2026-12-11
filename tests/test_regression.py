@@ -18,7 +18,8 @@ from lawreview.resolve import resolve_relative  # noqa: E402
 KNOWN_NAMES = [
     "刑法", "中華民國刑法", "陸海空軍刑法", "民法", "公職人員選舉罷免法", "刑事訴訟法",
     "公司法", "社會救助法", "交通部組織法", "民用航空法", "幼兒教育及照顧法",
-    "憲法增修條文", "醫療法",
+    "憲法增修條文", "醫療法", "存款保險條例", "教師法",
+    "毒品危害防制條例", "兒童及少年性剝削防制條例", "所得稅法", "有限合夥法", "個人資料保護法", "醫事人員人事條例",
 ]
 
 # (source, text, [(ref text, law named, fallback law, historical, authority)])
@@ -115,6 +116,86 @@ EXPLICIT_CASES = [
         "併計第五條之三十億元限額。",
         [("第五條", None, None, False, False)],
     ),
+    (
+        "行政院金融重建基金設置及管理條例 §4: 該條例 is the law cited just before",
+        "存保公司依存款保險條例第十五條第一項、第十七條第二項前段規定辦理時，得申請運用本基金，"
+        "不受該條例第九條有關最高保額及第十五條第二項、第十七條第二項但書有關成本應小於現金賠付之損失之限制。",
+        [
+            ("第十五條第一項", "存款保險條例", None, False, False),
+            ("第十七條第二項", "存款保險條例", None, False, False),
+            ("第九條", "存款保險條例", None, False, False),
+            ("第十五條第二項", "存款保險條例", None, False, False),
+            ("第十七條第二項", "存款保險條例", None, False, False),
+        ],
+    ),
+    (
+        "公務人員任用法 §33-1: 該條例 naming a law outside the dataset stays unresolved",
+        "中華民國八十年十一月一日公布之技術人員任用條例（以下簡稱該條例）廢止後，原依該條例銓敘審定有案之人員，"
+        "除適用醫事人員人事條例規定辦理改任者外，依下列規定辦理：\n"
+        "一、原依該條例第五條第一項規定銓敘審定有案之人員，改依本法任用。",
+        [("第五條第一項", "該條例", None, False, False)],
+    ),
+]
+
+SAME_LAW_CASES = [
+    (
+        "外役監條例 §4: 同條例 after a law named without an article",
+        "六、犯兒童及少年性剝削防制條例第三十三條第一項犯同條第三項之罪。\n七、犯毒品危害防制條例之罪。但犯同條例第十條、第十一條者，不在此限。",
+        [("第三十三條第一項", "兒童及少年性剝削防制條例"), ("第十條", "毒品危害防制條例"), ("第十一條", "毒品危害防制條例")],
+    ),
+    (
+        "產業創新條例 §23-1: 同法 is the law named last, not the law cited last",
+        "依有限合夥法第十五條規定設立者，由合夥人依所得稅法規定徵免所得稅，合夥人為個人者，不適用同法第十五條第四項規定。",
+        [("第十五條", "有限合夥法"), ("第十五條第四項", "所得稅法")],
+    ),
+    (
+        "促進轉型正義條例 §16: 該法 after a whole-law mention",
+        "依刑事訴訟法第二百四十五條規定辦理之調查，涉及個人資料保護法所定個人資料之使用者，視為符合該法第十六條第二款。",
+        [("第二百四十五條", "刑事訴訟法"), ("第十六條第二款", "個人資料保護法")],
+    ),
+]
+
+# (source, text defining abbreviations elsewhere in the law, text, [(ref text, law, written name)])
+ABBREVIATION_CASES = [
+    (
+        "教保服務人員條例 §14: 幼照法 defined in §3",
+        "本條例所稱教保服務人員，指幼兒教育及照顧法（以下簡稱幼照法）第三條第五款所定提供教保服務之園長。",
+        "三、有幼照法第二十三條各款、第二十五條第一項第一款情形。\n"
+        "五、有教師法第十四條第一項各款、第十九條第一項第一款情形。",
+        [
+            ("第二十三條", "幼兒教育及照顧法", "幼照法"),
+            ("第二十五條第一項第一款", "幼兒教育及照顧法", "幼照法"),
+            ("第十四條第一項", "教師法", None),
+            ("第十九條第一項第一款", "教師法", None),
+        ],
+    ),
+    (
+        "教保服務人員條例 §3: the abbreviation inside its own note is not a mention",
+        "",
+        "本條例所稱教保服務人員，指幼兒教育及照顧法（以下簡稱幼照法）第三條第五款所定提供教保服務之園長。",
+        [("第三條第五款", "幼兒教育及照顧法", None)],
+    ),
+]
+
+# (source, text, [(ref text, paragraph, item)])
+SUBDIVISION_CASES = [
+    (
+        "證人保護法 §2: paragraph and item of each cited article",
+        "十、公職人員選舉罷免法第八十八條第一項、第八十九條第一項、第二項、第九十條之一第一項、"
+        "第九十一條第一項第一款或第九十一條之一第一項之罪。",
+        [
+            ("第八十八條第一項", 1, 0),
+            ("第八十九條第一項", 1, 0),
+            ("第九十條之一第一項", 1, 0),
+            ("第九十一條第一項第一款", 1, 1),
+            ("第九十一條之一第一項", 1, 0),
+        ],
+    ),
+    (
+        "教保服務人員條例 §3: item without paragraph",
+        "指幼兒教育及照顧法（以下簡稱幼照法）第三條第五款所定提供教保服務之園長。",
+        [("第三條第五款", 0, 5)],
+    ),
 ]
 
 # (source, token, sentence prefix, citing article, line, expected target)
@@ -144,8 +225,28 @@ class RegressionTest(unittest.TestCase):
             with self.subTest(source):
                 actual = [
                     (r.text, r.external, r.fallback, r.historical, r.authority)
-                    for r in extractor.refs(text)
+                    for r in extractor.for_law(text).refs(text)
                 ]
+                self.assertEqual(actual, expected)
+
+    def test_same_law(self):
+        extractor = Extractor(KNOWN_NAMES)
+        for source, text, expected in SAME_LAW_CASES:
+            with self.subTest(source):
+                self.assertEqual([(r.text, r.external) for r in extractor.refs(text)], expected)
+
+    def test_abbreviation(self):
+        for source, definition, text, expected in ABBREVIATION_CASES:
+            with self.subTest(source):
+                extractor = Extractor(KNOWN_NAMES).for_law(definition + "\n" + text)
+                actual = [(r.text, r.external, r.written) for r in extractor.refs(text)]
+                self.assertEqual(actual, expected)
+
+    def test_subdivision(self):
+        extractor = Extractor(KNOWN_NAMES)
+        for source, text, expected in SUBDIVISION_CASES:
+            with self.subTest(source):
+                actual = [(r.text, r.para, r.item) for r in extractor.refs(text)]
                 self.assertEqual(actual, expected)
 
     def test_relative(self):

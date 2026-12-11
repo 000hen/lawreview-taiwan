@@ -25,7 +25,8 @@ DIGITS = {
 UNITS = {"十": 10, "百": 100, "千": 1000}
 DELETED_TEXT = "（刪除）"
 CN_NUM = "零〇○一二三四五六七八九十百千"
-ITEM_RE = re.compile(rf"([{CN_NUM}]+)、")
+# The constitution writes items as `一　省縣自治通則`.
+ITEM_RE = re.compile(rf"([{CN_NUM}]+)(?:、|[　 ]+)")
 SUB_RE = re.compile(rf"（([{CN_NUM}]+)）")
 
 

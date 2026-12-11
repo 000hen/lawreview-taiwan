@@ -76,15 +76,20 @@ def resolve_relative(
 def target_exists(
     target: Target, existing: set[ArticleKey], structure: Structure
 ) -> bool:
+    """Paragraph and item are checked only when `structure` has the article; an item without a paragraph only in a single-paragraph article."""
     key, para, item = target
     if key not in existing:
         return False
-    paras = structure.get(key, [])
-    if para and para > len(paras):
+    paras = structure.get(key)
+    if not paras:
+        return True
+    if para > len(paras):
         return False
-    if item and (not para or item > len(paras[para - 1])):
-        return False
-    return True
+    if item and not para:
+        if len(paras) > 1:
+            return True
+        para = 1
+    return not item or item <= len(paras[para - 1])
 
 
 @dataclass
@@ -120,6 +125,7 @@ def resolve_explicit(
             continue
         for ref in extractor.refs(article.text):
             targets = list(dict.fromkeys((ref.start, ref.end)))
+            subdivision = (ref.para, ref.item) if len(targets) == 1 else (0, 0)
             external = (
                 None
                 if ref.external in law_aliases(law.name)
@@ -132,8 +138,9 @@ def resolve_explicit(
                     external = parent.name
             text = (external or "") + ref.text
             start, end = ref.span
-            if ref.external and external == ref.external and article.text.endswith(external, 0, start):
-                start -= len(external)
+            written = ref.written or ref.external
+            if ref.external and external == ref.external and article.text.endswith(written, 0, start):
+                start -= len(written)
             span = line_span(article.text, start, end)
             line_text = article.text.split("\n")[span[0]].strip()
             kind = (
@@ -144,7 +151,7 @@ def resolve_explicit(
                 else "external"
             )
             resolved += [
-                Resolved(src, kind, text, external, (t, 0, 0), ref.historical, span, line_text)
+                Resolved(src, kind, text, external, (t, *subdivision), ref.historical, span, line_text)
                 for t in targets
             ]
     return resolved
@@ -188,17 +195,22 @@ def law_index(laws: list[Law]) -> dict[str, Law]:
 
 
 def status(
-    ref: Resolved, law: Law, structure: Structure, index: dict[str, Law]
+    ref: Resolved,
+    law: Law,
+    structure: Structure,
+    index: dict[str, Law],
+    structures: dict[str, Structure],
 ) -> str | None:
     """None when the target exists and is in force; otherwise historical (old-version context, not an issue),
-    unparsed (cited law unknown), target_missing, target_deleted, or not_in_force."""
+    unparsed (cited law unknown), target_missing, target_deleted, or not_in_force.
+    `structure` is this law's, used for relative references; explicit ones use `structures` by pcode,
+    which holds only laws whose HTML gives their paragraphs and items."""
     target_law = index.get(ref.law) if ref.law else law
     if target_law is None:
         return "unparsed"
     existing = target_law.existing()
-    if ref.target and target_exists(
-        ref.target, existing, structure if target_law is law else {}
-    ):
+    shape = structure if ref.kind == "relative" else structures.get(target_law.pcode, {})
+    if ref.target and target_exists(ref.target, existing, shape):
         pending = (
             ref.target[0] in target_law.pending and ref.src not in law.pending_text
         )

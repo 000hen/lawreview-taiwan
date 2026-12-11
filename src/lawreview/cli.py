@@ -113,7 +113,9 @@ class Result:
     resolved: list[Resolved]
 
 
-def analyze(args: argparse.Namespace) -> tuple[Dataset, dict[str, Law], list[Result]]:
+def analyze(
+    args: argparse.Namespace,
+) -> tuple[Dataset, dict[str, Law], dict[str, Structure], list[Result]]:
     zip_path = Path(args.zip)
     ensure_zip(zip_path)
     dataset = load_zip(str(zip_path))
@@ -126,11 +128,13 @@ def analyze(args: argparse.Namespace) -> tuple[Dataset, dict[str, Law], list[Res
         page = Path(args.html_dir) / f"{law.pcode}.html"
         html = parse_html(page.read_text(encoding="utf-8")) if page.exists() else None
         articles = html or {k: plain_lines(a.text) for k, a in law.articles.items()}
-        resolved = resolve_explicit(law, extractor, parent_law(law, by_name))
+        law_extractor = extractor.for_law("\n".join(a.text for a in law.articles.values()))
+        resolved = resolve_explicit(law, law_extractor, parent_law(law, by_name))
         if not law.repealed:
-            resolved += resolve_relative_refs(law, articles, extractor)
+            resolved += resolve_relative_refs(law, articles, law_extractor)
         results.append(Result(law, html, structure_of(articles), resolved))
-    return dataset, index, results
+    structures = {r.law.pcode: r.structure for r in results if r.html}
+    return dataset, index, structures, results
 
 
 def issue_id(pcode: str, article: str, kind: str, ref_text: str) -> str:
@@ -145,11 +149,11 @@ def target_pcode(ref: Resolved, law: Law, index: dict[str, Law]) -> str | None:
     return index[ref.law].pcode if ref.law in index else None
 
 
-def evaluate(result: Result, index: dict[str, Law]):
+def evaluate(result: Result, index: dict[str, Law], structures: dict[str, Structure]):
     """Each reference of a law with its status, issue id (None unless it is an issue) and target pcode."""
     law = result.law
     for ref in sorted(result.resolved, key=lambda r: r.src):
-        reason = status(ref, law, result.structure, index) or "ok"
+        reason = status(ref, law, result.structure, index, structures) or "ok"
         problem = reason not in ("ok", "historical") and not law.repealed
         id_ = (
             issue_id(law.pcode, article_label(ref.src), ref.kind, ref.text)
@@ -159,10 +163,12 @@ def evaluate(result: Result, index: dict[str, Law]):
         yield ref, reason, id_, target_pcode(ref, law, index)
 
 
-def grouped_refs(result: Result, index: dict[str, Law]) -> dict[ArticleKey, list[dict]]:
+def grouped_refs(
+    result: Result, index: dict[str, Law], structures: dict[str, Structure]
+) -> dict[ArticleKey, list[dict]]:
     """Per article, one entry per reference occurrence; a range keeps both ends as targets."""
     groups: dict[tuple, dict] = {}
-    for ref, reason, id_, pcode in evaluate(result, index):
+    for ref, reason, id_, pcode in evaluate(result, index, structures):
         entry = groups.setdefault(
             (ref.src, ref.kind, ref.span),
             {
@@ -197,10 +203,12 @@ def grouped_refs(result: Result, index: dict[str, Law]) -> dict[ArticleKey, list
     return refs
 
 
-def issues_of(results: list[Result], index: dict[str, Law]) -> list[dict]:
+def issues_of(
+    results: list[Result], index: dict[str, Law], structures: dict[str, Structure]
+) -> list[dict]:
     issues = {}
     for result in results:
-        for ref, reason, id_, pcode in evaluate(result, index):
+        for ref, reason, id_, pcode in evaluate(result, index, structures):
             if id_ is None:
                 continue
             issues.setdefault(
@@ -253,14 +261,14 @@ def stats_of(dataset: Dataset, documents: list[dict], refs: list[dict]) -> dict:
 def cmd_check(args: argparse.Namespace) -> int:
     laws_dir = Path(args.laws)
     previous = {p.stem: read_json(p) for p in sorted(laws_dir.glob("*.json"))}
-    dataset, index, results = analyze(args)
+    dataset, index, structures, results = analyze(args)
     source_date = dataset.source_date.isoformat()
     snapshot = dataset.source_date.strftime("%Y-%m")
     out = Path(args.out) / snapshot
 
     documents, current_refs, lost = [], [], 0
     for result in results:
-        refs = grouped_refs(result, index)
+        refs = grouped_refs(result, index, structures)
         if not result.law.repealed:
             current_refs += [ref for group in refs.values() for ref in group]
         doc, n = law_document(result.law, source_date, result.html, refs)
@@ -283,7 +291,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     for pcode, doc in current.items():
         write_json(laws_dir / f"{pcode}.json", doc)
 
-    issues = issues_of(results, index)
+    issues = issues_of(results, index, structures)
     write_json(
         out / "issues.json",
         {

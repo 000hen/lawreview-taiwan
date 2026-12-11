@@ -10,8 +10,8 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.cli import main  # noqa: E402
 from lawreview.extract import Extractor, known_law_names  # noqa: E402
-from lawreview.resolve import law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
-from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_of, to_int  # noqa: E402
+from lawreview.resolve import Resolved, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status, target_exists  # noqa: E402
+from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_lines, structure_of, to_int  # noqa: E402
 from datetime import date  # noqa: E402
 
 FIXTURE = ROOT / "tests" / "fixtures" / "laws.xml"
@@ -22,8 +22,11 @@ def load_fixture():
     return {law.name: law for law in laws}, Extractor(known_law_names(laws))
 
 
-def findings(law, resolved, index, structure=None):
-    rows = [(article_label(r.src), r.text, status(r, law, structure or {}, index)) for r in resolved]
+def findings(law, resolved, index, structure=None, structures=None):
+    rows = [
+        (article_label(r.src), r.text, status(r, law, structure or {}, index, structures or {}))
+        for r in resolved
+    ]
     return sorted(row for row in rows if row[2])
 
 
@@ -116,6 +119,12 @@ class ExtractTest(unittest.TestCase):
                 ("第101條之1", "第七條", "historical"),
             ]),
         )
+
+    def test_same_law_mark(self):
+        refs = self.extractor.refs("依測試法第一條及民法第二條，並依同法第三條")
+        self.assertEqual([(r.external, r.written) for r in refs], [("測試法", None), ("民法", None), ("民法", "同法")])
+        refs = self.extractor.refs("依民法第一條，並依同條例第三條")
+        self.assertEqual([r.external for r in refs], ["民法", "同條例"])
 
     def test_kinds(self):
         law = self.laws["測試法"]
@@ -391,6 +400,10 @@ class RelativeTest(unittest.TestCase):
         self.assertEqual(structure[(2, 0)], [[], []])
         self.assertEqual(structure[(5, 0)], [[2], []])
 
+    def test_items_numbered_with_a_space(self):
+        lines = structure_lines([("左列事項，由中央立法並執行之：", False), ("一  省縣自治通則。", False), ("二\u3000行政區劃。", False), ("一年後施行。", False)])
+        self.assertEqual([line.item for line in lines], [0, 1, 2, 2])
+
     def test_continuation_line_keeps_position(self):
         line = self.articles[(5, 0)][4]
         self.assertEqual((line.text, line.para, line.item, line.sub), ("續行段落。", 1, 1, 2))
@@ -399,6 +412,30 @@ class RelativeTest(unittest.TestCase):
         line = self.articles[(2, 0)][1]
         target = resolve_relative("同款", "依前項第二款規定，並依", (2, 0), line, sorted(self.articles))
         self.assertEqual(target, ((2, 0), 1, 2))
+
+    def test_subdivision_exists(self):
+        structure = structure_of(self.articles)
+        existing = set(self.articles)
+        cases = {
+            ((5, 0), 1, 1): True,
+            ((5, 0), 1, 2): False,
+            ((5, 0), 2, 0): True,
+            ((5, 0), 3, 0): False,
+            ((5, 0), 0, 9): True,  # several paragraphs: the item's paragraph is unknown
+            ((1, 0), 0, 2): True,
+            ((1, 0), 0, 3): False,
+        }
+        for target, expected in cases.items():
+            self.assertEqual(target_exists(target, existing, structure), expected, target)
+        self.assertTrue(target_exists(((5, 0), 3, 0), existing, {}))
+
+    def test_explicit_subdivision_needs_target_html(self):
+        other = Law("他法", "Z0000010", False, {})
+        ref = Resolved((1, 0), "external", "相對法第五條第三項", "相對法", ((5, 0), 3, 0))
+        index = {"相對法": self.law}
+        structures = {"Z0000009": structure_of(self.articles)}
+        self.assertEqual(status(ref, other, {}, index, structures), "target_missing")
+        self.assertIsNone(status(ref, other, {}, index, {}))
 
     def test_relative_findings(self):
         _, extractor = load_fixture()
