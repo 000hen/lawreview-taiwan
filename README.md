@@ -40,7 +40,7 @@ python -m unittest discover -s tests
 - `check`：依序讀取上一次的 `data/laws/`、算出新結果、寫入 `changes.json`、覆寫 `data/laws/`、寫入 `issues.json`。快照在 `data/snapshots/<YYYY-MM>/`（月份取自資料的 `UpdateDate`）。有 `target_missing`、`target_deleted` 或 `not_in_force` 時 exit code 為 1。
   - `data/laws/<pcode>.json`：每部法規（含已廢止）一個檔案。`body` 依原順序排列編章節標題（`heading`）與條文（`article`）；條文分成項（`paragraphs`）、款（`items`）、目（`subitems`），`refs` 記錄每筆引用所在的項、款、目（從 1 起算，0 代表沒有這一層）、在該段文字中的字元位置 `start`、`end`、目標 `targets`、`status` 與對應的 issue id。範圍引用只有一筆 ref，`targets` 放兩端。沒有 HTML 時 `has_html` 為 `false`，每行內文視為一項。
   - `issues.json`：`snapshot`、`source_date`、`stats`、`issues[{id, pcode, law, article, kind, ref_text, reason, target}]`。`id` 是 `sha1(pcode|article|kind|ref_text)`，同樣的問題每月 id 相同；`target` 是 `<pcode>:<條>-<之幾>`，沒有目標時為 `null`。`stats` 有法規數、現行法規數、缺 HTML 的法規，以及各 `kind` 檢查的引用數與各狀態的數量。
-  - `changes.json`：與上一次 `data/laws/` 相比，新增、廢止或有條文變動的法規，以條為單位列出 `added`、`deleted`、`modified` 與新舊全文（比較前先去掉空白）。第一次執行時為 `"laws": []`、`"baseline": true`；同一份資料重跑時不覆寫。
+  - `changes.json`：與上一次 `data/laws/` 相比，新增、廢止或有條文變動的法規，以條為單位列出 `added`、`deleted`、`modified` 與新舊全文（比較前先去掉空白）。第一次執行時為 `"laws": []`、`"baseline": true`；同一個月份重跑時不覆寫。
 - `diff`：比較兩份快照的 `issues.json`，輸出 `added`、`resolved`、`moved`（引用文字改了但法規、條、種類、目標相同，視為同一個問題換了 id）、`skipped`（因該法規本月沒有 HTML 而消失的相對引用，不算解決）、`by_amendment`（來源條或目標條出現在新快照 `changes.json` 中的問題）與計數；`--out` 寫成檔案。
 
 `kind`：`internal`（本法）、`relative`（相對引用）、`external`（跨法）、`authority`（授權依據）。

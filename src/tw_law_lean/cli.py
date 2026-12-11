@@ -168,7 +168,7 @@ def grouped_refs(result: Result, index: dict[str, Law]) -> dict[ArticleKey, list
             {
                 "src": ref.src,
                 "span": ref.span,
-                "surface": ref.surface,
+                "line_text": ref.line_text,
                 "kind": ref.kind,
                 "targets": [],
                 "statuses": [],
@@ -234,15 +234,12 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def stats_of(documents: list[dict], dataset: Dataset) -> dict:
+def stats_of(dataset: Dataset, documents: list[dict], refs: list[dict]) -> dict:
+    """Counts over every reference of current laws, including any that could not be placed in the text."""
     by_kind = {kind: {"checked": 0, **{s: 0 for s in STATUSES}} for kind in KINDS}
-    for doc in documents:
-        if doc["repealed"]:
-            continue
-        for article in doc["body"]:
-            for ref in article.get("refs", []):
-                by_kind[ref["kind"]]["checked"] += 1
-                by_kind[ref["kind"]][ref["status"]] += 1
+    for ref in refs:
+        by_kind[ref["kind"]]["checked"] += 1
+        by_kind[ref["kind"]][ref["status"]] += 1
     return {
         "laws": len(dataset.laws),
         "current": sum(not law.repealed for law in dataset.laws),
@@ -261,18 +258,19 @@ def cmd_check(args: argparse.Namespace) -> int:
     snapshot = dataset.source_date.strftime("%Y-%m")
     out = Path(args.out) / snapshot
 
-    documents, lost = [], 0
+    documents, current_refs, lost = [], [], 0
     for result in results:
-        doc, n = law_document(
-            result.law, source_date, result.html, grouped_refs(result, index)
-        )
+        refs = grouped_refs(result, index)
+        if not result.law.repealed:
+            current_refs += [ref for group in refs.values() for ref in group]
+        doc, n = law_document(result.law, source_date, result.html, refs)
         documents.append(doc)
         lost += n
     current = {doc["pcode"]: doc for doc in documents}
 
     previous_date = next(iter(previous.values()))["source_date"] if previous else None
     changes_path = out / "changes.json"
-    if previous_date != source_date or not changes_path.exists():
+    if previous_date is None or previous_date[:7] != snapshot or not changes_path.exists():
         changes = {"snapshot": snapshot, "previous_source_date": previous_date}
         if previous:
             changes["laws"] = changes_of(previous, current)
@@ -291,7 +289,7 @@ def cmd_check(args: argparse.Namespace) -> int:
         {
             "snapshot": snapshot,
             "source_date": source_date,
-            "stats": stats_of(documents, dataset),
+            "stats": stats_of(dataset, documents, current_refs),
             "issues": issues,
         },
     )

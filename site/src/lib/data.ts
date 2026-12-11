@@ -141,7 +141,11 @@ export const articleKey = (label: string) => {
 };
 export const articleHref = (pcode: string, key: string) => `/law/${pcode}/#a-${key}`;
 export const issueHref = (issue: Issue) => articleHref(issue.pcode, articleKey(issue.article));
-export const targetHref = (from: string, t: Target) => (t.pcode === from ? `#a-${t.key}` : articleHref(t.pcode, t.key));
+export const targetHref = (from: string, t: Target) => {
+  if (!articleKeys) loadAll();
+  if (!articleKeys!.get(t.pcode)?.has(t.key)) return undefined;
+  return t.pcode === from ? `#a-${t.key}` : articleHref(t.pcode, t.key);
+};
 export const lawUrl = (pcode: string) => `https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=${pcode}`;
 export const refLabel = (text: string) => text.replace("->none", " → （無）").replace("->", " → ");
 
@@ -184,13 +188,16 @@ export type Citation = { pcode: string; name: string; key: string; label: string
 
 let citations: Map<string, Map<string, Citation[]>> | null = null;
 let summaries: { pcode: string; name: string; repealed: boolean }[] | null = null;
+let articleKeys: Map<string, Set<string>> | null = null;
 
 function loadAll() {
   citations = new Map();
   summaries = [];
+  articleKeys = new Map();
   for (const pcode of lawCodes) {
     const doc = lawDoc(pcode);
     summaries.push({ pcode, name: doc.name, repealed: doc.repealed });
+    articleKeys.set(pcode, new Set(doc.body.flatMap((e) => (e.type === "article" ? [e.key] : []))));
     for (const entry of doc.body) {
       if (entry.type !== "article") continue;
       for (const ref of entry.refs) {

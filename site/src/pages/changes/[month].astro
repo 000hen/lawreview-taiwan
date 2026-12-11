@@ -2,7 +2,7 @@
 import IssueTable from "../../components/IssueTable.astro";
 import Layout from "../../layouts/Layout.astro";
 import { charDiff } from "../../lib/lcs";
-import { changesOf, diffOf, months, previousMonth, snapshotOf, type Issue } from "../../lib/data";
+import { changesOf, diffOf, lawCodes, months, previousMonth, snapshotOf, type Issue } from "../../lib/data";
 
 export function getStaticPaths() {
   return months
@@ -38,7 +38,8 @@ const ARTICLE_CHANGES = { added: "新增", deleted: "刪除", modified: "修正"
     changes.laws.map((law) => (
       <section>
         <h2>
-          <a href={`/law/${law.pcode}/`}>{law.name}</a> <span class="muted">{LAW_CHANGES[law.change]}</span>
+          {lawCodes.includes(law.pcode) ? <a href={`/law/${law.pcode}/`}>{law.name}</a> : law.name}{" "}
+          <span class="muted">{LAW_CHANGES[law.change]}</span>
         </h2>
         {law.articles.map((a) => (
           <div class="article">

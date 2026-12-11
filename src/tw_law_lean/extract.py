@@ -204,7 +204,7 @@ class Resolved:
     target: Target | None
     historical: bool = False
     span: tuple[int, int, int] | None = None
-    surface: str = ""
+    line_text: str = ""
 
 
 def line_span(text: str, start: int, end: int) -> tuple[int, int, int]:
@@ -243,7 +243,7 @@ def resolve_explicit(
             if ref.external and external == ref.external and article.text.endswith(external, 0, start):
                 start -= len(external)
             span = line_span(article.text, start, end)
-            surface = article.text[start:end]
+            line_text = article.text.split("\n")[span[0]].strip()
             kind = (
                 "internal"
                 if not external
@@ -252,7 +252,7 @@ def resolve_explicit(
                 else "external"
             )
             resolved += [
-                Resolved(src, kind, text, external, (t, 0, 0), ref.historical, span, surface)
+                Resolved(src, kind, text, external, (t, 0, 0), ref.historical, span, line_text)
                 for t in targets
             ]
     return resolved
@@ -281,7 +281,7 @@ def resolve_relative_refs(
                     start = sentence.start() + m.start()
                     span = (index, start, start + len(m.group(0)))
                     resolved.append(
-                        Resolved(key, "relative", text, None, target, False, span, m.group(0))
+                        Resolved(key, "relative", text, None, target, False, span, line.text)
                     )
     return resolved
 

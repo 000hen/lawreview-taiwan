@@ -942,35 +942,17 @@
    ],
    "refs": [
     {
-     "para": 8,
+     "para": 7,
      "item": 0,
      "subitem": 0,
-     "start": 0,
-     "end": 2,
+     "start": 3,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030014",
        "key": "15-0",
        "para": 7,
-       "item": 0
-      }
-     ],
-     "issue": null,
-     "status": "ok"
-    },
-    {
-     "para": 8,
-     "item": 0,
-     "subitem": 0,
-     "start": 0,
-     "end": 2,
-     "kind": "relative",
-     "targets": [
-      {
-       "pcode": "N0030014",
-       "key": "15-0",
-       "para": 8,
        "item": 0
       }
      ],

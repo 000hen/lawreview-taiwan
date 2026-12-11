@@ -20,16 +20,13 @@ def display_lines(article: Article, html_lines: list[Line] | None) -> list[Line]
 
 
 def locate(
-    lines: list[Line], span: tuple[int, int, int], surface: str
+    lines: list[Line], span: tuple[int, int, int], line_text: str
 ) -> tuple[int, int, int] | None:
-    """The span in `lines`; searched for by its text when the lines differ from the ones it was found in."""
+    """The span moved to the displayed line with the same text as the line it was found in, nearest first."""
     index, start, end = span
-    if index < len(lines) and lines[index].text[start:end] == surface:
-        return span
     for i in sorted(range(len(lines)), key=lambda i: abs(i - index)):
-        found = lines[i].text.find(surface)
-        if found >= 0:
-            return i, found, found + len(surface)
+        if lines[i].text == line_text:
+            return i, start, end
     return None
 
 
@@ -96,7 +93,7 @@ def law_document(
         paragraphs, positions = segments(lines)
         placed = []
         for ref in refs.get(entry, []):
-            span = locate(lines, ref.pop("span"), ref.pop("surface"))
+            span = locate(lines, ref.pop("span"), ref.pop("line_text"))
             if span is None:
                 lost += 1
                 continue
