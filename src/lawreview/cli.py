@@ -12,10 +12,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .document import article_key, changes_of, law_document
-from .extract import (
-    Extractor,
+from .extract import Extractor, known_law_names
+from .resolve import (
     Resolved,
-    known_law_names,
     law_index,
     parent_law,
     resolve_explicit,

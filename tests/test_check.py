@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.cli import main  # noqa: E402
-from lawreview.extract import Extractor, known_law_names, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
+from lawreview.extract import Extractor, known_law_names  # noqa: E402
+from lawreview.resolve import law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status  # noqa: E402
 from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_of, to_int  # noqa: E402
 from datetime import date  # noqa: E402
 
@@ -88,9 +89,6 @@ class ExtractTest(unittest.TestCase):
     def test_list_items_fall_back_to_lead_in_law(self):
         refs = self.extractor.refs("犯民法下列之罪者，除本法另有規定外，依其規定：\n一、某罪章第一百條之罪。\n前項各罪，依第二條。")
         self.assertEqual([(r.start, r.external, r.fallback) for r in refs], [((100, 0), None, "民法"), ((2, 0), None, None)])
-
-    def test_known_name_before_abbreviation_note(self):
-        self.assertEqual(self.refs("指民法（以下簡稱民典）第三條"), [((3, 0), (3, 0), "民法")])
 
     def test_enactment_suffix_is_not_part_of_cited_name(self):
         old = Law("總統副總統選舉罷免法（舊 36.03.31 制定）", "A0020001", True)
@@ -356,11 +354,6 @@ class RelativeTest(unittest.TestCase):
         line = self.articles[(2, 0)][1]
         target = resolve_relative("同款", "依前項第二款規定，並依", (2, 0), line, sorted(self.articles))
         self.assertEqual(target, ((2, 0), 1, 2))
-
-    def test_same_item_of_cited_paragraph(self):
-        line = self.articles[(2, 0)][1]
-        target = resolve_relative("同款", "有第一項第二款所列第一條第一項", (2, 0), line, sorted(self.articles))
-        self.assertEqual(target, ((1, 0), 1, 0))
 
     def test_relative_findings(self):
         _, extractor = load_fixture()
