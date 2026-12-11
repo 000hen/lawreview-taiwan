@@ -8,7 +8,7 @@
 |---|---|
 | 了解目前規則能做到哪裡、做不到什麼 | [LIMITATIONS.md](LIMITATIONS.md) |
 | 了解規則為什麼長這樣（每一輪抽查的結果） | [changelog/](changelog/) 各月份，最早是 `2026-11.md` |
-| 改引用抽取規則 | `src/lawreview/extract.py`（文字 → 引用）、`src/lawreview/resolve.py`（對應目標與判定狀態）；真實條文案例在 `tests/test_regression.py`，其餘在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
+| 改引用抽取規則 | `src/lawreview/extract.py`（文字 → 引用：`lex` 一次切出 token，`RULES` 依序決定每筆引用；新規則是一個 `(Scan, Step) -> bool` 函式，加進 `RULES` 的適當位置）、`src/lawreview/resolve.py`（對應目標與判定狀態）；真實條文案例在 `tests/test_regression.py`，其餘在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
 | 改 XML／HTML 解析、項款目結構 | `src/lawreview/parse.py` |
 | 改每部法規的 JSON 內容或 `changes.json` | `src/lawreview/document.py` |
 | 改指令、`issues.json`、`diff`、`release` | `src/lawreview/cli.py` |
