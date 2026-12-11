@@ -41,6 +41,15 @@ jobs:
             cat "${months[1]}/diff.json" | head -n 20
           fi
 
+      # A month already released keeps its changelog; pending fragments roll over to the next one.
+      - name: Release changelog
+        shell: bash
+        run: |
+          month=$(basename "$(ls -d data/snapshots/????-?? | sort | tail -n 1)")
+          if [ ! -f "changelog/$month.md" ]; then
+            python -m lawreview.cli release "$month"
+          fi
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -54,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/snapshots data/laws
+          git add data/snapshots data/laws changelog
           if git diff --cached --quiet; then
             echo "snapshot unchanged"
           else
