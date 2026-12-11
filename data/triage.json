@@ -1,9 +1,16 @@
 {
+ "02a1c84cde3d8d563094ab1eda05e1558ae36057": {
+  "status": "confirmed"
+ },
  "02fe70e7f8b6ce3863011451d836479bf33cfae7": {
   "status": "confirmed"
  },
  "03412b5580141fc9aa59c7f95e04de609ce2eee9": {
   "status": "confirmed"
+ },
+ "03ecaa8a9e8c50dea6fe0e51405875a6c7b3b663": {
+  "status": "false_positive",
+  "note": "機關已停止運作，引用的是當時的條文版本"
  },
  "089864e4bf85ba8708ebc635716fc2573d85cb1a": {
   "status": "false_positive",
@@ -28,6 +35,9 @@
  "23e56b2bf1e0147f1ce583e11fed5fa16cf73d31": {
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
+ },
+ "2b7f6e6d7687b0371ed463cc38583b11d8426ea2": {
+  "status": "confirmed"
  },
  "2c64e12fdeff7a2fe1a81b12608aaa8f0c8488f0": {
   "status": "confirmed"
@@ -71,7 +81,16 @@
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
  },
+ "47929d9f84a4bb7f63a915e13c4fa2ce9ceb4be4": {
+  "status": "confirmed"
+ },
  "49062fe6d65d579ca0546d8bfe04d544f31c9473": {
+  "status": "confirmed"
+ },
+ "4a8db32ef9972ed6d67ea32733324b15ff107f97": {
+  "status": "confirmed"
+ },
+ "4bf79442fcc9b5c7b971b4e52401bfec3bc7efc8": {
   "status": "confirmed"
  },
  "4c7ddd5611667a20fb4cbae83278ab66aa4f12ce": {
@@ -84,6 +103,9 @@
   "status": "confirmed"
  },
  "5b88400474627f56254e3ca613e3b62c08fcc2dc": {
+  "status": "confirmed"
+ },
+ "5e92a33f080d1ca6ead1e69057eb6d404d66c7bf": {
   "status": "confirmed"
  },
  "63d26933be91a6df56a0cd4e30120524d01b1ceb": {
@@ -99,9 +121,22 @@
  "6e3e64b18fdb714028652a2dd7d1861a3a07142e": {
   "status": "confirmed"
  },
+ "6f68b39ae678214d8149df2ee64e9b40f0903bf2": {
+  "status": "confirmed"
+ },
  "707894cdf44726ca5984772b4860ab7af9e4eafe": {
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
+ },
+ "71fb03ad034dde6c23da58cc5ad2805a4f615c13": {
+  "status": "false_positive",
+  "note": "一次性法規，引用的是制定當時的條文版本"
+ },
+ "72c0eb57c768f16d16321892e10c9693b2404c71": {
+  "status": "confirmed"
+ },
+ "7362a7e54b6dcb3fbf109c68fd9e13948c535ff1": {
+  "status": "confirmed"
  },
  "77938f03059455e84eeddfea8538980dec05d417": {
   "status": "confirmed"
@@ -135,11 +170,24 @@
  "84888c2fc7ec272e29c6fd2b08562bbd1d7382e8": {
   "status": "confirmed"
  },
+ "8547e9963dba63ce4deeba47285fe9dcb9025f8b": {
+  "status": "confirmed"
+ },
  "8771eb164847eeaccba9f759b4bb965217760d55": {
   "status": "false_positive"
  },
  "88c969e38199c474258d6b9461fb4bc90f5e4890": {
   "status": "confirmed"
+ },
+ "88f3e3ec348d05a077e2d3c9d53d061d01d16e25": {
+  "status": "confirmed"
+ },
+ "89535e8db98e326ff1d3f98acf7e8a2d00cedbd7": {
+  "status": "confirmed"
+ },
+ "89d088f6e36c54af19ab35ac53256411f1359825": {
+  "status": "false_positive",
+  "note": "一次性法規，引用的是制定當時的條文版本"
  },
  "8d0bd0236e415e238a854eee5ff11911a1eb0c1f": {
   "status": "confirmed"
@@ -160,6 +208,9 @@
  "98e3203f5675e589ba8155647ef550e0d557074f": {
   "status": "confirmed"
  },
+ "9981ba502e9b39aac029ecd406ed3ce292ae6954": {
+  "status": "confirmed"
+ },
  "9ba4806bcde8ff3ccd625d44a3dc0c238879dacc": {
   "status": "false_positive",
   "note": "範圍端點已刪除，範圍內其餘條文仍在"
@@ -171,6 +222,9 @@
   "status": "false_positive"
  },
  "a2b24abc4c93a9492b4b6e94624b8a98922106af": {
+  "status": "confirmed"
+ },
+ "a83519aa6d0a858918d67451b1b0f3ca010cb27a": {
   "status": "confirmed"
  },
  "a8f7ca6ffa19ff8c6aa1b0b9945839ff29243377": {
@@ -195,6 +249,9 @@
  "b22ec37c631c9ccc00e9ad7e41d76ba3de3118bf": {
   "status": "confirmed"
  },
+ "b628bc7384455321e601dd3562efd2b35fe22574": {
+  "status": "confirmed"
+ },
  "b79f5dbc8f509f7d1168f1bebc2d3c87744fd4a2": {
   "status": "confirmed"
  },
@@ -204,7 +261,13 @@
  "b8edc9360dc27311dd4a3d94c1ad8263f19dab32": {
   "status": "confirmed"
  },
+ "b8f98345f2aeb45beebcef52fca17875d1d8a77d": {
+  "status": "confirmed"
+ },
  "bbc6524bc844978adf2b8564fdcec13f5dc80c25": {
+  "status": "confirmed"
+ },
+ "bbcdcd59b475cb9748499464f310c9b5c0e837e8": {
   "status": "confirmed"
  },
  "c02d23717057c6677b04969f52df19aae9ea8cde": {
@@ -217,6 +280,9 @@
   "status": "confirmed"
  },
  "c5f2482c9d811ddad36d7111bb96df296b8f437f": {
+  "status": "confirmed"
+ },
+ "c757d2d55d9605d28103b06bae6c354c18dfdd33": {
   "status": "confirmed"
  },
  "cadeb80130d068debb09f6b07d550a4f036fdbc2": {
@@ -265,6 +331,10 @@
  "ea6489b7db59d036ef0b0405e2e304d63e87d339": {
   "status": "false_positive"
  },
+ "ea9ddac43e021fd4ac4720c7f22b1fef2d5c9749": {
+  "status": "false_positive",
+  "note": "施行法過渡規定，引用的是當時的條文版本"
+ },
  "eb4d72b182c19bd8994177f0f1852998c42acf30": {
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
@@ -272,6 +342,9 @@
  "f02c448363923133aa398803dc6d26e746cb549c": {
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
+ },
+ "fa3035d5a7c4c9c45c43c8e332fdc990beb24b3d": {
+  "status": "confirmed"
  },
  "fa9ff48c51430df99847ad0b1b3a9c0cfb1c6864": {
   "status": "confirmed"
@@ -284,5 +357,9 @@
  },
  "fc6a52ef5414206e884e3e6038d82b16d1e3f401": {
   "status": "false_positive"
+ },
+ "fdbd8310205b7da3ff8ba164fd90306a05611580": {
+  "status": "false_positive",
+  "note": "引用「原因事實發生時」的條文版本"
  }
 }

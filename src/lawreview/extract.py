@@ -32,7 +32,7 @@ ATTACHED_RE = re.compile(
 HISTORICAL_RE = re.compile(
     r"修正(?:公布|施行|通過|生效)?(?:之|前|後|條文)|行為時|施行前|刪除"
 )
-EFFECTIVE_CLAUSE_RE = re.compile(r"自[^，]{0,30}施行|施行日期")
+EFFECTIVE_CLAUSE_RE = re.compile(r"自[^，]{0,30}施行|施行日期|修正之?條文施行後[^。；]{0,30}始適用")
 AUTHORITY_RE = re.compile(
     r"^本(?:施行)?(?:法|條例|通則|辦法|細則|規則|規程|準則|標準)依.*(?:制定|訂定)|^依.*(?:制定|訂定)本(?:法|條例|通則)"
 )
