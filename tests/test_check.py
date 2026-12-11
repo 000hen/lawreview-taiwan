@@ -85,6 +85,16 @@ class ExtractTest(unittest.TestCase):
     def test_internal_marker_after_external(self):
         self.assertEqual(self.refs("依民法第一條及本法第二條"), [((1, 0), (1, 0), "民法"), ((2, 0), (2, 0), None)])
 
+    def test_enactment_suffix_is_not_part_of_cited_name(self):
+        old = Law("總統副總統選舉罷免法（舊 36.03.31 制定）", "A0020001", True)
+        new = Law("總統副總統選舉罷免法（新 84.08.09 制定）", "D0020053", False)
+        extractor = Extractor(known_law_names([old, new]))
+        self.assertEqual(
+            [r.external for r in extractor.refs("總統副總統選舉罷免法第八十條")],
+            ["總統副總統選舉罷免法"],
+        )
+        self.assertIs(law_index([new, old])["總統副總統選舉罷免法"], new)
+
     def test_findings(self):
         law = self.laws["測試法"]
         resolved = resolve_explicit(law, self.extractor)

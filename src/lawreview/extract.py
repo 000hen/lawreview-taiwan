@@ -113,9 +113,17 @@ class Extractor:
         ]
 
 
+ENACTMENT_SUFFIX_RE = re.compile(r"（[^（）]*制定）$")
+
+
+def law_aliases(name: str) -> set[str]:
+    """Names a law is cited by: the dataset drops 中華民國 in citations and tags same-name laws with `（新 84.08.09 制定）`."""
+    base = ENACTMENT_SUFFIX_RE.sub("", name)
+    return {name, base, name.removeprefix("中華民國"), base.removeprefix("中華民國")}
+
+
 def known_law_names(laws: list[Law]) -> list[str]:
-    names = {law.name for law in laws}
-    return sorted(names | {n.removeprefix("中華民國") for n in names})
+    return sorted({alias for law in laws for alias in law_aliases(law.name)})
 
 
 def parent_law(law: Law, laws_by_name: dict[str, Law]) -> Law | None:
@@ -230,7 +238,7 @@ def resolve_explicit(
             targets = list(dict.fromkeys((ref.start, ref.end)))
             external = (
                 None
-                if ref.external in (law.name, law.name.removeprefix("中華民國"))
+                if ref.external in law_aliases(law.name)
                 else ref.external
             )
             if not external and any(t not in existing for t in targets):
@@ -287,10 +295,11 @@ def resolve_relative_refs(
 
 
 def law_index(laws: list[Law]) -> dict[str, Law]:
-    """Law by name and by name without 中華民國; a current law wins over a repealed one of the same name."""
+    """Law by each of its aliases; a current law wins over a repealed one of the same name."""
     index = {}
     for law in sorted(laws, key=lambda law: not law.repealed):
-        index[law.name] = index[law.name.removeprefix("中華民國")] = law
+        for alias in law_aliases(law.name):
+            index[alias] = law
     return index
 
 
