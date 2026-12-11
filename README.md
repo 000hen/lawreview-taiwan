@@ -1,6 +1,6 @@
 # tw-law-lean
 
-檢查台灣法律中的條文交叉引用是否指向存在的條文，並把結果產生成 Lean 4 檔案，用 `native_decide` 證明所有引用都存在。設計參考 [jp-law-lean](https://github.com/eightman999/jp-law-lean)。
+台灣法規懸空引用的公開審查清單，設計參考 [jp-law-lean](https://github.com/eightman999/jp-law-lean)。
 
 檢查範圍：
 
@@ -11,7 +11,7 @@
 
 ## 執行
 
-需要 Python 3.10 以上（只用標準函式庫）。Lean 驗證需要 [elan](https://github.com/leanprover/elan)，版本由 `lean-toolchain` 指定。
+需要 Python 3.10 以上（只用標準函式庫）。
 
 下載連結取自 data.gov.tw 資料集 18289 頁面，以環境變數傳入：
 
@@ -33,10 +33,6 @@ python -m tw_law_lean.cli diff data/snapshots/2026-10 data/snapshots/2026-11
 ```
 
 ```powershell
-python -m tw_law_lean.cli lean --verify
-```
-
-```powershell
 python -m unittest discover -s tests
 ```
 
@@ -45,7 +41,6 @@ python -m unittest discover -s tests
   - `issues.json`：`snapshot`、`source_date`、`issues[{id, pcode, law, article, kind, ref_text, reason}]`。`id` 是 `sha1(pcode|article|kind|ref_text)`，同樣的問題每月 id 相同。
   - `laws/<pcode>.json`：該法規引用的其他法規（`outgoing`）與引用它的法規（`incoming`），依對方法規分組。
 - `diff`：比較兩份快照的 `issues.json`，輸出 `added`、`resolved` 兩個 id 清單與計數；`--out` 寫成檔案。
-- `lean`：先寫各法規的條文結構檔 `data/structure/<pcode>.json`，再為每部法規產生 `lean/<pcode>.lean`；`--verify` 平行執行 `lean` 檢查。
 
 `kind`：`internal`（本法）、`relative`（相對引用）、`external`（跨法）、`authority`（授權依據）。
 
@@ -78,7 +73,7 @@ npm --prefix site run build
 
 ## CI
 
-`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、驗證 Lean、上傳 artifact，並把 `data/snapshots/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
+`validate.yml`：每月 1 日與手動觸發。下載資料、跑測試、寫快照、與前一份快照做 `diff`、上傳 artifact，並把 `data/snapshots/` commit 回 repo。需要 repo variable `LAW_ZIP_URL`。
 
 ## 部署
 

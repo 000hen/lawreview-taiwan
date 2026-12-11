@@ -22,12 +22,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Lean
-        run: |
-          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-          "$HOME/.elan/bin/lean" --version
-
       - name: Unit tests
         run: python -m unittest discover -s tests -v
 
@@ -47,20 +41,12 @@ jobs:
             cat "${months[1]}/diff.json" | head -n 20
           fi
 
-      - name: Generate and verify Lean files
-        continue-on-error: true
-        shell: bash
-        run: |
-          mkdir -p report
-          python -m tw_law_lean.cli lean --verify | tee report/lean.log
-
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: law-reference-report
           path: |
             data/snapshots/
-            report/
             data/html/errors.tsv
           if-no-files-found: warn
 

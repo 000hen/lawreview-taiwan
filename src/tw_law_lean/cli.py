@@ -4,12 +4,10 @@ import http.client
 import json
 import os
 import shutil
-import subprocess
 import sys
 import time
 import urllib.request
-from collections import Counter, defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from collections import Counter
 from pathlib import Path
 
 from .extract import (
@@ -23,7 +21,6 @@ from .extract import (
     resolve_relative_refs,
     status,
 )
-from .lean_gen import generate, structure_json
 from .parse import (
     Dataset,
     Law,
@@ -251,76 +248,6 @@ def cmd_diff(args: argparse.Namespace) -> int:
     return 0
 
 
-def write_structures(results, structure_dir: Path) -> None:
-    structure_dir.mkdir(parents=True, exist_ok=True)
-    for law, structure, _ in results:
-        data = structure_json(law, structure)
-        (structure_dir / f"{law.pcode}.json").write_text(
-            json.dumps(data, ensure_ascii=False), encoding="utf-8"
-        )
-
-
-def cmd_lean(args: argparse.Namespace) -> int:
-    _, index, results = analyze(args)
-    structure_dir, out_dir = Path(args.structure_dir), Path(args.out_dir)
-    write_structures(results, structure_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    written = []
-    for law, _, resolved in results:
-        if law.repealed:
-            continue
-        own: list = []
-        external: dict[str, list] = defaultdict(list)
-        skipped: Counter = Counter()
-        for ref in resolved:
-            if ref.historical:
-                skipped["historical"] += 1
-            elif ref.law is None:
-                own.append((ref.src, ref.target))
-            elif ref.law in index:
-                external[index[ref.law].pcode].append((ref.src, ref.target))
-            else:
-                skipped["unknown law"] += 1
-        if not own and not external:
-            continue
-        load = lambda pcode: json.loads(
-            (structure_dir / f"{pcode}.json").read_text(encoding="utf-8")
-        )  # noqa: E731
-        externals = [(load(pcode), refs) for pcode, refs in sorted(external.items())]
-        path = out_dir / f"{law.pcode}.lean"
-        path.write_text(
-            generate(load(law.pcode), own, externals, skipped), encoding="utf-8"
-        )
-        written.append(path)
-    print(f"lean files={len(written)} -> {out_dir}")
-    return verify(written, args.jobs) if args.verify else 0
-
-
-def lean_executable() -> str:
-    found = shutil.which("lean") or str(Path.home() / ".elan" / "bin" / "lean")
-    if not Path(found).exists() and not shutil.which(found):
-        sys.exit("lean not found; install it with elan")
-    return found
-
-
-def run_lean(path: Path) -> tuple[Path, int, str]:
-    proc = subprocess.run(
-        [lean_executable(), str(path)], capture_output=True, text=True, encoding="utf-8"
-    )
-    return path, proc.returncode, (proc.stdout + proc.stderr).strip()
-
-
-def verify(paths: list[Path], jobs: int) -> int:
-    failed = 0
-    with ThreadPoolExecutor(jobs) as pool:
-        for path, code, output in pool.map(run_lean, paths):
-            if code:
-                failed += 1
-                print(f"FAIL {path}: {output.splitlines()[0] if output else code}")
-    print(f"lean checked={len(paths)} failed={failed}")
-    return 1 if failed else 0
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="tw_law_lean")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -344,13 +271,6 @@ def main(argv: list[str] | None = None) -> int:
     fetch.add_argument("--delay", type=float, default=1.5)
     fetch.add_argument("--max-failures", type=int, default=20)
     fetch.set_defaults(func=cmd_fetch_html)
-    lean = sub.add_parser("lean")
-    add_inputs(lean)
-    lean.add_argument("--structure-dir", default="data/structure")
-    lean.add_argument("--out-dir", default="lean")
-    lean.add_argument("--verify", action="store_true")
-    lean.add_argument("--jobs", type=int, default=os.cpu_count() or 4)
-    lean.set_defaults(func=cmd_lean)
     args = parser.parse_args(argv)
     return args.func(args)
 
