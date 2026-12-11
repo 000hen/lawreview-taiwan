@@ -82,18 +82,18 @@ npm --prefix site run build
 
 ## 部署
 
-用 Cloudflare Dashboard 的 Pages Git 整合，不需要在 GitHub 存 Cloudflare 憑證：Workers & Pages → Create → Pages → Connect to Git，選這個 repo，設定：
+用 Cloudflare Dashboard 連 GitHub repo（Workers Builds），不需要在 GitHub 存 Cloudflare 憑證。網站以 Workers 靜態資源部署，設定在 `site/wrangler.jsonc`。
+
+Workers & Pages → 建立 → 匯入存放庫，選這個 repo：
 
 | 設定 | 值 |
 | --- | --- |
-| Production branch | `main` |
-| Framework preset | Astro |
-| Root directory | `site` |
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| Build watch paths（Include） | `site/*`、`data/snapshots/*`、`data/triage.json` |
+| 專案名稱 | `tw-law-lean`（與 `wrangler.jsonc` 的 `name` 相同） |
+| 組建命令 | `npm run build` |
+| 部署命令 | `npx wrangler deploy` |
+| 進階設定 → 根目錄（路徑） | `site` |
 
-Node 版本由 `site/.node-version` 指定。每次 push（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發建置。
+建立後可在專案的設定 → 組建中設定組建監看路徑：`site/*`、`data/snapshots/*`、`data/triage.json`。Node 版本由 `site/.node-version` 指定。push 到 `main`（包含 CI commit 的新快照、手動修改 `triage.json`）都會觸發部署。
 
 ## 資料來源
 
