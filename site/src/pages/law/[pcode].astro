@@ -19,7 +19,7 @@ const refsAt = (article: Article, para: number, item: number, subitem: number) =
   article.refs.filter((r) => r.para === para && r.item === item && r.subitem === subitem);
 ---
 
-<Layout title={law.name}>
+<Layout title={law.name} description={`${law.name}全文與條文引用檢查結果${issues.length ? `：${issues.length} 筆待審查引用` : ""}。`}>
   <p class="muted">
     {law.pcode}・{articleCount} 條{law.repealed && "・已廢止"}{!law.has_html && "・未取得項款結構，每行視為一項"}・<a
       href={lawUrl(law.pcode)}>全國法規資料庫原文</a

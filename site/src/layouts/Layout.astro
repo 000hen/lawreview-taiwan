@@ -1,7 +1,13 @@
 ---
-import { latest } from "../lib/data";
+import { BUILD_SHA, REPO, SITE_URL, latest } from "../lib/data";
 
-const { title } = Astro.props;
+const SITE_NAME = "台灣法規引用審查";
+const {
+  title,
+  description = "自動比對台灣現行法律的條文引用，列出指向不存在、已刪除或尚未施行條文的地方，供公開審查。",
+} = Astro.props;
+const fullTitle = `${title} · ${SITE_NAME}`;
+const canonical = SITE_URL && `${SITE_URL}${Astro.url.pathname}`;
 const nav = [
   ["/", "總覽"],
   ["/issues/", "問題清單"],
@@ -15,11 +21,21 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · 台灣法規引用審查</title>
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {SITE_URL && <link rel="sitemap" href={`${SITE_URL}/sitemap.xml`} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
   </head>
   <body>
     <header>
-      <a class="brand" href="/">台灣法規引用審查</a>
+      <a class="brand" href="/">{SITE_NAME}</a>
       <nav>
         {nav.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{label}</a>)}
       </nav>
@@ -29,7 +45,17 @@ const nav = [
       <slot />
     </main>
     <footer>
-      資料日期 {latest.source_date}・來源：<a href="https://law.moj.gov.tw/">全國法規資料庫（法務部）</a>・非法律意見
+      <ul>
+        <li>資料日期 {latest.source_date}</li>
+        <li>來源：<a href="https://law.moj.gov.tw/">全國法規資料庫（法務部）</a></li>
+        <li>非法律意見</li>
+      </ul>
+      <ul>
+        <li><a href={`${REPO}/blob/main/LICENSE`}>MIT License</a></li>
+        <li><a href={REPO}>GitHub</a></li>
+        {BUILD_SHA && <li>build <a href={`${REPO}/commit/${BUILD_SHA}`}><code>{BUILD_SHA.slice(0, 7)}</code></a></li>}
+        <li>Made by <a href="https://muisnowdevs.one">Muisnow Devs</a></li>
+      </ul>
     </footer>
   </body>
 </html>
@@ -156,5 +182,15 @@ const nav = [
     border-top: 1px solid var(--line);
     color: var(--muted);
     font-size: 0.85rem;
+  }
+  footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0.25rem 0;
+    padding: 0;
+    list-style: none;
+  }
+  footer li + li::before {
+    content: "・";
   }
 </style>
