@@ -26,6 +26,8 @@ AUTHORITY_RE = re.compile(
     r"^本(?:施行)?(?:法|條例|通則|辦法|細則|規則|規程|準則|標準)依.*(?:制定|訂定)|^依.*(?:制定|訂定)本(?:法|條例|通則)"
 )
 
+ITEM_LINE_RE = re.compile(r"[一二三四五六七八九十]+、|（[一二三四五六七八九十]+）")
+
 RELATIVE_RE = re.compile(r"(前|同)(項|款)|(前|次)條")
 
 INTERNAL = ""
@@ -54,20 +56,21 @@ class Extractor:
         """Scope named since the previous reference (INTERNAL, a law name, or None) and whether it is attached."""
         mentions = list(self.mention_re.finditer(gap))
         unknown = UNKNOWN_LAW_RE.search(gap)
-        if unknown and (not mentions or mentions[-1].end() < len(gap)):
-            return UNKNOWN_LAW_LEAD_RE.sub(
-                "", re.sub(r"（.*", "", unknown.group(0))
-            ), True
+        unknown_name = re.sub(r"（.*", "", unknown.group(0)) if unknown else ""
+        if unknown and (not mentions or mentions[-1].end() < unknown.start() + len(unknown_name)):
+            return UNKNOWN_LAW_LEAD_RE.sub("", unknown_name), True
         if not mentions:
             return None, False
         last = mentions[-1]
         name = INTERNAL if re.fullmatch(INTERNAL_MARK, last.group(0)) else last.group(0)
         return name, bool(ATTACHED_RE.fullmatch(gap, last.end()))
 
-    def sentence_refs(self, sentence: str, offset: int = 0) -> list[Ref]:
+    def sentence_refs(
+        self, sentence: str, offset: int = 0, lead: str | None = None
+    ) -> list[Ref]:
         refs: list[Ref] = []
         scope: str | None = INTERNAL
-        fallback: str | None = None
+        fallback: str | None = lead
         prev_start = prev_end = 0
         for m in ARTICLE_RE.finditer(sentence):
             key = (to_int(m.group(1)), to_int(m.group(2)) if m.group(2) else 0)
@@ -105,12 +108,30 @@ class Extractor:
             prev_start, prev_end = m.start(), m.end()
         return refs
 
-    def refs(self, text: str) -> list[Ref]:
-        return [
-            ref
-            for s in SENTENCE_RE.finditer(text)
-            for ref in self.sentence_refs(s.group(0), s.start())
+    def lead_law(self, line: str) -> str | None:
+        """Last other law named in a line that introduces a list (`犯刑法下列之罪者，除本法另有規定外，…：`)."""
+        if not line.rstrip().endswith("："):
+            return None
+        names = [
+            m.group(0)
+            for m in self.mention_re.finditer(line)
+            if not re.fullmatch(f"{INTERNAL_MARK}|{SAME_LAW_MARK}", m.group(0))
         ]
+        return names[-1] if names else None
+
+    def refs(self, text: str) -> list[Ref]:
+        """References per sentence; list items under a lead-in line fall back to the law that line names."""
+        refs: list[Ref] = []
+        lead = None
+        offset = 0
+        for line in text.split("\n"):
+            if not ITEM_LINE_RE.match(line.lstrip()):
+                lead = None
+            for s in SENTENCE_RE.finditer(line):
+                refs += self.sentence_refs(s.group(0), offset + s.start(), lead)
+            lead = self.lead_law(line) or lead
+            offset += len(line) + 1
+        return refs
 
 
 ENACTMENT_SUFFIX_RE = re.compile(r"（[^（）]*制定）$")
@@ -140,6 +161,9 @@ LAST_PARA_RE = re.compile(rf"(?:第({NUM})條(?:之({NUM}))?)?第({NUM})項")
 LAST_ITEM_RE = re.compile(
     rf"(?:第({NUM})條(?:之({NUM}))?)?(?:第({NUM})項|(前)項)?第({NUM})款"
 )
+
+# `第十三條第一項同款`: the item of that paragraph numbered like the one just cited; only the paragraph is checked.
+PARA_BEFORE_SAME_ITEM_RE = re.compile(rf"(?:第{NUM}條(?:之{NUM})?)?第{NUM}項$")
 
 Target = tuple[ArticleKey, int, int]
 
@@ -186,6 +210,8 @@ def resolve_relative(
         return (key, line.para, line.item - 1) if line.item > 1 else None
     if token == "同項":
         return _last_mention(LAST_PARA_RE, prefix, key, line)[:2] + (0,)
+    if para := PARA_BEFORE_SAME_ITEM_RE.search(prefix):
+        return _last_mention(LAST_PARA_RE, para.group(0), key, line)[:2] + (0,)
     return _last_mention(LAST_ITEM_RE, prefix, key, line)
 
 
