@@ -103,3 +103,7 @@ Node 版本由 `site/.node-version` 指定。每次 push（包含 CI commit 的�
 - 項、款、目結構：全國法規資料庫網站 `law.moj.gov.tw` 的 `LawAll.aspx` 頁面。
 
 本工具的輸出不代表官方見解，條文內容以全國法規資料庫為準。
+
+## 授權
+
+程式碼採 [MIT](LICENSE) 授權。`data/` 中衍生自全國法規資料庫的資料依[政府資料開放授權條款第 1 版](https://data.gov.tw/license)提供，使用時須標示來源。
