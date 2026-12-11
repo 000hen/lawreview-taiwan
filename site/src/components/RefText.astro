@@ -1,0 +1,96 @@
+---
+import {
+  REF_STATUSES,
+  STATUSES,
+  noteOf,
+  reportUrl,
+  statusOf,
+  targetHref,
+  type Issue,
+  type Ref,
+} from "../lib/data";
+
+type Props = { text: string; refs: Ref[]; pcode: string; issues: Map<string, Issue>; idPrefix: string };
+const { text, refs, pcode, issues, idPrefix } = Astro.props as Props;
+
+type Piece = { text: string; ref?: Ref };
+const pieces: Piece[] = [];
+let cursor = 0;
+for (const ref of [...refs].sort((a, b) => a.start - b.start)) {
+  if (ref.start < cursor) continue;
+  if (ref.start > cursor) pieces.push({ text: text.slice(cursor, ref.start) });
+  pieces.push({ text: text.slice(ref.start, ref.end), ref });
+  cursor = ref.end;
+}
+if (cursor < text.length) pieces.push({ text: text.slice(cursor) });
+
+const isProblem = (ref: Ref) => ref.status !== "ok" && ref.status !== "historical";
+---
+
+{
+  pieces.map(({ text, ref }) => {
+    if (!ref) return text;
+    const href = ref.targets[0] ? targetHref(pcode, ref.targets[0]) : undefined;
+    if (!isProblem(ref)) {
+      return (
+        <a class:list={["ref", { historical: ref.status === "historical" }]} href={href} title={REF_STATUSES[ref.status]}>
+          {text}
+        </a>
+      );
+    }
+    const issue = ref.issue ? issues.get(ref.issue) : undefined;
+    const id = `${idPrefix}-${ref.start}`;
+    const label = `${REF_STATUSES[ref.status]}${issue ? `・${STATUSES[statusOf(issue)]}` : ""}`;
+    return (
+      <>
+        <button type="button" class={`ref bad reason-${ref.status}`} popovertarget={id} title={label}>
+          {text}
+        </button>
+        <span popover id={id} class="pop">
+          <strong class={`reason-${ref.status}`}>{REF_STATUSES[ref.status]}</strong>
+          {issue && <span class={`status status-${statusOf(issue)}`}>{STATUSES[statusOf(issue)]}</span>}
+          {issue && noteOf(issue) && <span class="note">{noteOf(issue)}</span>}
+          {href && <a href={href}>前往目標</a>}
+          {issue && (
+            <a href={reportUrl(issue)} target="_blank" rel="noopener">
+              回報
+            </a>
+          )}
+        </span>
+      </>
+    );
+  })
+}
+
+<style>
+  .ref {
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+    text-underline-offset: 0.2em;
+  }
+  .ref.historical {
+    color: var(--muted);
+  }
+  button.ref {
+    font: inherit;
+    padding: 0;
+    border: 0;
+    background: #fbe3e1;
+    color: var(--missing);
+    cursor: pointer;
+    text-indent: 0;
+    text-decoration-color: var(--missing);
+  }
+  .pop {
+    margin: auto;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.4rem;
+    text-indent: 0;
+    gap: 0.75rem;
+    align-items: baseline;
+  }
+  .pop:popover-open {
+    display: flex;
+  }
+</style>

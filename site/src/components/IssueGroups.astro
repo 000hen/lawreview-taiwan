@@ -1,0 +1,43 @@
+---
+import { REASONS, issueHref, noteOf, refLabel, reportUrl, type Issue } from "../lib/data";
+
+const { issues } = Astro.props as { issues: Issue[] };
+const groups = Map.groupBy(issues, (issue) => issue.pcode);
+---
+
+{
+  [...groups.values()].map((group) => (
+    <section>
+      <h3>
+        <a href={`/law/${group[0].pcode}/`}>{group[0].law}</a> <span class="muted">{group.length}</span>
+      </h3>
+      <ul>
+        {group.map((issue) => (
+          <li>
+            <a href={issueHref(issue)}>{issue.article}</a>
+            <span>{refLabel(issue.ref_text)}</span>
+            <span class={`reason-${issue.reason}`}>{REASONS[issue.reason]}</span>
+            {noteOf(issue) && <span class="muted">{noteOf(issue)}</span>}
+            <a class="report" href={reportUrl(issue)} target="_blank" rel="noopener">回報</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}
+
+<style>
+  h3 {
+    font-size: 1rem;
+    margin: 1rem 0 0.25rem;
+  }
+  ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75rem;
+  }
+</style>

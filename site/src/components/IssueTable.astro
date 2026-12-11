@@ -1,5 +1,5 @@
 ---
-import { KINDS, REASONS, STATUSES, noteOf, refLabel, statusOf, type Issue } from "../lib/data";
+import { KINDS, REASONS, STATUSES, issueHref, noteOf, refLabel, reportUrl, statusOf, type Issue } from "../lib/data";
 
 const { issues, showLaw = true } = Astro.props as { issues: Issue[]; showLaw?: boolean };
 ---
@@ -13,6 +13,8 @@ const { issues, showLaw = true } = Astro.props as { issues: Issue[]; showLaw?: b
       <th>引用</th>
       <th>原因</th>
       <th>狀態</th>
+      <th>備註</th>
+      <th><span class="visually-hidden">回報</span></th>
     </tr>
   </thead>
   <tbody>
@@ -20,15 +22,31 @@ const { issues, showLaw = true } = Astro.props as { issues: Issue[]; showLaw?: b
       issues.map((issue) => (
         <tr data-reason={issue.reason} data-kind={issue.kind} data-status={statusOf(issue)} data-law={issue.law}>
           {showLaw && <td><a href={`/law/${issue.pcode}/`}>{issue.law}</a></td>}
-          <td>{issue.article}</td>
+          <td>
+            <a href={issueHref(issue)}>{issue.article}</a>
+          </td>
           <td>{KINDS[issue.kind]}</td>
           <td>{refLabel(issue.ref_text)}</td>
           <td class={`reason-${issue.reason}`}>{REASONS[issue.reason]}</td>
           <td>
-            <span class={`status status-${statusOf(issue)}`} title={noteOf(issue)}>{STATUSES[statusOf(issue)]}</span>
+            <span class={`status status-${statusOf(issue)}`}>{STATUSES[statusOf(issue)]}</span>
+          </td>
+          <td class="muted">{noteOf(issue)}</td>
+          <td>
+            <a class="report" href={reportUrl(issue)} target="_blank" rel="noopener">回報</a>
           </td>
         </tr>
       ))
     }
   </tbody>
 </table>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+</style>
