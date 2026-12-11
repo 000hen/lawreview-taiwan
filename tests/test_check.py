@@ -113,68 +113,205 @@ class ExtractTest(unittest.TestCase):
         self.assertFalse(self.extractor.refs("本法施行前依民法第九條核准者，仍有效。")[0].authority)
 
 
+NEXT_FIXTURE = ROOT / "tests" / "fixtures" / "laws_next.xml"
+
+
+def write_zip(path: Path, xml: Path) -> Path:
+    with zipfile.ZipFile(path, "w") as z:
+        z.write(xml, "FalV.xml")
+    return path
+
+
+def html_page(law) -> str:
+    """A LawAll page for `law` without show-number marks: every article is a single paragraph."""
+    rows = []
+    for (no, sub), article in law.articles.items():
+        name = f"{no}-{sub}" if sub else str(no)
+        lines = "".join(f'<div class="line-0000">{line.strip()}</div>' for line in article.text.split("\n"))
+        rows.append(f'<div class="row"><div class="col-no"><a name="{name}">x</a></div><div class="law-article">{lines}</div></div>')
+    return "<html><body>" + "".join(rows) + "</body></html>"
+
+
+def segment(article: dict, ref: dict) -> str:
+    para = article["paragraphs"][ref["para"] - 1]
+    if not ref["item"]:
+        return para["text"]
+    item = para["items"][ref["item"] - 1]
+    return item["subitems"][ref["subitem"] - 1] if ref["subitem"] else item["text"]
+
+
 class CliTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.dir = Path(self.tmp.name)
-        self.zip = self.dir / "law.zip"
-        with zipfile.ZipFile(self.zip, "w") as z:
-            z.write(FIXTURE, "FalV.xml")
+        self.zip = write_zip(self.dir / "law.zip", FIXTURE)
+        self.laws = self.dir / "laws"
+        self.snapshots = self.dir / "snapshots"
 
     def tearDown(self):
         self.tmp.cleanup()
 
-    def check(self, out: Path) -> int:
-        return main(["check", "--zip", str(self.zip), "--html-dir", str(self.dir / "html"), "--out", str(out)])
+    def check(self, zip_path: Path | None = None, html: Path | None = None) -> int:
+        return main([
+            "check", "--zip", str(zip_path or self.zip), "--html-dir", str(html or self.dir / "html"),
+            "--out", str(self.snapshots), "--laws", str(self.laws),
+        ])
 
     def read(self, path: Path):
         return json.loads(path.read_text(encoding="utf-8"))
 
     def test_issues_contract(self):
-        self.assertEqual(self.check(self.dir / "a"), 1)
-        data = self.read(self.dir / "a" / "2026-11" / "issues.json")
+        self.assertEqual(self.check(), 1)
+        data = self.read(self.snapshots / "2026-11" / "issues.json")
         self.assertEqual((data["snapshot"], data["source_date"]), ("2026-11", "2026-11-27"))
-        self.assertEqual(set(data), {"snapshot", "source_date", "issues"})
+        self.assertEqual(set(data), {"snapshot", "source_date", "stats", "issues"})
         for issue in data["issues"]:
-            self.assertEqual(set(issue), {"id", "pcode", "law", "article", "kind", "ref_text", "reason"})
+            self.assertEqual(set(issue), {"id", "pcode", "law", "article", "kind", "ref_text", "reason", "target"})
             self.assertIn(issue["reason"], {"target_missing", "target_deleted", "not_in_force", "unparsed"})
         self.assertNotIn("舊法", {i["law"] for i in data["issues"]})
-        reasons = {(i["article"], i["ref_text"]): i["reason"] for i in data["issues"]}
-        self.assertEqual(reasons[("第2條", "第三條至第五條")], "target_deleted")
-        self.assertEqual(reasons[("第5條", "第六條")], "not_in_force")
-        self.assertNotIn(("第101條之1", "第七條"), reasons)
+        by_ref = {(i["article"], i["ref_text"]): i for i in data["issues"]}
+        self.assertEqual(by_ref[("第2條", "第三條至第五條")]["reason"], "target_deleted")
+        self.assertEqual(by_ref[("第2條", "第三條至第五條")]["target"], "Z0000001:3-0")
+        self.assertEqual(by_ref[("第5條", "第六條")]["reason"], "not_in_force")
+        self.assertEqual(by_ref[("第1條", "民法第一千條")]["target"], "Z0000002:1000-0")
+        self.assertIsNone(by_ref[("第4條", "某某辦法第三條")]["target"])
+        self.assertNotIn(("第101條之1", "第七條"), by_ref)
 
-    def test_law_pages(self):
-        self.check(self.dir / "a")
-        laws = self.dir / "a" / "2026-11" / "laws"
-        own, civil = self.read(laws / "Z0000001.json"), self.read(laws / "Z0000002.json")
-        self.assertEqual([g["name"] for g in own["outgoing"]], ["民法", "舊法"])
-        self.assertEqual([r["target"] for r in own["outgoing"][0]["refs"]], ["第1000條", "第184條", "第185條", "第700條"])
-        self.assertEqual(own["outgoing"][0]["refs"][0]["kind"], "authority")
-        self.assertEqual(civil["incoming"][0]["pcode"], "Z0000001")
-        self.assertEqual(civil["incoming"][0]["refs"], own["outgoing"][0]["refs"])
+    def test_stats(self):
+        self.check()
+        stats = self.read(self.snapshots / "2026-11" / "issues.json")["stats"]
+        self.assertEqual((stats["laws"], stats["current"]), (3, 2))
+        self.assertEqual(stats["missing_html"], ["Z0000001", "Z0000002"])
+        internal = stats["by_kind"]["internal"]
+        self.assertEqual(internal["checked"], sum(v for k, v in internal.items() if k != "checked"))
+        self.assertEqual(
+            {k: v for k, v in internal.items() if v},
+            {"checked": 10, "ok": 5, "historical": 1, "target_missing": 1, "target_deleted": 2, "not_in_force": 1},
+        )
+        self.assertEqual(stats["by_kind"]["external"]["unparsed"], 1)
+        self.assertEqual(stats["by_kind"]["relative"], {"checked": 1, "ok": 1, "historical": 0, "target_missing": 0,
+                                                       "target_deleted": 0, "not_in_force": 0, "unparsed": 0})
 
-    def test_ids_stable_and_diff_of_same_input_empty(self):
-        self.check(self.dir / "a")
-        self.check(self.dir / "b")
-        a, b = self.dir / "a" / "2026-11", self.dir / "b" / "2026-11"
-        self.assertEqual((a / "issues.json").read_bytes(), (b / "issues.json").read_bytes())
-        main(["diff", str(a), str(b), "--out", str(self.dir / "diff.json")])
-        self.assertEqual(self.read(self.dir / "diff.json"), {"added": [], "resolved": [], "counts": {"added": 0, "resolved": 0}})
+    def test_law_document(self):
+        self.check()
+        doc = self.read(self.laws / "Z0000001.json")
+        self.assertEqual(
+            {k: doc[k] for k in ("pcode", "name", "repealed", "source_date", "has_html")},
+            {"pcode": "Z0000001", "name": "測試法", "repealed": False, "source_date": "2026-11-27", "has_html": False},
+        )
+        self.assertEqual(
+            [e["text"] if e["type"] == "heading" else e["key"] for e in doc["body"]],
+            ["第 一 章 總則", "1-0", "2-0", "3-0", "4-0", "5-0", "6-0", "第 二 章 附則", "101-1"],
+        )
+        articles = {e["key"]: e for e in doc["body"] if e["type"] == "article"}
+        self.assertTrue(articles["3-0"]["deleted"])
+        self.assertTrue(articles["6-0"]["pending"])
+        self.assertEqual([p["text"] for p in articles["2-0"]["paragraphs"]], [
+            "違反第三條至第五條規定者，依民法第一百八十四條、第一百八十五條處理。", "前項情形，不適用本法第九條規定。"])
+        spans = {
+            (key, segment(a, r)[r["start"]:r["end"]]): r
+            for key, a in articles.items() for r in a["refs"]
+        }
+        self.assertEqual(sorted(k for k in spans if k[0] == "2-0"), sorted([
+            ("2-0", "第三條至第五條"), ("2-0", "民法第一百八十四條"), ("2-0", "第一百八十五條"),
+            ("2-0", "前項"), ("2-0", "第九條"),
+        ]))
+        rng = spans[("2-0", "第三條至第五條")]
+        self.assertEqual([t["key"] for t in rng["targets"]], ["3-0", "5-0"])
+        self.assertEqual((rng["para"], rng["status"]), (1, "target_deleted"))
+        self.assertEqual(spans[("2-0", "前項")]["targets"], [{"pcode": "Z0000001", "key": "2-0", "para": 1, "item": 0}])
+        self.assertEqual(spans[("2-0", "第九條")]["para"], 2)
+        civil = spans[("1-0", "民法第一千條")]
+        self.assertEqual((civil["kind"], civil["status"], civil["targets"][0]["pcode"]), ("authority", "target_missing", "Z0000002"))
+        issues = self.read(self.snapshots / "2026-11" / "issues.json")["issues"]
+        self.assertIn(civil["issue"], {i["id"] for i in issues})
+        self.assertIsNone(spans[("2-0", "民法第一百八十四條")]["issue"])
+        self.assertEqual(spans[("101-1", "第七條")]["status"], "historical")
+        self.assertTrue((self.laws / "Z0000003.json").exists())
 
-    def test_diff_added_and_resolved(self):
-        self.check(self.dir / "a")
-        a = self.dir / "a" / "2026-11"
-        data = self.read(a / "issues.json")
-        gone, kept = data["issues"][0], data["issues"][1:]
-        new = self.dir / "new"
-        new.mkdir()
-        new_issue = dict(gone, id="f" * 40)
-        (new / "issues.json").write_text(json.dumps(dict(data, issues=kept + [new_issue])), encoding="utf-8")
-        main(["diff", str(a), str(new), "--out", str(self.dir / "diff.json")])
+    def test_html_structure_and_positions(self):
+        html = self.dir / "html"
+        html.mkdir()
+        law = parse_xml(FIXTURE.read_bytes()).laws[0]
+        (html / "Z0000001.html").write_text(html_page(law), encoding="utf-8")
+        self.check()
+        doc = self.read(self.laws / "Z0000001.json")
+        self.assertTrue(doc["has_html"])
+        article = next(e for e in doc["body"] if e.get("key") == "2-0")
+        self.assertEqual(len(article["paragraphs"]), 1)
+        relative = next(r for r in article["refs"] if r["kind"] == "relative")
+        self.assertEqual(segment(article, relative)[relative["start"]:relative["end"]], "前項")
+        self.assertEqual((relative["status"], relative["targets"]), ("target_missing", []))
+
+    def test_first_run_is_baseline(self):
+        self.check()
+        changes = self.read(self.snapshots / "2026-11" / "changes.json")
+        self.assertEqual(changes, {"snapshot": "2026-11", "previous_source_date": None, "laws": [], "baseline": True})
+        self.check()
+        self.assertEqual(self.read(self.snapshots / "2026-11" / "changes.json"), changes)
+
+    def next_month(self):
+        html = self.dir / "html"
+        html.mkdir()
+        law = parse_xml(FIXTURE.read_bytes()).laws[0]
+        (html / "Z0000001.html").write_text(html_page(law), encoding="utf-8")
+        self.check()
+        self.check(write_zip(self.dir / "next.zip", NEXT_FIXTURE), self.dir / "empty")
+        return self.snapshots / "2026-11", self.snapshots / "2026-12"
+
+    def test_changes(self):
+        _, new = self.next_month()
+        changes = self.read(new / "changes.json")
+        self.assertEqual((changes["snapshot"], changes["previous_source_date"]), ("2026-12", "2026-11-27"))
+        self.assertNotIn("baseline", changes)
+        summary = {
+            (law["pcode"], law["change"]): [(a["key"], a["change"]) for a in law["articles"]]
+            for law in changes["laws"]
+        }
+        self.assertEqual(summary, {
+            ("Z0000001", "modified"): [("1-0", "modified"), ("4-0", "modified"), ("7-0", "added")],
+            ("Z0000002", "modified"): [("185-0", "deleted")],
+        })
+        deleted = changes["laws"][1]["articles"][0]
+        self.assertEqual((deleted["label"], deleted["new"]), ("第185條", "（刪除）"))
+        added = changes["laws"][0]["articles"][2]
+        self.assertEqual((added["old"], added["new"]), (None, "依第八條辦理。"))
+        self.assertEqual(self.read(self.laws / "Z0000001.json")["source_date"], "2026-12-27")
+
+    def test_layout_only_change_is_not_modified(self):
+        self.check()
+        doc = self.read(self.laws / "Z0000001.json")
+        article = next(e for e in doc["body"] if e.get("key") == "2-0")
+        article["paragraphs"] = [{"text": "\n".join(p["text"] for p in article["paragraphs"]) + " ", "items": []}]
+        doc["source_date"] = "2026-10-01"
+        (self.laws / "Z0000001.json").write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        self.check()
+        self.assertEqual(self.read(self.snapshots / "2026-11" / "changes.json")["laws"], [])
+
+    def test_diff(self):
+        old, new = self.next_month()
+        main(["diff", str(old), str(new), "--out", str(self.dir / "diff.json")])
         diff = self.read(self.dir / "diff.json")
-        self.assertEqual((diff["added"], diff["resolved"]), (["f" * 40], [gone["id"]]))
-        self.assertEqual(diff["counts"], {"added": 1, "resolved": 1})
+        old_issues = {i["id"]: i for i in self.read(old / "issues.json")["issues"]}
+        new_issues = {i["id"]: i for i in self.read(new / "issues.json")["issues"]}
+        describe = lambda ids, issues: sorted((issues[i]["article"], issues[i]["ref_text"]) for i in ids)  # noqa: E731
+        self.assertEqual(describe(diff["added"], new_issues), [("第2條", "民法第一百八十五條"), ("第7條", "第八條")])
+        self.assertEqual(describe(diff["resolved"], old_issues), [("第1條", "民法第一千條")])
+        self.assertEqual(describe(diff["skipped"], old_issues), [("第2條", "前項->none")])
+        self.assertEqual(len(diff["moved"]), 1)
+        self.assertEqual(old_issues[diff["moved"][0]["old"]]["ref_text"], "第三條")
+        self.assertEqual(new_issues[diff["moved"][0]["new"]]["ref_text"], "第三條第一項")
+        self.assertEqual(sorted(diff["by_amendment"]), sorted(diff["added"] + diff["resolved"]))
+        self.assertEqual(diff["counts"], {"added": 2, "resolved": 1, "moved": 1, "skipped": 1})
+
+    def test_diff_of_same_input_is_empty(self):
+        self.check()
+        a = self.snapshots / "2026-11"
+        main(["diff", str(a), str(a), "--out", str(self.dir / "diff.json")])
+        self.assertEqual(self.read(self.dir / "diff.json"), {
+            "added": [], "resolved": [], "moved": [], "skipped": [], "by_amendment": [],
+            "counts": {"added": 0, "resolved": 0, "moved": 0, "skipped": 0},
+        })
 
 
 RELATIVE_FIXTURE = ROOT / "tests" / "fixtures" / "relative.html"

@@ -7,11 +7,12 @@ import shutil
 import sys
 import time
 import urllib.request
-from collections import Counter
+from collections import Counter, defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 
+from .document import article_key, changes_of, law_document
 from .extract import (
-    RELATIVE_RE,
     Extractor,
     Resolved,
     known_law_names,
@@ -22,12 +23,15 @@ from .extract import (
     status,
 )
 from .parse import (
+    ArticleKey,
     Dataset,
     Law,
+    Line,
     Structure,
     article_label,
     load_zip,
     parse_html,
+    plain_lines,
     structure_of,
 )
 
@@ -64,11 +68,7 @@ def cmd_fetch_html(args: argparse.Namespace) -> int:
     out_dir = Path(args.dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     targets = [
-        law
-        for law in load_zip(str(zip_path)).laws
-        if not law.repealed
-        and law.pcode
-        and any(RELATIVE_RE.search(a.text) for a in law.articles.values())
+        law for law in load_zip(str(zip_path)).laws if not law.repealed and law.pcode
     ]
     fetched = failed = 0
     with (out_dir / "errors.tsv").open("a", encoding="utf-8", newline="\n") as log:
@@ -94,10 +94,26 @@ def cmd_fetch_html(args: argparse.Namespace) -> int:
     return 0
 
 
-Analysis = tuple[Dataset, dict[str, Law], list[tuple[Law, Structure, list[Resolved]]]]
+KINDS = ("internal", "relative", "external", "authority")
+STATUSES = (
+    "ok",
+    "historical",
+    "target_missing",
+    "target_deleted",
+    "not_in_force",
+    "unparsed",
+)
 
 
-def analyze(args: argparse.Namespace) -> Analysis:
+@dataclass
+class Result:
+    law: Law
+    html: dict[ArticleKey, list[Line]] | None
+    structure: Structure
+    resolved: list[Resolved]
+
+
+def analyze(args: argparse.Namespace) -> tuple[Dataset, dict[str, Law], list[Result]]:
     zip_path = Path(args.zip)
     ensure_zip(zip_path)
     dataset = load_zip(str(zip_path))
@@ -108,11 +124,12 @@ def analyze(args: argparse.Namespace) -> Analysis:
     results = []
     for law in laws:
         page = Path(args.html_dir) / f"{law.pcode}.html"
-        articles = parse_html(page.read_text(encoding="utf-8")) if page.exists() else {}
+        html = parse_html(page.read_text(encoding="utf-8")) if page.exists() else None
+        articles = html or {k: plain_lines(a.text) for k, a in law.articles.items()}
         resolved = resolve_explicit(law, extractor, parent_law(law, by_name))
         if not law.repealed:
             resolved += resolve_relative_refs(law, articles, extractor)
-        results.append((law, structure_of(articles), resolved))
+        results.append(Result(law, html, structure_of(articles), resolved))
     return dataset, index, results
 
 
@@ -120,126 +137,237 @@ def issue_id(pcode: str, article: str, kind: str, ref_text: str) -> str:
     return hashlib.sha1(f"{pcode}|{article}|{kind}|{ref_text}".encode()).hexdigest()
 
 
-def issues_of(results, index: dict[str, Law]) -> list[dict]:
+def target_pcode(ref: Resolved, law: Law, index: dict[str, Law]) -> str | None:
+    if ref.target is None:
+        return None
+    if ref.law is None:
+        return law.pcode
+    return index[ref.law].pcode if ref.law in index else None
+
+
+def evaluate(result: Result, index: dict[str, Law]):
+    """Each reference of a law with its status, issue id (None unless it is an issue) and target pcode."""
+    law = result.law
+    for ref in sorted(result.resolved, key=lambda r: r.src):
+        reason = status(ref, law, result.structure, index) or "ok"
+        problem = reason not in ("ok", "historical") and not law.repealed
+        id_ = (
+            issue_id(law.pcode, article_label(ref.src), ref.kind, ref.text)
+            if problem
+            else None
+        )
+        yield ref, reason, id_, target_pcode(ref, law, index)
+
+
+def grouped_refs(result: Result, index: dict[str, Law]) -> dict[ArticleKey, list[dict]]:
+    """Per article, one entry per reference occurrence; a range keeps both ends as targets."""
+    groups: dict[tuple, dict] = {}
+    for ref, reason, id_, pcode in evaluate(result, index):
+        entry = groups.setdefault(
+            (ref.src, ref.kind, ref.span),
+            {
+                "src": ref.src,
+                "span": ref.span,
+                "surface": ref.surface,
+                "kind": ref.kind,
+                "targets": [],
+                "statuses": [],
+                "issue": None,
+            },
+        )
+        if pcode:
+            key, para, item = ref.target
+            entry["targets"].append(
+                {"pcode": pcode, "key": article_key(key), "para": para, "item": item}
+            )
+        entry["statuses"].append(reason)
+        entry["issue"] = entry["issue"] or id_
+    refs: dict[ArticleKey, list[dict]] = defaultdict(list)
+    for entry in groups.values():
+        statuses = entry.pop("statuses")
+        problems = [s for s in statuses if s not in ("ok", "historical")]
+        entry["status"] = (
+            problems[0]
+            if problems
+            else "historical"
+            if "historical" in statuses
+            else "ok"
+        )
+        refs[entry.pop("src")].append(entry)
+    return refs
+
+
+def issues_of(results: list[Result], index: dict[str, Law]) -> list[dict]:
     issues = {}
-    for law, structure, resolved in results:
-        if law.repealed:
-            continue
-        for ref in sorted(resolved, key=lambda r: r.src):
-            reason = status(ref, law, structure, index)
-            if reason in (None, "historical"):
+    for result in results:
+        for ref, reason, id_, pcode in evaluate(result, index):
+            if id_ is None:
                 continue
-            article = article_label(ref.src)
-            id_ = issue_id(law.pcode, article, ref.kind, ref.text)
             issues.setdefault(
                 id_,
                 {
                     "id": id_,
-                    "pcode": law.pcode,
-                    "law": law.name,
-                    "article": article,
+                    "pcode": result.law.pcode,
+                    "law": result.law.name,
+                    "article": article_label(ref.src),
                     "kind": ref.kind,
                     "ref_text": ref.text,
                     "reason": reason,
+                    "target": f"{pcode}:{article_key(ref.target[0])}"
+                    if pcode
+                    else None,
                 },
             )
     return sorted(issues.values(), key=lambda i: (i["pcode"], i["id"]))
 
 
-def law_pages(results, index: dict[str, Law]) -> dict[str, dict]:
-    """Per law: cross-law references grouped by the other law, outgoing and incoming."""
-    pages: dict[str, dict] = {}
-
-    def page(law: Law) -> dict:
-        return pages.setdefault(
-            law.pcode,
-            {
-                "pcode": law.pcode,
-                "name": law.name,
-                "repealed": law.repealed,
-                "articles": len(law.articles),
-                "outgoing": {},
-                "incoming": {},
-            },
-        )
-
-    for law, _, resolved in results:
-        if law.repealed:
-            continue
-        page(law)
-        for ref in resolved:
-            target_law = index.get(ref.law) if ref.law else None
-            if target_law is None or target_law is law or ref.target is None:
-                continue
-            link = {
-                "article": article_label(ref.src),
-                "kind": ref.kind,
-                "ref_text": ref.text,
-                "target": article_label(ref.target[0]),
-            }
-            out = page(law)["outgoing"].setdefault(
-                target_law.pcode,
-                {"pcode": target_law.pcode, "name": target_law.name, "refs": []},
-            )
-            out["refs"].append(link)
-            inc = page(target_law)["incoming"].setdefault(
-                law.pcode, {"pcode": law.pcode, "name": law.name, "refs": []}
-            )
-            inc["refs"].append(link)
-    for p in pages.values():
-        p["outgoing"] = sorted(p["outgoing"].values(), key=lambda g: g["pcode"])
-        p["incoming"] = sorted(p["incoming"].values(), key=lambda g: g["pcode"])
-    return pages
-
-
-def write_json(path: Path, data) -> None:
+def write_json(path: Path, data, indent: int | None = 1) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
-        json.dumps(data, ensure_ascii=False, indent=1) + "\n",
+        json.dumps(data, ensure_ascii=False, indent=indent) + "\n",
         encoding="utf-8",
         newline="\n",
     )
 
 
+def read_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def stats_of(documents: list[dict], dataset: Dataset) -> dict:
+    by_kind = {kind: {"checked": 0, **{s: 0 for s in STATUSES}} for kind in KINDS}
+    for doc in documents:
+        if doc["repealed"]:
+            continue
+        for article in doc["body"]:
+            for ref in article.get("refs", []):
+                by_kind[ref["kind"]]["checked"] += 1
+                by_kind[ref["kind"]][ref["status"]] += 1
+    return {
+        "laws": len(dataset.laws),
+        "current": sum(not law.repealed for law in dataset.laws),
+        "missing_html": sorted(
+            d["pcode"] for d in documents if not d["repealed"] and not d["has_html"]
+        ),
+        "by_kind": by_kind,
+    }
+
+
 def cmd_check(args: argparse.Namespace) -> int:
+    laws_dir = Path(args.laws)
+    previous = {p.stem: read_json(p) for p in sorted(laws_dir.glob("*.json"))}
     dataset, index, results = analyze(args)
+    source_date = dataset.source_date.isoformat()
     snapshot = dataset.source_date.strftime("%Y-%m")
     out = Path(args.out) / snapshot
+
+    documents, lost = [], 0
+    for result in results:
+        doc, n = law_document(
+            result.law, source_date, result.html, grouped_refs(result, index)
+        )
+        documents.append(doc)
+        lost += n
+    current = {doc["pcode"]: doc for doc in documents}
+
+    previous_date = next(iter(previous.values()))["source_date"] if previous else None
+    changes_path = out / "changes.json"
+    if previous_date != source_date or not changes_path.exists():
+        changes = {"snapshot": snapshot, "previous_source_date": previous_date}
+        if previous:
+            changes["laws"] = changes_of(previous, current)
+        else:
+            changes.update(laws=[], baseline=True)
+        write_json(changes_path, changes)
+
+    if laws_dir.exists():
+        shutil.rmtree(laws_dir)
+    for pcode, doc in current.items():
+        write_json(laws_dir / f"{pcode}.json", doc)
+
     issues = issues_of(results, index)
     write_json(
         out / "issues.json",
         {
             "snapshot": snapshot,
-            "source_date": dataset.source_date.isoformat(),
+            "source_date": source_date,
+            "stats": stats_of(documents, dataset),
             "issues": issues,
         },
     )
-    laws_dir = out / "laws"
-    if laws_dir.exists():
-        shutil.rmtree(laws_dir)
-    for pcode, data in law_pages(results, index).items():
-        write_json(laws_dir / f"{pcode}.json", data)
     counts = Counter(i["reason"] for i in issues)
-    with_html = sum(
-        1 for law, structure, _ in results if structure and not law.repealed
-    )
+    with_html = sum(1 for r in results if r.html is not None and not r.law.repealed)
     print(
-        f"laws={sum(not law.repealed for law in dataset.laws)} with_html={with_html} {dict(sorted(counts.items()))} -> {out}"
+        f"laws={sum(not law.repealed for law in dataset.laws)} with_html={with_html} "
+        f"unplaced_refs={lost} {dict(sorted(counts.items()))} -> {out}"
     )
     return 1 if any(i["reason"] in FAILURES for i in issues) else 0
 
 
 def cmd_diff(args: argparse.Namespace) -> int:
-    def ids(folder: str) -> set[str]:
-        data = json.loads((Path(folder) / "issues.json").read_text(encoding="utf-8"))
-        return {i["id"] for i in data["issues"]}
+    old_dir, new_dir = Path(args.old), Path(args.new)
+    old = {i["id"]: i for i in read_json(old_dir / "issues.json")["issues"]}
+    new_data = read_json(new_dir / "issues.json")
+    new = {i["id"]: i for i in new_data["issues"]}
+    changes_path = new_dir / "changes.json"
+    changed_laws = read_json(changes_path)["laws"] if changes_path.exists() else []
 
-    old, new = ids(args.old), ids(args.new)
-    added, resolved = sorted(new - old), sorted(old - new)
+    added = [new[i] for i in sorted(new.keys() - old.keys())]
+    resolved = [old[i] for i in sorted(old.keys() - new.keys())]
+
+    no_html = set(new_data.get("stats", {}).get("missing_html", []))
+    skipped = [
+        i["id"] for i in resolved if i["kind"] == "relative" and i["pcode"] in no_html
+    ]
+    resolved = [i for i in resolved if i["id"] not in skipped]
+
+    def signature(issue: dict) -> tuple:
+        return issue["pcode"], issue["article"], issue["kind"], issue.get("target")
+
+    candidates = defaultdict(list)
+    for issue in added:
+        candidates[signature(issue)].append(issue)
+    moved = []
+    for issue in resolved:
+        if candidates[signature(issue)]:
+            moved.append(
+                {"old": issue["id"], "new": candidates[signature(issue)].pop(0)["id"]}
+            )
+    moved_ids = {m["old"] for m in moved} | {m["new"] for m in moved}
+    added = [i for i in added if i["id"] not in moved_ids]
+    resolved = [i for i in resolved if i["id"] not in moved_ids]
+
+    whole_laws = {law["pcode"] for law in changed_laws if law["change"] != "modified"}
+    labels = {
+        (law["pcode"], a["label"]) for law in changed_laws for a in law["articles"]
+    }
+    keys = {
+        f"{law['pcode']}:{a['key']}" for law in changed_laws for a in law["articles"]
+    }
+
+    def amended(issue: dict) -> bool:
+        target = issue.get("target")
+        return (
+            issue["pcode"] in whole_laws
+            or (issue["pcode"], issue["article"]) in labels
+            or (
+                target is not None
+                and (target in keys or target.split(":")[0] in whole_laws)
+            )
+        )
+
     result = {
-        "added": added,
-        "resolved": resolved,
-        "counts": {"added": len(added), "resolved": len(resolved)},
+        "added": [i["id"] for i in added],
+        "resolved": [i["id"] for i in resolved],
+        "moved": moved,
+        "skipped": skipped,
+        "by_amendment": sorted(i["id"] for i in added + resolved if amended(i)),
+        "counts": {
+            "added": len(added),
+            "resolved": len(resolved),
+            "moved": len(moved),
+            "skipped": len(skipped),
+        },
     }
     if args.out:
         write_json(Path(args.out), result)
@@ -259,6 +387,7 @@ def main(argv: list[str] | None = None) -> int:
     check = sub.add_parser("check")
     add_inputs(check)
     check.add_argument("--out", default="data/snapshots")
+    check.add_argument("--laws", default="data/laws")
     check.set_defaults(func=cmd_check)
     diff = sub.add_parser("diff")
     diff.add_argument("old")

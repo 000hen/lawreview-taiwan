@@ -69,6 +69,7 @@ class Law:
     pcode: str
     repealed: bool
     articles: dict[ArticleKey, Article] = field(default_factory=dict)
+    layout: list[str | ArticleKey] = field(default_factory=list)
     pending: set[ArticleKey] = field(default_factory=set)
     pending_text: set[ArticleKey] = field(default_factory=set)
 
@@ -152,10 +153,14 @@ def parse_law_element(el: ET.Element, source_date: date) -> Law:
         pcode=m.group(1) if m else "",
         repealed=(el.findtext("廢止註記") or "").strip() == "廢",
     )
-    for a in el.iter("條文"):
-        key = parse_article_no(a.findtext("條號") or "")
-        text = (a.findtext("條文內容") or "").strip()
-        law.articles[key] = Article(key, text, text == DELETED_TEXT)
+    for child in el.iter():
+        if child.tag == "編章節":
+            law.layout.append((child.text or "").strip())
+        elif child.tag == "條文":
+            key = parse_article_no(child.findtext("條號") or "")
+            text = (child.findtext("條文內容") or "").strip()
+            law.articles[key] = Article(key, text, text == DELETED_TEXT)
+            law.layout.append(key)
     effective = (el.findtext("生效日期") or "").strip()
     added, amended = pending_articles(
         effective, el.findtext("生效內容") or "", sorted(law.articles), source_date
@@ -215,7 +220,9 @@ class _ArticlePageParser(HTMLParser):
             self.show_number = "show-number" in classes
 
     def handle_endtag(self, tag):
-        if tag == "div" and self.line is not None:
+        if tag == "div" and self.in_col_no:
+            self.in_col_no = False
+        elif tag == "div" and self.line is not None:
             self.articles[self.current].append(
                 ("".join(self.line).strip(), self.show_number)
             )
@@ -241,6 +248,11 @@ def structure_lines(raw: list[tuple[str, bool]]) -> list[Line]:
             sub += 1
         lines.append(Line(text, para, item, sub))
     return lines
+
+
+def plain_lines(text: str) -> list[Line]:
+    """Article lines without HTML structure: every line is its own paragraph."""
+    return [Line(line.strip(), i, 0, 0) for i, line in enumerate(text.split("\n"), 1)]
 
 
 def parse_html(html: str) -> dict[ArticleKey, list[Line]]:

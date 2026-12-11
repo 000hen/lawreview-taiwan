@@ -40,6 +40,7 @@ class Ref:
     historical: bool
     fallback: str | None = None
     authority: bool = False
+    span: tuple[int, int] = (0, 0)
 
 
 class Extractor:
@@ -63,7 +64,7 @@ class Extractor:
         name = INTERNAL if re.fullmatch(INTERNAL_MARK, last.group(0)) else last.group(0)
         return name, bool(ATTACHED_RE.fullmatch(gap, last.end()))
 
-    def sentence_refs(self, sentence: str) -> list[Ref]:
+    def sentence_refs(self, sentence: str, offset: int = 0) -> list[Ref]:
         refs: list[Ref] = []
         scope: str | None = INTERNAL
         fallback: str | None = None
@@ -73,6 +74,7 @@ class Extractor:
             if refs and RANGE_GAP_RE.fullmatch(sentence, prev_end, m.start()):
                 refs[-1].end = key
                 refs[-1].text = sentence[prev_start : m.end()]
+                refs[-1].span = (offset + prev_start, offset + m.end())
                 prev_end = m.end()
                 continue
             gap = sentence[prev_end : m.start()]
@@ -90,14 +92,25 @@ class Extractor:
             authority = bool(AUTHORITY_RE.match(sentence))
             refs.append(
                 Ref(
-                    m.group(0), key, key, scope or None, historical, fallback, authority
+                    m.group(0),
+                    key,
+                    key,
+                    scope or None,
+                    historical,
+                    fallback,
+                    authority,
+                    (offset + m.start(), offset + m.end()),
                 )
             )
             prev_start, prev_end = m.start(), m.end()
         return refs
 
     def refs(self, text: str) -> list[Ref]:
-        return [ref for s in SENTENCE_RE.findall(text) for ref in self.sentence_refs(s)]
+        return [
+            ref
+            for s in SENTENCE_RE.finditer(text)
+            for ref in self.sentence_refs(s.group(0), s.start())
+        ]
 
 
 def known_law_names(laws: list[Law]) -> list[str]:
@@ -190,6 +203,18 @@ class Resolved:
     law: str | None
     target: Target | None
     historical: bool = False
+    span: tuple[int, int, int] | None = None
+    surface: str = ""
+
+
+def line_span(text: str, start: int, end: int) -> tuple[int, int, int]:
+    """(line index, start, end) of a span of `text`, counted in the stripped line."""
+    line_start = text.rfind("\n", 0, start) + 1
+    line_end = text.find("\n", start)
+    line = text[line_start : len(text) if line_end < 0 else line_end]
+    indent = len(line) - len(line.lstrip())
+    shift = line_start + indent
+    return text.count("\n", 0, start), start - shift, end - shift
 
 
 def resolve_explicit(
@@ -214,6 +239,11 @@ def resolve_explicit(
                 elif parent and all(t in parent.existing() for t in targets):
                     external = parent.name
             text = (external or "") + ref.text
+            start, end = ref.span
+            if ref.external and external == ref.external and article.text.endswith(external, 0, start):
+                start -= len(external)
+            span = line_span(article.text, start, end)
+            surface = article.text[start:end]
             kind = (
                 "internal"
                 if not external
@@ -222,7 +252,7 @@ def resolve_explicit(
                 else "external"
             )
             resolved += [
-                Resolved(src, kind, text, external, (t, 0, 0), ref.historical)
+                Resolved(src, kind, text, external, (t, 0, 0), ref.historical, span, surface)
                 for t in targets
             ]
     return resolved
@@ -238,7 +268,7 @@ def resolve_relative_refs(
     for key, lines in articles.items():
         if key not in existing:
             continue
-        for line in lines:
+        for index, line in enumerate(lines):
             for sentence in SENTENCE_RE.finditer(line.text):
                 for m in RELATIVE_TOKEN_RE.finditer(sentence.group(0)):
                     prefix = sentence.group(0)[: m.start()]
@@ -248,7 +278,11 @@ def resolve_relative_refs(
                             continue
                     target = resolve_relative(m.group(0), prefix, key, line, order)
                     text = f"{m.group(0)}->{target_label(target) if target else 'none'}"
-                    resolved.append(Resolved(key, "relative", text, None, target))
+                    start = sentence.start() + m.start()
+                    span = (index, start, start + len(m.group(0)))
+                    resolved.append(
+                        Resolved(key, "relative", text, None, target, False, span, m.group(0))
+                    )
     return resolved
 
 
