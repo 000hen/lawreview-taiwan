@@ -72,6 +72,9 @@ const laws = [...lawSummaries()].sort(
     padding: 0.1rem 0;
     break-inside: avoid;
   }
+  li[hidden] {
+    display: none;
+  }
   li.repealed a {
     color: var(--muted);
   }
