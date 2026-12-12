@@ -103,7 +103,7 @@ npm --prefix site ci && npm --prefix site run build
 
 ## CI 與部署
 
-- `.github/workflows/validate.yml`：每月 1 日與手動觸發。測試 → `fetch-html` → `check` → `diff` → 該月還沒有 changelog 時 `release` → 把 `data/snapshots/`、`data/laws/`、`changelog/` commit 回 main。需要 repo variable `LAW_ZIP_URL`。
+- `.github/workflows/validate.yml`：每月 1 日與手動觸發。測試 → `fetch-html` → `check` → `diff` → 該月還沒有 changelog 時 `release` → 把 `data/snapshots/`、`data/laws/`、`changelog/` 推到 `snapshot/<YYYY-MM>` 分支並開 PR 到 main（main 的 ruleset `protect-main` 要求經 PR 合併且需 1 個 approval，合併後網站才會更新）。需要 repo variable `LAW_ZIP_URL`，並在 Settings → Actions → General 開啟「Allow GitHub Actions to create and approve pull requests」。
 - 網站由 Cloudflare Workers Builds 在 push 到 main 時建置部署（包含 CI commit 的新快照、手動修改 `triage.json`），不需要在 GitHub 存 Cloudflare 憑證。設定在 `site/wrangler.jsonc`，Node 版本由 `site/.node-version` 指定。
 
 第一次設定（Cloudflare Dashboard → Workers & Pages → 建立 → 匯入存放庫）：

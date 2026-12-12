@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   validate:
@@ -59,15 +60,24 @@ jobs:
             data/html/errors.tsv
           if-no-files-found: warn
 
-      - name: Commit snapshot
+      # main requires a reviewed PR (ruleset protect-main), so the snapshot lands on its own branch.
+      - name: Open snapshot PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
+          month=$(basename "$(ls -d data/snapshots/????-?? | sort | tail -n 1)")
+          branch="snapshot/$month"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/snapshots data/laws changelog
           if git diff --cached --quiet; then
             echo "snapshot unchanged"
-          else
-            git commit -m "data: snapshot $(ls data/snapshots | sort | tail -n 1)"
-            git pull --rebase
-            git push
+            exit 0
+          fi
+          git switch -c "$branch"
+          git commit -m "data: snapshot $month"
+          git push --force origin "$branch"
+          if [ -z "$(gh pr list --head "$branch" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$branch" --title "data: snapshot $month" --body "Monthly snapshot from run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}."
           fi
