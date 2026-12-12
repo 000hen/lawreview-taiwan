@@ -73,6 +73,7 @@ class Law:
     layout: list[str | ArticleKey] = field(default_factory=list)
     pending: set[ArticleKey] = field(default_factory=set)
     pending_text: set[ArticleKey] = field(default_factory=set)
+    category: str = ""
 
     def existing(self) -> set[ArticleKey]:
         return {k for k, a in self.articles.items() if not a.deleted}
@@ -153,6 +154,7 @@ def parse_law_element(el: ET.Element, source_date: date) -> Law:
         name=(el.findtext("法規名稱") or "").strip(),
         pcode=m.group(1) if m else "",
         repealed=(el.findtext("廢止註記") or "").strip() == "廢",
+        category=(el.findtext("法規類別") or "").strip(),
     )
     for child in el.iter():
         if child.tag == "編章節":

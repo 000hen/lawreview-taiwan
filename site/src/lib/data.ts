@@ -68,6 +68,7 @@ export type LawDoc = {
   pcode: string;
   name: string;
   repealed: boolean;
+  category: string;
   source_date: string;
   has_html: boolean;
   body: ({ type: "heading"; text: string } | Article)[];
@@ -200,7 +201,7 @@ export function reportUrl(issue: Issue) {
 export type Citation = { pcode: string; name: string; key: string; label: string; text: string; status: RefStatus };
 
 let citations: Map<string, Map<string, Citation[]>> | null = null;
-let summaries: { pcode: string; name: string; repealed: boolean }[] | null = null;
+let summaries: { pcode: string; name: string; repealed: boolean; category: string }[] | null = null;
 let articleKeys: Map<string, Set<string>> | null = null;
 
 function loadAll() {
@@ -209,7 +210,7 @@ function loadAll() {
   articleKeys = new Map();
   for (const pcode of lawCodes) {
     const doc = lawDoc(pcode);
-    summaries.push({ pcode, name: doc.name, repealed: doc.repealed });
+    summaries.push({ pcode, name: doc.name, repealed: doc.repealed, category: doc.category });
     articleKeys.set(pcode, new Set(doc.body.flatMap((e) => (e.type === "article" ? [e.key] : []))));
     for (const entry of doc.body) {
       if (entry.type !== "article") continue;

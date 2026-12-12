@@ -2,10 +2,27 @@
 import Layout from "../layouts/Layout.astro";
 import { latest, lawSummaries } from "../lib/data";
 
+const BRANCHES = ["憲法", "總統", "行政", "立法", "司法", "考試", "監察", "國民大會", "廢止法規"];
+const branchRank = (name: string) => {
+  const i = BRANCHES.findIndex((b) => name.startsWith(b));
+  return i < 0 ? BRANCHES.length : i;
+};
+
 const counts = Map.groupBy(latest.issues, (i) => i.pcode);
 const laws = [...lawSummaries()].sort(
   (a, b) => Number(a.repealed) - Number(b.repealed) || a.name.localeCompare(b.name, "zh-Hant-TW"),
 );
+const order = new Map(laws.map((law, i) => [law.pcode, i]));
+
+const branches = [
+  ...Map.groupBy(laws, (law) => law.category.split("＞")[0] || "其他"),
+].sort(([a], [b]) => branchRank(a) - branchRank(b));
+const groups = branches.map(([branch, members]) => ({
+  branch,
+  agencies: [...Map.groupBy(members, (law) => law.category.split("＞")[1] ?? "")].sort(
+    ([a, x], [b, y]) => Number(b === "院本部") - Number(a === "院本部") || y.length - x.length,
+  ),
+}));
 ---
 
 <Layout title="法規">
@@ -13,32 +30,61 @@ const laws = [...lawSummaries()].sort(
     <label>名稱 <input name="q" type="search" autofocus /></label>
     <output id="count">{laws.length} 部</output>
   </form>
-  <ul id="laws">
+  <ul id="flat" hidden></ul>
+  <div id="groups">
+    <nav>
+      {groups.map(({ branch }, i) => <a href={`#b-${i}`}>{branch}</a>)}
+    </nav>
     {
-      laws.map((law) => (
-        <li data-name={law.name} class:list={{ repealed: law.repealed }}>
-          <a href={`/law/${law.pcode}/`}>{law.name}</a>
-          {law.repealed && <span class="muted">已廢止</span>}
-          {counts.has(law.pcode) && <span class="issues" title="問題數">{counts.get(law.pcode)!.length}</span>}
-        </li>
+      groups.map(({ branch, agencies }, i) => (
+        <section id={`b-${i}`}>
+          <h2>{branch}</h2>
+          {agencies.map(([agency, members]) => (
+            <>
+              {agency && <h3>{agency}</h3>}
+              <ul>
+                {members.map((law) => (
+                  <li data-name={law.name} data-order={order.get(law.pcode)} class:list={{ repealed: law.repealed }}>
+                    <a href={`/law/${law.pcode}/`}>{law.name}</a>
+                    {law.repealed && <span class="muted repealed-tag">已廢止</span>}
+                    {counts.has(law.pcode) && (
+                      <span class="issues" title="問題數">
+                        {counts.get(law.pcode)!.length}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </>
+          ))}
+        </section>
       ))
     }
-  </ul>
+  </div>
 </Layout>
 
 <script>
   const form = document.getElementById("search") as HTMLFormElement;
   const count = document.getElementById("count")!;
-  const items = [...document.querySelectorAll<HTMLLIElement>("#laws li")];
+  const groups = document.getElementById("groups")!;
+  const flat = document.getElementById("flat") as HTMLUListElement;
+  const items = [...groups.querySelectorAll<HTMLLIElement>("li")];
+  const homes = new Map(items.map((item) => [item, item.parentElement!]));
+  const byName = [...items].sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
 
   function apply() {
     const q = String(new FormData(form).get("q") ?? "").trim();
-    let shown = 0;
-    for (const item of items) {
-      item.hidden = !item.dataset.name!.includes(q);
-      shown += Number(!item.hidden);
+    const filtering = q !== "";
+    groups.hidden = filtering;
+    flat.hidden = !filtering;
+    if (filtering) {
+      const matches = byName.filter((item) => item.dataset.name!.includes(q));
+      flat.replaceChildren(...matches);
+      count.textContent = `${matches.length} 部`;
+    } else {
+      for (const item of items) homes.get(item)!.append(item);
+      count.textContent = `${items.length} 部`;
     }
-    count.textContent = `${shown} 部`;
   }
 
   form.addEventListener("input", apply);
@@ -61,8 +107,23 @@ const laws = [...lawSummaries()].sort(
     margin-left: auto;
     color: var(--muted);
   }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 1rem;
+  }
+  h2 {
+    margin: 2rem 0 0.5rem;
+  }
+  h3 {
+    margin: 1rem 0 0.25rem;
+    font-size: 1rem;
+    color: var(--muted);
+  }
   ul {
     columns: 18rem;
+    margin: 0;
     padding: 0;
     list-style: none;
   }
@@ -72,11 +133,11 @@ const laws = [...lawSummaries()].sort(
     padding: 0.1rem 0;
     break-inside: avoid;
   }
-  li[hidden] {
-    display: none;
-  }
   li.repealed a {
     color: var(--muted);
+  }
+  #groups .repealed-tag {
+    display: none;
   }
   .issues {
     color: var(--missing);
