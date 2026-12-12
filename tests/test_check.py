@@ -220,8 +220,8 @@ class CliTest(unittest.TestCase):
         self.check()
         doc = self.read(self.laws / "Z0000001.json")
         self.assertEqual(
-            {k: doc[k] for k in ("pcode", "name", "repealed", "source_date", "has_html")},
-            {"pcode": "Z0000001", "name": "測試法", "repealed": False, "source_date": "2026-11-27", "has_html": False},
+            {k: doc[k] for k in ("pcode", "name", "repealed", "category", "source_date", "has_html")},
+            {"pcode": "Z0000001", "name": "測試法", "repealed": False, "category": "行政＞法務部", "source_date": "2026-11-27", "has_html": False},
         )
         self.assertEqual(
             [e["text"] if e["type"] == "heading" else e["key"] for e in doc["body"]],

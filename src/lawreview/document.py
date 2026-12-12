@@ -124,6 +124,7 @@ def law_document(
         "pcode": law.pcode,
         "name": law.name,
         "repealed": law.repealed,
+        "category": law.category,
         "source_date": source_date,
         "has_html": html is not None,
         "body": body,
