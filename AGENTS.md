@@ -8,7 +8,7 @@
 |---|---|
 | 了解目前規則能做到哪裡、做不到什麼 | [LIMITATIONS.md](LIMITATIONS.md) |
 | 了解規則為什麼長這樣（每一輪抽查的結果） | [changelog/](changelog/) 各月份，最早是 `2026-11.md` |
-| 改引用抽取規則 | `src/lawreview/rules/`（一個規則一個檔案，各是一個 `Rule` 子類別，實作 `apply(scan, step) -> bool`；`__init__.py` 的 `RULES` 決定順序，新規則加在適當位置；共用的 `Scan`、`Step`、`Ref` 在 `scan.py`）、`lex.py`（一次切出法名、本法／同法、簡稱與第X條 token）、`extract.py`（逐句走過 token 並套用 `RULES`）、`src/lawreview/resolve.py`（對應目標與判定狀態）；真實條文案例在 `tests/test_regression.py`，其餘在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
+| 改引用抽取規則 | `src/lawreview/rules/`（一個規則一個檔案，各是一個 `Rule` 子類別，實作 `apply(scan, step) -> bool`；`__init__.py` 的 `RULES` 決定順序，新規則加在適當位置；共用的 `Scan`、`Step`、`Ref` 在 `scan.py`）、`lex.py`（一次切出法名、本法／同法、簡稱與第X條 token）、`extract.py`（逐句走過 token 並套用 `RULES`）、`src/lawreview/relative/`（前條、前二項、同款等相對引用，一種寫法一個檔案，各是一個 `RelativeRule` 子類別；`__init__.py` 的 `RELATIVE_RULES` 決定比對順序）、`src/lawreview/resolve.py`（對應目標與判定狀態）；真實條文案例在 `tests/test_regression.py`，其餘在 `tests/test_check.py` 的 `ExtractTest`、`RelativeTest` |
 | 改 XML／HTML 解析、項款目結構 | `src/lawreview/parse.py` |
 | 改每部法規的 JSON 內容或 `changes.json` | `src/lawreview/document.py` |
 | 改指令、`issues.json`、`diff`、`release` | `src/lawreview/cli.py` |
@@ -18,7 +18,7 @@
 ## 目錄
 
 ```
-src/lawreview/   cli.py（指令與輸出）、lex.py（切 token）、rules/（引用規則，一個規則一個檔案）、extract.py（引用抽取）、resolve.py（目標與判定）、parse.py（XML/HTML）、document.py（法規 JSON）
+src/lawreview/   cli.py（指令與輸出）、lex.py（切 token）、rules/（引用規則，一個規則一個檔案）、relative/（相對引用，一種寫法一個檔案）、extract.py（引用抽取）、resolve.py（目標與判定）、parse.py（XML/HTML）、document.py（法規 JSON）
 tests/           test_check.py、test_regression.py（抽查過的真實條文），fixtures/ 是小型 XML/HTML
 data/laws/       每部法規一個 JSON（CI 產生，不要手改）
 data/snapshots/  <YYYY-MM>/issues.json、changes.json、diff.json（CI 產生，不要手改）

@@ -1,7 +1,7 @@
 """Excerpts of real article text (2026-11 dataset) with hand-checked extraction results.
 
 Each case was a false positive or a tricky pattern found while reviewing issues; add a case
-here before changing a rule in rules/ or resolve.py.
+here before changing a rule in rules/ or relative/.
 """
 
 import sys
@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.extract import Extractor  # noqa: E402
 from lawreview.parse import Line  # noqa: E402
-from lawreview.resolve import resolve_relative  # noqa: E402
+from lawreview.relative import resolve_relative  # noqa: E402
 
 KNOWN_NAMES = [
     "刑法", "中華民國刑法", "陸海空軍刑法", "民法", "公職人員選舉罷免法", "刑事訴訟法",

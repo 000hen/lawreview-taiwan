@@ -26,4 +26,4 @@ delta: 懸空 103 → 107、unparsed 92 → 94
 
 #### 程式結構
 
-`extract.py` 拆開：`lex.py` 切 token；`rules/` 一個規則一個檔案，每個規則是 `Rule` 子類別（`apply(scan, step) -> bool`），順序由 `rules/__init__.py` 的 `RULES` 決定，共用的 `Ref`、`Scan`、`Step` 在 `rules/scan.py`；`extract.py` 只留 `Extractor`。
+`extract.py` 拆開：`lex.py` 切 token；`rules/` 一個規則一個檔案，每個規則是 `Rule` 子類別（`apply(scan, step) -> bool`），順序由 `rules/__init__.py` 的 `RULES` 決定，共用的 `Ref`、`Scan`、`Step` 在 `rules/scan.py`；相對引用移出 `resolve.py`，放在 `relative/`，一種寫法（前N條項款、前條／次條、前項、同項、前款、同款）一個檔案，各是 `RelativeRule` 子類別，順序由 `relative/__init__.py` 的 `RELATIVE_RULES` 決定；`extract.py` 只留 `Extractor`，`resolve.py` 只負責對應目標與判定狀態。
