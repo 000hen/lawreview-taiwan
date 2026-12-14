@@ -8,7 +8,7 @@ from ..parse import ArticleKey, Line, to_int
 
 Target = tuple[ArticleKey, int, int]
 
-COUNT = "[二三四五六七八九十][一二三四五六七八九十]*"
+COUNT = "[兩二三四五六七八九十][一二三四五六七八九十]*"
 ITEM_TAIL = rf"第({NUM})款(?:至第({NUM})款)?"
 
 LAST_PARA_RE = re.compile(rf"(?:第({NUM})條(?:之({NUM}))?)?(?:第({NUM})|(前))項")
