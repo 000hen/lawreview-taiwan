@@ -71,14 +71,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "K0090057",
        "key": "2-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -183,14 +183,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "K0090057",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -523,6 +523,24 @@
        "pcode": "K0090057",
        "key": "14-0",
        "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0090057",
+       "key": "16-0",
+       "para": 1,
        "item": 0
       }
      ],

@@ -335,6 +335,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380098",
+       "key": "9-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -378,13 +396,13 @@
      "item": 0,
      "subitem": 0,
      "start": 61,
-     "end": 63,
+     "end": 66,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380098",
        "key": "9-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -785,13 +803,13 @@
      "item": 0,
      "subitem": 0,
      "start": 92,
-     "end": 94,
+     "end": 97,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380098",
        "key": "13-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],

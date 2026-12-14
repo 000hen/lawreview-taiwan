@@ -300,6 +300,24 @@
    ],
    "refs": [
     {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0030003",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 2,
      "item": 0,
      "subitem": 0,
@@ -451,6 +469,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0030003",
+       "key": "13-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -628,13 +664,13 @@
      "item": 0,
      "subitem": 0,
      "start": 18,
-     "end": 20,
+     "end": 23,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0030003",
        "key": "17-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -646,14 +682,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0030003",
        "key": "18-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -705,14 +741,14 @@
      "item": 0,
      "subitem": 0,
      "start": 14,
-     "end": 16,
+     "end": 22,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0030003",
        "key": "18-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 3
       }
      ],
      "issue": null,
@@ -724,6 +760,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0030003",
+       "key": "19-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {

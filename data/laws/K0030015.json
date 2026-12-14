@@ -365,7 +365,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0030015",
+       "key": "16-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

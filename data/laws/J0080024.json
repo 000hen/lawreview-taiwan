@@ -674,14 +674,14 @@
      "item": 0,
      "subitem": 0,
      "start": 12,
-     "end": 14,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0080024",
        "key": "17-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

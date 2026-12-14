@@ -103,14 +103,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "2-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -328,14 +328,14 @@
      "item": 0,
      "subitem": 0,
      "start": 50,
-     "end": 52,
+     "end": 55,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -390,6 +390,24 @@
        "pcode": "J0020019",
        "key": "7-0",
        "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 9,
+     "end": 12,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0020019",
+       "key": "5-0",
+       "para": 0,
        "item": 0
       }
      ],
@@ -985,7 +1003,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0020019",
+       "key": "19-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",
@@ -1615,14 +1652,14 @@
      "item": 0,
      "subitem": 0,
      "start": 71,
-     "end": 73,
+     "end": 76,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "35-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1703,14 +1740,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "36-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1856,6 +1893,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0020019",
+       "key": "38-2",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1902,13 +1957,13 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "38-2",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1939,6 +1994,42 @@
      "subitem": 0,
      "start": 23,
      "end": 25,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0020019",
+       "key": "38-3",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0020019",
+       "key": "38-3",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -2947,14 +3038,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "47-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -2965,14 +3056,14 @@
      "item": 0,
      "subitem": 0,
      "start": 74,
-     "end": 76,
+     "end": 79,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0020019",
        "key": "47-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

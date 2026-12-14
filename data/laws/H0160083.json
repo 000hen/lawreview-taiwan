@@ -132,14 +132,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160083",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -208,14 +208,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160083",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -335,14 +335,14 @@
      "item": 0,
      "subitem": 0,
      "start": 52,
-     "end": 54,
+     "end": 60,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160083",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -445,14 +445,14 @@
      "item": 0,
      "subitem": 0,
      "start": 33,
-     "end": 35,
+     "end": 42,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160083",
        "key": "10-0",
        "para": 0,
-       "item": 0
+       "item": 7
       }
      ],
      "issue": null,
@@ -833,13 +833,13 @@
      "item": 0,
      "subitem": 0,
      "start": 12,
-     "end": 14,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160083",
        "key": "17-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

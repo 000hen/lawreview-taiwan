@@ -715,6 +715,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0140012",
+       "key": "18-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1023,6 +1041,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0140012",
+       "key": "26-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1212,13 +1248,13 @@
      "item": 1,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 16,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0140012",
        "key": "31-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1465,13 +1501,13 @@
      "item": 0,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0140012",
        "key": "40-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2309,14 +2345,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0140012",
        "key": "52-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -2609,14 +2645,14 @@
      "item": 0,
      "subitem": 0,
      "start": 55,
-     "end": 57,
+     "end": 60,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0140012",
        "key": "53-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,

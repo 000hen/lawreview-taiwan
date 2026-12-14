@@ -126,14 +126,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0010071",
        "key": "3-1",
        "para": 1,
-       "item": 0
+       "item": 7
       }
      ],
      "issue": null,

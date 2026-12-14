@@ -239,13 +239,13 @@
      "item": 0,
      "subitem": 0,
      "start": 12,
-     "end": 14,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0030047",
        "key": "5-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -320,6 +320,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0030047",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -444,13 +462,13 @@
      "item": 0,
      "subitem": 0,
      "start": 31,
-     "end": 33,
+     "end": 36,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0030047",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1116,13 +1134,13 @@
      "item": 2,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0030047",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1134,13 +1152,13 @@
      "item": 3,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0030047",
        "key": "8-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1153,6 +1171,24 @@
      "subitem": 0,
      "start": 3,
      "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0030047",
+       "key": "9-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -1179,7 +1215,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0030047",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

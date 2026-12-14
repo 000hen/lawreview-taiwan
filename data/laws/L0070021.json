@@ -77,14 +77,14 @@
      "item": 0,
      "subitem": 0,
      "start": 19,
-     "end": 21,
+     "end": 24,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0070021",
        "key": "3-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -278,6 +278,24 @@
    ],
    "refs": [
     {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0070021",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 5,
      "item": 0,
      "subitem": 0,
@@ -453,6 +471,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0070021",
+       "key": "11-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -589,6 +625,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0070021",
+       "key": "13-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -703,7 +757,25 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 16,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0070021",
+       "key": "15-0",
+       "para": 1,
+       "item": 3
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
@@ -1000,13 +1072,13 @@
      "item": 0,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0070021",
        "key": "19-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1528,14 +1600,14 @@
      "item": 0,
      "subitem": 0,
      "start": 6,
-     "end": 8,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0070021",
        "key": "29-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

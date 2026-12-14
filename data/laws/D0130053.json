@@ -175,14 +175,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0130053",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -492,6 +492,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0130053",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -513,13 +531,13 @@
      "item": 0,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0130053",
        "key": "10-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -605,6 +623,24 @@
        "pcode": "D0130053",
        "key": "12-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0130053",
+       "key": "12-0",
+       "para": 1,
        "item": 0
       }
      ],
@@ -760,14 +796,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0130053",
        "key": "15-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -914,14 +950,14 @@
      "item": 0,
      "subitem": 0,
      "start": 2,
-     "end": 4,
+     "end": 7,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0130053",
        "key": "17-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -932,14 +968,14 @@
      "item": 0,
      "subitem": 0,
      "start": 26,
-     "end": 28,
+     "end": 31,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0130053",
        "key": "17-0",
-       "para": 2,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,

@@ -257,14 +257,14 @@
      "item": 0,
      "subitem": 0,
      "start": 2,
-     "end": 4,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0000034",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,

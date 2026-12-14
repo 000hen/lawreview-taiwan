@@ -301,14 +301,14 @@
      "item": 0,
      "subitem": 0,
      "start": 31,
-     "end": 33,
+     "end": 36,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0050004",
        "key": "10-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -392,14 +392,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0050004",
        "key": "12-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

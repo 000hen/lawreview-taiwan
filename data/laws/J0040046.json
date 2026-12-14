@@ -110,14 +110,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0040046",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -169,14 +169,14 @@
      "item": 0,
      "subitem": 0,
      "start": 40,
-     "end": 42,
+     "end": 49,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0040046",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 9
       }
      ],
      "issue": null,
@@ -284,6 +284,24 @@
        "pcode": "J0040046",
        "key": "6-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0040046",
+       "key": "6-0",
+       "para": 1,
        "item": 0
       }
      ],
@@ -512,6 +530,42 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0040046",
+       "key": "9-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 8,
+     "item": 0,
+     "subitem": 0,
+     "start": 19,
+     "end": 22,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0040046",
+       "key": "9-0",
+       "para": 6,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -625,13 +679,13 @@
      "item": 0,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0040046",
        "key": "9-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -643,13 +697,13 @@
      "item": 0,
      "subitem": 0,
      "start": 59,
-     "end": 61,
+     "end": 64,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0040046",
        "key": "9-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

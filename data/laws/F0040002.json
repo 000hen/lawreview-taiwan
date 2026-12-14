@@ -157,6 +157,24 @@
    ],
    "refs": [
     {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040002",
+       "key": "5-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 2,
      "item": 0,
      "subitem": 0,
@@ -1433,6 +1451,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 22,
+     "end": 25,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040002",
+       "key": "42-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1633,14 +1669,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040002",
        "key": "45-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1737,14 +1773,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040002",
        "key": "46-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1914,18 +1950,36 @@
    ],
    "refs": [
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 7,
      "subitem": 0,
-     "start": 7,
-     "end": 9,
+     "start": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040002",
        "key": "48-0",
        "para": 1,
-       "item": 0
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 12,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040002",
+       "key": "48-0",
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,
@@ -1961,6 +2015,24 @@
        "pcode": "F0040002",
        "key": "48-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040002",
+       "key": "48-0",
+       "para": 1,
        "item": 0
       }
      ],

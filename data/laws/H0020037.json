@@ -191,14 +191,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0020037",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -1029,7 +1029,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0020037",
+       "key": "30-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "heading",
@@ -1157,13 +1176,13 @@
      "item": 0,
      "subitem": 0,
      "start": 30,
-     "end": 32,
+     "end": 35,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0020037",
        "key": "32-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1348,14 +1367,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0020037",
        "key": "39-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

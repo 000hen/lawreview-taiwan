@@ -126,14 +126,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340110",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -144,14 +144,14 @@
      "item": 0,
      "subitem": 0,
      "start": 34,
-     "end": 36,
+     "end": 39,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340110",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -424,13 +424,13 @@
      "item": 0,
      "subitem": 0,
      "start": 9,
-     "end": 11,
+     "end": 14,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340110",
        "key": "13-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

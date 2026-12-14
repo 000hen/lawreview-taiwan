@@ -79,14 +79,14 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0000028",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -143,14 +143,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0000028",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -161,14 +161,14 @@
      "item": 0,
      "subitem": 0,
      "start": 29,
-     "end": 31,
+     "end": 34,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0000028",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,

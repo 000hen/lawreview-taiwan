@@ -16,6 +16,14 @@
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
  },
+ "09e2d90a3f71808b0b0402d9bd4821a30861ad6b": {
+  "status": "confirmed",
+  "note": "第一項第四款寫「前三項」，應為前三款"
+ },
+ "0ca9234c2effaa29d744c7af44634c3c88273a70": {
+  "status": "confirmed",
+  "note": "增訂第4條之1後，「前條」字面上指沒有款的第4條之1；原意為第4條"
+ },
  "10e034cd503ed706577ab77e17926ed2998092e7": {
   "status": "confirmed"
  },
@@ -35,6 +43,10 @@
  "23e56b2bf1e0147f1ce583e11fed5fa16cf73d31": {
   "status": "false_positive",
   "note": "一次性法規，引用的是制定當時的條文版本"
+ },
+ "280545ad30b1f6f5d26910b17ee44de3e0598296": {
+  "status": "confirmed",
+  "note": "第二項寫「前二項」，但前面只有第一項（師、生兩種特種考試寫在同一項）"
  },
  "2b7f6e6d7687b0371ed463cc38583b11d8426ea2": {
   "status": "confirmed"
@@ -301,6 +313,10 @@
  "d1f69905e41e50e6c16de7ddbc1f095be2b45afd": {
   "status": "false_positive",
   "note": "範圍端點已刪除，範圍內其餘條文仍在"
+ },
+ "d341a1817e803c5b796833ef172eb1741766ef8e": {
+  "status": "confirmed",
+  "note": "增訂第1052條之1後，「前條」字面上指沒有款的第1052條之1；原意為第1052條"
  },
  "d3d924649cd9cbc9704abd28301025bfebdea02c": {
   "status": "false_positive"

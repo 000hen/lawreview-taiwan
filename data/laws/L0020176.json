@@ -462,13 +462,13 @@
      "item": 2,
      "subitem": 0,
      "start": 3,
-     "end": 5,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020176",
        "key": "12-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -480,13 +480,13 @@
      "item": 3,
      "subitem": 0,
      "start": 41,
-     "end": 43,
+     "end": 46,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020176",
        "key": "12-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],

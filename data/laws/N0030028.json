@@ -213,14 +213,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030028",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 4
       }
      ],
      "issue": null,
@@ -231,14 +231,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030028",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,

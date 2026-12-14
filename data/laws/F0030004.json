@@ -391,13 +391,31 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0030004",
        "key": "9-1",
        "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 53,
+     "end": 56,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0030004",
+       "key": "9-1",
+       "para": 2,
        "item": 0
       }
      ],

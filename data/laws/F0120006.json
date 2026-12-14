@@ -1198,14 +1198,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0120006",
        "key": "46-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,

@@ -184,13 +184,13 @@
      "item": 0,
      "subitem": 0,
      "start": 43,
-     "end": 45,
+     "end": 48,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0090035",
        "key": "3-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -202,14 +202,14 @@
      "item": 1,
      "subitem": 0,
      "start": 3,
-     "end": 5,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0090035",
        "key": "3-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 1
       }
      ],
      "issue": null,
@@ -220,14 +220,14 @@
      "item": 2,
      "subitem": 0,
      "start": 3,
-     "end": 5,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0090035",
        "key": "3-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 2
       }
      ],
      "issue": null,
@@ -274,13 +274,31 @@
      "item": 0,
      "subitem": 0,
      "start": 48,
-     "end": 50,
+     "end": 53,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0090035",
        "key": "3-0",
-       "para": 0,
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0090035",
+       "key": "3-1",
+       "para": 1,
        "item": 0
       }
      ],
@@ -771,6 +789,42 @@
    ],
    "refs": [
     {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0090035",
+       "key": "16-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 15,
+     "end": 18,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "M0090035",
+       "key": "16-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 2,
      "item": 0,
      "subitem": 0,
@@ -830,13 +884,13 @@
      "item": 0,
      "subitem": 0,
      "start": 28,
-     "end": 30,
+     "end": 33,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0090035",
        "key": "16-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],

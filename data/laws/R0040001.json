@@ -577,14 +577,14 @@
      "item": 0,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "R0040001",
        "key": "19-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

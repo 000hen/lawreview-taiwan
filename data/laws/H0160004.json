@@ -414,14 +414,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160004",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -484,14 +484,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160004",
        "key": "9-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -1046,14 +1046,14 @@
      "item": 0,
      "subitem": 0,
      "start": 15,
-     "end": 17,
+     "end": 23,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160004",
        "key": "19-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 2
       }
      ],
      "issue": null,
@@ -1064,14 +1064,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160004",
        "key": "19-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 2
       }
      ],
      "issue": null,
@@ -1136,14 +1136,14 @@
      "item": 0,
      "subitem": 0,
      "start": 34,
-     "end": 36,
+     "end": 42,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160004",
        "key": "19-0",
-       "para": 0,
-       "item": 0
+       "para": 2,
+       "item": 4
       }
      ],
      "issue": null,
@@ -1168,6 +1168,24 @@
      "status": "ok"
     },
     {
+     "para": 7,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "20-0",
+       "para": 5,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 8,
      "item": 0,
      "subitem": 0,
@@ -1179,6 +1197,42 @@
        "pcode": "H0160004",
        "key": "20-0",
        "para": 7,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 8,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 24,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "20-0",
+       "para": 5,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 10,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "20-0",
+       "para": 1,
        "item": 0
       }
      ],

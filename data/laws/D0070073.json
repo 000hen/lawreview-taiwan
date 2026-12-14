@@ -765,14 +765,14 @@
      "item": 0,
      "subitem": 0,
      "start": 2,
-     "end": 4,
+     "end": 7,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070073",
        "key": "27-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,

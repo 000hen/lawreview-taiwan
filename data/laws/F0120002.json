@@ -250,14 +250,14 @@
      "item": 0,
      "subitem": 0,
      "start": 22,
-     "end": 24,
+     "end": 31,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0120002",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -319,14 +319,14 @@
      "item": 0,
      "subitem": 0,
      "start": 25,
-     "end": 27,
+     "end": 33,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0120002",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,
@@ -642,14 +642,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0120002",
        "key": "13-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -776,6 +776,24 @@
      "subitem": 0,
      "start": 1,
      "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0120002",
+       "key": "17-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
      "kind": "relative",
      "targets": [
       {

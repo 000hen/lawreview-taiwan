@@ -218,14 +218,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 8
       }
      ],
      "issue": null,
@@ -477,14 +477,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 9
       }
      ],
      "issue": null,
@@ -1039,14 +1039,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "18-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1103,14 +1103,14 @@
      "item": 1,
      "subitem": 0,
      "start": 3,
-     "end": 5,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "18-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -2431,6 +2431,42 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 43,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380112",
+       "key": "31-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380112",
+       "key": "31-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2874,14 +2910,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "36-0",
        "para": 2,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -2966,13 +3002,13 @@
      "item": 0,
      "subitem": 0,
      "start": 18,
-     "end": 20,
+     "end": 23,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "36-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -3002,14 +3038,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "37-0",
        "para": 5,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -3038,13 +3074,13 @@
      "item": 0,
      "subitem": 0,
      "start": 21,
-     "end": 23,
+     "end": 26,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "36-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -3140,6 +3176,24 @@
        "key": "250-0",
        "para": 0,
        "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 5,
+     "subitem": 0,
+     "start": 14,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380112",
+       "key": "39-0",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -3550,14 +3604,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "45-0",
        "para": 2,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -4067,14 +4121,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "54-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -4140,13 +4194,13 @@
      "item": 0,
      "subitem": 0,
      "start": 152,
-     "end": 154,
+     "end": 157,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380112",
        "key": "54-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -4299,6 +4353,24 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380112",
+       "key": "57-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
      "end": 3,
      "kind": "relative",
      "targets": [
@@ -4520,6 +4592,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380112",
+       "key": "57-3",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
      "kind": "relative",
      "targets": [
       {

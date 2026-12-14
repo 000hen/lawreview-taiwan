@@ -340,6 +340,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 33,
+     "end": 36,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0070209",
+       "key": "7-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -750,14 +768,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "15-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 7
       }
      ],
      "issue": null,
@@ -768,14 +786,14 @@
      "item": 0,
      "subitem": 0,
      "start": 27,
-     "end": 29,
+     "end": 35,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "15-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 7
       }
      ],
      "issue": null,
@@ -786,14 +804,14 @@
      "item": 0,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 22,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "16-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -1356,14 +1374,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "27-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1541,13 +1559,13 @@
      "item": 0,
      "subitem": 0,
      "start": 66,
-     "end": 68,
+     "end": 71,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "29-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -2142,14 +2160,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070209",
        "key": "39-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

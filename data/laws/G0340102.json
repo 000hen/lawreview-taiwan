@@ -189,7 +189,43 @@
      "item": 0,
      "subitem": 0,
      "start": 12,
-     "end": 14,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340102",
+       "key": "5-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340102",
+       "key": "5-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 90,
+     "end": 93,
      "kind": "relative",
      "targets": [
       {
@@ -270,14 +306,14 @@
      "item": 0,
      "subitem": 0,
      "start": 35,
-     "end": 37,
+     "end": 43,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340102",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -288,13 +324,13 @@
      "item": 0,
      "subitem": 0,
      "start": 59,
-     "end": 61,
+     "end": 64,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340102",
        "key": "5-0",
-       "para": 0,
+       "para": 6,
        "item": 0
       }
      ],
@@ -324,13 +360,13 @@
      "item": 0,
      "subitem": 0,
      "start": 35,
-     "end": 37,
+     "end": 40,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340102",
        "key": "5-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -342,13 +378,13 @@
      "item": 0,
      "subitem": 0,
      "start": 52,
-     "end": 54,
+     "end": 57,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340102",
        "key": "5-0",
-       "para": 0,
+       "para": 6,
        "item": 0
       }
      ],
@@ -743,6 +779,24 @@
        "pcode": "G0340102",
        "key": "15-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 18,
+     "end": 21,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340102",
+       "key": "15-0",
+       "para": 4,
        "item": 0
       }
      ],

@@ -231,14 +231,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020049",
        "key": "9-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -284,14 +284,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020049",
        "key": "9-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -320,13 +320,31 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020049",
        "key": "9-0",
-       "para": 0,
+       "para": 1,
+       "item": 3
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "S0020049",
+       "key": "10-0",
+       "para": 1,
        "item": 0
       }
      ],
@@ -682,14 +700,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020049",
        "key": "20-1",
        "para": 1,
-       "item": 0
+       "item": 7
       }
      ],
      "issue": null,
@@ -789,14 +807,14 @@
      "item": 0,
      "subitem": 0,
      "start": 16,
-     "end": 18,
+     "end": 25,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020049",
        "key": "23-0",
        "para": 1,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,

@@ -129,14 +129,14 @@
      "item": 0,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0000032",
        "key": "2-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

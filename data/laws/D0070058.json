@@ -233,14 +233,14 @@
      "item": 0,
      "subitem": 0,
      "start": 17,
-     "end": 19,
+     "end": 26,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070058",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -915,14 +915,14 @@
      "item": 0,
      "subitem": 0,
      "start": 28,
-     "end": 30,
+     "end": 33,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070058",
        "key": "32-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

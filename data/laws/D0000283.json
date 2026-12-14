@@ -136,14 +136,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0000283",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -208,14 +208,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0000283",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -312,14 +312,14 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 19,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0000283",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -348,14 +348,14 @@
      "item": 0,
      "subitem": 0,
      "start": 72,
-     "end": 74,
+     "end": 80,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0000283",
        "key": "7-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -651,14 +651,14 @@
      "item": 0,
      "subitem": 0,
      "start": 33,
-     "end": 35,
+     "end": 42,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0000283",
        "key": "12-0",
        "para": 0,
-       "item": 0
+       "item": 8
       }
      ],
      "issue": null,

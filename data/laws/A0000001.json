@@ -589,14 +589,14 @@
      "item": 0,
      "subitem": 0,
      "start": 10,
-     "end": 12,
+     "end": 15,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0000001",
        "key": "30-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1165,14 +1165,14 @@
      "item": 0,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0000001",
        "key": "64-0",
        "para": 1,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,
