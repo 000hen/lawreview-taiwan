@@ -892,12 +892,25 @@
      "para": 1,
      "item": 7,
      "subitem": 0,
-     "start": 127,
+     "start": 135,
      "end": 148,
      "kind": "external",
-     "targets": [],
-     "issue": "db8bedfb1cc66ff41cf472e5ff72120ee59d0f6e",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000008",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -906,9 +919,22 @@
      "start": 2,
      "end": 25,
      "kind": "external",
-     "targets": [],
-     "issue": "963fbff0150acb7611538c04f44259d0f0c01155",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0050023",
+       "key": "26-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -917,9 +943,16 @@
      "start": 26,
      "end": 34,
      "kind": "external",
-     "targets": [],
-     "issue": "db5db3a1d48fd24d86b12e300e536a740e6a9378",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "27-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -928,9 +961,16 @@
      "start": 39,
      "end": 43,
      "kind": "external",
-     "targets": [],
-     "issue": "11f546ae90d80b0cf7d50454402a4d5a4f6abfc2",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "30-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -939,9 +979,16 @@
      "start": 44,
      "end": 49,
      "kind": "external",
-     "targets": [],
-     "issue": "22768342e5efc3e23c9e18e7ede86fe6eebcdc05",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "31-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -2330,9 +2377,16 @@
      "start": 82,
      "end": 102,
      "kind": "external",
-     "targets": [],
-     "issue": "d5a73db6d912e2a63adaed5f616678196d43b302",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "23-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 1,
@@ -2341,9 +2395,16 @@
      "start": 103,
      "end": 111,
      "kind": "external",
-     "targets": [],
-     "issue": "aab3da2e909323f3072d6c00eb30d8b3140446da",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "24-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 1,
@@ -2352,9 +2413,16 @@
      "start": 112,
      "end": 120,
      "kind": "external",
-     "targets": [],
-     "issue": "a3a5f70057eea9c20ec00c4968797f171aee658c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "25-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 1,
@@ -2363,9 +2431,16 @@
      "start": 121,
      "end": 129,
      "kind": "external",
-     "targets": [],
-     "issue": "7c49658c2568dddb1aa6ab4fdab2e6eea553d246",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "27-0",
+       "para": 5,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 1,
@@ -2551,12 +2626,19 @@
      "para": 1,
      "item": 18,
      "subitem": 0,
-     "start": 15,
+     "start": 21,
      "end": 41,
      "kind": "external",
-     "targets": [],
-     "issue": "1af102b8f66cbed344aeb25f68a8a19af1131f6a",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "L0030010",
+       "key": "13-1",
+       "para": 2,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 1,

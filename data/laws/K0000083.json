@@ -23,12 +23,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 20,
+     "start": 24,
      "end": 27,
      "kind": "authority",
-     "targets": [],
-     "issue": "fc873c31d7e9b22c5ae34ef29885b72f94cbced4",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "K0000019",
+       "key": "10-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

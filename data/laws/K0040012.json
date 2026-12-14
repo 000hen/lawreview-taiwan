@@ -3665,9 +3665,22 @@
      "start": 20,
      "end": 43,
      "kind": "external",
-     "targets": [],
-     "issue": "bb8ea8d595b56f4434408d237a0156ef83d5a347",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0050023",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

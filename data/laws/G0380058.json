@@ -310,9 +310,16 @@
      "start": 19,
      "end": 32,
      "kind": "external",
-     "targets": [],
-     "issue": "f14b5c778aa1824b275b13f486fa39e95d54d32e",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340080",
+       "key": "8-0",
+       "para": 1,
+       "item": 10
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 3,
@@ -1225,9 +1232,16 @@
      "start": 18,
      "end": 31,
      "kind": "external",
-     "targets": [],
-     "issue": "1cb55a2584d66597566f5aeb8def458ceb33d670",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340080",
+       "key": "8-0",
+       "para": 1,
+       "item": 10
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

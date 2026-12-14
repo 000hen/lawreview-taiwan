@@ -2364,12 +2364,19 @@
      "para": 11,
      "item": 2,
      "subitem": 0,
-     "start": 2,
+     "start": 5,
      "end": 17,
      "kind": "external",
-     "targets": [],
-     "issue": "3240a1a4385e3de09b494940f8b561c83a37eee1",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0400002",
+       "key": "2-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

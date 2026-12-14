@@ -26,9 +26,16 @@
      "start": 4,
      "end": 19,
      "kind": "authority",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },

@@ -1122,9 +1122,16 @@
      "start": 13,
      "end": 22,
      "kind": "external",
-     "targets": [],
-     "issue": "9135aee4ffcb5e6180a78aee965d22b4cbbc8ade",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "N0030006",
+       "key": "4-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

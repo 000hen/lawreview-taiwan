@@ -26,9 +26,16 @@
      "start": 17,
      "end": 29,
      "kind": "external",
-     "targets": [],
-     "issue": "b148ce7aa5568ff8e5b00ff279a7387472bf4821",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0170006",
+       "key": "19-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -84,9 +91,16 @@
      "start": 23,
      "end": 36,
      "kind": "external",
-     "targets": [],
-     "issue": "ceb1dc16573e65c33f612917d57c73a8b814bda3",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0170006",
+       "key": "24-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

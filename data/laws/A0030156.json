@@ -1143,12 +1143,19 @@
      "para": 2,
      "item": 0,
      "subitem": 0,
-     "start": 52,
+     "start": 55,
      "end": 64,
      "kind": "external",
-     "targets": [],
-     "issue": "07debd04b397340a13c4e3607a9cb2c4b6bb5256",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "A0030154",
+       "key": "235-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 2,
@@ -1295,12 +1302,19 @@
      "para": 1,
      "item": 2,
      "subitem": 0,
-     "start": 11,
+     "start": 14,
      "end": 24,
      "kind": "external",
-     "targets": [],
-     "issue": "bdcdaa0232fc52754eb02b5e7c4575866bab8834",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "A0030154",
+       "key": "235-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     }
    ]
   },

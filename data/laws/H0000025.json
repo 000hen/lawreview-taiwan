@@ -26,9 +26,16 @@
      "start": 4,
      "end": 18,
      "kind": "authority",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "H0000011",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },

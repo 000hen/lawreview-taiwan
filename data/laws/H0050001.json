@@ -953,12 +953,19 @@
      "para": 2,
      "item": 1,
      "subitem": 0,
-     "start": 26,
+     "start": 28,
      "end": 46,
      "kind": "external",
-     "targets": [],
-     "issue": "b61bd9a5c8176917a853223a3bc2afc54c72e213",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0070053",
+       "key": "6-0",
+       "para": 0,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 4,

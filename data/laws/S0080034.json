@@ -627,9 +627,16 @@
      "start": 4,
      "end": 23,
      "kind": "external",
-     "targets": [],
-     "issue": "553968d0e5ba5da18c1508a3cba4d8e7220aa9c4",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0020028",
+       "key": "4-0",
+       "para": 1,
+       "item": 4
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

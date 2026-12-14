@@ -332,7 +332,7 @@
      "para": 1,
      "item": 2,
      "subitem": 0,
-     "start": 6,
+     "start": 2,
      "end": 19,
      "kind": "external",
      "targets": [
@@ -383,9 +383,22 @@
      "start": 2,
      "end": 19,
      "kind": "external",
-     "targets": [],
-     "issue": "a8adbedb56c6b40a12d7e90efe503910ed8d2d79",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "5-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "C0000008",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -394,9 +407,16 @@
      "start": 20,
      "end": 24,
      "kind": "external",
-     "targets": [],
-     "issue": "cc62d10bd98c75af3df0e5952e1ffa678a34d488",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "14-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -405,9 +425,16 @@
      "start": 25,
      "end": 29,
      "kind": "external",
-     "targets": [],
-     "issue": "9880e39e89b86786ea66585cd9426fb6996a7781",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "C0000008",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
@@ -659,7 +686,7 @@
      "para": 2,
      "item": 0,
      "subitem": 0,
-     "start": 18,
+     "start": 12,
      "end": 29,
      "kind": "external",
      "targets": [

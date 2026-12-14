@@ -26,21 +26,21 @@
    },
    "external": {
     "checked": 5050,
-    "ok": 4854,
-    "historical": 32,
+    "ok": 4925,
+    "historical": 43,
     "target_missing": 47,
     "target_deleted": 28,
     "not_in_force": 1,
-    "unparsed": 88
+    "unparsed": 6
    },
    "authority": {
     "checked": 130,
-    "ok": 110,
-    "historical": 0,
+    "ok": 115,
+    "historical": 1,
     "target_missing": 14,
     "target_deleted": 0,
     "not_in_force": 0,
-    "unparsed": 6
+    "unparsed": 0
    }
   }
  },
@@ -56,26 +56,6 @@
    "target": "A0000002:1-0"
   },
   {
-   "id": "900fd2b8b1423a3de8adef7a61a05c912eb26d2a",
-   "pcode": "A0010053",
-   "law": "法院組織法",
-   "article": "第57條之1",
-   "kind": "external",
-   "ref_text": "司法院大法官審理案件法第五條第一項第二款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "66e1f2d44202c1ab7e6b0c563c63908eb494779e",
-   "pcode": "A0010055",
-   "law": "行政法院組織法",
-   "article": "第16條之1",
-   "kind": "external",
-   "ref_text": "司法院大法官審理案件法第五條第一項第二款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "c02d23717057c6677b04969f52df19aae9ea8cde",
    "pcode": "A0010058",
    "law": "法官學院組織法",
@@ -84,16 +64,6 @@
    "ref_text": "司法院組織法第二十二條之一",
    "reason": "target_missing",
    "target": "A0010051:22-1"
-  },
-  {
-   "id": "5ac08a3dcd98ef0de187981ae76f06fe5985fc57",
-   "pcode": "A0010091",
-   "law": "行政院功能業務與組織調整條例",
-   "article": "第12條",
-   "kind": "external",
-   "ref_text": "公務人員退休法施行細則第七條第二項",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "23e56b2bf1e0147f1ce583e11fed5fa16cf73d31",
@@ -124,26 +94,6 @@
    "ref_text": "憲法增修條文第十五條第二項",
    "reason": "target_missing",
    "target": "A0000002:15-0"
-  },
-  {
-   "id": "07debd04b397340a13c4e3607a9cb2c4b6bb5256",
-   "pcode": "A0030156",
-   "law": "行政訴訟法施行法",
-   "article": "第22條",
-   "kind": "external",
-   "ref_text": "除舊法第二百三十五條之一",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "bdcdaa0232fc52754eb02b5e7c4575866bab8834",
-   "pcode": "A0030156",
-   "law": "行政訴訟法施行法",
-   "article": "第24條",
-   "kind": "external",
-   "ref_text": "除舊法第二百三十五條第二項",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "b8555cce227c31f35f396706507714541fc9fc03",
@@ -196,22 +146,22 @@
    "target": "D0020010:90-1"
   },
   {
-   "id": "a0fb0b89031e3e9cc4316536d705fa245bbbf560",
+   "id": "0a0ebbaf00ba8faa45b8f1af4679dbbe420d9b22",
    "pcode": "A0030335",
    "law": "威權統治時期國家不法行為被害者權利回復條例",
    "article": "第6條",
    "kind": "external",
-   "ref_text": "暨匪諜審判案件補償金核發標準第二條第二項",
+   "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償金核發標準第四條",
    "reason": "unparsed",
    "target": null
   },
   {
-   "id": "ac0ff2b2bce8663e32a3d7790e65a6d22fe98542",
+   "id": "8d7bf5ee48660ab3a95cea0f1f9dc3f325ba8a76",
    "pcode": "A0030335",
    "law": "威權統治時期國家不法行為被害者權利回復條例",
    "article": "第6條",
    "kind": "external",
-   "ref_text": "暨匪諜審判案件補償金核發標準第四條",
+   "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償金核發標準第二條第二項",
    "reason": "unparsed",
    "target": null
   },
@@ -286,36 +236,6 @@
    "target": "G0380131:15-1"
   },
   {
-   "id": "4e8f598c8e3428a9ca7ea08101777189d681e143",
-   "pcode": "C0010006",
-   "law": "中華民國六十年罪犯減刑條例",
-   "article": "第2條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "57c46fb6849f6e55dda8b93aca47412f78cb6b90",
-   "pcode": "C0010006",
-   "law": "中華民國六十年罪犯減刑條例",
-   "article": "第2條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "9067df091607457ed84a3f74a4da0208add4a664",
-   "pcode": "C0010006",
-   "law": "中華民國六十年罪犯減刑條例",
-   "article": "第2條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "db92041201e38dba166a2c86c8c949a4215056f4",
    "pcode": "C0010006",
    "law": "中華民國六十年罪犯減刑條例",
@@ -324,16 +244,6 @@
    "ref_text": "刑法第二百二十三條",
    "reason": "target_deleted",
    "target": "C0000001:223-0"
-  },
-  {
-   "id": "5e7f9e7cb06ff55035c496c69d0cb66f85ca4c68",
-   "pcode": "C0010007",
-   "law": "中華民國六十四年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "8e772bc849840a3462addf88c2f17a9781c82517",
@@ -346,16 +256,6 @@
    "target": "F0120001:84-0"
   },
   {
-   "id": "8fa0d17e3f2cf1109408da4f15defa0af5000232",
-   "pcode": "C0010007",
-   "law": "中華民國六十四年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "dd2f2969c25efefe4b9455ce6b4aea6fd94e548a",
    "pcode": "C0010007",
    "law": "中華民國六十四年罪犯減刑條例",
@@ -364,16 +264,6 @@
    "ref_text": "刑法第二百二十三條",
    "reason": "target_deleted",
    "target": "C0000001:223-0"
-  },
-  {
-   "id": "e31180e35e58b9acffa71ae4d4397fbdde8eddd2",
-   "pcode": "C0010007",
-   "law": "中華民國六十四年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "4a8db32ef9972ed6d67ea32733324b15ff107f97",
@@ -396,36 +286,6 @@
    "target": "C0000001:223-0"
   },
   {
-   "id": "9880e39e89b86786ea66585cd9426fb6996a7781",
-   "pcode": "C0010017",
-   "law": "中華民國七十七年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "a8adbedb56c6b40a12d7e90efe503910ed8d2d79",
-   "pcode": "C0010017",
-   "law": "中華民國七十七年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第五條至第九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "cc62d10bd98c75af3df0e5952e1ffa678a34d488",
-   "pcode": "C0010017",
-   "law": "中華民國七十七年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "eb4d72b182c19bd8994177f0f1852998c42acf30",
    "pcode": "C0010017",
    "law": "中華民國七十七年罪犯減刑條例",
@@ -434,16 +294,6 @@
    "ref_text": "陸海空軍刑法第八十四條",
    "reason": "target_missing",
    "target": "F0120001:84-0"
-  },
-  {
-   "id": "0cfbbacc6fca689bd91de101759ba5138ddaebd8",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "藥物藥商管理法第七十三條第一項",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "432b7bc90bba95243d98b83c92d1e64751844084",
@@ -456,16 +306,6 @@
    "target": "F0120001:84-0"
   },
   {
-   "id": "67cad4ef10ca86ad8e5604f6cfeca20a5136a349",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "707894cdf44726ca5984772b4860ab7af9e4eafe",
    "pcode": "C0010018",
    "law": "中華民國八十年罪犯減刑條例",
@@ -476,46 +316,6 @@
    "target": "C0000001:223-0"
   },
   {
-   "id": "7ae15763599f3882a02a37e17b3eef332f4797fd",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第五條至第八條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "82139b1226f8fcd9b4ec04c46f6ac8c62f587ac4",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "藥物藥商管理法第七十二條第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "91ce7bf761519d856cb70af7f1e88ae667af94ee",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "麻醉藥品管理條例第十三條之一第二項第一款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "d5cd0e22ee662024319b2c4962f4e0b5230e2856",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "e200b20e8717e7ffb5457b209789ef63ed2c9977",
    "pcode": "C0010018",
    "law": "中華民國八十年罪犯減刑條例",
@@ -524,16 +324,6 @@
    "ref_text": "懲治走私條例第八條",
    "reason": "target_deleted",
    "target": "C0000006:8-0"
-  },
-  {
-   "id": "f71907ad957b7e414786cca7fefa35a1dc535fe5",
-   "pcode": "C0010018",
-   "law": "中華民國八十年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "戡亂時期肅清煙毒條例第十五條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "77938f03059455e84eeddfea8538980dec05d417",
@@ -556,36 +346,6 @@
    "target": "D0020010:90-2"
   },
   {
-   "id": "11f546ae90d80b0cf7d50454402a4d5a4f6abfc2",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第三十條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "1af102b8f66cbed344aeb25f68a8a19af1131f6a",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "修正公布前之麻醉藥品管理條例第十三條之一第二項第一款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "22768342e5efc3e23c9e18e7ede86fe6eebcdc05",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第三十一條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "682c33fa5567005a5cbcb16f819102b153837703",
    "pcode": "C0010026",
    "law": "中華民國九十六年罪犯減刑條例",
@@ -606,36 +366,6 @@
    "target": "D0020010:91-1"
   },
   {
-   "id": "7c49658c2568dddb1aa6ab4fdab2e6eea553d246",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十七條第五項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "963fbff0150acb7611538c04f44259d0f0c01155",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十三條至第二十六條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "a3a5f70057eea9c20ec00c4968797f171aee658c",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十五條第三項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "aa61839feeb4745d6023b912cfd97afa80c33862",
    "pcode": "C0010026",
    "law": "中華民國九十六年罪犯減刑條例",
@@ -644,46 +374,6 @@
    "ref_text": "公職人員選舉罷免法第八十七條之二第一項",
    "reason": "target_missing",
    "target": "D0020010:87-2"
-  },
-  {
-   "id": "aab3da2e909323f3072d6c00eb30d8b3140446da",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十四條第三項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "d5a73db6d912e2a63adaed5f616678196d43b302",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十三條第三項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "db5db3a1d48fd24d86b12e300e536a740e6a9378",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十七條第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "db8bedfb1cc66ff41cf472e5ff72120ee59d0f6e",
-   "pcode": "C0010026",
-   "law": "中華民國九十六年罪犯減刑條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "十日修正公布前之肅清煙毒條例第五條至第八條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "f02c448363923133aa398803dc6d26e746cb549c",
@@ -776,56 +466,6 @@
    "target": "D0060001:34-0"
   },
   {
-   "id": "bae93f22211b9b5f3a4c99d7daf1a28b889f7246",
-   "pcode": "D0060125",
-   "law": "租賃住宅市場發展及管理條例",
-   "article": "第20條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十三條至第二十七條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "217262e53edde71379a5f8063e28b59cd7c11f30",
-   "pcode": "D0060137",
-   "law": "宗教團體以自然人名義登記不動產處理暫行條例",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "土地登記規則第一百零四條第二項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "87e82c42549b14f62c180d5a0acbb1a9491b000a",
-   "pcode": "D0060137",
-   "law": "宗教團體以自然人名義登記不動產處理暫行條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "土地登記規則第一百零四條第二項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "e4ea733d9e9083fc653906a6ba2cb2a63bacc02c",
-   "pcode": "D0070266",
-   "law": "國家住宅及都市更新中心設置條例",
-   "article": "第31條",
-   "kind": "external",
-   "ref_text": "請取得戶籍資料或土地登記規則第二十四條之一",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "16fa82ef34480ccd76f9958a6cfb11f79c9a79ad",
-   "pcode": "D0080067",
-   "law": "社會秩序維護法",
-   "article": "第91條之1",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十三條至第二十七條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "836ba7882b126a2478949b1d6487a3a2cf2186c3",
    "pcode": "D0080067",
    "law": "社會秩序維護法",
@@ -844,16 +484,6 @@
    "ref_text": "國家安全法第五條之一",
    "reason": "target_missing",
    "target": "A0030028:5-1"
-  },
-  {
-   "id": "2f6accd572d2ce3780e00467badd818062160054",
-   "pcode": "F0110024",
-   "law": "國防產業發展條例",
-   "article": "第19條",
-   "kind": "external",
-   "ref_text": "大陸地區人民來臺投資許可辦法第三條第二項",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "c1db04b7fb4281ecc8adab9bca739fc6c21a92c0",
@@ -886,16 +516,6 @@
    "target": "G0340003:43-4"
   },
   {
-   "id": "06b4b392fc15199bc3594e4bca58e6bce97c7932",
-   "pcode": "G0340115",
-   "law": "所得基本稅額條例",
-   "article": "第7條",
-   "kind": "external",
-   "ref_text": "科學工業園區設置管理條例第十八條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "7a64cab88b15f72e6c3a2f179d8ee33d34662de9",
    "pcode": "G0340115",
    "law": "所得基本稅額條例",
@@ -914,16 +534,6 @@
    "ref_text": "所得稅法第四十三條之四",
    "reason": "not_in_force",
    "target": "G0340003:43-4"
-  },
-  {
-   "id": "b7f83d5dd236e4f1642f0a49db6c57e107c71d8c",
-   "pcode": "G0340115",
-   "law": "所得基本稅額條例",
-   "article": "第7條",
-   "kind": "external",
-   "ref_text": "行前科學工業園區設置管理條例第十五條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "fa3035d5a7c4c9c45c43c8e332fdc990beb24b3d",
@@ -946,12 +556,12 @@
    "target": null
   },
   {
-   "id": "891a112898684767a7316594dd0c90b1cbcf3d00",
+   "id": "29b175db87f3586cad9b1eca706d37d2062c9ace",
    "pcode": "G0380021",
    "law": "銀行業戰前存款放款清償條例",
    "article": "第9條",
    "kind": "external",
-   "ref_text": "用復員後辦理民事訴訟補充條例第十二條",
+   "ref_text": "復員後辦理民事訴訟補充條例第十二條",
    "reason": "unparsed",
    "target": null
   },
@@ -984,16 +594,6 @@
    "ref_text": "銀行法第六十條",
    "reason": "target_deleted",
    "target": "G0380001:60-0"
-  },
-  {
-   "id": "1cb55a2584d66597566f5aeb8def458ceb33d670",
-   "pcode": "G0380058",
-   "law": "信用合作社法",
-   "article": "第31條",
-   "kind": "external",
-   "ref_text": "營業稅法第八條第一項第十款",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "3963440c5fcd3c6c08b20c4f2a841a7ebc9d3ca7",
@@ -1044,16 +644,6 @@
    "ref_text": "銀行法第十一條至第十七條",
    "reason": "target_deleted",
    "target": "G0380001:17-0"
-  },
-  {
-   "id": "f14b5c778aa1824b275b13f486fa39e95d54d32e",
-   "pcode": "G0380058",
-   "law": "信用合作社法",
-   "article": "第11條",
-   "kind": "external",
-   "ref_text": "營業稅法第八條第一項第十款",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "4bf79442fcc9b5c7b971b4e52401bfec3bc7efc8",
@@ -1126,16 +716,6 @@
    "target": "G0380039:15-1"
   },
   {
-   "id": "1ce9dab3553a3b26eb366d4940644aa6766d89a8",
-   "pcode": "G0380254",
-   "law": "金融科技發展與創新實驗條例",
-   "article": "第26條",
-   "kind": "external",
-   "ref_text": "同法第一百七十七條第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "415e52b3daad297557d5737aec06787042261d29",
    "pcode": "G0400001",
    "law": "證券交易法",
@@ -1166,26 +746,6 @@
    "target": "J0080001:176-0"
   },
   {
-   "id": "b148ce7aa5568ff8e5b00ff279a7387472bf4821",
-   "pcode": "H0000056",
-   "law": "國家文化藝術基金會設置條例",
-   "article": "第1條",
-   "kind": "external",
-   "ref_text": "文化藝術獎助條例第十九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "ceb1dc16573e65c33f612917d57c73a8b814bda3",
-   "pcode": "H0000056",
-   "law": "國家文化藝術基金會設置條例",
-   "article": "第4條",
-   "kind": "external",
-   "ref_text": "文化藝術獎助條例第二十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "c5f2482c9d811ddad36d7111bb96df296b8f437f",
    "pcode": "H0030001",
    "law": "大學法",
@@ -1196,26 +756,6 @@
    "target": "H0150017:25-0"
   },
   {
-   "id": "935ba880502daaeac3bb600eccef615e32c6bb27",
-   "pcode": "H0030025",
-   "law": "國立大學校院校務基金設置條例",
-   "article": "第14條",
-   "kind": "external",
-   "ref_text": "除屬國有財產法施行細則第二十九條第二項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "b61bd9a5c8176917a853223a3bc2afc54c72e213",
-   "pcode": "H0050001",
-   "law": "師資培育法",
-   "article": "第22條",
-   "kind": "external",
-   "ref_text": "園或幼兒教育及照顧法施行細則第六條第二款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "c757d2d55d9605d28103b06bae6c354c18dfdd33",
    "pcode": "H0070002",
    "law": "強迫入學條例",
@@ -1224,16 +764,6 @@
    "ref_text": "國民教育法第二條第二項",
    "reason": "target_missing",
    "target": "H0070001:2-0"
-  },
-  {
-   "id": "330e96b7948dc9edc6c77c289abdef857878ea97",
-   "pcode": "H0070031",
-   "law": "幼兒教育及照顧法",
-   "article": "第7條",
-   "kind": "external",
-   "ref_text": "性別工作平等法第二十三條第一項第二款",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "3a7a9253616d8635a6bf0605273ea03ab896c1d6",
@@ -1326,146 +856,6 @@
    "target": "H0080067:27-1"
   },
   {
-   "id": "db7fba67683f1546738b05ed28fe85f5e4bfc7ec",
-   "pcode": "H0150049",
-   "law": "公立學校教職員退休資遣撫卹條例",
-   "article": "第13條",
-   "kind": "external",
-   "ref_text": "教育人員留職停薪辦法第四條第一項第五款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "178a00da581c76280aecd3940a9ab0d3138878d3",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第18條",
-   "kind": "external",
-   "ref_text": "職員退休資遣撫卹條例施行細則第十八條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "23a32216962e88a967f918676b300dd42781eda2",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第40條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第七十二條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "347008bb82d49278267fd5b7db1efcc0c86dd7ac",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第44條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第八十一條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "435d408eb9942a6636c02be402b629d6ccdda5d6",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第22條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第二十條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "4d007dbcedc97abfd843b4878bd8eccf9ee955be",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第40條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第六十七條至第七十三條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "8c1c66d91fa77be5e5bfddc5cc1309a23edddfe9",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第15條",
-   "kind": "external",
-   "ref_text": "教育人員留職停薪辦法第四條第一項第五款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "944588e8ab141d18adbaded7c5b6b1f6481d952e",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第44條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第八十二條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "a739846a45a51876bd87409fcd1b6d8edf799a7a",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第31條",
-   "kind": "external",
-   "ref_text": "及其施行細則第三十三條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "b2ad824e22e2c9e53db9a8bb6c0b8fce22123be2",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第41條",
-   "kind": "external",
-   "ref_text": "及其施行細則第七十五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "de4c7cf5a36089d66da473fbe9ac57986e8f27fb",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第41條",
-   "kind": "external",
-   "ref_text": "及其施行細則第七十七條第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "e05fe992f7f41144a19489a8269de16f2f3ae597",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第21條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第十九條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "e36287125c6830389ce0b16be22280217a45fa92",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第23條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第二十一條至第二十七條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "f3d713ae896556465871afe66da445e33961ca43",
-   "pcode": "H0150056",
-   "law": "公立學校教職員個人專戶制退休資遣撫卹條例",
-   "article": "第40條",
-   "kind": "external",
-   "ref_text": "退撫條例施行細則第七十三條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "6636724cbd7ea9590ff96853101ee94abaca6546",
    "pcode": "I0040001",
    "law": "監獄行刑法",
@@ -1504,26 +894,6 @@
    "ref_text": "經濟部組織法第十三條",
    "reason": "target_missing",
    "target": "J0000001:13-0"
-  },
-  {
-   "id": "55a5ee30afad71364b2bb49bff2b717d2575b915",
-   "pcode": "J0000020",
-   "law": "經濟部加工出口區管理處所屬各分處組織通則",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "加工出口區設置管理條例第七條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "f1b8d100a1c144cfd700d51ab6446cc2994c4ef5",
-   "pcode": "J0000020",
-   "law": "經濟部加工出口區管理處所屬各分處組織通則",
-   "article": "第3條",
-   "kind": "external",
-   "ref_text": "分掌加工出口區設置管理條例第八條第九款",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "2c64e12fdeff7a2fe1a81b12608aaa8f0c8488f0",
@@ -1566,26 +936,6 @@
    "target": "K0080001:30-0"
   },
   {
-   "id": "3fe29f72331636aa897f48b5b2a435af49638f87",
-   "pcode": "J0040051",
-   "law": "產業創新條例",
-   "article": "第23條之1",
-   "kind": "external",
-   "ref_text": "同法第六十六條之九",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "635ee9a293d91132708cc4b0e7bc623ee5e90b24",
-   "pcode": "J0040051",
-   "law": "產業創新條例",
-   "article": "第23條之1",
-   "kind": "external",
-   "ref_text": "同法第一百零二條之二第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "34c0284b43c8189e313fc9d74c41cdcfb8e823c1",
    "pcode": "J0070001",
    "law": "商標法",
@@ -1606,16 +956,6 @@
    "target": "J0070007:36-0"
   },
   {
-   "id": "0766b9d26a9c79e5be4d72cedd673ceac5205eb7",
-   "pcode": "J0070017",
-   "law": "著作權法",
-   "article": "第106條之1",
-   "kind": "external",
-   "ref_text": "保護文學與藝術著作之伯恩公約第五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "a83519aa6d0a858918d67451b1b0f3ca010cb27a",
    "pcode": "J0070017",
    "law": "著作權法",
@@ -1626,6 +966,16 @@
    "target": "J0070017:47-0"
   },
   {
+   "id": "e5d1becbf747eeb39023047df90c43b67e4ce9d7",
+   "pcode": "J0070017",
+   "law": "著作權法",
+   "article": "第106條之1",
+   "kind": "external",
+   "ref_text": "西元一九七一年保護文學與藝術著作之伯恩公約第五條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
    "id": "0ca9234c2effaa29d744c7af44634c3c88273a70",
    "pcode": "J0070019",
    "law": "著作權集體管理團體條例",
@@ -1634,16 +984,6 @@
    "ref_text": "前條第一項第二款至第五款->第4條之1第1項第5款",
    "reason": "target_missing",
    "target": "J0070019:4-1"
-  },
-  {
-   "id": "3240a1a4385e3de09b494940f8b561c83a37eee1",
-   "pcode": "J0080041",
-   "law": "企業併購法",
-   "article": "第27條",
-   "kind": "external",
-   "ref_text": "以符合證券交易法施行細則第二條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "9981ba502e9b39aac029ecd406ed3ce292ae6954",
@@ -1676,16 +1016,6 @@
    "target": "K0000001:15-0"
   },
   {
-   "id": "aea2525f364157c829bb19784f627a4ba3092411",
-   "pcode": "K0000026",
-   "law": "交通部中央氣象局附屬氣象測報機構組織通則",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "組織條例第十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "dbbc0f279c5b64295c748475d12b0bed68b411f4",
    "pcode": "K0000033",
    "law": "交通部運輸研究所組織條例",
@@ -1706,46 +1036,6 @@
    "target": "K0000001:11-0"
   },
   {
-   "id": "14981c2490791e248e4b9c3b208e65738248b094",
-   "pcode": "K0000059",
-   "law": "交通部公路總局各區養護工程處組織通則",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "交通部公路總局組織條例第六條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "1b27fd7bcfe4a57a0e55d69cf1b022bd0db4efb3",
-   "pcode": "K0000060",
-   "law": "交通部公路總局材料試驗所組織條例",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "交通部公路總局組織條例第十條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "40d8930c11b267178a1d775a517850595b7c53bc",
-   "pcode": "K0000061",
-   "law": "交通部公路總局各區監理所組織通則",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "交通部公路總局組織條例第八條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "fc873c31d7e9b22c5ae34ef29885b72f94cbced4",
-   "pcode": "K0000083",
-   "law": "交通部民用航空局所屬航空站組織通則",
-   "article": "第1條",
-   "kind": "authority",
-   "ref_text": "組織條例第十條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "fac9f8421f0edf56f005d9ddac1d2fdca8d25608",
    "pcode": "K0000106",
    "law": "交通部臺灣鐵路管理局組織條例",
@@ -1764,16 +1054,6 @@
    "ref_text": "銀行法第八十四條",
    "reason": "target_deleted",
    "target": "G0380001:84-0"
-  },
-  {
-   "id": "bb8ea8d595b56f4434408d237a0156ef83d5a347",
-   "pcode": "K0040012",
-   "law": "道路交通管理處罰條例",
-   "article": "第37條",
-   "kind": "external",
-   "ref_text": "兒童及少年性交易防制條例第二十四條至第二十七條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "47929d9f84a4bb7f63a915e13c4fa2ce9ceb4be4",
@@ -1846,16 +1126,6 @@
    "target": "L0020164:29-0"
   },
   {
-   "id": "c109f2ce9c363e2b0993a6f64c185e9d758e3f8c",
-   "pcode": "M0090015",
-   "law": "老年農民福利津貼暫行條例",
-   "article": "第5條",
-   "kind": "external",
-   "ref_text": "年農民福利津貼申領及核發辦法第二條第一項第二款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
    "id": "af7a6a8ee21bac466c84f5d8201928f13ddba235",
    "pcode": "M0130015",
    "law": "動物用藥品管理法",
@@ -1864,16 +1134,6 @@
    "ref_text": "第三十三條至第三十八條",
    "reason": "target_deleted",
    "target": "M0130015:38-0"
-  },
-  {
-   "id": "9135aee4ffcb5e6180a78aee965d22b4cbbc8ade",
-   "pcode": "N0060041",
-   "law": "職業災害勞工保護法",
-   "article": "第29條",
-   "kind": "external",
-   "ref_text": "勞工請假規則第四條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "3ab42d9d589487dfafded4491ee1e363689096d7",
@@ -1904,146 +1164,6 @@
    "ref_text": "民法第一千零七十九條第五項",
    "reason": "target_missing",
    "target": "B0000001:1079-0"
-  },
-  {
-   "id": "7c9ce065c4548b8a5a0ae9f9af93ea54cf036aa3",
-   "pcode": "Q0010003",
-   "law": "香港澳門關係條例",
-   "article": "第42條",
-   "kind": "external",
-   "ref_text": "商務仲裁條例第三十條至第三十四條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "553968d0e5ba5da18c1508a3cba4d8e7220aa9c4",
-   "pcode": "S0080034",
-   "law": "公務人員退休資遣撫卹法",
-   "article": "第12條",
-   "kind": "external",
-   "ref_text": "公務人員留職停薪辦法第四條第一項第四款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "0d764834c783ee2106d5e8522b7d84ecbcc8d30b",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第39條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第六十七條至第七十三條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "11c7d660e3d0283def50707fff6ee48648aae3b4",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第14條",
-   "kind": "external",
-   "ref_text": "公務人員留職停薪辦法第四條第一項第四款",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "148bc23612ffbe13bf0aac7dea794bbd4759a844",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第44條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第八十一條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "1afe4e5ec5d6d6c6fc4d803cc923510fe70ed597",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第21條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第十九條至第二十五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "279241090ef86bab35371377f8042d247061adb4",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第30條",
-   "kind": "external",
-   "ref_text": "及其施行細則第三十二條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "29b99e25aed192c2b12abdf72af8a3a36a2b5a00",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第17條",
-   "kind": "external",
-   "ref_text": "施行細則第十七條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "3008e0f0dbd2fe759d0c701feadb85a8538fe1f8",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第20條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第十八條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "5be092b572b99c9a062aca234546c654516bcc8d",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第41條",
-   "kind": "external",
-   "ref_text": "及其施行細則第七十七條第一項",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "775868b58d2ddca2cbd6b28312a0925b3e3a0e58",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第40條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第七十二條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "9f0d45929a43153832199e2d354e077f87e76a7d",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第40條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第七十三條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "e8718349ee89bceaf33d66a3c26fc851f35b5263",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第41條",
-   "kind": "external",
-   "ref_text": "及其施行細則第七十五條",
-   "reason": "unparsed",
-   "target": null
-  },
-  {
-   "id": "ee7d312bea06e8ee61327454b04b13886d17f3a4",
-   "pcode": "S0080045",
-   "law": "公務人員個人專戶制退休資遣撫卹法",
-   "article": "第44條",
-   "kind": "external",
-   "ref_text": "退撫法施行細則第八十二條",
-   "reason": "unparsed",
-   "target": null
   },
   {
    "id": "97d1fb9a786aba6acb5ffee900e5f4c6dea5c223",

@@ -26,9 +26,16 @@
      "start": 4,
      "end": 18,
      "kind": "authority",
-     "targets": [],
-     "issue": "55a5ee30afad71364b2bb49bff2b717d2575b915",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0050001",
+       "key": "7-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -63,12 +70,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 7,
+     "start": 9,
      "end": 26,
      "kind": "external",
-     "targets": [],
-     "issue": "f1b8d100a1c144cfd700d51ab6446cc2994c4ef5",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "J0050001",
+       "key": "8-0",
+       "para": 0,
+       "item": 9
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     }
    ]
   },

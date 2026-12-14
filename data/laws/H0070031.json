@@ -366,9 +366,16 @@
      "start": 69,
      "end": 87,
      "kind": "external",
-     "targets": [],
-     "issue": "330e96b7948dc9edc6c77c289abdef857878ea97",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "N0030014",
+       "key": "23-0",
+       "para": 1,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 8,

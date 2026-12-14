@@ -1133,9 +1133,16 @@
      "start": 23,
      "end": 43,
      "kind": "external",
-     "targets": [],
-     "issue": "2f6accd572d2ce3780e00467badd818062160054",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "Q0040015",
+       "key": "3-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

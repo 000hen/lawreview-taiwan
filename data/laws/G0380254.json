@@ -1562,9 +1562,16 @@
      "start": 43,
      "end": 53,
      "kind": "external",
-     "targets": [],
-     "issue": "1ce9dab3553a3b26eb366d4940644aa6766d89a8",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0400001",
+       "key": "177-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
