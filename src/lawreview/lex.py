@@ -12,6 +12,11 @@ ARTICLE_RE = re.compile(
 LAW_KINDS = ("法", "條例", "通則")
 SELF_MARKS = [f"本{x}{kind}" for x in ("", "施行") for kind in ("法", "條例", "通則", "律", "憲法")]
 SAME_MARKS = [f"{x}{kind}" for x in "同該" for kind in LAW_KINDS]
+ITS_RULES = "其施行細則"
+"""`退撫法第三十二條及其施行細則第三十二條`: the enforcement rules of the law named last."""
+RULES_SUFFIX = "施行細則"
+OLD_LAW = "舊法"
+"""In an enforcement act, the implemented law before the amendment."""
 NOTE_OPEN = "（以下簡稱"
 
 LAW, SELF, SAME, NOTE, ARTICLE = "law", "self", "same", "note", "article"
@@ -25,6 +30,16 @@ class Token:
     text: str
     """LAW, SELF, SAME: the words; NOTE: the abbreviation inside the note; ARTICLE: the citation."""
     match: re.Match | None = field(default=None, compare=False)
+    note: tuple[str, str] | None = field(default=None, compare=False)
+    """LAW split by a note (`公務人員退休資遣撫卹法（以下簡稱退撫法）施行細則`): the abbreviation and the known name before it."""
+
+
+@dataclass(frozen=True)
+class Word:
+    end: int
+    kind: str
+    text: str
+    note: tuple[str, str] | None = None
 
 
 class Trie:
@@ -39,15 +54,42 @@ class Trie:
                 node = node.setdefault(char, {})
             node[None] = kind
 
-    def longest(self, text: str, i: int) -> tuple[int, str] | None:
-        """End and kind of the longest word starting at `i`."""
-        node, found = self.root, None
-        for j in range(i, len(text)):
+    def extended(self, words: dict[str, str]) -> "Trie":
+        """A copy with `words` added; only the nodes on their paths are copied."""
+        trie = Trie({})
+        trie.root = dict(self.root)
+        for word, kind in words.items():
+            node = trie.root
+            for char in word:
+                node[char] = node = dict(node.get(char, {}))
+            node[None] = kind
+        return trie
+
+    def has(self, word: str) -> bool:
+        hit = self.longest(word, 0)
+        return bool(hit) and hit.end == len(word) and hit.note is None
+
+    def longest(self, text: str, i: int) -> Word | None:
+        """The longest word starting at `i`; one `（以下簡稱…）` note inside the word is skipped."""
+        node, found, note = self.root, None, None
+        words, j = "", i
+        while j < len(text):
+            if (
+                words
+                and note is None
+                and text.startswith(NOTE_OPEN, j)
+                and (close := text.find("）", j)) >= 0
+            ):
+                note = (text[j + len(NOTE_OPEN) : close], words if None in node else "")
+                j = close + 1
+                continue
             node = node.get(text[j])
             if node is None:
                 break
+            words += text[j]
+            j += 1
             if None in node:
-                found = (j + 1, node[None])
+                found = Word(j, node[None], words, note)
         return found
 
 
@@ -69,9 +111,8 @@ def lex(text: str, names: Trie) -> list[Token]:
             i = close + 1
             continue
         if hit := names.longest(text, i):
-            end, kind = hit
-            tokens.append(Token(kind, i, end, text[i:end]))
-            i = end
+            tokens.append(Token(hit.kind, i, hit.end, hit.text, note=hit.note))
+            i = hit.end
             continue
         i += 1
     return tokens

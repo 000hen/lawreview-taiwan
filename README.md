@@ -19,6 +19,7 @@
 
 ```powershell
 $env:LAW_ZIP_URL = "<資料集 18289 的 ZIP 下載連結>"
+$env:ORDER_ZIP_URL = "https://sendlaw.moj.gov.tw/PublicData/GetFile.ashx?DType=XML&AuData=CM"
 $env:PYTHONPATH = "src"
 ```
 

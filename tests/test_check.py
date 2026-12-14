@@ -16,6 +16,7 @@ from lawreview.parse import Article, Law, article_label, parse_article_no, parse
 from datetime import date  # noqa: E402
 
 FIXTURE = ROOT / "tests" / "fixtures" / "laws.xml"
+ORDERS = ROOT / "tests" / "fixtures" / "orders.xml"
 
 
 def load_fixture():
@@ -127,6 +128,18 @@ class ExtractTest(unittest.TestCase):
         refs = self.extractor.refs("依民法第一條，並依同條例第三條")
         self.assertEqual([r.external for r in refs], ["民法", "同條例"])
 
+    def test_its_rules_after_this_law_is_not_the_earlier_law(self):
+        names = Extractor(["所得稅法", "所得稅法施行細則"])
+        refs = names.refs("依所得稅法第一條規定辦理。違反本法及其施行細則第五條者，處罰鍰。")
+        self.assertEqual([r.external for r in refs], ["所得稅法", "其施行細則"])
+
+    def test_old_law_in_enforcement_act(self):
+        parent = Law("行政訴訟法", "A1", False, {(235, 1): Article((235, 1), "x", False)})
+        act = Law("行政訴訟法施行法", "A2", False, {(22, 0): Article((22, 0), "除舊法第二百三十五條之一規定外，適用之。", False)})
+        names = Extractor(known_law_names([parent, act]))
+        [ref] = resolve_explicit(act, names, parent)
+        self.assertEqual((ref.law, ref.historical), ("行政訴訟法", True))
+
     def test_kinds(self):
         law = self.laws["測試法"]
         kinds = {(article_label(r.src), r.text): r.kind for r in resolve_explicit(law, self.extractor)}
@@ -136,6 +149,29 @@ class ExtractTest(unittest.TestCase):
         for text in ("本施行法依民法第九條之規定制定之。", "依民法第九條規定制定本條例。"):
             self.assertTrue(self.extractor.refs(text)[0].authority, text)
         self.assertFalse(self.extractor.refs("本法施行前依民法第九條核准者，仍有效。")[0].authority)
+
+
+class TargetIndexTest(unittest.TestCase):
+    def test_regulation_and_former_name(self):
+        data = parse_xml(ORDERS.read_bytes()).laws[0]
+        self.assertEqual((data.order, data.former_names), (True, ["測試法實施細則"]))
+        act = Law("性別平等工作法", "N1", False, {(23, 0): Article((23, 0), "x", False)}, former_names=["性別工作平等法"])
+        civil = Law("民法", "B1", False)
+        regulation = Law("民法", "B2", False, order=True)
+        index = law_index([civil, regulation, act])
+        self.assertIs(index["民法"], civil)
+        self.assertIs(index["性別工作平等法"], act)
+        self.assertIn("性別工作平等法", known_law_names([act]))
+
+        source = Law("幼兒教育及照顧法", "H1", False)
+        cite = lambda key: Resolved((7, 0), "external", "性別工作平等法", "性別工作平等法", (key, 0, 0))
+        self.assertIsNone(status(cite((23, 0)), source, {}, index, {}))
+        self.assertEqual(status(cite((99, 0)), source, {}, index, {}), "historical")
+
+    def test_former_name_of_two_laws_points_at_neither(self):
+        one = Law("甲法", "C1", False, former_names=["舊名法"])
+        two = Law("乙法", "C2", False, former_names=["舊名法"])
+        self.assertNotIn("舊名法", law_index([one, two]))
 
 
 NEXT_FIXTURE = ROOT / "tests" / "fixtures" / "laws_next.xml"
@@ -170,6 +206,7 @@ class CliTest(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.dir = Path(self.tmp.name)
         self.zip = write_zip(self.dir / "law.zip", FIXTURE)
+        self.orders = write_zip(self.dir / "order.zip", ORDERS)
         self.laws = self.dir / "laws"
         self.snapshots = self.dir / "snapshots"
 
@@ -178,7 +215,8 @@ class CliTest(unittest.TestCase):
 
     def check(self, zip_path: Path | None = None, html: Path | None = None) -> int:
         return main([
-            "check", "--zip", str(zip_path or self.zip), "--html-dir", str(html or self.dir / "html"),
+            "check", "--zip", str(zip_path or self.zip), "--orders", str(self.orders),
+            "--html-dir", str(html or self.dir / "html"),
             "--out", str(self.snapshots), "--laws", str(self.laws),
         ])
 
@@ -347,7 +385,8 @@ class ReleaseTest(unittest.TestCase):
         self.unreleased = self.changelog / "unreleased"
         self.unreleased.mkdir(parents=True)
         self.snapshots = self.dir / "snapshots"
-        main(["check", "--zip", str(write_zip(self.dir / "law.zip", FIXTURE)), "--html-dir", str(self.dir / "html"),
+        main(["check", "--zip", str(write_zip(self.dir / "law.zip", FIXTURE)),
+              "--orders", str(write_zip(self.dir / "order.zip", ORDERS)), "--html-dir", str(self.dir / "html"),
               "--out", str(self.snapshots), "--laws", str(self.dir / "laws")])
 
     def tearDown(self):

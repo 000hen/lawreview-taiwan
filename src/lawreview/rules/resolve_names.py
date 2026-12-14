@@ -1,5 +1,4 @@
-from ..lex import SAME_MARKS
-from .scan import Rule, Scan, Step
+from .scan import Rule, Scan, Step, resolve_name
 
 
 class ResolveNames(Rule):
@@ -7,10 +6,7 @@ class ResolveNames(Rule):
 
     def apply(self, scan: Scan, step: Step) -> bool:
         written = step.ref.external
-        if written in scan.abbreviations:
-            step.ref.external = scan.abbreviations[written]
-        elif written in SAME_MARKS:
-            step.ref.external = scan.last_named or written
+        step.ref.external = resolve_name(scan, written)
         if step.ref.external != written:
             step.ref.written = written
         return False
