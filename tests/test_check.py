@@ -10,7 +10,8 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.cli import main  # noqa: E402
 from lawreview.extract import Extractor, known_law_names  # noqa: E402
-from lawreview.resolve import Resolved, law_index, resolve_explicit, resolve_relative, resolve_relative_refs, status, target_exists  # noqa: E402
+from lawreview.relative import resolve_relative  # noqa: E402
+from lawreview.resolve import Resolved, law_index, resolve_explicit, resolve_relative_refs, status, target_exists  # noqa: E402
 from lawreview.parse import Article, Law, article_label, parse_article_no, parse_html, parse_xml, pending_articles, structure_lines, structure_of, to_int  # noqa: E402
 from datetime import date  # noqa: E402
 

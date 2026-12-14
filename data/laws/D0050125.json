@@ -236,18 +236,36 @@
      "status": "ok"
     },
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 6,
      "subitem": 0,
-     "start": 0,
-     "end": 2,
+     "start": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0050125",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 3
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050125",
+       "key": "7-0",
+       "para": 1,
+       "item": 2
       }
      ],
      "issue": null,
@@ -326,14 +344,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0050125",
        "key": "10-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -630,14 +648,32 @@
      "item": 3,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0050125",
        "key": "17-0",
-       "para": 0,
+       "para": 1,
        "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 4,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050125",
+       "key": "17-1",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -826,6 +862,24 @@
        "key": "12-0",
        "para": 0,
        "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0050125",
+       "key": "19-0",
+       "para": 1,
+       "item": 0
       }
      ],
      "issue": null,

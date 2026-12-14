@@ -7,8 +7,8 @@
   "missing_html": [],
   "by_kind": {
    "internal": {
-    "checked": 18319,
-    "ok": 18262,
+    "checked": 18317,
+    "ok": 18260,
     "historical": 48,
     "target_missing": 4,
     "target_deleted": 4,
@@ -16,22 +16,22 @@
     "unparsed": 0
    },
    "relative": {
-    "checked": 17497,
-    "ok": 17491,
+    "checked": 19817,
+    "ok": 19807,
     "historical": 0,
-    "target_missing": 6,
+    "target_missing": 10,
     "target_deleted": 0,
     "not_in_force": 0,
     "unparsed": 0
    },
    "external": {
-    "checked": 5048,
+    "checked": 5050,
     "ok": 4854,
     "historical": 32,
     "target_missing": 47,
     "target_deleted": 28,
     "not_in_force": 1,
-    "unparsed": 86
+    "unparsed": 88
    },
    "authority": {
     "checked": 130,
@@ -194,6 +194,36 @@
    "ref_text": "公職人員選舉罷免法第九十條之一第一項",
    "reason": "target_missing",
    "target": "D0020010:90-1"
+  },
+  {
+   "id": "a0fb0b89031e3e9cc4316536d705fa245bbbf560",
+   "pcode": "A0030335",
+   "law": "威權統治時期國家不法行為被害者權利回復條例",
+   "article": "第6條",
+   "kind": "external",
+   "ref_text": "暨匪諜審判案件補償金核發標準第二條第二項",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "ac0ff2b2bce8663e32a3d7790e65a6d22fe98542",
+   "pcode": "A0030335",
+   "law": "威權統治時期國家不法行為被害者權利回復條例",
+   "article": "第6條",
+   "kind": "external",
+   "ref_text": "暨匪諜審判案件補償金核發標準第四條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "d341a1817e803c5b796833ef172eb1741766ef8e",
+   "pcode": "B0000001",
+   "law": "民法",
+   "article": "第1053條",
+   "kind": "relative",
+   "ref_text": "前條第一款->第1052條之1第1款",
+   "reason": "target_missing",
+   "target": "B0000001:1052-1"
   },
   {
    "id": "a2b24abc4c93a9492b4b6e94624b8a98922106af",
@@ -906,6 +936,16 @@
    "target": "S0020001:17-0"
   },
   {
+   "id": "09e2d90a3f71808b0b0402d9bd4821a30861ad6b",
+   "pcode": "G0380001",
+   "law": "銀行法",
+   "article": "第108條",
+   "kind": "relative",
+   "ref_text": "前三項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
    "id": "891a112898684767a7316594dd0c90b1cbcf3d00",
    "pcode": "G0380021",
    "law": "銀行業戰前存款放款清償條例",
@@ -1586,6 +1626,16 @@
    "target": "J0070017:47-0"
   },
   {
+   "id": "0ca9234c2effaa29d744c7af44634c3c88273a70",
+   "pcode": "J0070019",
+   "law": "著作權集體管理團體條例",
+   "article": "第5條",
+   "kind": "relative",
+   "ref_text": "前條第一項第二款至第五款->第4條之1第1項第5款",
+   "reason": "target_missing",
+   "target": "J0070019:4-1"
+  },
+  {
    "id": "3240a1a4385e3de09b494940f8b561c83a37eee1",
    "pcode": "J0080041",
    "law": "企業併購法",
@@ -1774,6 +1824,16 @@
    "ref_text": "第二十二條第三項",
    "reason": "target_missing",
    "target": "L0020089:22-0"
+  },
+  {
+   "id": "280545ad30b1f6f5d26910b17ee44de3e0598296",
+   "pcode": "L0020150",
+   "law": "牙體技術師法",
+   "article": "第56條",
+   "kind": "relative",
+   "ref_text": "前二項->none",
+   "reason": "target_missing",
+   "target": null
   },
   {
    "id": "dda061cc559e0007d14068423c07968a2949ad18",

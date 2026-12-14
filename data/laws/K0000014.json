@@ -159,14 +159,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "K0000014",
        "key": "5-0",
        "para": 1,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,
@@ -261,6 +261,24 @@
       {
        "pcode": "K0000014",
        "key": "12-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "K0000014",
+       "key": "6-0",
        "para": 0,
        "item": 0
       }

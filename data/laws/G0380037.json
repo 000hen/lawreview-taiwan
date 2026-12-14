@@ -208,13 +208,13 @@
      "item": 0,
      "subitem": 0,
      "start": 10,
-     "end": 12,
+     "end": 15,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380037",
        "key": "4-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1073,6 +1073,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 13,
+     "end": 16,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380037",
+       "key": "22-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1264,13 +1282,13 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 16,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380037",
        "key": "22-4",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1392,6 +1410,24 @@
       {
        "pcode": "G0380037",
        "key": "22-4",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380037",
+       "key": "22-7",
        "para": 1,
        "item": 0
       }
@@ -1728,6 +1764,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380037",
+       "key": "22-11",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1864,13 +1918,13 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 16,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380037",
        "key": "22-13",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1966,7 +2020,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380037",
+       "key": "22-16",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

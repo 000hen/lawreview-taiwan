@@ -205,14 +205,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "O0040010",
        "key": "5-0",
        "para": 2,
-       "item": 0
+       "item": 9
       }
      ],
      "issue": null,

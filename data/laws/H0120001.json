@@ -873,6 +873,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "27-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -923,14 +941,14 @@
      "item": 0,
      "subitem": 0,
      "start": 6,
-     "end": 8,
+     "end": 15,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0120001",
        "key": "28-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -1132,6 +1150,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "33-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1298,7 +1334,43 @@
      "item": 0,
      "subitem": 0,
      "start": 32,
-     "end": 34,
+     "end": 37,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "37-0",
+       "para": 1,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "37-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 79,
+     "end": 82,
      "kind": "relative",
      "targets": [
       {
@@ -1529,7 +1601,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 26,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120001",
+       "key": "41-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

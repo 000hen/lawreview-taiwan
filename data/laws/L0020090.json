@@ -220,14 +220,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020090",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1052,6 +1052,24 @@
      "subitem": 0,
      "start": 1,
      "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0020090",
+       "key": "34-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
      "kind": "relative",
      "targets": [
       {
@@ -2211,14 +2229,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020090",
        "key": "56-1",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

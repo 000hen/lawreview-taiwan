@@ -153,14 +153,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380117",
        "key": "3-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -171,14 +171,14 @@
      "item": 0,
      "subitem": 0,
      "start": 115,
-     "end": 117,
+     "end": 124,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380117",
        "key": "3-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1035,6 +1035,24 @@
        "pcode": "G0380117",
        "key": "13-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 12,
+     "end": 15,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380117",
+       "key": "13-0",
+       "para": 1,
        "item": 0
       }
      ],

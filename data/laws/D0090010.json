@@ -246,14 +246,14 @@
      "item": 0,
      "subitem": 0,
      "start": 2,
-     "end": 4,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0090010",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -292,14 +292,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0090010",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

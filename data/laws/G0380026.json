@@ -175,14 +175,14 @@
      "item": 0,
      "subitem": 0,
      "start": 10,
-     "end": 12,
+     "end": 15,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380026",
        "key": "5-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -520,14 +520,14 @@
      "item": 0,
      "subitem": 0,
      "start": 48,
-     "end": 50,
+     "end": 57,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380026",
        "key": "13-0",
        "para": 0,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

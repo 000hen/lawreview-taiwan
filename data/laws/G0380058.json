@@ -416,6 +416,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 25,
+     "end": 28,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380058",
+       "key": "12-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -872,7 +890,26 @@
      ]
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380058",
+       "key": "23-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",
@@ -1064,14 +1101,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380058",
        "key": "27-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -1978,6 +2015,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380058",
+       "key": "38-3",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2187,6 +2242,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380058",
+       "key": "38-5",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
      "kind": "relative",
      "targets": [
       {
@@ -3144,6 +3217,24 @@
        "key": "42-0",
        "para": 0,
        "item": 7
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380058",
+       "key": "42-0",
+       "para": 0,
+       "item": 0
       }
      ],
      "issue": null,

@@ -533,13 +533,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0030147",
        "key": "8-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -637,7 +637,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 72,
+     "end": 75,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0030147",
+       "key": "9-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

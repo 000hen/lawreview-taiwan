@@ -184,14 +184,14 @@
      "item": 0,
      "subitem": 0,
      "start": 48,
-     "end": 50,
+     "end": 53,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0060072",
        "key": "5-0",
        "para": 3,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -537,14 +537,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0060072",
        "key": "11-0",
        "para": 1,
-       "item": 0
+       "item": 7
       }
      ],
      "issue": null,
@@ -1445,14 +1445,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "M0060072",
        "key": "25-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,

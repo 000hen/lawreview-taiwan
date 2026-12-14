@@ -706,14 +706,14 @@
      "item": 0,
      "subitem": 0,
      "start": 6,
-     "end": 8,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0030079",
        "key": "20-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -724,14 +724,14 @@
      "item": 0,
      "subitem": 0,
      "start": 56,
-     "end": 58,
+     "end": 61,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0030079",
        "key": "20-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,

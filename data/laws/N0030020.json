@@ -255,18 +255,36 @@
      "status": "ok"
     },
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 4,
      "subitem": 0,
-     "start": 6,
-     "end": 8,
+     "start": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030020",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 6,
+     "end": 15,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "N0030020",
+       "key": "7-0",
+       "para": 1,
+       "item": 4
       }
      ],
      "issue": null,
@@ -383,6 +401,24 @@
        "key": "11-0",
        "para": 0,
        "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 2,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "N0030020",
+       "key": "8-1",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1221,13 +1257,13 @@
      "item": 0,
      "subitem": 0,
      "start": 14,
-     "end": 16,
+     "end": 19,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030020",
        "key": "14-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],
@@ -1525,14 +1561,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "N0030020",
        "key": "24-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1584,6 +1620,24 @@
     }
    ],
    "refs": [
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "N0030020",
+       "key": "24-2",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
     {
      "para": 1,
      "item": 3,

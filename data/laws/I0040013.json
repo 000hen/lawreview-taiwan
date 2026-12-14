@@ -655,6 +655,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 11,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "4-0",
+       "para": 2,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -676,13 +694,13 @@
      "item": 0,
      "subitem": 0,
      "start": 34,
-     "end": 36,
+     "end": 39,
      "kind": "relative",
      "targets": [
       {
        "pcode": "I0040013",
        "key": "4-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1077,7 +1095,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 5,
+     "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "I0040013",
+       "key": "21-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",

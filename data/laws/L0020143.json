@@ -122,18 +122,36 @@
    ],
    "refs": [
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 3,
      "subitem": 0,
-     "start": 0,
-     "end": 2,
+     "start": 4,
+     "end": 7,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020143",
        "key": "5-0",
        "para": 1,
-       "item": 0
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 5,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0020143",
+       "key": "5-0",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -211,14 +229,14 @@
      "item": 1,
      "subitem": 0,
      "start": 14,
-     "end": 16,
+     "end": 19,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020143",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -229,13 +247,13 @@
      "item": 2,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020143",
        "key": "5-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -247,14 +265,14 @@
      "item": 3,
      "subitem": 0,
      "start": 3,
-     "end": 5,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020143",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -265,14 +283,14 @@
      "item": 0,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020143",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,

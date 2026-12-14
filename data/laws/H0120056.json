@@ -1056,6 +1056,24 @@
    ],
    "refs": [
     {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120056",
+       "key": "24-1",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 6,
      "item": 0,
      "subitem": 0,
@@ -1334,6 +1352,24 @@
      "subitem": 0,
      "start": 104,
      "end": 106,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0120056",
+       "key": "26-2",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 23,
+     "end": 26,
      "kind": "relative",
      "targets": [
       {

@@ -1,7 +1,7 @@
 """Excerpts of real article text (2026-11 dataset) with hand-checked extraction results.
 
 Each case was a false positive or a tricky pattern found while reviewing issues; add a case
-here before changing a rule in extract.py or resolve.py.
+here before changing a rule in rules/ or relative/.
 """
 
 import sys
@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from lawreview.extract import Extractor  # noqa: E402
 from lawreview.parse import Line  # noqa: E402
-from lawreview.resolve import resolve_relative  # noqa: E402
+from lawreview.relative import resolve_relative  # noqa: E402
 
 KNOWN_NAMES = [
     "刑法", "中華民國刑法", "陸海空軍刑法", "民法", "公職人員選舉罷免法", "刑事訴訟法",
@@ -149,6 +149,14 @@ EXPLICIT_CASES = [
         "一、原依該條例第五條第一項規定銓敘審定有案之人員，改依本法任用。",
         [("第五條第一項", "該條例", None, False, False)],
     ),
+    (
+        "威權統治時期國家不法行為被害者權利回復條例 §6: a 標準 outside the dataset is not this law",
+        "但依戒嚴時期不當叛亂暨匪諜審判案件補償金核發標準第二條第二項及第四條受有增加之補償者，不再增給。",
+        [
+            ("第二條第二項", "暨匪諜審判案件補償金核發標準", None, False, False),
+            ("第四條", "暨匪諜審判案件補償金核發標準", None, False, False),
+        ],
+    ),
 ]
 
 SAME_LAW_CASES = [
@@ -229,6 +237,56 @@ RELATIVE_CASES = [
         "同款", "中華民國人最近三年內違反第八條第一項", (10, 0), Line("", 3, 0, 0),
         ((8, 0), 1, 0),
     ),
+    (
+        "原住民身分法 §5: 同項 after 前項 is the previous paragraph",
+        "同項第一款", "依前項第三款規定喪失原住民身分，且無", (5, 0), Line("", 2, 0, 0),
+        ((5, 0), 1, 1),
+    ),
+    (
+        "原住民身分法 §5: 前二條 reaches two articles back",
+        "前二條", "依", (5, 0), Line("", 1, 1, 0),
+        ((3, 0), 0, 0),
+    ),
+    (
+        "就業服務法 §12: 前兩項 is a counted reference like 前二項",
+        "前兩項", "", (12, 0), Line("", 3, 0, 0),
+        ((12, 0), 1, 0),
+    ),
+    (
+        "社會秩序維護法 §10: 前兩條",
+        "前兩條", "除依", (10, 0), Line("", 1, 0, 0),
+        ((8, 0), 0, 0),
+    ),
+    (
+        "法院組織法 §66-3: 前項前二款 are the first items of the previous paragraph",
+        "前二款", "檢察事務官處理前項", (66, 3), Line("", 2, 0, 0),
+        ((66, 3), 1, 2),
+    ),
+    (
+        "公教人員保險法 §48: 第一項前二款",
+        "前二款", "第一項", (48, 0), Line("", 5, 0, 0),
+        ((48, 0), 1, 2),
+    ),
+    (
+        "證券投資人及期貨交易人保護法 §18: 前項第一款至第三款 checks the last item",
+        "前項第一款至第三款", "", (18, 0), Line("", 2, 0, 0),
+        ((18, 0), 1, 3),
+    ),
+    (
+        "著作權集體管理團體條例 §5: 前條 is the inserted §4-1, which has no such item",
+        "前條第一項第二款至第五款", "應檢附著作財產權人名冊及", (5, 0), Line("", 1, 0, 0),
+        ((4, 1), 1, 5),
+    ),
+    (
+        "銀行法 §108: 前三項 inside the items of the first paragraph",
+        "前三項", "從事於其他與", (108, 0), Line("", 1, 4, 0),
+        None,
+    ),
+    (
+        "牙體技術師法 §56: 前二項 in the second paragraph",
+        "前二項", "", (56, 0), Line("", 2, 0, 0),
+        None,
+    ),
 ]
 
 
@@ -266,7 +324,9 @@ class RegressionTest(unittest.TestCase):
     def test_relative(self):
         for source, token, prefix, key, line, expected in RELATIVE_CASES:
             with self.subTest(source):
-                order = sorted({key, expected[0]})
+                ends = {key, expected[0]} if expected else {key}
+                lo, hi = min(ends)[0], max(ends)[0]
+                order = sorted(ends | {(n, 0) for n in range(lo, hi + 1)})
                 self.assertEqual(resolve_relative(token, prefix, key, line, order), expected)
 
 

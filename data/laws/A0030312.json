@@ -279,14 +279,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "5-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -572,6 +572,24 @@
      "para": 4,
      "item": 0,
      "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "A0030312",
+       "key": "8-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
      "start": 16,
      "end": 18,
      "kind": "relative",
@@ -591,13 +609,13 @@
      "item": 0,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "7-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -676,13 +694,13 @@
      "item": 1,
      "subitem": 0,
      "start": 14,
-     "end": 16,
+     "end": 19,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "8-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -694,13 +712,13 @@
      "item": 1,
      "subitem": 0,
      "start": 31,
-     "end": 33,
+     "end": 36,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "8-0",
-       "para": 0,
+       "para": 6,
        "item": 0
       }
      ],
@@ -712,13 +730,13 @@
      "item": 2,
      "subitem": 0,
      "start": 15,
-     "end": 17,
+     "end": 20,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "8-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -730,14 +748,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "9-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -748,13 +766,13 @@
      "item": 0,
      "subitem": 0,
      "start": 9,
-     "end": 11,
+     "end": 14,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "8-0",
-       "para": 0,
+       "para": 5,
        "item": 0
       }
      ],
@@ -766,13 +784,13 @@
      "item": 0,
      "subitem": 0,
      "start": 49,
-     "end": 51,
+     "end": 54,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0030312",
        "key": "8-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],

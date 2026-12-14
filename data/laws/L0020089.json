@@ -182,14 +182,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -337,14 +337,14 @@
      "item": 0,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "12-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -355,14 +355,14 @@
      "item": 0,
      "subitem": 0,
      "start": 52,
-     "end": 54,
+     "end": 61,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "12-0",
        "para": 1,
-       "item": 0
+       "item": 8
       }
      ],
      "issue": null,
@@ -503,14 +503,14 @@
      "item": 0,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "16-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -521,14 +521,14 @@
      "item": 0,
      "subitem": 0,
      "start": 52,
-     "end": 54,
+     "end": 61,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "16-0",
        "para": 1,
-       "item": 0
+       "item": 6
       }
      ],
      "issue": null,
@@ -622,14 +622,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "19-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1026,6 +1026,24 @@
      "subitem": 0,
      "start": 1,
      "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0020089",
+       "key": "35-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
      "kind": "relative",
      "targets": [
       {
@@ -2167,14 +2185,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020089",
        "key": "57-1",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

@@ -80,7 +80,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "Q0010003",
+       "key": "4-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",
@@ -632,13 +651,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "Q0010003",
        "key": "14-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -657,6 +676,24 @@
        "pcode": "Q0010003",
        "key": "14-0",
        "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 10,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "Q0010003",
+       "key": "14-1",
+       "para": 1,
        "item": 0
       }
      ],
@@ -1619,18 +1656,36 @@
      "status": "ok"
     },
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 3,
      "subitem": 0,
-     "start": 36,
-     "end": 38,
+     "start": 19,
+     "end": 22,
      "kind": "relative",
      "targets": [
       {
        "pcode": "Q0010003",
        "key": "43-0",
        "para": 1,
-       "item": 0
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 36,
+     "end": 41,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "Q0010003",
+       "key": "43-0",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1738,6 +1793,24 @@
      "subitem": 0,
      "start": 6,
      "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "Q0010003",
+       "key": "47-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {

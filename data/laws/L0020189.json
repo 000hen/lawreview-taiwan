@@ -284,14 +284,14 @@
      "item": 0,
      "subitem": 0,
      "start": 26,
-     "end": 28,
+     "end": 31,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020189",
        "key": "9-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -593,14 +593,14 @@
      "item": 0,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 16,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020189",
        "key": "14-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,

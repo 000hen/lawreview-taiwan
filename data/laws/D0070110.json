@@ -257,14 +257,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -384,14 +384,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "9-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -430,14 +430,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "10-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -568,14 +568,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "13-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -705,14 +705,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "15-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -723,14 +723,14 @@
      "item": 0,
      "subitem": 0,
      "start": 32,
-     "end": 34,
+     "end": 37,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "15-0",
        "para": 2,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -756,13 +756,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "15-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1346,14 +1346,14 @@
      "item": 0,
      "subitem": 0,
      "start": 7,
-     "end": 9,
+     "end": 12,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "31-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -2367,14 +2367,14 @@
      "item": 0,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "55-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -2385,14 +2385,14 @@
      "item": 0,
      "subitem": 0,
      "start": 54,
-     "end": 56,
+     "end": 59,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070110",
        "key": "55-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

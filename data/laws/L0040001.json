@@ -684,14 +684,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "15-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -866,6 +866,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0040001",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1027,14 +1045,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "22-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1160,14 +1178,14 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 16,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "24-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1178,14 +1196,14 @@
      "item": 0,
      "subitem": 0,
      "start": 28,
-     "end": 30,
+     "end": 33,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "24-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1713,6 +1731,24 @@
      "subitem": 0,
      "start": 8,
      "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0040001",
+       "key": "37-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -2309,6 +2345,24 @@
      "status": "ok"
     },
     {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0040001",
+       "key": "45-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 4,
      "item": 0,
      "subitem": 0,
@@ -2412,13 +2466,13 @@
      "item": 0,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "45-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -3588,6 +3642,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0040001",
+       "key": "49-2",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -4013,18 +4085,36 @@
      "status": "ok"
     },
     {
-     "para": 2,
-     "item": 0,
+     "para": 1,
+     "item": 4,
      "subitem": 0,
-     "start": 0,
-     "end": 2,
+     "start": 34,
+     "end": 37,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "52-0",
        "para": 1,
-       "item": 0
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 9,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0040001",
+       "key": "52-0",
+       "para": 1,
+       "item": 3
       }
      ],
      "issue": null,
@@ -4086,13 +4176,13 @@
      "item": 0,
      "subitem": 0,
      "start": 14,
-     "end": 16,
+     "end": 19,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "52-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -4471,14 +4561,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0040001",
        "key": "56-1",
        "para": 2,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

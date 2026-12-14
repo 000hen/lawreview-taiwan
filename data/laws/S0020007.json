@@ -144,14 +144,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020007",
        "key": "3-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -162,14 +162,14 @@
      "item": 0,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020007",
        "key": "3-0",
-       "para": 2,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,

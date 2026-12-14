@@ -110,13 +110,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040007",
        "key": "3-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -495,13 +495,31 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040007",
        "key": "6-1",
        "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 53,
+     "end": 56,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "F0040007",
+       "key": "6-1",
+       "para": 2,
        "item": 0
       }
      ],
@@ -513,13 +531,13 @@
      "item": 0,
      "subitem": 0,
      "start": 24,
-     "end": 26,
+     "end": 29,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0040007",
        "key": "6-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],

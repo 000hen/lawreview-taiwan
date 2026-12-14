@@ -91,14 +91,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0150017",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -163,14 +163,14 @@
      "item": 0,
      "subitem": 0,
      "start": 69,
-     "end": 71,
+     "end": 74,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0150017",
        "key": "5-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -235,14 +235,14 @@
      "item": 0,
      "subitem": 0,
      "start": 122,
-     "end": 124,
+     "end": 127,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0150017",
        "key": "6-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -374,6 +374,42 @@
      "subitem": 0,
      "start": 11,
      "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0150017",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 16,
+     "end": 19,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0150017",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 41,
+     "end": 44,
      "kind": "relative",
      "targets": [
       {
@@ -724,7 +760,26 @@
      "items": []
     }
    ],
-   "refs": []
+   "refs": [
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 68,
+     "end": 71,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "H0150017",
+       "key": "16-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    }
+   ]
   },
   {
    "type": "article",
@@ -1189,14 +1244,14 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0150017",
        "key": "31-0",
        "para": 1,
-       "item": 0
+       "item": 13
       }
      ],
      "issue": null,

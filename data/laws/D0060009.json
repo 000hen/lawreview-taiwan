@@ -267,6 +267,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 17,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "11-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -722,14 +740,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "22-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1340,6 +1358,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "33-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1772,6 +1808,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "38-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1886,6 +1940,24 @@
      "subitem": 0,
      "start": 53,
      "end": 55,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "40-0",
+       "para": 1,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 3,
+     "subitem": 0,
+     "start": 46,
+     "end": 49,
      "kind": "relative",
      "targets": [
       {
@@ -2199,13 +2271,13 @@
      "item": 0,
      "subitem": 0,
      "start": 19,
-     "end": 21,
+     "end": 24,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "42-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2217,13 +2289,13 @@
      "item": 0,
      "subitem": 0,
      "start": 99,
-     "end": 101,
+     "end": 104,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "42-0",
-       "para": 0,
+       "para": 4,
        "item": 0
       }
      ],
@@ -2512,14 +2584,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "47-1",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,
@@ -2530,14 +2602,14 @@
      "item": 0,
      "subitem": 0,
      "start": 68,
-     "end": 70,
+     "end": 77,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "47-1",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -2728,6 +2800,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0060009",
+       "key": "47-3",
+       "para": 5,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 7,
+     "item": 0,
+     "subitem": 0,
+     "start": 14,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
@@ -3183,14 +3273,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "55-2",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -3201,14 +3291,14 @@
      "item": 0,
      "subitem": 0,
      "start": 30,
-     "end": 32,
+     "end": 35,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "55-2",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -4160,14 +4250,14 @@
      "item": 0,
      "subitem": 0,
      "start": 1,
-     "end": 3,
+     "end": 6,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0060009",
        "key": "74-0",
        "para": 0,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

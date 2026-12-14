@@ -488,14 +488,14 @@
      "item": 0,
      "subitem": 0,
      "start": 30,
-     "end": 32,
+     "end": 35,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0050004",
        "key": "15-0",
        "para": 1,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,
@@ -619,6 +619,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0050004",
+       "key": "16-0",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -715,6 +733,24 @@
        "pcode": "L0050004",
        "key": "11-0",
        "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "L0050004",
+       "key": "21-0",
+       "para": 1,
        "item": 0
       }
      ],

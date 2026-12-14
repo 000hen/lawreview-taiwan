@@ -268,14 +268,14 @@
      "item": 0,
      "subitem": 0,
      "start": 22,
-     "end": 24,
+     "end": 30,
      "kind": "relative",
      "targets": [
       {
        "pcode": "S0020033",
        "key": "6-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,

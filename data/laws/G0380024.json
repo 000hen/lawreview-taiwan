@@ -506,13 +506,13 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380024",
        "key": "17-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -561,13 +561,13 @@
      "item": 0,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380024",
        "key": "18-0",
-       "para": 0,
+       "para": 3,
        "item": 0
       }
      ],

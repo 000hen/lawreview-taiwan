@@ -174,14 +174,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020149",
        "key": "8-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -499,13 +499,13 @@
      "item": 0,
      "subitem": 0,
      "start": 24,
-     "end": 26,
+     "end": 29,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020149",
        "key": "17-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -935,14 +935,14 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020149",
        "key": "31-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1946,14 +1946,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020149",
        "key": "55-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,

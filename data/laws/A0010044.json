@@ -1547,14 +1547,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 9,
      "kind": "relative",
      "targets": [
       {
        "pcode": "A0010044",
        "key": "33-2",
        "para": 2,
-       "item": 0
+       "item": 5
       }
      ],
      "issue": null,

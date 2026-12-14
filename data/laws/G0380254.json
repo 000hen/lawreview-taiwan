@@ -167,14 +167,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380254",
        "key": "4-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -185,14 +185,14 @@
      "item": 0,
      "subitem": 0,
      "start": 25,
-     "end": 27,
+     "end": 30,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380254",
        "key": "4-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -221,14 +221,14 @@
      "item": 0,
      "subitem": 0,
      "start": 25,
-     "end": 27,
+     "end": 30,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380254",
        "key": "4-0",
        "para": 0,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -646,13 +646,13 @@
      "item": 3,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380254",
        "key": "14-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

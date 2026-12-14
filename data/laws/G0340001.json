@@ -202,6 +202,24 @@
    ],
    "refs": [
     {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "5-1",
+       "para": 3,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 7,
      "item": 0,
      "subitem": 0,
@@ -356,14 +374,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340001",
        "key": "11-1",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -847,7 +865,25 @@
      "item": 0,
      "subitem": 0,
      "start": 57,
-     "end": 59,
+     "end": 62,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "21-0",
+       "para": 3,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 6,
+     "item": 0,
+     "subitem": 0,
+     "start": 37,
+     "end": 40,
      "kind": "relative",
      "targets": [
       {
@@ -923,14 +959,32 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340001",
        "key": "21-0",
-       "para": 0,
+       "para": 1,
        "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 6,
+     "subitem": 0,
+     "start": 52,
+     "end": 55,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "22-0",
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1274,14 +1328,14 @@
      "item": 1,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340001",
        "key": "24-0",
        "para": 3,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1555,6 +1609,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 40,
+     "end": 43,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "28-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -1807,13 +1879,13 @@
      "item": 0,
      "subitem": 0,
      "start": 61,
-     "end": 63,
+     "end": 66,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0340001",
        "key": "33-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2112,6 +2184,24 @@
      "subitem": 0,
      "start": 8,
      "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "39-0",
+       "para": 2,
+       "item": 1
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 3,
+     "subitem": 0,
+     "start": 8,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
@@ -2518,6 +2608,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 1,
+     "end": 4,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "48-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2804,6 +2912,24 @@
        "key": "49-1",
        "para": 1,
        "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 4,
+     "subitem": 0,
+     "start": 3,
+     "end": 6,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0340001",
+       "key": "49-1",
+       "para": 2,
+       "item": 1
       }
      ],
      "issue": null,

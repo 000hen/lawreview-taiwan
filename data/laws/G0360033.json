@@ -216,14 +216,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0360033",
        "key": "5-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -234,13 +234,31 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0360033",
        "key": "5-0",
        "para": 2,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 5,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0360033",
+       "key": "5-0",
+       "para": 1,
        "item": 0
       }
      ],
@@ -325,13 +343,13 @@
      "item": 0,
      "subitem": 0,
      "start": 42,
-     "end": 44,
+     "end": 47,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0360033",
        "key": "5-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

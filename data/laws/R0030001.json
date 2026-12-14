@@ -217,6 +217,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "R0030001",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -728,14 +746,14 @@
      "item": 0,
      "subitem": 0,
      "start": 4,
-     "end": 6,
+     "end": 13,
      "kind": "relative",
      "targets": [
       {
        "pcode": "R0030001",
        "key": "22-0",
        "para": 1,
-       "item": 0
+       "item": 4
       }
      ],
      "issue": null,

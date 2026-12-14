@@ -91,14 +91,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "C0010011",
        "key": "3-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -994,14 +994,14 @@
      "item": 0,
      "subitem": 0,
      "start": 37,
-     "end": 39,
+     "end": 46,
      "kind": "relative",
      "targets": [
       {
        "pcode": "C0010011",
        "key": "18-1",
        "para": 2,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1093,14 +1093,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "C0010011",
        "key": "18-4",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1135,6 +1135,24 @@
      "subitem": 0,
      "start": 30,
      "end": 32,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "18-5",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -1267,6 +1285,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "18-8",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -1765,7 +1801,25 @@
      "item": 1,
      "subitem": 0,
      "start": 2,
-     "end": 4,
+     "end": 11,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "26-0",
+       "para": 2,
+       "item": 3
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 55,
+     "end": 58,
      "kind": "relative",
      "targets": [
       {
@@ -1919,6 +1973,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "27-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2033,14 +2105,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "C0010011",
        "key": "29-0",
        "para": 3,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -2101,6 +2173,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "31-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
      "kind": "relative",
      "targets": [
       {
@@ -2275,6 +2365,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "36-1",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 4,
+     "end": 7,
      "kind": "relative",
      "targets": [
       {
@@ -2746,6 +2854,24 @@
        "pcode": "C0010011",
        "key": "56-0",
        "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 11,
+     "end": 14,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "40-0",
+       "para": 0,
        "item": 0
       }
      ],
@@ -3816,6 +3942,24 @@
        "pcode": "C0010011",
        "key": "23-1",
        "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 39,
+     "end": 42,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "C0010011",
+       "key": "59-0",
+       "para": 1,
        "item": 0
       }
      ],

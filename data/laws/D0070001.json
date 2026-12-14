@@ -436,13 +436,13 @@
      "item": 0,
      "subitem": 0,
      "start": 31,
-     "end": 33,
+     "end": 36,
      "kind": "relative",
      "targets": [
       {
        "pcode": "D0070001",
        "key": "15-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -2577,6 +2577,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "D0070001",
+       "key": "79-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 21,
+     "end": 24,
      "kind": "relative",
      "targets": [
       {

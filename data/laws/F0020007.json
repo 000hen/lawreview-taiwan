@@ -264,14 +264,14 @@
      "item": 0,
      "subitem": 0,
      "start": 26,
-     "end": 28,
+     "end": 38,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0020007",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
      "issue": null,
@@ -282,14 +282,14 @@
      "item": 0,
      "subitem": 0,
      "start": 60,
-     "end": 62,
+     "end": 68,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0020007",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 6
       }
      ],
      "issue": null,
@@ -354,14 +354,14 @@
      "item": 0,
      "subitem": 0,
      "start": 10,
-     "end": 12,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0020007",
        "key": "5-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 6
       }
      ],
      "issue": null,

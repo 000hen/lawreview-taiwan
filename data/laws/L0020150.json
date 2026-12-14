@@ -1610,14 +1610,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "L0020150",
        "key": "52-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -1781,6 +1781,17 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 2,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [],
+     "issue": "280545ad30b1f6f5d26910b17ee44de3e0598296",
+     "status": "target_missing"
     }
    ]
   },

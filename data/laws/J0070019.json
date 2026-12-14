@@ -184,14 +184,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "4-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -239,13 +239,13 @@
      "item": 0,
      "subitem": 0,
      "start": 9,
-     "end": 11,
+     "end": 14,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "4-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -294,18 +294,18 @@
      "item": 0,
      "subitem": 0,
      "start": 31,
-     "end": 33,
+     "end": 43,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "4-1",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 5
       }
      ],
-     "issue": null,
-     "status": "ok"
+     "issue": "0ca9234c2effaa29d744c7af44634c3c88273a70",
+     "status": "target_missing"
     }
    ]
   },
@@ -1101,14 +1101,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "21-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -1138,13 +1138,13 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "21-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1156,14 +1156,14 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 8,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "21-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 1
       }
      ],
      "issue": null,
@@ -1427,13 +1427,13 @@
      "item": 0,
      "subitem": 0,
      "start": 25,
-     "end": 27,
+     "end": 30,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "24-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -1534,13 +1534,13 @@
      "item": 0,
      "subitem": 0,
      "start": 16,
-     "end": 18,
+     "end": 21,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "25-0",
-       "para": 0,
+       "para": 8,
        "item": 0
       }
      ],
@@ -1647,14 +1647,14 @@
      "item": 0,
      "subitem": 0,
      "start": 11,
-     "end": 13,
+     "end": 20,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "28-0",
        "para": 0,
-       "item": 0
+       "item": 7
       }
      ],
      "issue": null,
@@ -2327,6 +2327,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 10,
+     "end": 13,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0070019",
+       "key": "41-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2522,6 +2540,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "J0070019",
+       "key": "44-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -2614,13 +2650,13 @@
      "item": 0,
      "subitem": 0,
      "start": 20,
-     "end": 22,
+     "end": 25,
      "kind": "relative",
      "targets": [
       {
        "pcode": "J0070019",
        "key": "44-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],

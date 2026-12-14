@@ -141,6 +141,24 @@
      ],
      "issue": null,
      "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 0,
+     "end": 3,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380039",
+       "key": "6-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },
@@ -166,13 +184,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "6-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -289,6 +307,24 @@
      "subitem": 0,
      "start": 6,
      "end": 8,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380039",
+       "key": "10-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 24,
+     "end": 27,
      "kind": "relative",
      "targets": [
       {
@@ -431,6 +467,24 @@
      "subitem": 0,
      "start": 0,
      "end": 2,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380039",
+       "key": "13-0",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 3,
+     "item": 0,
+     "subitem": 0,
+     "start": 116,
+     "end": 119,
      "kind": "relative",
      "targets": [
       {
@@ -760,13 +814,13 @@
      "item": 1,
      "subitem": 0,
      "start": 13,
-     "end": 15,
+     "end": 18,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "23-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],
@@ -778,14 +832,14 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "24-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
@@ -973,14 +1027,14 @@
      "item": 0,
      "subitem": 0,
      "start": 6,
-     "end": 8,
+     "end": 11,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "28-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -1032,14 +1086,14 @@
      "item": 0,
      "subitem": 0,
      "start": 54,
-     "end": 56,
+     "end": 62,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "28-0",
-       "para": 0,
-       "item": 0
+       "para": 1,
+       "item": 3
       }
      ],
      "issue": null,
@@ -1050,13 +1104,13 @@
      "item": 0,
      "subitem": 0,
      "start": 69,
-     "end": 71,
+     "end": 74,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "28-0",
-       "para": 0,
+       "para": 2,
        "item": 0
       }
      ],
@@ -1178,6 +1232,24 @@
      "status": "ok"
     },
     {
+     "para": 1,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380039",
+       "key": "28-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
      "para": 2,
      "item": 0,
      "subitem": 0,
@@ -1189,6 +1261,24 @@
        "pcode": "G0380039",
        "key": "31-0",
        "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
+    },
+    {
+     "para": 4,
+     "item": 0,
+     "subitem": 0,
+     "start": 7,
+     "end": 10,
+     "kind": "relative",
+     "targets": [
+      {
+       "pcode": "G0380039",
+       "key": "28-0",
+       "para": 0,
        "item": 0
       }
      ],
@@ -1943,14 +2033,14 @@
      "item": 0,
      "subitem": 0,
      "start": 5,
-     "end": 7,
+     "end": 10,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "43-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,
@@ -2030,13 +2120,13 @@
      "item": 0,
      "subitem": 0,
      "start": 0,
-     "end": 2,
+     "end": 5,
      "kind": "relative",
      "targets": [
       {
        "pcode": "G0380039",
        "key": "44-0",
-       "para": 0,
+       "para": 1,
        "item": 0
       }
      ],

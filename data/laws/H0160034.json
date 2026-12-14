@@ -167,14 +167,14 @@
      "item": 0,
      "subitem": 0,
      "start": 15,
-     "end": 17,
+     "end": 20,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160034",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 1
       }
      ],
      "issue": null,
@@ -185,14 +185,14 @@
      "item": 0,
      "subitem": 0,
      "start": 50,
-     "end": 52,
+     "end": 55,
      "kind": "relative",
      "targets": [
       {
        "pcode": "H0160034",
        "key": "7-0",
        "para": 1,
-       "item": 0
+       "item": 2
       }
      ],
      "issue": null,

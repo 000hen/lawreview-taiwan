@@ -361,14 +361,14 @@
      "item": 0,
      "subitem": 0,
      "start": 8,
-     "end": 10,
+     "end": 17,
      "kind": "relative",
      "targets": [
       {
        "pcode": "F0030010",
        "key": "10-0",
        "para": 1,
-       "item": 0
+       "item": 3
       }
      ],
      "issue": null,
