@@ -27,7 +27,7 @@ changelog/       每月月報；unreleased/ 放尚未發布的片段
 site/            Astro 網站，建置時讀 data/ 下的 JSON
 ```
 
-`data/law.zip` 與 `data/html/` 是下載快取，不進 git。
+`data/law.zip`（法律）、`data/order.zip`（命令，只當引用目標）與 `data/html/` 是下載快取，不進 git。
 
 ## 指令
 
@@ -36,7 +36,7 @@ Python 3.10 以上，只用標準函式庫。在 repo 根目錄執行，先設�
 ```
 python -m unittest discover -s tests              # 測試，不需要網路或資料
 python -m lawreview.cli fetch-html                # 下載 ZIP（需要 LAW_ZIP_URL）與所有現行法規的 HTML
-python -m lawreview.cli check                     # 寫 data/laws/ 與 data/snapshots/<YYYY-MM>/
+python -m lawreview.cli check                     # 寫 data/laws/ 與 data/snapshots/<YYYY-MM>/（沒有 data/order.zip 時需要 ORDER_ZIP_URL）
 python -m lawreview.cli diff <舊快照> <新快照> [--out 檔案]
 python -m lawreview.cli release <YYYY-MM>         # 合併 changelog 片段成月報
 npm --prefix site ci && npm --prefix site run build
@@ -80,7 +80,7 @@ npm --prefix site ci && npm --prefix site run build
 | `target_missing` | 目標條、項或款不存在 |
 | `target_deleted` | 目標條的內文是「（刪除）」 |
 | `not_in_force` | 目標條依 `生效內容` 尚未施行，而引用它的條文已施行 |
-| `unparsed` | 引用的法規名稱不在資料集內（簡稱、「同法」、法規命令等），未檢查 |
+| `unparsed` | 引用的法規名稱不在法律或命令資料集內（條約、未收錄的舊法規、錯字等），未檢查 |
 
 - 每筆 ref 另有 `status`：上面四種加上 `ok`、`historical`（修正、施行日期、行為時語境中的引用，指舊版本條文，不算問題）。
 
@@ -103,7 +103,7 @@ npm --prefix site ci && npm --prefix site run build
 
 ## CI 與部署
 
-- `.github/workflows/validate.yml`：每月 1 日與手動觸發。測試 → `fetch-html` → `check` → `diff` → 該月還沒有 changelog 時 `release` → 把 `data/snapshots/`、`data/laws/`、`changelog/` 推到 `snapshot/<YYYY-MM>` 分支並開 PR 到 main（main 的 ruleset `protect-main` 要求經 PR 合併且需 1 個 approval，合併後網站才會更新）。需要 repo variable `LAW_ZIP_URL`，並在 Settings → Actions → General 開啟「Allow GitHub Actions to create and approve pull requests」。
+- `.github/workflows/validate.yml`：每月 1 日與手動觸發。測試 → `fetch-html` → `check` → `diff` → 該月還沒有 changelog 時 `release` → 把 `data/snapshots/`、`data/laws/`、`changelog/` 推到 `snapshot/<YYYY-MM>` 分支並開 PR 到 main（main 的 ruleset `protect-main` 要求經 PR 合併且需 1 個 approval，合併後網站才會更新）。需要 repo variable `LAW_ZIP_URL`；命令 ZIP 用 `ORDER_ZIP_URL`，沒設定時用全國法規資料庫的預設連結。另外要在 Settings → Actions → General 開啟「Allow GitHub Actions to create and approve pull requests」。
 - 網站由 Cloudflare Workers Builds 在 push 到 main 時建置部署（包含 CI commit 的新快照、手動修改 `triage.json`），不需要在 GitHub 存 Cloudflare 憑證。設定在 `site/wrangler.jsonc`，Node 版本由 `site/.node-version` 指定。
 
 第一次設定（Cloudflare Dashboard → Workers & Pages → 建立 → 匯入存放庫）：

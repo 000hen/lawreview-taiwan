@@ -1,7 +1,9 @@
 import re
+from collections import defaultdict
 from dataclasses import dataclass
 
 from .extract import SENTENCE_RE, Extractor, law_aliases
+from .lex import OLD_LAW
 from .parse import ArticleKey, Law, Line, Structure, article_label
 from .relative import RELATIVE_RE, Target, resolve_relative
 
@@ -87,6 +89,9 @@ def resolve_explicit(
                     external = ref.fallback
                 elif parent and all(t in parent.existing() for t in targets):
                     external = parent.name
+            historical = ref.historical
+            if external == OLD_LAW and parent:
+                external, historical = parent.name, True
             text = (external or "") + ref.text
             start, end = ref.span
             written = ref.written or ref.external
@@ -102,7 +107,7 @@ def resolve_explicit(
                 else "external"
             )
             resolved += [
-                Resolved(src, kind, text, external, (t, *subdivision), ref.historical, span, line_text)
+                Resolved(src, kind, text, external, (t, *subdivision), historical, span, line_text)
                 for t in targets
             ]
     return resolved
@@ -140,9 +145,15 @@ def resolve_relative_refs(
 
 
 def law_index(laws: list[Law]) -> dict[str, Law]:
-    """Law by each of its aliases; a current law wins over a repealed one of the same name."""
-    index = {}
-    for law in sorted(laws, key=lambda law: not law.repealed):
+    """Law by each name it is cited by. A current name wins over a former one (沿革 原名稱), an act over a
+    regulation, a current law over a repealed one; a former name of two laws points at neither."""
+    former: dict[str, dict[str, Law]] = defaultdict(dict)
+    for law in laws:
+        for name in law.former_names:
+            for alias in law_aliases(name):
+                former[alias][law.pcode] = law
+    index = {name: next(iter(owners.values())) for name, owners in former.items() if len(owners) == 1}
+    for law in sorted(laws, key=lambda law: (not law.order, not law.repealed)):
         for alias in law_aliases(law.name):
             index[alias] = law
     return index
@@ -155,21 +166,23 @@ def status(
     index: dict[str, Law],
     structures: dict[str, Structure],
 ) -> str | None:
-    """None when the target exists and is in force; otherwise historical (old-version context, not an issue),
+    """None when the target exists and is in force; otherwise historical (old-version context or a former name of
+    the cited law, not an issue),
     unparsed (cited law unknown), target_missing, target_deleted, or not_in_force.
     `structure` is this law's, used for relative references; explicit ones use `structures` by pcode,
     which holds only laws whose HTML gives their paragraphs and items."""
     target_law = index.get(ref.law) if ref.law else law
     if target_law is None:
         return "unparsed"
+    historical = ref.historical or (ref.law is not None and ref.law not in law_aliases(target_law.name))
     existing = target_law.existing()
     shape = structure if ref.kind == "relative" else structures.get(target_law.pcode, {})
     if ref.target and target_exists(ref.target, existing, shape):
         pending = (
             ref.target[0] in target_law.pending and ref.src not in law.pending_text
         )
-        return "not_in_force" if pending and not ref.historical else None
-    if ref.historical:
+        return "not_in_force" if pending and not historical else None
+    if historical:
         return "historical"
     if (
         ref.target

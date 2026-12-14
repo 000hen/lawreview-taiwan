@@ -858,20 +858,34 @@
      "start": 3,
      "end": 19,
      "kind": "external",
-     "targets": [],
-     "issue": "06b4b392fc15199bc3594e4bca58e6bce97c7932",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "18-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
      "item": 7,
      "subitem": 0,
-     "start": 18,
+     "start": 20,
      "end": 36,
      "kind": "external",
-     "targets": [],
-     "issue": "b7f83d5dd236e4f1642f0a49db6c57e107c71d8c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0160004",
+       "key": "15-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

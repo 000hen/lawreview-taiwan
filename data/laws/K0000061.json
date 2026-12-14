@@ -26,9 +26,16 @@
      "start": 4,
      "end": 18,
      "kind": "authority",
-     "targets": [],
-     "issue": "40d8930c11b267178a1d775a517850595b7c53bc",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "K0000058",
+       "key": "8-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

@@ -1084,9 +1084,16 @@
      "start": 70,
      "end": 90,
      "kind": "external",
-     "targets": [],
-     "issue": "66e1f2d44202c1ab7e6b0c563c63908eb494779e",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "A0030159",
+       "key": "5-0",
+       "para": 1,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "historical"
     },
     {
      "para": 2,

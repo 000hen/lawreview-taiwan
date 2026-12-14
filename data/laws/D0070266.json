@@ -1587,12 +1587,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 35,
+     "start": 43,
      "end": 56,
      "kind": "external",
-     "targets": [],
-     "issue": "e4ea733d9e9083fc653906a6ba2cb2a63bacc02c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0060003",
+       "key": "24-1",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

@@ -6,9 +6,12 @@ import re
 
 from .lex import (
     ARTICLE,
+    ITS_RULES,
     LAW,
     NOTE,
     NOTE_OPEN,
+    OLD_LAW,
+    RULES_SUFFIX,
     SAME,
     SAME_MARKS,
     SELF,
@@ -26,44 +29,44 @@ ITEM_LINE_RE = re.compile(r"[一二三四五六七八九十]+、|（[一二三�
 
 class Extractor:
     def __init__(self, known_names: list[str]):
-        words = {name: LAW for name in known_names}
+        words = {name: LAW for name in known_names} | {OLD_LAW: LAW}
         words |= {mark: SELF for mark in SELF_MARKS} | {
-            mark: SAME for mark in SAME_MARKS
+            mark: SAME for mark in [*SAME_MARKS, ITS_RULES]
         }
         self.names = Trie(words)
         self.abbreviations: dict[str, str] = {}
 
     def for_law(self, text: str) -> "Extractor":
-        """This extractor plus the abbreviations a law defines anywhere in `text` (`幼兒教育及照顧法（以下簡稱幼照法）`).
-        A 該條例 defined for a law outside the dataset keeps meaning that law, so it maps to itself."""
+        """This extractor plus the abbreviations a law defines anywhere in `text` (`幼兒教育及照顧法（以下簡稱幼照法）`),
+        and the enforcement rules of each (`退撫法施行細則`). A 該條例 defined for a law outside the dataset keeps
+        meaning that law, so it maps to itself."""
         if NOTE_OPEN not in text:
             return self
         found = {}
+
+        def define(abbreviation: str, name: str) -> None:
+            if 0 < len(abbreviation) <= 10 and abbreviation not in SELF_MARKS:
+                found[abbreviation] = name
+
         previous = None
         for token in lex(text, self.names):
             if token.kind == NOTE and token.text in SAME_MARKS:
                 found.setdefault(token.text, token.text)
-            if (
-                token.kind == NOTE
-                and previous
-                and previous.kind == LAW
-                and previous.end == token.start
-                and 0 < len(token.text) <= 10
-                and token.text not in SELF_MARKS
-            ):
-                found[token.text] = previous.text
+            if token.kind == NOTE and previous and previous.kind == LAW and previous.end == token.start:
+                define(token.text, previous.text)
+            elif token.kind == LAW and token.note and token.note[1]:
+                define(*token.note)
             previous = token
+        for abbreviation, name in list(found.items()):
+            if self.names.has(name + RULES_SUFFIX):
+                found.setdefault(abbreviation + RULES_SUFFIX, name + RULES_SUFFIX)
         if not found:
             return self
         law = copy.copy(self)
         law.abbreviations = found
-        extra = {
-            abbreviation: LAW
-            for abbreviation in found
-            if abbreviation not in SAME_MARKS
-        }
-        law.names = copy.deepcopy(self.names)
-        law.names.add(extra)
+        law.names = self.names.extended(
+            {abbreviation: LAW for abbreviation in found if abbreviation not in SAME_MARKS}
+        )
         return law
 
     def refs(self, text: str) -> list[Ref]:
@@ -125,4 +128,6 @@ def law_aliases(name: str) -> set[str]:
 
 
 def known_law_names(laws: list[Law]) -> list[str]:
-    return sorted({alias for law in laws for alias in law_aliases(law.name)})
+    return sorted(
+        {alias for law in laws for name in (law.name, *law.former_names) for alias in law_aliases(name)}
+    )

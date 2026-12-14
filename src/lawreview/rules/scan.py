@@ -4,11 +4,11 @@ import re
 from dataclasses import dataclass, field
 from functools import cached_property
 
-from ..lex import LAW, SAME, SELF, Token
+from ..lex import ITS_RULES, LAW, RULES_SUFFIX, SAME, SAME_MARKS, SELF, Token
 from ..parse import ArticleKey
 
 UNKNOWN_LAW_RE = re.compile(
-    r"[一-鿿]{1,12}(?:法|條例|通則|律|細則|規則|辦法|規程|綱要|標準|準則|要點|公約)(?:（[^）]*）)?$"
+    r"[一-鿿]{1,30}(?:法|條例|通則|律|細則|規則|辦法|規程|綱要|標準|準則|要點|公約)(?:（[^）]*）)?$"
 )
 UNKNOWN_LAW_LEAD_RE = re.compile(r"^.*(?:依|適用|準用|違反|再任|應由|曾犯|不受)")
 ATTACHED_RE = re.compile(
@@ -50,6 +50,8 @@ class Scan:
     """Whether the sentence already has a citation that a `至` can extend."""
     last_named: str | None = None
     """Law the next 同法・該條例 points at."""
+    self_named: bool = False
+    """Whether 本法 was named after `last_named`, so 其施行細則 is this law's rules, not that law's."""
 
 
 @dataclass
@@ -84,12 +86,23 @@ class Rule:
         raise NotImplementedError
 
 
+def resolve_name(scan: Scan, written: str | None) -> str | None:
+    """Abbreviations to full names; 同法・該條例 to the law named last before it; 其施行細則 to that law's rules."""
+    if written in scan.abbreviations:
+        return scan.abbreviations[written]
+    if written in SAME_MARKS:
+        return scan.last_named or written
+    if written == ITS_RULES and scan.last_named and not scan.self_named:
+        return scan.last_named + RULES_SUFFIX
+    return written
+
+
 def track_name(scan: Scan, token: Token) -> None:
-    """Keep the law a later 同法・該條例 points at; one of another kind (`同條例` after 民法) points nowhere."""
+    """Keep the law a later 同法・該條例 points at; one of another kind (`同條例` after 民法) points nowhere.
+    本法 does not change it: 同法 never means this law."""
     if token.kind == LAW:
         scan.last_named = scan.abbreviations.get(token.text, token.text)
-    elif token.kind == SELF:
-        scan.last_named = None
-    elif token.kind == SAME:
+    scan.self_named = token.kind == SELF or (scan.self_named and token.text == ITS_RULES)
+    if token.kind == SAME and token.text in SAME_MARKS:
         named = scan.last_named
         scan.last_named = named if named and named.endswith(token.text[1:]) else None

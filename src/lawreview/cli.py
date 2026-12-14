@@ -40,12 +40,12 @@ USER_AGENT = "lawreview-taiwan/0.1 (cross-reference checker)"
 FAILURES = {"target_missing", "target_deleted", "not_in_force"}
 
 
-def ensure_zip(path: Path) -> None:
+def ensure_zip(path: Path, url_variable: str = "LAW_ZIP_URL") -> None:
     if path.exists():
         return
-    url = os.environ.get("LAW_ZIP_URL")
+    url = os.environ.get(url_variable)
     if not url:
-        sys.exit(f"{path} not found and LAW_ZIP_URL is not set")
+        sys.exit(f"{path} not found and {url_variable} is not set")
     path.parent.mkdir(parents=True, exist_ok=True)
     with urllib.request.urlopen(url, timeout=300) as resp:
         path.write_bytes(resp.read())
@@ -120,8 +120,11 @@ def analyze(
     ensure_zip(zip_path)
     dataset = load_zip(str(zip_path))
     laws = dataset.laws
-    extractor = Extractor(known_law_names(laws))
-    index = law_index(laws)
+    orders_path = Path(args.orders)
+    ensure_zip(orders_path, "ORDER_ZIP_URL")
+    targets = laws + load_zip(str(orders_path)).laws
+    extractor = Extractor(known_law_names(targets))
+    index = law_index(targets)
     by_name = {law.name: law for law in laws}
     results = []
     for law in laws:
@@ -502,6 +505,7 @@ def main(argv: list[str] | None = None) -> int:
 
     def add_inputs(p):
         p.add_argument("--zip", default="data/law.zip")
+        p.add_argument("--orders", default="data/order.zip")
         p.add_argument("--html-dir", default="data/html")
 
     check = sub.add_parser("check")

@@ -660,9 +660,16 @@
      "start": 3,
      "end": 22,
      "kind": "external",
-     "targets": [],
-     "issue": "db7fba67683f1546738b05ed28fe85f5e4bfc7ec",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "H0150042",
+       "key": "4-0",
+       "para": 1,
+       "item": 5
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 2,

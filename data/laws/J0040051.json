@@ -2255,9 +2255,16 @@
      "start": 153,
      "end": 162,
      "kind": "external",
-     "targets": [],
-     "issue": "3fe29f72331636aa897f48b5b2a435af49638f87",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "66-9",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 5,
@@ -2266,9 +2273,16 @@
      "start": 177,
      "end": 188,
      "kind": "external",
-     "targets": [],
-     "issue": "635ee9a293d91132708cc4b0e7bc623ee5e90b24",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0340003",
+       "key": "102-2",
+       "para": 1,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 6,

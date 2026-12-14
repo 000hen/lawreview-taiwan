@@ -325,12 +325,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 25,
+     "start": 24,
      "end": 48,
      "kind": "external",
-     "targets": [],
-     "issue": "c109f2ce9c363e2b0993a6f64c185e9d758e3f8c",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "M0090016",
+       "key": "2-0",
+       "para": 1,
+       "item": 2
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     }
    ]
   },

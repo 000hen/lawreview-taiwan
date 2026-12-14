@@ -1236,20 +1236,34 @@
      "start": 15,
      "end": 26,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "I0020001",
+       "key": "28-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     },
     {
      "para": 2,
      "item": 0,
      "subitem": 0,
-     "start": 6,
+     "start": 8,
      "end": 19,
      "kind": "external",
-     "targets": [],
+     "targets": [
+      {
+       "pcode": "I0020001",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
      "issue": null,
-     "status": "unparsed"
+     "status": "ok"
     }
    ]
   },

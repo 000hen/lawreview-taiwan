@@ -1,5 +1,6 @@
 __pycache__/
 data/law.zip
+data/order.zip
 data/html/
 data/fetch.log
 site/node_modules/

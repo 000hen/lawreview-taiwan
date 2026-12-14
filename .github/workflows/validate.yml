@@ -18,6 +18,7 @@ jobs:
     env:
       PYTHONPATH: src
       LAW_ZIP_URL: ${{ vars.LAW_ZIP_URL }}
+      ORDER_ZIP_URL: ${{ vars.ORDER_ZIP_URL || 'https://sendlaw.moj.gov.tw/PublicData/GetFile.ashx?DType=XML&AuData=CM' }}
     steps:
       - uses: actions/checkout@v4
 

@@ -657,12 +657,19 @@
      "para": 1,
      "item": 0,
      "subitem": 0,
-     "start": 12,
+     "start": 14,
      "end": 31,
      "kind": "external",
-     "targets": [],
-     "issue": "935ba880502daaeac3bb600eccef615e32c6bb27",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "G0370002",
+       "key": "29-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

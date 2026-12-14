@@ -975,9 +975,16 @@
      "start": 72,
      "end": 89,
      "kind": "external",
-     "targets": [],
-     "issue": "5ac08a3dcd98ef0de187981ae76f06fe5985fc57",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "S0080002",
+       "key": "7-0",
+       "para": 2,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,

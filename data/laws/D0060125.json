@@ -1121,9 +1121,22 @@
      "start": 136,
      "end": 159,
      "kind": "external",
-     "targets": [],
-     "issue": "bae93f22211b9b5f3a4c99d7daf1a28b889f7246",
-     "status": "unparsed"
+     "targets": [
+      {
+       "pcode": "D0050023",
+       "key": "23-0",
+       "para": 0,
+       "item": 0
+      },
+      {
+       "pcode": "D0050023",
+       "key": "27-0",
+       "para": 0,
+       "item": 0
+      }
+     ],
+     "issue": null,
+     "status": "ok"
     },
     {
      "para": 1,
