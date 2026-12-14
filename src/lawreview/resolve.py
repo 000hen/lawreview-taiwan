@@ -1,7 +1,8 @@
 import re
 from dataclasses import dataclass
 
-from .extract import NUM, SENTENCE_RE, Extractor, law_aliases
+from .extract import SENTENCE_RE, Extractor, law_aliases
+from .lex import NUM
 from .parse import ArticleKey, Law, Line, Structure, article_label, to_int
 
 
@@ -14,14 +15,22 @@ def parent_law(law: Law, laws_by_name: dict[str, Law]) -> Law | None:
     return laws_by_name.get(base) or (laws_by_name.get(part.group(1)) if part else None)
 
 
-RELATIVE_TOKEN_RE = re.compile(r"前項|同項|前款|同款|前條|次條")
-LAST_PARA_RE = re.compile(rf"(?:第({NUM})條(?:之({NUM}))?)?第({NUM})項")
+COUNT = "[二三四五六七八九十][一二三四五六七八九十]*"
+ITEM_TAIL = rf"第({NUM})款(?:至第({NUM})款)?"
+RELATIVE_TOKEN_RE = re.compile(
+    rf"前({COUNT})([條項款])"
+    rf"|([前次]條)(?:第({NUM})項)?(?:{ITEM_TAIL})?"
+    rf"|([前同]項)(?:{ITEM_TAIL})?"
+    rf"|前款|同款"
+)
+LAST_PARA_RE = re.compile(rf"(?:第({NUM})條(?:之({NUM}))?)?(?:第({NUM})|(前))項")
 LAST_ITEM_RE = re.compile(
     rf"(?:第({NUM})條(?:之({NUM}))?)?(?:第({NUM})項|(前)項)?第({NUM})款"
 )
 
 # `第十三條第一項同款`: the item of that paragraph numbered like the one just cited; only the paragraph is checked.
-PARA_BEFORE_SAME_ITEM_RE = re.compile(rf"(?:第{NUM}條(?:之{NUM})?)?第{NUM}項$")
+# `第一項前二款`: the first items of that paragraph.
+PARA_BEFORE_ITEM_RE = re.compile(rf"(?:(?:第{NUM}條(?:之{NUM})?)?第{NUM}|前)項$")
 
 Target = tuple[ArticleKey, int, int]
 
@@ -45,7 +54,7 @@ def _last_mention(
     g = matches[-1].groups()
     art = (to_int(g[0]), to_int(g[1]) if g[1] else 0) if g[0] else key
     if regex is LAST_PARA_RE:
-        return art, to_int(g[2]), 0
+        return art, to_int(g[2]) if g[2] else line.para - 1, 0
     if g[2]:
         para = to_int(g[2])
     elif g[3]:
@@ -55,21 +64,40 @@ def _last_mention(
     return art, para, to_int(g[4])
 
 
+def _last_item(first: str | None, last: str | None) -> int:
+    return to_int(last or first) if first else 0
+
+
 def resolve_relative(
     token: str, prefix: str, key: ArticleKey, line: Line, order: list[ArticleKey]
 ) -> Target | None:
-    """Concrete target of a relative reference, or None when it points before the first or after the last unit."""
-    if token in ("前條", "次條"):
-        i = order.index(key) + (-1 if token == "前條" else 1)
-        return (order[i], 0, 0) if 0 <= i < len(order) else None
-    if token == "前項":
-        return (key, line.para - 1, 0) if line.para > 1 else None
+    """Concrete target of a relative reference, or None when it points before the first or after the last unit.
+    `前二項` and other counted references check the farthest unit; a trailing item range checks its last item."""
+    m = RELATIVE_TOKEN_RE.fullmatch(token)
+    if m.group(1):
+        count, unit = to_int(m.group(1)), m.group(2)
+        if unit == "條":
+            i = order.index(key) - count
+            return (order[i], 0, 0) if i >= 0 else None
+        if unit == "項":
+            return (key, line.para - count, 0) if line.para > count else None
+        if para := PARA_BEFORE_ITEM_RE.search(prefix):
+            art, para_no, _ = _last_mention(LAST_PARA_RE, para.group(0), key, line)
+            return (art, para_no, count) if para_no > 0 else None
+        return (key, line.para, line.item - count) if line.item > count else None
+    if m.group(3):
+        i = order.index(key) + (-1 if m.group(3) == "前條" else 1)
+        para = to_int(m.group(4)) if m.group(4) else 0
+        return (order[i], para, _last_item(m.group(5), m.group(6))) if 0 <= i < len(order) else None
+    if m.group(7) == "前項":
+        return (key, line.para - 1, _last_item(m.group(8), m.group(9))) if line.para > 1 else None
+    if m.group(7) == "同項":
+        return _last_mention(LAST_PARA_RE, prefix, key, line)[:2] + (_last_item(m.group(8), m.group(9)),)
     if token == "前款":
         return (key, line.para, line.item - 1) if line.item > 1 else None
-    if token == "同項":
-        return _last_mention(LAST_PARA_RE, prefix, key, line)[:2] + (0,)
-    if para := PARA_BEFORE_SAME_ITEM_RE.search(prefix):
-        return _last_mention(LAST_PARA_RE, para.group(0), key, line)[:2] + (0,)
+    if para := PARA_BEFORE_ITEM_RE.search(prefix):
+        art, para_no, _ = _last_mention(LAST_PARA_RE, para.group(0), key, line)
+        return (art, para_no, 0) if para_no > 0 else None
     return _last_mention(LAST_ITEM_RE, prefix, key, line)
 
 
