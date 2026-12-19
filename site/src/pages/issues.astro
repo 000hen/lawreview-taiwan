@@ -1,7 +1,7 @@
 ---
 import IssueTable from "../components/IssueTable.astro";
 import Layout from "../layouts/Layout.astro";
-import { KINDS, REASONS, STATUSES, latest } from "../lib/data";
+import { KINDS, REASONS, SITE_URL, STATUSES, latest } from "../lib/data";
 
 const filters = [
   { name: "reason", label: "原因", options: REASONS },
@@ -10,7 +10,7 @@ const filters = [
 ];
 ---
 
-<Layout title="問題清單">
+<Layout title="問題清單" markdown={`${SITE_URL}/issues.md`}>
   <form id="filters">
     {
       filters.map((f) => (
