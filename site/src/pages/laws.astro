@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { latest, lawSummaries } from "../lib/data";
+import { SITE_URL, latest, lawSummaries } from "../lib/data";
 
 const BRANCHES = ["憲法", "總統", "行政", "立法", "司法", "考試", "監察", "國民大會", "廢止法規"];
 const branchRank = (name: string) => {
@@ -25,7 +25,7 @@ const groups = branches.map(([branch, members]) => ({
 }));
 ---
 
-<Layout title="法規">
+<Layout title="法規" markdown={`${SITE_URL}/laws.md`}>
   <form id="search">
     <label>名稱 <input name="q" type="search" autofocus /></label>
     <output id="count">{laws.length} 部</output>

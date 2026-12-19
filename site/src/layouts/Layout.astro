@@ -5,6 +5,7 @@ const SITE_NAME = "台灣法規引用審查";
 const {
   title,
   description = "自動比對台灣現行法律的條文引用，列出指向不存在、已刪除或尚未施行條文的地方，供公開審查。",
+  markdown,
 } = Astro.props;
 const fullTitle = `${title} · ${SITE_NAME}`;
 const canonical = SITE_URL && `${SITE_URL}${Astro.url.pathname}`;
@@ -24,6 +25,7 @@ const nav = [
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
+    {markdown && <link rel="alternate" type="text/markdown" href={markdown} />}
     {SITE_URL && <link rel="sitemap" href={`${SITE_URL}/sitemap.xml`} />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE_NAME} />
