@@ -1,0 +1,1191 @@
+{
+ "snapshot": "2026-12",
+ "source_date": "2026-12-24",
+ "stats": {
+  "laws": 1351,
+  "current": 1029,
+  "missing_html": [
+   "M0130001"
+  ],
+  "by_kind": {
+   "internal": {
+    "checked": 18321,
+    "ok": 18264,
+    "historical": 48,
+    "target_missing": 4,
+    "target_deleted": 4,
+    "not_in_force": 1,
+    "unparsed": 0
+   },
+   "relative": {
+    "checked": 19828,
+    "ok": 19817,
+    "historical": 0,
+    "target_missing": 11,
+    "target_deleted": 0,
+    "not_in_force": 0,
+    "unparsed": 0
+   },
+   "external": {
+    "checked": 5052,
+    "ok": 4927,
+    "historical": 43,
+    "target_missing": 47,
+    "target_deleted": 28,
+    "not_in_force": 1,
+    "unparsed": 6
+   },
+   "authority": {
+    "checked": 130,
+    "ok": 115,
+    "historical": 1,
+    "target_missing": 14,
+    "target_deleted": 0,
+    "not_in_force": 0,
+    "unparsed": 0
+   }
+  }
+ },
+ "issues": [
+  {
+   "id": "03ecaa8a9e8c50dea6fe0e51405875a6c7b3b663",
+   "pcode": "A0010001",
+   "law": "國民大會組織法",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "憲法增修條文第一條第四項",
+   "reason": "target_missing",
+   "target": "A0000002:1-0"
+  },
+  {
+   "id": "c02d23717057c6677b04969f52df19aae9ea8cde",
+   "pcode": "A0010058",
+   "law": "法官學院組織法",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "司法院組織法第二十二條之一",
+   "reason": "target_missing",
+   "target": "A0010051:22-1"
+  },
+  {
+   "id": "23e56b2bf1e0147f1ce583e11fed5fa16cf73d31",
+   "pcode": "A0020002",
+   "law": "國民大會同意權行使法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "憲法增修條文第十四條第二項",
+   "reason": "target_missing",
+   "target": "A0000002:14-0"
+  },
+  {
+   "id": "425e3d65e3a42d24c3cc2064cd4c795e499473e5",
+   "pcode": "A0020002",
+   "law": "國民大會同意權行使法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "憲法增修條文第十三條第一項",
+   "reason": "target_missing",
+   "target": "A0000002:13-0"
+  },
+  {
+   "id": "7b89fc5377aacd33c830b5508300185baca815ec",
+   "pcode": "A0020002",
+   "law": "國民大會同意權行使法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "憲法增修條文第十五條第二項",
+   "reason": "target_missing",
+   "target": "A0000002:15-0"
+  },
+  {
+   "id": "b8555cce227c31f35f396706507714541fc9fc03",
+   "pcode": "A0030157",
+   "law": "法律扶助法",
+   "article": "第34條",
+   "kind": "external",
+   "ref_text": "行政訴訟法第二百四十一條之一第三項",
+   "reason": "target_deleted",
+   "target": "A0030154:241-1"
+  },
+  {
+   "id": "16c3502c109adccd5ef650b27650cf924c562532",
+   "pcode": "A0030161",
+   "law": "證人保護法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
+   "reason": "target_missing",
+   "target": "D0020010:91-1"
+  },
+  {
+   "id": "bbcdcd59b475cb9748499464f310c9b5c0e837e8",
+   "pcode": "A0030161",
+   "law": "證人保護法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十一條第一項第一款",
+   "reason": "target_missing",
+   "target": "D0020010:91-0"
+  },
+  {
+   "id": "e53f92288134a6335eacd41ec1ad49270aa65c12",
+   "pcode": "A0030161",
+   "law": "證人保護法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "槍砲彈藥刀械管制條例第十一條第四項",
+   "reason": "target_deleted",
+   "target": "D0080047:11-0"
+  },
+  {
+   "id": "e94db26fcc21d877354403f4f7146600cdb0cbda",
+   "pcode": "A0030161",
+   "law": "證人保護法",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十條之一第一項",
+   "reason": "target_missing",
+   "target": "D0020010:90-1"
+  },
+  {
+   "id": "0a0ebbaf00ba8faa45b8f1af4679dbbe420d9b22",
+   "pcode": "A0030335",
+   "law": "威權統治時期國家不法行為被害者權利回復條例",
+   "article": "第6條",
+   "kind": "external",
+   "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償金核發標準第四條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "8d7bf5ee48660ab3a95cea0f1f9dc3f325ba8a76",
+   "pcode": "A0030335",
+   "law": "威權統治時期國家不法行為被害者權利回復條例",
+   "article": "第6條",
+   "kind": "external",
+   "ref_text": "戒嚴時期不當叛亂暨匪諜審判案件補償金核發標準第二條第二項",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "d341a1817e803c5b796833ef172eb1741766ef8e",
+   "pcode": "B0000001",
+   "law": "民法",
+   "article": "第1053條",
+   "kind": "relative",
+   "ref_text": "前條第一款->第1052條之1第1款",
+   "reason": "target_missing",
+   "target": "B0000001:1052-1"
+  },
+  {
+   "id": "a2b24abc4c93a9492b4b6e94624b8a98922106af",
+   "pcode": "B0000005",
+   "law": "民法親屬編施行法",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "民法第九百八十七條",
+   "reason": "target_deleted",
+   "target": "B0000001:987-0"
+  },
+  {
+   "id": "6e3e64b18fdb714028652a2dd7d1861a3a07142e",
+   "pcode": "B0010008",
+   "law": "非訟事件法",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "民事訴訟法第二十九條至第三十一條之三",
+   "reason": "target_deleted",
+   "target": "B0010001:31-3"
+  },
+  {
+   "id": "d0277ab3342ac04ea223336125dbfb908f517713",
+   "pcode": "C0000002",
+   "law": "中華民國刑法施行法",
+   "article": "第9條",
+   "kind": "external",
+   "ref_text": "刑法第二百三十九條",
+   "reason": "target_deleted",
+   "target": "C0000001:239-0"
+  },
+  {
+   "id": "ea9ddac43e021fd4ac4720c7f22b1fef2d5c9749",
+   "pcode": "C0000002",
+   "law": "中華民國刑法施行法",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "刑法第六十三條第二項",
+   "reason": "target_missing",
+   "target": "C0000001:63-0"
+  },
+  {
+   "id": "fdbd8310205b7da3ff8ba164fd90306a05611580",
+   "pcode": "C0000002",
+   "law": "中華民國刑法施行法",
+   "article": "第7條之3",
+   "kind": "external",
+   "ref_text": "刑法第七十九條之一第五項",
+   "reason": "target_missing",
+   "target": "C0000001:79-1"
+  },
+  {
+   "id": "7d76fed5a62f6d780e3bdc3d89546c27692229e9",
+   "pcode": "C0010001",
+   "law": "刑事訴訟法",
+   "article": "第284條之1",
+   "kind": "external",
+   "ref_text": "洗錢防制法第十五條之一",
+   "reason": "target_missing",
+   "target": "G0380131:15-1"
+  },
+  {
+   "id": "db92041201e38dba166a2c86c8c949a4215056f4",
+   "pcode": "C0010006",
+   "law": "中華民國六十年罪犯減刑條例",
+   "article": "第2條",
+   "kind": "external",
+   "ref_text": "刑法第二百二十三條",
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
+  },
+  {
+   "id": "8e772bc849840a3462addf88c2f17a9781c82517",
+   "pcode": "C0010007",
+   "law": "中華民國六十四年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "陸海空軍刑法第八十四條",
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
+  },
+  {
+   "id": "dd2f2969c25efefe4b9455ce6b4aea6fd94e548a",
+   "pcode": "C0010007",
+   "law": "中華民國六十四年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "刑法第二百二十三條",
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
+  },
+  {
+   "id": "4a8db32ef9972ed6d67ea32733324b15ff107f97",
+   "pcode": "C0010011",
+   "law": "少年事件處理法",
+   "article": "第80條",
+   "kind": "external",
+   "ref_text": "監獄行刑法第三十九條第二項",
+   "reason": "target_missing",
+   "target": "I0040001:39-0"
+  },
+  {
+   "id": "34889592a19a5e6d15ab9c2f69fc6b1c39291485",
+   "pcode": "C0010017",
+   "law": "中華民國七十七年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "刑法第二百二十三條",
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
+  },
+  {
+   "id": "eb4d72b182c19bd8994177f0f1852998c42acf30",
+   "pcode": "C0010017",
+   "law": "中華民國七十七年罪犯減刑條例",
+   "article": "第4條",
+   "kind": "external",
+   "ref_text": "陸海空軍刑法第八十四條",
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
+  },
+  {
+   "id": "432b7bc90bba95243d98b83c92d1e64751844084",
+   "pcode": "C0010018",
+   "law": "中華民國八十年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "陸海空軍刑法第八十四條",
+   "reason": "target_missing",
+   "target": "F0120001:84-0"
+  },
+  {
+   "id": "707894cdf44726ca5984772b4860ab7af9e4eafe",
+   "pcode": "C0010018",
+   "law": "中華民國八十年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "刑法第二百二十一條至第二百二十三條",
+   "reason": "target_deleted",
+   "target": "C0000001:223-0"
+  },
+  {
+   "id": "e200b20e8717e7ffb5457b209789ef63ed2c9977",
+   "pcode": "C0010018",
+   "law": "中華民國八十年罪犯減刑條例",
+   "article": "第4條",
+   "kind": "external",
+   "ref_text": "懲治走私條例第八條",
+   "reason": "target_deleted",
+   "target": "C0000006:8-0"
+  },
+  {
+   "id": "77938f03059455e84eeddfea8538980dec05d417",
+   "pcode": "C0010022",
+   "law": "觀察勒戒處分執行條例",
+   "article": "第15條",
+   "kind": "external",
+   "ref_text": "監獄行刑法第二十六條之一",
+   "reason": "target_missing",
+   "target": "I0040001:26-1"
+  },
+  {
+   "id": "089864e4bf85ba8708ebc635716fc2573d85cb1a",
+   "pcode": "C0010026",
+   "law": "中華民國九十六年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十條之二第一項",
+   "reason": "target_missing",
+   "target": "D0020010:90-2"
+  },
+  {
+   "id": "682c33fa5567005a5cbcb16f819102b153837703",
+   "pcode": "C0010026",
+   "law": "中華民國九十六年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第八十七條之一",
+   "reason": "target_missing",
+   "target": "D0020010:87-1"
+  },
+  {
+   "id": "77979953b9d8d11020df0639d7e120760c41ea76",
+   "pcode": "C0010026",
+   "law": "中華民國九十六年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十一條之一第一項",
+   "reason": "target_missing",
+   "target": "D0020010:91-1"
+  },
+  {
+   "id": "aa61839feeb4745d6023b912cfd97afa80c33862",
+   "pcode": "C0010026",
+   "law": "中華民國九十六年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第八十七條之二第一項",
+   "reason": "target_missing",
+   "target": "D0020010:87-2"
+  },
+  {
+   "id": "f02c448363923133aa398803dc6d26e746cb549c",
+   "pcode": "C0010026",
+   "law": "中華民國九十六年罪犯減刑條例",
+   "article": "第3條",
+   "kind": "external",
+   "ref_text": "公職人員選舉罷免法第九十條之一第一項",
+   "reason": "target_missing",
+   "target": "D0020010:90-1"
+  },
+  {
+   "id": "23081356687fa839a94ea976fb6ba263dd5e3e97",
+   "pcode": "D0000022",
+   "law": "中央警察大學組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "內政部組織法第八條",
+   "reason": "target_missing",
+   "target": "D0000001:8-0"
+  },
+  {
+   "id": "adb81584a246e3a951189a42e4b2ce7050d6e38e",
+   "pcode": "D0000069",
+   "law": "內政部消防署組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "內政部組織法第五條之一",
+   "reason": "target_missing",
+   "target": "D0000001:5-1"
+  },
+  {
+   "id": "49062fe6d65d579ca0546d8bfe04d544f31c9473",
+   "pcode": "D0050046",
+   "law": "身心障礙者權益保障法",
+   "article": "第52條之1",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "cadeb80130d068debb09f6b07d550a4f036fdbc2",
+   "pcode": "D0050125",
+   "law": "社會工作師法",
+   "article": "第43條",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "a98c557e1d47c1e6cb155ec07a474abc47738539",
+   "pcode": "D0060001",
+   "law": "土地法",
+   "article": "第120條",
+   "kind": "external",
+   "ref_text": "民法第八百四十六條",
+   "reason": "target_deleted",
+   "target": "B0000001:846-0"
+  },
+  {
+   "id": "bbc6524bc844978adf2b8564fdcec13f5dc80c25",
+   "pcode": "D0060001",
+   "law": "土地法",
+   "article": "第120條",
+   "kind": "external",
+   "ref_text": "民法第八百四十五條",
+   "reason": "target_deleted",
+   "target": "B0000001:845-0"
+  },
+  {
+   "id": "36785202f4aba8dcbca79ed6964ff59f43b47715",
+   "pcode": "D0060002",
+   "law": "土地法施行法",
+   "article": "第41條",
+   "kind": "external",
+   "ref_text": "土地法第三十三條",
+   "reason": "target_deleted",
+   "target": "D0060001:33-0"
+  },
+  {
+   "id": "b79f5dbc8f509f7d1168f1bebc2d3c87744fd4a2",
+   "pcode": "D0060002",
+   "law": "土地法施行法",
+   "article": "第41條",
+   "kind": "external",
+   "ref_text": "土地法第三十四條",
+   "reason": "target_deleted",
+   "target": "D0060001:34-0"
+  },
+  {
+   "id": "836ba7882b126a2478949b1d6487a3a2cf2186c3",
+   "pcode": "D0080067",
+   "law": "社會秩序維護法",
+   "article": "第91條之1",
+   "kind": "external",
+   "ref_text": "刑法第二百八十五條",
+   "reason": "target_deleted",
+   "target": "C0000001:285-0"
+  },
+  {
+   "id": "9770d51f96e5fb285c802b46b3d89b8ab21743d3",
+   "pcode": "F0040020",
+   "law": "陸海空軍軍官士官服役條例",
+   "article": "第24條",
+   "kind": "external",
+   "ref_text": "國家安全法第五條之一",
+   "reason": "target_missing",
+   "target": "A0030028:5-1"
+  },
+  {
+   "id": "c1db04b7fb4281ecc8adab9bca739fc6c21a92c0",
+   "pcode": "F0110024",
+   "law": "國防產業發展條例",
+   "article": "第6條",
+   "kind": "external",
+   "ref_text": "國家安全法第五條之一第一項",
+   "reason": "target_missing",
+   "target": "A0030028:5-1"
+  },
+  {
+   "id": "22e1cf8b79b4ce7ec9015a020291805749ee9f29",
+   "pcode": "G0310027",
+   "law": "信託業法",
+   "article": "第15條",
+   "kind": "external",
+   "ref_text": "銀行法第六十三條至第六十九條",
+   "reason": "target_deleted",
+   "target": "G0380001:63-0"
+  },
+  {
+   "id": "5b88400474627f56254e3ca613e3b62c08fcc2dc",
+   "pcode": "G0340003",
+   "law": "所得稅法",
+   "article": "第43條之3",
+   "kind": "internal",
+   "ref_text": "第四十三條之四",
+   "reason": "not_in_force",
+   "target": "G0340003:43-4"
+  },
+  {
+   "id": "7a64cab88b15f72e6c3a2f179d8ee33d34662de9",
+   "pcode": "G0340115",
+   "law": "所得基本稅額條例",
+   "article": "第9條",
+   "kind": "external",
+   "ref_text": "所得稅法第六十六條之三",
+   "reason": "target_deleted",
+   "target": "G0340003:66-3"
+  },
+  {
+   "id": "7fef8849765111124ab889ec1bc001f66519d3f5",
+   "pcode": "G0340115",
+   "law": "所得基本稅額條例",
+   "article": "第12條之1",
+   "kind": "external",
+   "ref_text": "所得稅法第四十三條之四",
+   "reason": "not_in_force",
+   "target": "G0340003:43-4"
+  },
+  {
+   "id": "fa3035d5a7c4c9c45c43c8e332fdc990beb24b3d",
+   "pcode": "G0350037",
+   "law": "關務人員人事條例",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "公務人員任用法第十七條第三項第一款",
+   "reason": "target_missing",
+   "target": "S0020001:17-0"
+  },
+  {
+   "id": "09e2d90a3f71808b0b0402d9bd4821a30861ad6b",
+   "pcode": "G0380001",
+   "law": "銀行法",
+   "article": "第108條",
+   "kind": "relative",
+   "ref_text": "前三項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "29b175db87f3586cad9b1eca706d37d2062c9ace",
+   "pcode": "G0380021",
+   "law": "銀行業戰前存款放款清償條例",
+   "article": "第9條",
+   "kind": "external",
+   "ref_text": "復員後辦理民事訴訟補充條例第十二條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "fa9ff48c51430df99847ad0b1b3a9c0cfb1c6864",
+   "pcode": "G0380024",
+   "law": "動產擔保交易法",
+   "article": "第36條",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "83e6e9e0e986af11841a1bf9aa14d40490dc7b8f",
+   "pcode": "G0380028",
+   "law": "票據法",
+   "article": "第142條",
+   "kind": "external",
+   "ref_text": "刑法第五十六條",
+   "reason": "target_deleted",
+   "target": "C0000001:56-0"
+  },
+  {
+   "id": "8f5da2ccfe5652574b85db65499436c19acae8c3",
+   "pcode": "G0380039",
+   "law": "存款保險條例",
+   "article": "第34條",
+   "kind": "external",
+   "ref_text": "銀行法第六十條",
+   "reason": "target_deleted",
+   "target": "G0380001:60-0"
+  },
+  {
+   "id": "3963440c5fcd3c6c08b20c4f2a841a7ebc9d3ca7",
+   "pcode": "G0380058",
+   "law": "信用合作社法",
+   "article": "第33條",
+   "kind": "external",
+   "ref_text": "公司法第四百二十條第一項",
+   "reason": "target_deleted",
+   "target": "J0080001:420-0"
+  },
+  {
+   "id": "5aebfeee9e31c36722b8c68e658b4ba637c0fb28",
+   "pcode": "G0380058",
+   "law": "信用合作社法",
+   "article": "第37條",
+   "kind": "external",
+   "ref_text": "銀行法第七十九條",
+   "reason": "target_deleted",
+   "target": "G0380001:79-0"
+  },
+  {
+   "id": "9ba4806bcde8ff3ccd625d44a3dc0c238879dacc",
+   "pcode": "G0380058",
+   "law": "信用合作社法",
+   "article": "第37條",
+   "kind": "external",
+   "ref_text": "銀行法第五條至第九條",
+   "reason": "target_deleted",
+   "target": "G0380001:9-0"
+  },
+  {
+   "id": "a8f7ca6ffa19ff8c6aa1b0b9945839ff29243377",
+   "pcode": "G0380058",
+   "law": "信用合作社法",
+   "article": "第33條",
+   "kind": "external",
+   "ref_text": "公司法第四百十九條第一項",
+   "reason": "target_deleted",
+   "target": "J0080001:419-0"
+  },
+  {
+   "id": "d1f69905e41e50e6c16de7ddbc1f095be2b45afd",
+   "pcode": "G0380058",
+   "law": "信用合作社法",
+   "article": "第37條",
+   "kind": "external",
+   "ref_text": "銀行法第十一條至第十七條",
+   "reason": "target_deleted",
+   "target": "G0380001:17-0"
+  },
+  {
+   "id": "4bf79442fcc9b5c7b971b4e52401bfec3bc7efc8",
+   "pcode": "G0380112",
+   "law": "金融控股公司法",
+   "article": "第24條",
+   "kind": "external",
+   "ref_text": "公司法第一百六十三條第二項",
+   "reason": "target_missing",
+   "target": "J0080001:163-0"
+  },
+  {
+   "id": "5e92a33f080d1ca6ead1e69057eb6d404d66c7bf",
+   "pcode": "G0380112",
+   "law": "金融控股公司法",
+   "article": "第26條",
+   "kind": "external",
+   "ref_text": "公司法第一百六十三條第二項",
+   "reason": "target_missing",
+   "target": "J0080001:163-0"
+  },
+  {
+   "id": "34fe18767c79789c933fe6cf0124e05821158385",
+   "pcode": "G0380117",
+   "law": "行政院金融重建基金設置及管理條例",
+   "article": "第10條",
+   "kind": "external",
+   "ref_text": "金融機構合併法第十八條",
+   "reason": "target_missing",
+   "target": "G0380098:18-0"
+  },
+  {
+   "id": "71fb03ad034dde6c23da58cc5ad2805a4f615c13",
+   "pcode": "G0380117",
+   "law": "行政院金融重建基金設置及管理條例",
+   "article": "第4條",
+   "kind": "external",
+   "ref_text": "存款保險條例第十七條第二項",
+   "reason": "target_missing",
+   "target": "G0380039:17-0"
+  },
+  {
+   "id": "89d088f6e36c54af19ab35ac53256411f1359825",
+   "pcode": "G0380117",
+   "law": "行政院金融重建基金設置及管理條例",
+   "article": "第4條",
+   "kind": "external",
+   "ref_text": "存款保險條例第十五條第二項",
+   "reason": "target_missing",
+   "target": "G0380039:15-0"
+  },
+  {
+   "id": "ac8ddfc98e0c328a785de28f131fbf11a01aa8f2",
+   "pcode": "G0380117",
+   "law": "行政院金融重建基金設置及管理條例",
+   "article": "第10條",
+   "kind": "external",
+   "ref_text": "金融機構合併法第十七條",
+   "reason": "target_missing",
+   "target": "G0380098:17-0"
+  },
+  {
+   "id": "d47bb767bfb8ad14c8828bd4018698fbf8ba5697",
+   "pcode": "G0380117",
+   "law": "行政院金融重建基金設置及管理條例",
+   "article": "第13條",
+   "kind": "external",
+   "ref_text": "存款保險條例第十五條之一",
+   "reason": "target_missing",
+   "target": "G0380039:15-1"
+  },
+  {
+   "id": "415e52b3daad297557d5737aec06787042261d29",
+   "pcode": "G0400001",
+   "law": "證券交易法",
+   "article": "第28條之3",
+   "kind": "external",
+   "ref_text": "公司法第二百七十八條第一項",
+   "reason": "target_deleted",
+   "target": "J0080001:278-0"
+  },
+  {
+   "id": "72c0eb57c768f16d16321892e10c9693b2404c71",
+   "pcode": "G0400001",
+   "law": "證券交易法",
+   "article": "第28條之3",
+   "kind": "external",
+   "ref_text": "公司法第一百五十六條第七項",
+   "reason": "target_missing",
+   "target": "J0080001:156-0"
+  },
+  {
+   "id": "7fce8856679b7e3fc521782147b6ae333314affa",
+   "pcode": "G0400001",
+   "law": "證券交易法",
+   "article": "第43條",
+   "kind": "external",
+   "ref_text": "公司法第一百七十六條",
+   "reason": "target_deleted",
+   "target": "J0080001:176-0"
+  },
+  {
+   "id": "c5f2482c9d811ddad36d7111bb96df296b8f437f",
+   "pcode": "H0030001",
+   "law": "大學法",
+   "article": "第37條",
+   "kind": "external",
+   "ref_text": "教育人員任用條例第二十五條",
+   "reason": "target_deleted",
+   "target": "H0150017:25-0"
+  },
+  {
+   "id": "c757d2d55d9605d28103b06bae6c354c18dfdd33",
+   "pcode": "H0070002",
+   "law": "強迫入學條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "國民教育法第二條第二項",
+   "reason": "target_missing",
+   "target": "H0070001:2-0"
+  },
+  {
+   "id": "3a7a9253616d8635a6bf0605273ea03ab896c1d6",
+   "pcode": "H0070031",
+   "law": "幼兒教育及照顧法",
+   "article": "第25條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第七項",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "88c969e38199c474258d6b9461fb4bc90f5e4890",
+   "pcode": "H0070031",
+   "law": "幼兒教育及照顧法",
+   "article": "第25條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第一項第一款",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "cd6f019c65b8ac29906731f7e406875468bbde42",
+   "pcode": "H0070031",
+   "law": "幼兒教育及照顧法",
+   "article": "第25條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第一項第二款",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "02fe70e7f8b6ce3863011451d836479bf33cfae7",
+   "pcode": "H0070062",
+   "law": "公立高級中等以下學校委託私人辦理實驗教育條例",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "國民教育法第八條之二",
+   "reason": "target_missing",
+   "target": "H0070001:8-2"
+  },
+  {
+   "id": "89535e8db98e326ff1d3f98acf7e8a2d00cedbd7",
+   "pcode": "H0070062",
+   "law": "公立高級中等以下學校委託私人辦理實驗教育條例",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "國民教育法第五條第三項",
+   "reason": "target_missing",
+   "target": "H0070001:5-0"
+  },
+  {
+   "id": "b8f98345f2aeb45beebcef52fca17875d1d8a77d",
+   "pcode": "H0070062",
+   "law": "公立高級中等以下學校委託私人辦理實驗教育條例",
+   "article": "第5條",
+   "kind": "external",
+   "ref_text": "國民教育法第四條第二項",
+   "reason": "target_missing",
+   "target": "H0070001:4-0"
+  },
+  {
+   "id": "162b8a2c81cc3e4580c290b6fceb273ca5b68d38",
+   "pcode": "H0070071",
+   "law": "教保服務人員條例",
+   "article": "第14條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第一項第一款",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "63d26933be91a6df56a0cd4e30120524d01b1ceb",
+   "pcode": "H0070071",
+   "law": "教保服務人員條例",
+   "article": "第14條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第七項",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "8d0bd0236e415e238a854eee5ff11911a1eb0c1f",
+   "pcode": "H0070071",
+   "law": "教保服務人員條例",
+   "article": "第14條",
+   "kind": "external",
+   "ref_text": "性別平等教育法第二十七條之一第一項第二款",
+   "reason": "target_missing",
+   "target": "H0080067:27-1"
+  },
+  {
+   "id": "6636724cbd7ea9590ff96853101ee94abaca6546",
+   "pcode": "I0040001",
+   "law": "監獄行刑法",
+   "article": "第140條",
+   "kind": "external",
+   "ref_text": "性侵害犯罪防治法第二十二條之一",
+   "reason": "target_missing",
+   "target": "D0080079:22-1"
+  },
+  {
+   "id": "98e3203f5675e589ba8155647ef550e0d557074f",
+   "pcode": "I0040018",
+   "law": "少年觀護所設置及實施通則",
+   "article": "第33條",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "7362a7e54b6dcb3fbf109c68fd9e13948c535ff1",
+   "pcode": "I0040043",
+   "law": "少年矯正學校設置及教育實施通則",
+   "article": "第1條",
+   "kind": "external",
+   "ref_text": "監獄行刑法第三條第四項",
+   "reason": "target_missing",
+   "target": "I0040001:3-0"
+  },
+  {
+   "id": "fb3ee99e54648bb467763f8d11ba55cc85c64a7b",
+   "pcode": "J0000019",
+   "law": "經濟部產業園區管理局組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "經濟部組織法第十三條",
+   "reason": "target_missing",
+   "target": "J0000001:13-0"
+  },
+  {
+   "id": "2c64e12fdeff7a2fe1a81b12608aaa8f0c8488f0",
+   "pcode": "J0000036",
+   "law": "經濟部中小企業處組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "經濟部組織法第十二條",
+   "reason": "target_missing",
+   "target": "J0000001:12-0"
+  },
+  {
+   "id": "2ea942da8f410c1f0be71be65c570d366d7c3a20",
+   "pcode": "J0000062",
+   "law": "經濟部水利署組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "經濟部組織法第十一條",
+   "reason": "target_missing",
+   "target": "J0000001:11-0"
+  },
+  {
+   "id": "6f68b39ae678214d8149df2ee64e9b40f0903bf2",
+   "pcode": "J0040002",
+   "law": "外國人投資條例",
+   "article": "第16條",
+   "kind": "external",
+   "ref_text": "船舶法第二條第三款",
+   "reason": "target_missing",
+   "target": "K0070004:2-0"
+  },
+  {
+   "id": "02a1c84cde3d8d563094ab1eda05e1558ae36057",
+   "pcode": "J0040051",
+   "law": "產業創新條例",
+   "article": "第64條",
+   "kind": "external",
+   "ref_text": "商港法第三十條第三項",
+   "reason": "target_missing",
+   "target": "K0080001:30-0"
+  },
+  {
+   "id": "34c0284b43c8189e313fc9d74c41cdcfb8e823c1",
+   "pcode": "J0070001",
+   "law": "商標法",
+   "article": "第30條",
+   "kind": "external",
+   "ref_text": "巴黎公約第六條之三第三款",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "8547e9963dba63ce4deeba47285fe9dcb9025f8b",
+   "pcode": "J0070009",
+   "law": "專利審查官資格條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "專利法第三十六條第二項",
+   "reason": "target_missing",
+   "target": "J0070007:36-0"
+  },
+  {
+   "id": "a83519aa6d0a858918d67451b1b0f3ca010cb27a",
+   "pcode": "J0070017",
+   "law": "著作權法",
+   "article": "第82條",
+   "kind": "internal",
+   "ref_text": "第四十七條第四項",
+   "reason": "target_missing",
+   "target": "J0070017:47-0"
+  },
+  {
+   "id": "e5d1becbf747eeb39023047df90c43b67e4ce9d7",
+   "pcode": "J0070017",
+   "law": "著作權法",
+   "article": "第106條之1",
+   "kind": "external",
+   "ref_text": "西元一九七一年保護文學與藝術著作之伯恩公約第五條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "0ca9234c2effaa29d744c7af44634c3c88273a70",
+   "pcode": "J0070019",
+   "law": "著作權集體管理團體條例",
+   "article": "第5條",
+   "kind": "relative",
+   "ref_text": "前條第一項第二款至第五款->第4條之1第1項第5款",
+   "reason": "target_missing",
+   "target": "J0070019:4-1"
+  },
+  {
+   "id": "9981ba502e9b39aac029ecd406ed3ce292ae6954",
+   "pcode": "J0120044",
+   "law": "公營事業移轉民營條例",
+   "article": "第16條",
+   "kind": "external",
+   "ref_text": "公司法第一百六十三條第二項",
+   "reason": "target_missing",
+   "target": "J0080001:163-0"
+  },
+  {
+   "id": "b8edc9360dc27311dd4a3d94c1ad8263f19dab32",
+   "pcode": "K0000019",
+   "law": "交通部民用航空局組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "交通部組織法第十四條",
+   "reason": "target_missing",
+   "target": "K0000001:14-0"
+  },
+  {
+   "id": "40479cc3f17962544182c85caabaef682ed103b6",
+   "pcode": "K0000025",
+   "law": "交通部中央氣象局組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "交通部組織法第十五條",
+   "reason": "target_missing",
+   "target": "K0000001:15-0"
+  },
+  {
+   "id": "dbbc0f279c5b64295c748475d12b0bed68b411f4",
+   "pcode": "K0000033",
+   "law": "交通部運輸研究所組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "交通部組織法第十八條",
+   "reason": "target_missing",
+   "target": "K0000001:18-0"
+  },
+  {
+   "id": "10e034cd503ed706577ab77e17926ed2998092e7",
+   "pcode": "K0000058",
+   "law": "交通部公路總局組織法",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "交通部組織法第十一條",
+   "reason": "target_missing",
+   "target": "K0000001:11-0"
+  },
+  {
+   "id": "fac9f8421f0edf56f005d9ddac1d2fdca8d25608",
+   "pcode": "K0000106",
+   "law": "交通部臺灣鐵路管理局組織條例",
+   "article": "第1條",
+   "kind": "authority",
+   "ref_text": "交通部組織法第二十六條之一",
+   "reason": "target_missing",
+   "target": "K0000001:26-1"
+  },
+  {
+   "id": "b22ec37c631c9ccc00e9ad7e41d76ba3de3118bf",
+   "pcode": "K0020019",
+   "law": "獎勵民間參與交通建設條例",
+   "article": "第26條",
+   "kind": "external",
+   "ref_text": "銀行法第八十四條",
+   "reason": "target_deleted",
+   "target": "G0380001:84-0"
+  },
+  {
+   "id": "47929d9f84a4bb7f63a915e13c4fa2ce9ceb4be4",
+   "pcode": "K0060001",
+   "law": "電信法",
+   "article": "第68條",
+   "kind": "internal",
+   "ref_text": "第六十二條第二項",
+   "reason": "target_missing",
+   "target": "K0060001:62-0"
+  },
+  {
+   "id": "03412b5580141fc9aa59c7f95e04de609ce2eee9",
+   "pcode": "K0090067",
+   "law": "國際機場園區發展條例",
+   "article": "第29條",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "05c6d9a6e48dc8177f46c653df3b92cfb26a464c",
+   "pcode": "K0120001",
+   "law": "大眾捷運法",
+   "article": "第7條",
+   "kind": "external",
+   "ref_text": "都巿計畫法第五十二條",
+   "reason": "unparsed",
+   "target": null
+  },
+  {
+   "id": "2b7f6e6d7687b0371ed463cc38583b11d8426ea2",
+   "pcode": "L0020039",
+   "law": "職能治療師法",
+   "article": "第37條",
+   "kind": "internal",
+   "ref_text": "第二十二條第三項",
+   "reason": "target_missing",
+   "target": "L0020039:22-0"
+  },
+  {
+   "id": "88f3e3ec348d05a077e2d3c9d53d061d01d16e25",
+   "pcode": "L0020089",
+   "law": "醫事放射師法",
+   "article": "第42條",
+   "kind": "internal",
+   "ref_text": "第二十二條第三項",
+   "reason": "target_missing",
+   "target": "L0020089:22-0"
+  },
+  {
+   "id": "280545ad30b1f6f5d26910b17ee44de3e0598296",
+   "pcode": "L0020150",
+   "law": "牙體技術師法",
+   "article": "第56條",
+   "kind": "relative",
+   "ref_text": "前二項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "dda061cc559e0007d14068423c07968a2949ad18",
+   "pcode": "L0020164",
+   "law": "人體生物資料庫管理條例",
+   "article": "第25條",
+   "kind": "internal",
+   "ref_text": "第二十九條",
+   "reason": "target_deleted",
+   "target": "L0020164:29-0"
+  },
+  {
+   "id": "84871fe197d555e6b0ffa1520420b71d29a369c4",
+   "pcode": "M0130001",
+   "law": "獸醫師法",
+   "article": "第6條",
+   "kind": "relative",
+   "ref_text": "前項第三款->第6條第5項第3款",
+   "reason": "target_missing",
+   "target": "M0130001:6-0"
+  },
+  {
+   "id": "af7a6a8ee21bac466c84f5d8201928f13ddba235",
+   "pcode": "M0130015",
+   "law": "動物用藥品管理法",
+   "article": "第42條",
+   "kind": "internal",
+   "ref_text": "第三十三條至第三十八條",
+   "reason": "target_deleted",
+   "target": "M0130015:38-0"
+  },
+  {
+   "id": "3ab42d9d589487dfafded4491ee1e363689096d7",
+   "pcode": "P0050001",
+   "law": "廣播電視法",
+   "article": "第42條",
+   "kind": "internal",
+   "ref_text": "第二十條",
+   "reason": "target_deleted",
+   "target": "P0050001:20-0"
+  },
+  {
+   "id": "84888c2fc7ec272e29c6fd2b08562bbd1d7382e8",
+   "pcode": "P0050008",
+   "law": "有線廣播電視法",
+   "article": "第10條",
+   "kind": "relative",
+   "ref_text": "前項->none",
+   "reason": "target_missing",
+   "target": null
+  },
+  {
+   "id": "b628bc7384455321e601dd3562efd2b35fe22574",
+   "pcode": "Q0010001",
+   "law": "臺灣地區與大陸地區人民關係條例",
+   "article": "第65條",
+   "kind": "external",
+   "ref_text": "民法第一千零七十九條第五項",
+   "reason": "target_missing",
+   "target": "B0000001:1079-0"
+  },
+  {
+   "id": "97d1fb9a786aba6acb5ffee900e5f4c6dea5c223",
+   "pcode": "T0030001",
+   "law": "會計法",
+   "article": "第44條",
+   "kind": "internal",
+   "ref_text": "第二十九條",
+   "reason": "target_deleted",
+   "target": "T0030001:29-0"
+  }
+ ]
+}
