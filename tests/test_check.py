@@ -179,7 +179,7 @@ NEXT_FIXTURE = ROOT / "tests" / "fixtures" / "laws_next.xml"
 
 def write_zip(path: Path, xml: Path) -> Path:
     with zipfile.ZipFile(path, "w") as z:
-        z.write(xml, "FalV.xml")
+        z.write(xml, "ChLaw.xml")
     return path
 
 

@@ -2,7 +2,6 @@ import argparse
 import hashlib
 import http.client
 import json
-import os
 import re
 import shutil
 import sys
@@ -35,19 +34,19 @@ from .parse import (
     structure_of,
 )
 
+LAW_ZIP_URL = "https://law.moj.gov.tw/api/Ch/Law/XML"
+ORDER_ZIP_URL = "https://law.moj.gov.tw/api/Ch/Order/XML"
 HTML_URL = "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode={}"
 USER_AGENT = "lawreview-taiwan/0.1 (cross-reference checker)"
 FAILURES = {"target_missing", "target_deleted", "not_in_force"}
 
 
-def ensure_zip(path: Path, url_variable: str = "LAW_ZIP_URL") -> None:
+def ensure_zip(path: Path, url: str) -> None:
     if path.exists():
         return
-    url = os.environ.get(url_variable)
-    if not url:
-        sys.exit(f"{path} not found and {url_variable} is not set")
     path.parent.mkdir(parents=True, exist_ok=True)
-    with urllib.request.urlopen(url, timeout=300) as resp:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=300) as resp:
         path.write_bytes(resp.read())
 
 
@@ -64,7 +63,7 @@ def fetch_page(pcode: str) -> bytes:
 
 def cmd_fetch_html(args: argparse.Namespace) -> int:
     zip_path = Path(args.zip)
-    ensure_zip(zip_path)
+    ensure_zip(zip_path, LAW_ZIP_URL)
     out_dir = Path(args.dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     targets = [
@@ -117,11 +116,11 @@ def analyze(
     args: argparse.Namespace,
 ) -> tuple[Dataset, dict[str, Law], dict[str, Structure], list[Result]]:
     zip_path = Path(args.zip)
-    ensure_zip(zip_path)
+    ensure_zip(zip_path, LAW_ZIP_URL)
     dataset = load_zip(str(zip_path))
     laws = dataset.laws
     orders_path = Path(args.orders)
-    ensure_zip(orders_path, "ORDER_ZIP_URL")
+    ensure_zip(orders_path, ORDER_ZIP_URL)
     targets = laws + load_zip(str(orders_path)).laws
     extractor = Extractor(known_law_names(targets))
     index = law_index(targets)
