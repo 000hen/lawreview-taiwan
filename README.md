@@ -15,11 +15,9 @@
 
 ## 使用
 
-需要 Python 3.10 以上，不需要安裝其他套件。下載連結取自 [data.gov.tw 資料集 18289](https://data.gov.tw/dataset/18289)。
+需要 Python 3.10 以上，不需要安裝其他套件。
 
 ```powershell
-$env:LAW_ZIP_URL = "<資料集 18289 的 ZIP 下載連結>"
-$env:ORDER_ZIP_URL = "https://sendlaw.moj.gov.tw/PublicData/GetFile.ashx?DType=XML&AuData=CM"
 $env:PYTHONPATH = "src"
 ```
 
@@ -69,7 +67,7 @@ npm --prefix site run dev
 
 法規資料來自**全國法規資料庫（法務部）**：
 
-- 中文法規 XML：[data.gov.tw 資料集 18289](https://data.gov.tw/dataset/18289)，依[政府資料開放授權條款第 1 版](https://data.gov.tw/license)使用。
+- 中文法規 XML：[data.gov.tw 資料集 18289](https://data.gov.tw/dataset/18289)，由[全國法規資料庫 API](https://law.moj.gov.tw/api/swagger) 下載，依[政府資料開放授權條款第 1 版](https://data.gov.tw/license)使用。
 - 項、款、目結構：`law.moj.gov.tw` 的 `LawAll.aspx` 頁面。
 
 本工具的輸出不代表官方見解，條文內容以全國法規資料庫為準。

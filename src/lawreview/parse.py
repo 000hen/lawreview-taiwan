@@ -152,27 +152,28 @@ def pending_articles(
 
 
 def parse_law_element(el: ET.Element, source_date: date) -> Law:
-    url = el.findtext("法規網址") or ""
+    url = el.findtext("LawURL") or ""
     m = re.search(r"pcode=(\w+)", url)
     law = Law(
-        name=(el.findtext("法規名稱") or "").strip(),
+        name=(el.findtext("LawName") or "").strip(),
         pcode=m.group(1) if m else "",
-        repealed=(el.findtext("廢止註記") or "").strip() == "廢",
-        category=(el.findtext("法規類別") or "").strip(),
-        former_names=FORMER_NAME_RE.findall(re.sub(r"\s+", "", el.findtext("沿革內容") or "")),
-        order=(el.findtext("法規性質") or "").strip() == "命令",
+        repealed=(el.findtext("LawAbandonNote") or "").strip() == "廢",
+        category=(el.findtext("LawCategory") or "").strip(),
+        former_names=FORMER_NAME_RE.findall(re.sub(r"\s+", "", el.findtext("LawHistories") or "")),
+        order=(el.findtext("LawLevel") or "").strip() == "命令",
     )
-    for child in el.iter():
-        if child.tag == "編章節":
-            law.layout.append((child.text or "").strip())
-        elif child.tag == "條文":
-            key = parse_article_no(child.findtext("條號") or "")
-            text = (child.findtext("條文內容") or "").strip()
+    for child in el.iter("Article"):
+        # The official schema misspells "Content".
+        text = (child.find("ArticleConctent").text or "").strip()
+        if child.findtext("ArticleType") == "C":
+            law.layout.append(text)
+        else:
+            key = parse_article_no(child.findtext("ArticleNo") or "")
             law.articles[key] = Article(key, text, text == DELETED_TEXT)
             law.layout.append(key)
-    effective = (el.findtext("生效日期") or "").strip()
+    effective = (el.findtext("LawEffectiveDate") or "").strip()
     added, amended = pending_articles(
-        effective, el.findtext("生效內容") or "", sorted(law.articles), source_date
+        effective, el.findtext("LawEffectiveNote") or "", sorted(law.articles), source_date
     )
     law.pending, law.pending_text = added, added | amended
     return law
@@ -180,11 +181,13 @@ def parse_law_element(el: ET.Element, source_date: date) -> Law:
 
 def parse_xml(data: bytes) -> Dataset:
     root = ET.fromstring(data)
+    if root.tag != "Laws":
+        raise ValueError(f"unexpected root <{root.tag}>; delete the cached ZIP and download it again")
     source_date = date(
         *map(int, re.match(r"(\d+)/(\d+)/(\d+)", root.get("UpdateDate", "")).groups())
     )
     return Dataset(
-        source_date, [parse_law_element(el, source_date) for el in root.findall("法規")]
+        source_date, [parse_law_element(el, source_date) for el in root.findall("Law")]
     )
 
 
