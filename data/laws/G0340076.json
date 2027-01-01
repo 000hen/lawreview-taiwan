@@ -3,7 +3,7 @@
  "name": "貨物稅條例",
  "repealed": false,
  "category": "行政＞財政部＞賦稅目",
- "source_date": "2026-11-27",
+ "source_date": "2026-12-24",
  "has_html": true,
  "body": [
   {
@@ -997,10 +997,6 @@
     },
     {
      "text": "完稅價格＝銷售價格／（１＋稅率）",
-     "items": []
-    },
-    {
-     "text": ">>>",
      "items": []
     }
    ],
